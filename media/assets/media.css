@@ -52,6 +52,13 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(248,249,245,.94);
 .note{color:var(--ink-faint);font-size:.92rem;margin:-.1em 0 .9em}
 .note a,.lead a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
 .group{margin-top:1.3em}
+.allhubs{list-style:none;margin:.4em 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.4em 1.4em;font-size:.92rem}
+.allhubs a{font-weight:700;color:var(--accent-ink)}.allhubs a:hover{text-decoration:underline}
+.allhubs .count{margin-left:.3em;color:var(--ink-soft);font-size:.82rem}
+.alllist{margin:.4em 0 0;padding-left:1.3em;line-height:1.7;font-size:.94rem}
+.alllist li{margin:.25em 0}.alllist a{color:var(--ink)}.alllist a:hover{text-decoration:underline;color:var(--accent-ink)}
+.sec a{color:inherit}.sec a:hover{text-decoration:underline}
+.alls .sec{scroll-margin-top:80px}
 .group h3{font-size:1rem;display:flex;align-items:baseline;gap:.6em;margin-bottom:.2em}
 .group h3::before{content:'';width:3px;height:1em;background:var(--accent);border-radius:2px;align-self:center}
 .gcount{font-size:.75rem;color:var(--ink-faint);font-weight:400}

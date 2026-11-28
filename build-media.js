@@ -332,6 +332,8 @@ function foot() {
       <div class="foot-links">
         <a href="/media/">メディア</a>
         ${PILLARS.map(p => `<a href="/media/${p.key}/">${esc(p.name)}</a>`).join('\n        ')}
+        <a href="/media/all/">記事一覧</a>
+        ${PILLARS.map(p => `<a href="/media/all/${p.key}/">記事一覧（${esc(p.name)}）</a>`).join('\n        ')}
         <a href="/media/search/">記事を検索</a>
         <a href="/compare/">課題別サービスガイド</a>
         <a href="/compare/">課題からサービスを探す</a>
@@ -720,7 +722,7 @@ function topHtml(all, ctx) {
   <p class="lead">何を任せるか、いくらで頼むか、どう選ぶか。採用代行の比較に入る前に、必要な情報からご覧ください。</p>
   ${catTabs('all')}
   ${searchBox()}
-  <nav class="jump" aria-label="ガイドの入口"><a href="#start">はじめての方へ</a><a href="#latest">新着記事</a><a href="#rpo">採用代行</a><a href="#scout">スカウト代行</a><a href="#archive">人事副業アーカイブ</a><a href="#tag">テーマから探す</a></nav>
+  <nav class="jump" aria-label="ガイドの入口"><a href="#start">はじめての方へ</a><a href="#latest">新着記事</a><a href="#rpo">採用代行</a><a href="#scout">スカウト代行</a><a href="#archive">人事副業アーカイブ</a><a href="#tag">テーマから探す</a><a href="/media/all/">記事一覧（すべての記事）</a></nav>
   <div class="portal">
   <div class="portal__main">
   ${sech('start', 'まず読んでおきたい記事')}
@@ -740,13 +742,46 @@ function topHtml(all, ctx) {
   <aside class="side" aria-label="サイドバー">
     <section class="side__box"><h2 class="side__h">注目の記事</h2><p class="side__note">編集部が最初に読んでほしい記事と、課題別の新着です。</p>
       <ol class="ranks">${picks.map(a => `<li><a href="/media/${esc(a.slug)}/"><span class="ranks__t">${esc(a.title)}</span><span class="ranks__c">${esc(hubOf(a).name)}</span></a></li>`).join('')}</ol></section>
-    <section class="side__box"><h2 class="side__h">カテゴリ</h2>${catList(ctx.hubCount)}</section>
+    <section class="side__box"><h2 class="side__h">カテゴリ</h2>${catList(ctx.hubCount)}<p class="more"><a href="/media/all/">記事一覧（すべての記事）→</a></p></section>
     ${OB.sideBox({ slug: 'media-top', reader: 'company', title: '' })}
     ${sideCta('company')}
     <section class="side__box"><h2 class="side__h">タグ</h2>${tagCloud(sideTags)}<p class="more"><a href="#tag">タグの一覧を見る →</a></p></section>
   </aside>
   </div>
   ${ctaBlock('company')}
+</main>` + foot();
+}
+
+/* ---------- 記事一覧（すべての記事） ----------
+   クローラーがどのページからも2クリックで全記事に届くようにする。タイトルとリンクだけの素朴な一覧。
+   1ページ1,200リンクを超えないよう、/media/all/ は柱ごとの一覧へのページ、/media/all/{柱}/ にハブ別で全記事を並べる。
+   どちらもフッター（全ページ共通）からリンクしている。 */
+function allIndexHtml(ctx) {
+  const cr = [{ name: 'ホーム', url: '/' }, { name: 'メディア', url: '/media/' }, { name: '記事一覧' }];
+  const total = PILLARS.reduce((n, p) => n + ctx.byPillar[p.key].length, 0);
+  return head({ title: '記事一覧（すべての記事）｜エラベル', desc: `エラベルの全${total}記事を、採用代行・スカウト代行・人事副業のカテゴリ別に一覧できるページです。`, url: '/media/all/', jsonld: crumbLd(cr, '/media/all/') })
+    + `<main class="wrap hub">
+  ${crumbs(cr)}
+  <h1>記事一覧（すべての記事）</h1>
+  <p class="lead">エラベルの全${total}記事を、カテゴリ別にタイトルで一覧できます。カテゴリを選ぶと、その中の全記事が並びます。</p>
+  ${PILLARS.map(p => `<section class="alls"><h2 class="sec"><a href="/media/all/${p.key}/">${esc(p.name)}の記事一覧（${ctx.byPillar[p.key].length}本）</a></h2>
+  <ul class="allhubs">${HUBS.filter(h => h.pillar === p.key && ctx.hubCount.get(h.slug)).map(h => `<li><a href="/media/all/${p.key}/#${h.slug}">${esc(h.name)}</a><span class="count">${ctx.hubCount.get(h.slug)}</span></li>`).join('')}</ul>
+  <p class="more"><a href="/media/all/${p.key}/">${esc(p.name)}の全記事のタイトルを見る →</a></p></section>`).join('\n  ')}
+</main>` + foot();
+}
+function allPillarHtml(p, ctx) {
+  const cr = [{ name: 'ホーム', url: '/' }, { name: 'メディア', url: '/media/' }, { name: '記事一覧', url: '/media/all/' }, { name: p.name }];
+  const url = `/media/all/${p.key}/`;
+  const hubs = HUBS.filter(h => h.pillar === p.key && ctx.hubCount.get(h.slug));
+  return head({ title: `${p.name}の記事一覧（すべての記事）｜エラベル`, desc: `${p.name}の全${ctx.byPillar[p.key].length}記事を、テーマ別にタイトルで一覧できるページです。`, url, jsonld: crumbLd(cr, url) })
+    + `<main class="wrap hub">
+  ${crumbs(cr)}
+  <h1>${esc(p.name)}の記事一覧（すべての記事）</h1>
+  <p class="lead">${esc(p.name)}の全${ctx.byPillar[p.key].length}記事を、テーマ別にタイトルで一覧できます。<a href="/media/all/">ほかのカテゴリの記事一覧へ</a></p>
+  <nav class="jump" aria-label="テーマ">${hubs.map(h => `<a href="#${h.slug}">${esc(h.name)}</a>`).join('')}</nav>
+  ${hubs.map(h => `<section class="alls"><h2 class="sec" id="${h.slug}">${esc(h.name)}（${ctx.hubCount.get(h.slug)}本）</h2>
+  <ul class="alllist">${ctx.byHub.get(h.slug).map(a => `<li><a href="/media/${esc(a.slug)}/">${esc(a.title)}</a></li>`).join('')}</ul>
+  <p class="more"><a href="/media/hub/${h.slug}/">「${esc(h.name)}」の記事を画像つきで見る →</a></p></section>`).join('\n  ')}
 </main>` + foot();
 }
 
@@ -900,6 +935,13 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(248,249,245,.94);
 .note{color:var(--ink-faint);font-size:.92rem;margin:-.1em 0 .9em}
 .note a,.lead a{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
 .group{margin-top:1.3em}
+.allhubs{list-style:none;margin:.4em 0 0;padding:0;display:flex;flex-wrap:wrap;gap:.4em 1.4em;font-size:.92rem}
+.allhubs a{font-weight:700;color:var(--accent-ink)}.allhubs a:hover{text-decoration:underline}
+.allhubs .count{margin-left:.3em;color:var(--ink-soft);font-size:.82rem}
+.alllist{margin:.4em 0 0;padding-left:1.3em;line-height:1.7;font-size:.94rem}
+.alllist li{margin:.25em 0}.alllist a{color:var(--ink)}.alllist a:hover{text-decoration:underline;color:var(--accent-ink)}
+.sec a{color:inherit}.sec a:hover{text-decoration:underline}
+.alls .sec{scroll-margin-top:80px}
 .group h3{font-size:1rem;display:flex;align-items:baseline;gap:.6em;margin-bottom:.2em}
 .group h3::before{content:'';width:3px;height:1em;background:var(--accent);border-radius:2px;align-self:center}
 .gcount{font-size:.75rem;color:var(--ink-faint);font-weight:400}
@@ -1255,7 +1297,7 @@ function main() {
   /* 新しい順（同日なら slug 順）。公開日が無いものは末尾 */
   all.sort((a, b) => String(b.pubDate || '').localeCompare(String(a.pubDate || '')) || a.slug.localeCompare(b.slug));
 
-  const RESERVED = new Set(['hub', 'tag', 'search', 'assets', '_articles', ...PILLARS.map(p => p.key)]);
+  const RESERVED = new Set(['hub', 'tag', 'search', 'all', 'assets', '_articles', ...PILLARS.map(p => p.key)]);
   const bad = [];
   all.forEach(a => {
     ['title', 'description', 'pillar', 'series', 'reader', 'pubDate'].forEach(k => { if (!a[k]) bad.push(`${a.slug}: ${k} がありません`); });
@@ -1316,6 +1358,11 @@ function main() {
   w('search.json', searchJson(all, ctx));
 
   const urls = ['/', '/partner.html', '/privacy.html', '/media/'];
+
+  /* 記事一覧（すべての記事） */
+  w('all/index.html', allIndexHtml(ctx));
+  urls.push('/media/all/');
+  PILLARS.forEach(p => { w(`all/${p.key}/index.html`, allPillarHtml(p, ctx)); urls.push(`/media/all/${p.key}/`); });
 
   /* 柱。ハブの一覧＋全記事 */
   PILLARS.forEach(p => {

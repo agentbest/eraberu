@@ -15,6 +15,7 @@
 | `own-promo.js` | 運営会社の自社LPへの導線（2026-11-22 追加。下記） |
 | `assets/own/*.svg` | 自社LP用のバナー画像（scout / offerbox / green） |
 | `editorial.html` | 掲載・広告ポリシー。PR・自社サービスの扱いを変えたらここも直す |
+| `media/all/` | 記事一覧（すべての記事）。`build-media.js` が生成（`/media/all/`＝柱ごとの入口、`/media/all/{rpo|scout|fukugyo}/`＝ハブ別に全タイトル）。全ページのフッターから4本ともリンクし、全記事をトップから2クリック以内にしている（2026-11-29）。手書きの index/partner/editorial/privacy/compare のフッターにも同じリンクがある |
 
 ## 広告・PR（2026-11-27 確認）
 - `affiliate-programs.json` に、A8のエラベル名義で承認と広告コードを実画面確認した8案件を保存。a8mat は `4BGNCJ`、バナー wid=002。別媒体の `4BGNCI` は使わない。
