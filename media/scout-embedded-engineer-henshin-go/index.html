@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>組み込みエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計｜エラベル</title>
+<meta name="description" content="組み込みエンジニアからのスカウト返信には、勤務地や出社、担う層を先に確かめたいという質問が添えられがちです。勤務地の質問への答え方、隣の層から返信した人への伝え方、面談前に送る資料、止まりやすい段階の手当てと代行に任せる範囲を整理します。">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#0B1A32">
+<link rel="canonical" href="https://eraberusaiyodaiko.com/media/scout-embedded-engineer-henshin-go/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="エラベル">
+<meta property="og:title" content="組み込みエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計｜エラベル">
+<meta property="og:description" content="組み込みエンジニアからのスカウト返信には、勤務地や出社、担う層を先に確かめたいという質問が添えられがちです。勤務地の質問への答え方、隣の層から返信した人への伝え方、面談前に送る資料、止まりやすい段階の手当てと代行に任せる範囲を整理します。">
+<meta property="og:url" content="https://eraberusaiyodaiko.com/media/scout-embedded-engineer-henshin-go/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://eraberusaiyodaiko.com/assets/media-covers/scout-shokushu.jpg">
+<meta property="og:image:width" content="1536">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="組み込みエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計｜エラベル">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eraberusaiyodaiko.com/assets/media-covers/scout-shokushu.jpg">
+<link rel="preload" as="image" href="/assets/media-covers/scout-shokushu.webp" fetchpriority="high">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1A32'/%3E%3Cpath d='M20 20h24M20 32h18M20 44h24' stroke='%23E4572E' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/media/assets/media.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","mainEntityOfPage":{"@type":"WebPage","@id":"https://eraberusaiyodaiko.com/media/scout-embedded-engineer-henshin-go/"},"url":"https://eraberusaiyodaiko.com/media/scout-embedded-engineer-henshin-go/","headline":"組み込みエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計","description":"組み込みエンジニアからのスカウト返信には、勤務地や出社、担う層を先に確かめたいという質問が添えられがちです。勤務地の質問への答え方、隣の層から返信した人への伝え方、面談前に送る資料、止まりやすい段階の手当てと代行に任せる範囲を整理します。","inLanguage":"ja","datePublished":"2026-12-01","dateModified":"2026-12-01","image":"https://eraberusaiyodaiko.com/assets/media-covers/scout-shokushu.jpg","author":{"@type":"Organization","name":"エラベル編集部","url":"https://eraberusaiyodaiko.com/editorial.html"},"publisher":{"@type":"Organization","name":"株式会社エージェントベスト","url":"https://www.agent-best.net/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ホーム","item":"https://eraberusaiyodaiko.com/"},{"@type":"ListItem","position":2,"name":"メディア","item":"https://eraberusaiyodaiko.com/media/"},{"@type":"ListItem","position":3,"name":"スカウト代行","item":"https://eraberusaiyodaiko.com/media/scout/"},{"@type":"ListItem","position":4,"name":"職種別のスカウト","item":"https://eraberusaiyodaiko.com/media/hub/scout-shokushu/"},{"@type":"ListItem","position":5,"name":"組み込みエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計","item":"https://eraberusaiyodaiko.com/media/scout-embedded-engineer-henshin-go/"}]}</script>
+<!-- Google アナリティクス（既存12サイトと同じプロパティ。サイト別はホスト名で分ける） -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1XXMP8Y1B4"></script>
+<script>
+  window.dataLayer=window.dataLayer||[];
+  function gtag(){dataLayer.push(arguments)}
+  gtag('js',new Date());
+  gtag('config','G-1XXMP8Y1B4');
+</script>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/">
+      <span class="mk"><svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 20h24M20 32h18M20 44h24" stroke="#E4572E" stroke-width="7" stroke-linecap="round"/></svg></span>
+      <span class="nm">エラベル<small>ERABERU</small></span>
+    </a>
+    <nav class="nav-links">
+      <a href="/media/">メディア</a>
+      <a href="/media/rpo/">採用代行</a>
+      <a href="/media/scout/">スカウト代行</a>
+      <a href="/media/fukugyo/">人事副業</a>
+      <a href="/compare/">課題別サービスガイド</a>
+    </nav>
+    <a class="btn btn-primary cta-mini" href="/compare/">課題からサービスを探す</a>
+  </div>
+</header><div class="wrap" style="padding-top:12px;font-size:11px;color:#4C566A">採用代行・RPO比較メディア。運営会社のスカウト代行も紹介しています。<a href="/editorial.html" style="text-decoration:underline">掲載・広告ポリシー</a></div><main class="wrap art-page">
+  <nav class="crumb" aria-label="パンくず"><a href="/">ホーム</a><i aria-hidden="true">/</i><a href="/media/">メディア</a><i aria-hidden="true">/</i><a href="/media/scout/">スカウト代行</a><i aria-hidden="true">/</i><a href="/media/hub/scout-shokushu/">職種別のスカウト</a></nav>
+  <div class="art-layout">
+  <article class="art-main">
+  <p class="meta meta--top">
+    <a class="meta__pillar" href="/media/scout/">スカウト代行</a><a class="meta__hub th--scout-shokushu" href="/media/hub/scout-shokushu/">職種別のスカウト</a><span class="meta__date">公開 2026-12-01</span>
+  </p>
+  <h1>組み込みエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計</h1>
+  <p class="article-purpose">採用担当者向け実務ガイド / この記事は判断の考え方を整理するものです。媒体仕様・料金は出典の基準日と最新の公式情報を合わせてご確認ください。</p>
+  <p class="meta">
+    <span class="chip">組み込みエンジニア</span>
+    <span class="meta__date">情報の基準日 2026-12-01</span>
+  </p>
+  <div class="article-cover"><span class="th th--image th--scout-shokushu th--layout-2 th--hero" data-cover-art="scout-shokushu" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu.webp" width="1536" height="1024" alt="" loading="eager" decoding="async" fetchpriority="high"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">組み込みエンジニアからスカウトに返信が来た後の進め方</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span></div>
+  <nav class="toc" aria-label="目次"><p class="toc__t">目次</p><ol><li><a href="#h1">組み込みエンジニアの返信に多い「まず確かめたい」こと</a></li><li><a href="#h2">勤務地の質問には、最初の返事で答える</a></li><li><a href="#h3">隣の層から返信した人には、面談の目的を分けて伝える</a></li><li><a href="#h4">面談の前に送る資料と、面談に出る人</a></li><li><a href="#h5">返信から選考までの止まりやすい段階を記録で見る</a></li><li><a href="#h6">代行に任せる範囲と、社内で答えること</a></li><li><a href="#service-options">エンジニア採用の支援を検討するなら</a></li><li><a href="#h7">まとめ</a></li><li><a href="#h8">よくある質問</a></li></ol></nav>
+  <div class="body">
+<p>組み込みエンジニアは候補者の数が限られているため、スカウトへの返信は一件一件が貴重です。ところが、返信のあとのやり取りで、勤務地の話がかみ合わずに辞退されたり、面談で担う層の話が食い違って選考に進まなかったりすることがあります。組み込みエンジニアは、実機のある場所で働く必要があるかどうか、自分の経験した層が生きるかどうかを、面談の前から確かめたいと考えています。結論を先に書くと、<strong>勤務地と出社の質問には最初の返事で答え、隣の層から返信した人には面談の目的を分けて伝え、面談の前に仕事の輪郭が分かる資料を送り、返信から選考までの止まりやすい段階を記録で見て手を打つ</strong>と、返信を選考につなげやすくなります。スカウト文面の作り方は<a href="/media/scout-embedded-engineer-bunmen/">組み込みエンジニア向けスカウト文面</a>にまとめています。</p>
+<aside class="ob-top" aria-label="先に結論">
+<p class="ob-top__h">【先に結論】自社で回しきれないなら、<em>任せたほうが早い</em></p>
+<ol class="ob-top__list"><li class="ob-top__own"><span class="ob-top__n">運営会社</span><b>エージェントベストのGreen運用代行</b><span class="ob-own">運営会社のサービス</span><span class="ob-top__d">IT・Web採用のGreen運用を、入社時だけの成功報酬で</span><a class="ob-top__btn" href="https://green.agent-best.net/?utm_source=eraberu&amp;utm_medium=article&amp;utm_campaign=top&amp;utm_content=scout-embedded-engineer-henshin-go" target="_blank" rel="noopener" data-own="green" data-pos="top">Green運用代行を無料で相談する ›</a></li><li><span class="ob-top__n">他社の候補</span><b>LeINの採用代行（RPO）</b><span class="ob-top__d">技術職の要件と採用チャネルを整理する</span><a href="https://lein.co.jp/lp/rpo/" target="_blank" rel="noopener noreferrer" data-service="lein">公式サイト ›</a></li><li><span class="ob-top__n">他社の候補</span><b>PRO SCOUT</b><span class="ob-top__d">スカウトで候補者との接点をつくる</span><a href="https://vollect.net/proscout_lp/" target="_blank" rel="noopener noreferrer" data-service="proscout">公式サイト ›</a></li></ol>
+<p class="ob-top__note">一番上は当メディアの運営会社のサービスです。他社の候補は記事内のサービス紹介と同じ並びで、順位ではありません。「PR」はアフィリエイト広告です。<a href="/editorial.html">掲載方針</a></p></aside>
+<h2 id="h1">組み込みエンジニアの返信に多い「まず確かめたい」こと</h2>
+<p>組み込みエンジニアからの返信には、「話を聞いてみたい」の一言に、質問が添えられていることがよくあります。質問の中身は、おおむね三つに分かれます。</p>
+<p>一つ目は、勤務地と出社についての質問です。組み込みの開発は実機や測定の道具が必要なため、在宅で働けるのか、拠点はどこにあるのかを気にする人が多くいます。二つ目は、担う層についての質問です。ハードに近い部分なのか、機能を作る部分なのか、自分の経験とどれくらい近いのかを知りたがります。三つ目は、守秘についての質問で、現職の製品の話をどこまですればよいかを気にする人もいます。</p>
+<p>こうした質問は、返信の時点で候補者が引っかかっている点そのものです。答えずに面談の日程だけを送ると、候補者は「面談で聞けばよい」とは考えず、「答えにくいことがあるのでは」と受け取ることがあります。</p>
+<h2 id="h2">勤務地の質問には、最初の返事で答える</h2>
+<p>勤務地と出社の質問には、面談を待たずに最初の返事で答えます。組み込みエンジニアにとって、勤務地は転職を考えるうえでの前提の条件です。前提が合わないまま面談に進むと、お互いの時間を使ったあとで話が終わってしまいます。</p>
+<p>答えるときは、出社の頻度だけでなく、出社が必要な理由と、在宅でできる作業の範囲をあわせて伝えます。「実機での確認がある日は出社が必要で、設計や資料の作成は在宅でも行える」のように、仕事の流れに沿って書くと、候補者は自分の暮らしと合うかを判断できます。拠点が複数ある場合や、転居の支援がある場合も書いておきます。</p>
+<p><strong>出社の条件が候補者の希望と合わないと分かった場合も、正直に伝えます。</strong>合わないことが早く分かれば、候補者は別の機会を探せ、会社は別の候補者に時間を使えます。条件が今後変わる見込みがあるなら、その旨も伝えておくと、将来の関係につながります。</p>
+<h3>エラベルの見解</h3>
+<p>組み込みエンジニアへのスカウトでは、勤務地の話を面談まで持ち越す会社が多いと考えます。面談で直接話したほうが伝わる、という考えは分かりますが、候補者にとって勤務地は面談に行くかどうかを決める材料です。</p>
+<p>最初の返事で勤務地に答えると、面談に来る候補者は前提を理解したうえで来るため、面談の時間を仕事の中身の話に使えます。結果として、面談から選考に進む割合が上がりやすくなります。答えにくい条件ほど早く伝えるほうが、候補者との信頼をつくりやすいと考えます。</p>
+<aside class="cta-inline">
+  <p>この記事の課題を、外部の支援で補うなら。記事内で、依頼できる業務と相談時の確認事項を紹介しています。</p>
+  <a href="#service-options">この課題で検討できるサービスを見る</a>
+</aside>
+<h2 id="h3">隣の層から返信した人には、面談の目的を分けて伝える</h2>
+<p>組み込みのスカウトでは、隣の層や領域の人にも送ることがあります。電気設計や制御の経験者、ウェブ系から組み込みに関心のある人などです。こうした人からの返信には、同じ層の経験者とは違う返し方が必要です。</p>
+<p>隣の層から返信した人は、自分の経験で通用するのかを不安に思っています。最初の返事で、なぜその人にスカウトを送ったのか（どの経験が生きると考えたのか）を改めて伝え、面談では入社後に学べる範囲と、最初に任せる仕事の例を話す予定であることを伝えます。面談を「選考の前に、お互いの距離を確かめる場」と位置づけると、候補者は気負わずに参加できます。</p>
+<p>面談の結果、今回の募集とは距離があると分かった場合でも、関係を残しておきます。隣の層から組み込みに移りたい人は、学びを重ねたあとに改めて候補者になることがあるからです。</p>
+<h2 id="h4">面談の前に送る資料と、面談に出る人</h2>
+<p>面談の日程が決まったら、面談の前に、仕事の輪郭が分かる資料を送ります。製品の分野と使われる場面、担う層を示した簡単な構成の図、開発の流れ、チームの体制などです。守秘に触れない範囲で十分です。事前に資料を読んでもらうと、面談の時間を候補者の質問に充てられます。</p>
+<p>面談には、組み込みの現場のエンジニアか開発の責任者に同席してもらいます。人事だけでは、層や開発環境についての質問に答えきれないからです。現場の人には、候補者の返信の中身と、スカウトを送った理由を事前に伝えておきます。</p>
+<aside class="ob-mid"><p class="ob-mid__h">Green運用代行｜<span>運営会社のサービス</span></p>
+<a class="ob-mid__bn" href="https://green.agent-best.net/?utm_source=eraberu&amp;utm_medium=article&amp;utm_campaign=mid&amp;utm_content=scout-embedded-engineer-henshin-go" target="_blank" rel="noopener" data-own="green" data-pos="mid"><img src="/assets/own/green.svg" width="600" height="300" alt="エージェントベストのGreen運用代行：IT・Web採用のGreen運用を、入社時だけの成功報酬で" loading="lazy"></a>
+<a class="ob-btn" href="https://green.agent-best.net/?utm_source=eraberu&amp;utm_medium=article&amp;utm_campaign=mid&amp;utm_content=scout-embedded-engineer-henshin-go" target="_blank" rel="noopener" data-own="green" data-pos="mid">Green運用代行を無料で相談する ›</a>
+<p class="ob-mid__note">フォーム送信のみ・営業電話なし（LP記載）。Greenの利用料金は含まれず、Greenとのご契約にもとづいて別にかかります。</p></aside>
+<h2 id="h5">返信から選考までの止まりやすい段階を記録で見る</h2>
+<p>返信から選考までの流れは、いくつかの段階に分かれ、それぞれに候補者が止まりやすい理由があります。下の表は、段階ごとに止まりやすい理由と手当てを並べたものです。記録を取り、自社ではどの段階で止まっているかを確かめると、手を打つ場所が分かります。</p>
+<div class="tw"><table><thead><tr><th>段階</th><th>止まりやすい理由</th><th>手当て</th></tr></thead><tbody><tr><td>返信から最初の返事まで</td><td>返事が遅い、質問に答えていない</td><td>質問への答えを用意し、早く返す</td></tr><tr><td>最初の返事から面談の日程まで</td><td>勤務地の条件が合わない、日程の候補が少ない</td><td>勤務地を最初に伝え、日程を広めに出す</td></tr><tr><td>面談から選考まで</td><td>担う層の話が食い違う、現場の人がいない</td><td>事前の資料と現場の同席で層を確かめる</td></tr><tr><td>選考に進む判断</td><td>次の一歩が分からない</td><td>面談の終わりに選択肢を示す</td></tr></tbody></table></div>
+<p>止まる理由の多くは、会社の側で準備できることです。記録は、返信の数、面談の数、選考に進んだ数を並べるだけでも、止まりやすい段階が見えてきます。</p>
+<h2 id="h6">代行に任せる範囲と、社内で答えること</h2>
+<p>スカウト代行に返信対応を任せる場合、最初の返事の下書き、日程の調整、資料の送付、記録の取りまとめは外部で担えます。返信の速さを保つうえで、外部の手は役に立ちます。</p>
+<p>任せる場合は、勤務地と出社、担う層、守秘についての質問への答えを、開発の責任者と一緒に用意して渡します。答えが用意されていれば、代行の担当者も質問に合わせた返事を書けます。用意した答えで足りない質問が来たときに、誰に確かめるかも決めておきます。</p>
+<p>一方で、面談に出ること、隣の層の人を受け入れるかを判断すること、選考に進めるかを決めることは社内に残します。検索の条件の組み方は<a href="/media/scout-embedded-engineer-kensaku/">組み込みエンジニアのスカウト検索条件</a>も参考になります。</p>
+<h3>エラベルの見解</h3>
+<p>返信対応を代行に任せるとき、日程の調整だけを任せる会社は多いですが、組み込みの採用では質問への答えまで準備して渡すことが大切だと考えます。組み込みエンジニアの質問は、勤務地や層といった、選考に進むかどうかを左右するものが多いからです。</p>
+<p>質問への答えを用意する作業は、求人票やスカウト文面を見直すきっかけにもなります。同じ質問が繰り返し来るなら、その答えはスカウト文面や求人票に入れておくべき情報です。返信対応で得た情報を、スカウトの前の工程に戻す流れをつくることをおすすめします。</p>
+<aside class="cta-inline">
+  <p>任せる前に、費用と契約の条件を整理する</p>
+  <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
+</aside>
+<section class="service-guide" aria-labelledby="service-options" data-profile="engineer">
+<p class="service-guide__eyebrow">この課題を、サービスで支える</p><h2 id="service-options">エンジニア採用の支援を検討するなら</h2>
+<p>技術要件を言葉にする作業と、候補者を探して接点をつくる作業を分けると、必要な支援を相談しやすくなります。技術領域と募集ポジションを伝え、実際に担当する体制を確かめましょう。</p><p class="service-guide__context">この記事のテーマ：組み込みエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計</p>
+<div class="service-guide__choices"><article class="service-option" data-service="lein">
+<p class="service-option__angle">技術職の要件と採用チャネルを整理する</p><h3>LeINの採用代行（RPO）</h3><p class="service-option__company">株式会社レイン</p>
+<p>エンジニア採用を掲げるRPOとして、媒体やエージェントの使い方から相談したい場合の候補です。</p><dl><div><dt>公式に案内されている業務</dt><dd>エンジニア採用に向けた媒体・エージェント管理やスカウト設計などを支援。</dd></div><div><dt>相談するときに確認したいこと</dt><dd>募集ポジションの技術領域、現場との要件整理、利用媒体を確認。</dd></div></dl>
+<a class="service-option__link" href="https://lein.co.jp/lp/rpo/" target="_blank" rel="noopener noreferrer" data-service="lein">公式サイトで支援内容を確認する ↗</a></article>
+<article class="service-option" data-service="proscout">
+<p class="service-option__angle">スカウトで候補者との接点をつくる</p><h3>PRO SCOUT</h3><p class="service-option__company">株式会社VOLLECT</p>
+<p>要件は社内で持ち、文面や配信、反応の振り返りを外部と進めたい場合に、対象ポジションへの対応を確認できます。</p><dl><div><dt>公式に案内されている業務</dt><dd>スカウトの文面作成、配信、振り返りなどを支援。</dd></div><div><dt>相談するときに確認したいこと</dt><dd>利用媒体、対象職種、通数、返信後の対応範囲を確認。</dd></div></dl>
+<a class="service-option__link" href="https://vollect.net/proscout_lp/" target="_blank" rel="noopener noreferrer" data-service="proscout">公式サイトで支援内容を確認する ↗</a></article></div>
+<div class="service-guide__check"><h3>相談前に、ここまで整理しておく</h3><p>技術要件の理解、現場との打ち合わせ、利用する媒体、類似ポジションの支援経験を確認します。専門職への対応をサービス名だけで判断しないことが大切です。</p></div>
+<p class="service-guide__note">掲載は支援内容をもとに整理した候補例で、成果や個別条件への対応を保証するものではありません。順番はランキングではありません。公式情報の確認日：2026-11-08。料金・対応範囲は各社にご確認ください。<a href="/editorial.html">掲載方針</a></p></section>
+<h2 id="h7">まとめ</h2>
+<ul><li>組み込みエンジニアの返信には、勤務地・担う層・守秘についての質問が添えられやすい</li><li><strong>勤務地と出社の質問には、理由と在宅でできる範囲を添えて最初の返事で答える</strong></li><li>隣の層から返信した人には、スカウトを送った理由と面談の目的を分けて伝える</li><li>面談の前に構成の図や開発の流れを送り、面談には現場の人が同席する</li><li>返信から選考までの止まりやすい段階を記録で見て、質問への答えを代行と共有する</li></ul>
+<h2 id="h8">よくある質問</h2>
+<h3>勤務地の条件を先に伝えると、返信者が減りませんか</h3>
+<p>条件が合わない人は面談の前に離れるため、面談に進む人の数は減ることがあります。ただ、面談に来る人は条件を理解したうえで来るため、面談から選考に進む割合は上がりやすくなります。全体として見れば、お互いの時間を無駄にしにくい進め方です。</p>
+<h3>現場のエンジニアが面談に出られないときは、どうすればよいですか</h3>
+<p>面談の後半だけ同席してもらう、別の日に短い面談を追加する、といった方法があります。どうしても難しい場合は、候補者の質問を預かり、後日現場の人の答えを文面で返します。現場の人の言葉で答えることが、組み込みエンジニアには伝わりやすいです。</p>
+<h3>返信はあったのに、その後の連絡が途絶えました</h3>
+<p>一度だけ、質問への答えや面談の案内を添えて連絡します。返事がなければ、時期を置いて別の機会に声をかけます。途絶えた段階を記録しておくと、同じところで止まる候補者が多いかどうかを確かめられます。</p>
+  </div>
+<aside class="article-affiliate" aria-labelledby="affiliate-options" data-affiliate-service="ikkatsu">
+<p class="article-affiliate__label">PR｜採用担当者向けの広告</p><h2 id="affiliate-options">採用実務の依頼先を探している方へ</h2>
+<p class="article-affiliate__context">本文で紹介したサービスとは別の広告枠です。記事で扱う個別の職種・地域・媒体への対応や成果を保証するものではありません。</p><div class="article-affiliate__content"><div><h3>採用代行一括.jp</h3><p>採用業務の委託も検討している法人・個人事業主向けの広告です。複数の採用代行会社への問い合わせ窓口で、一括.jp自体が採用実務を行うサービスではありません。依頼する工程と条件を整理して相談してください。</p><p class="article-affiliate__company">提供：株式会社eclore</p></div><div><a class="service-option__bn" href="https://px.a8.net/svt/ejp?a8mat=4BGNCJ+UYL0A+2LHA+4MQNOH" target="_blank" rel="nofollow sponsored noopener" data-service="ikkatsu"><img src="https://www20.a8.net/svt/bgt?aid=261117235052&amp;wid=002&amp;eno=01&amp;mid=s00000012115028006000&amp;mc=1" width="300" height="250" alt="採用代行一括.jp" loading="lazy"></a><img class="service-option__px" src="https://www19.a8.net/0.gif?a8mat=4BGNCJ+UYL0A+2LHA+4MQNOH" width="1" height="1" alt="" style="border:0;position:absolute;width:1px;height:1px;overflow:hidden"></div></div>
+<p class="article-affiliate__note">この枠はアフィリエイト広告です。申し込みにより運営会社が報酬を受け取る場合があります。広告・提携情報の確認日：2026-11-27。料金・契約条件・対応範囲はリンク先で確認してください。<a href="/editorial.html">掲載・広告ポリシー</a></p></aside>
+  <aside class="ob-end"><p class="ob-end__eyebrow">ここまで読んで「自社だけで回すのは厳しい」と感じたら</p>
+<h2>IT・Web採用のGreen運用を、入社時だけの成功報酬で</h2>
+<div class="ob-end__in"><a class="ob-end__bn" href="https://green.agent-best.net/?utm_source=eraberu&amp;utm_medium=article&amp;utm_campaign=end&amp;utm_content=scout-embedded-engineer-henshin-go" target="_blank" rel="noopener" data-own="green" data-pos="end"><img src="/assets/own/green.svg" width="600" height="300" alt="エージェントベストのGreen運用代行" loading="lazy"></a>
+<div><ul><li>Green特化。スカウト配信・日程調整などの運用を代行</li><li>初期費用・月額固定費0円、入社1名50万円（税別）</li><li>契約期間の縛りなし</li></ul><p class="ob-end__who"><b>こんな方に：</b>エンジニア・Web職の採用でGreenを使っている／使いたい企業</p></div></div>
+<a class="ob-btn ob-btn--lg" href="https://green.agent-best.net/?utm_source=eraberu&amp;utm_medium=article&amp;utm_campaign=end&amp;utm_content=scout-embedded-engineer-henshin-go" target="_blank" rel="noopener" data-own="green" data-pos="end">Green運用代行を無料で相談する ›</a>
+<p class="ob-end__note">エージェントベストのGreen運用代行は、当メディアを運営する株式会社エージェントベストのサービスです。Greenの利用料金は含まれず、Greenとのご契約にもとづいて別にかかります。 <a href="/compare/">他社のサービスも課題別に比べる →</a></p></aside>
+  
+  <aside class="nextbox"><p class="nextbox__t">この記事から、次に読むなら</p>
+      <p class="nextbox__l">外注する前に、依頼範囲と費用の条件を整理しておきましょう。</p>
+      <ul><li><a href="#service-options">この記事で紹介したサービス候補に戻る ↑</a></li>
+          <li><a href="/media/hub/rpo-hiyou/">費用・契約の考え方を読む →</a></li>
+          <li><a href="/media/hub/scout-shokushu/">「職種別のスカウト」の関連記事を読む →</a></li></ul></aside>
+  <div class="share">
+    <p class="share__t">この記事をシェア</p>
+    <ul>
+      <li><a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Feraberusaiyodaiko.com%2Fmedia%2Fscout-embedded-engineer-henshin-go%2F&amp;text=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%8B%E3%82%89%E3%82%B9%E3%82%AB%E3%82%A6%E3%83%88%E3%81%AB%E8%BF%94%E4%BF%A1%E3%81%8C%E6%9D%A5%E3%81%9F%E5%BE%8C%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%EF%BD%9C%E9%9D%A2%E8%AB%87%E8%A8%AD%E5%AE%9A%E3%81%8B%E3%82%89%E9%81%B8%E8%80%83%E3%81%BE%E3%81%A7%E3%81%AE%E8%A8%AD%E8%A8%88" target="_blank" rel="noopener">X</a></li>
+      <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Feraberusaiyodaiko.com%2Fmedia%2Fscout-embedded-engineer-henshin-go%2F" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Feraberusaiyodaiko.com%2Fmedia%2Fscout-embedded-engineer-henshin-go%2F" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A%2F%2Feraberusaiyodaiko.com%2Fmedia%2Fscout-embedded-engineer-henshin-go%2F&amp;title=%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2%E3%81%8B%E3%82%89%E3%82%B9%E3%82%AB%E3%82%A6%E3%83%88%E3%81%AB%E8%BF%94%E4%BF%A1%E3%81%8C%E6%9D%A5%E3%81%9F%E5%BE%8C%E3%81%AE%E9%80%B2%E3%82%81%E6%96%B9%EF%BD%9C%E9%9D%A2%E8%AB%87%E8%A8%AD%E5%AE%9A%E3%81%8B%E3%82%89%E9%81%B8%E8%80%83%E3%81%BE%E3%81%A7%E3%81%AE%E8%A8%AD%E8%A8%88" target="_blank" rel="noopener">はてブ</a></li>
+    </ul>
+  </div>
+  
+  <section class="block"><h2 class="block__t">関連記事</h2><ul class="cards cards--rel"><li class="card"><a href="/media/scout-cloud-engineer-henshin-go/"><span class="th th--image th--scout-shokushu th--layout-1" data-cover-art="scout-shokushu-v2" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu-v2.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">クラウドエンジニアからスカウトに返信が来た後の進め方</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-12-01">2026-12-01</time></span><span class="card__t">クラウドエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計</span></span></a></li><li class="card"><a href="/media/scout-data-engineer-henshin-go/"><span class="th th--image th--scout-shokushu th--layout-1" data-cover-art="scout-shokushu" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">データエンジニアからスカウトに返信が来た後の進め方</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-12-01">2026-12-01</time></span><span class="card__t">データエンジニアからスカウトに返信が来た後の進め方｜面談設定から選考までの設計</span></span></a></li><li class="card"><a href="/media/scout-embedded-engineer-bunmen/"><span class="th th--image th--scout-shokushu th--layout-0" data-cover-art="scout-shokushu-v2" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu-v2.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">組み込みエンジニアへのスカウト文面</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-12-01">2026-12-01</time></span><span class="card__t">組み込みエンジニアへのスカウト文面｜開封される件名と本文の型</span></span></a></li><li class="card"><a href="/media/scout-embedded-engineer-kensaku/"><span class="th th--image th--scout-shokushu th--layout-0" data-cover-art="scout-shokushu" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">組み込みエンジニアを探すときの検索条件とターゲティング</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-12-01">2026-12-01</time></span><span class="card__t">組み込みエンジニアを探すときの検索条件とターゲティング</span></span></a></li></ul>
+      <p class="more"><a href="/media/hub/scout-shokushu/">「職種別のスカウト」の記事をもっと見る →</a></p></section>
+  <aside class="author">
+  <p class="author__t">編集・運営</p>
+  <p class="author__n">エラベル編集部 / 株式会社エージェントベスト</p>
+  <p class="author__b">採用代行・RPOの比較と、採用実務の判断材料を紹介しています。運営会社はスカウト代行も提供しています。<a href="/editorial.html">掲載・広告ポリシー</a></p>
+</aside>
+  <aside class="cta">
+    <h2>困りごとから、任せられるサービスを知る</h2>
+    <p>応募不足、日程調整、スカウトの改善。課題ごとの記事で、頼める業務とサービス候補を紹介しています。</p>
+    <div class="cta__actions">
+      <a class="cta__btn" href="/compare/">課題に合うサービスを記事で探す</a>
+      <a class="cta__btn cta__btn--sub" href="https://scout.agent-best.net/?utm_source=eraberu&amp;utm_medium=cta&amp;utm_campaign=navy">運営会社のスカウト代行（月額0円〜）</a>
+    </div>
+    <p class="cta__other">人事副業の情報をお探しの方は <a href="/media/fukugyo/">実務記事のアーカイブへ →</a></p>
+  </aside>
+  </article>
+  <aside class="side" aria-label="サイドバー">
+    <section class="side__box"><h2 class="side__h">「職種別のスカウト」の他の記事</h2>
+      <ul class="minis"><li class="card card--mini"><a href="/media/scout-soko-henshin-go/"><span class="th th--image th--scout-shokushu th--layout-0 th--sm" data-cover-art="scout-shokushu" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">倉庫・物流スタッフからスカウトに返信が来た後の進め方</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-12-01">2026-12-01</time></span><span class="card__t">倉庫・物流スタッフからスカウトに返信が来た後の進め方｜面談設定から選考までの設計</span></span></a></li><li class="card card--mini"><a href="/media/scout-soko-bunmen/"><span class="th th--image th--scout-shokushu th--layout-2 th--sm" data-cover-art="scout-shokushu" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">倉庫・物流スタッフへのスカウト文面</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-09-20">2026-09-20</time></span><span class="card__t">倉庫・物流スタッフへのスカウト文面｜開封される件名と本文の型</span></span></a></li><li class="card card--mini"><a href="/media/scout-soko-kensaku/"><span class="th th--image th--scout-shokushu th--layout-2 th--sm" data-cover-art="scout-shokushu-v2" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu-v2.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">倉庫・物流スタッフを探すときの検索条件とターゲティング</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-09-20">2026-09-20</time></span><span class="card__t">倉庫・物流スタッフを探すときの検索条件とターゲティング</span></span></a></li><li class="card card--mini"><a href="/media/scout-soumu-henshin-go/"><span class="th th--image th--scout-shokushu th--layout-0 th--sm" data-cover-art="scout-shokushu-v2" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu-v2.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">総務からスカウトに返信が来た後の進め方</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-12-01">2026-12-01</time></span><span class="card__t">総務からスカウトに返信が来た後の進め方｜面談設定から選考までの設計</span></span></a></li><li class="card card--mini"><a href="/media/scout-soumu-bunmen/"><span class="th th--image th--scout-shokushu th--layout-0 th--sm" data-cover-art="scout-shokushu" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">総務へのスカウト文面</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-09-20">2026-09-20</time></span><span class="card__t">総務へのスカウト文面｜開封される件名と本文の型</span></span></a></li><li class="card card--mini"><a href="/media/scout-soumu-kensaku/"><span class="th th--image th--scout-shokushu th--layout-0 th--sm" data-cover-art="scout-shokushu-v2" aria-hidden="true"><img class="th__image" src="/assets/media-covers/scout-shokushu-v2.webp" width="1536" height="1024" alt="" loading="lazy" decoding="async"><span class="th__shade"></span><span class="th__copy"><span class="th__c">職種別のスカウト</span><span class="th__k">総務を探すときの検索条件とターゲティング</span><span class="th__brand">エラベル <span>ERABERU</span></span></span></span><span class="card__b"><span class="card__m"><span class="card__cat">職種別のスカウト</span><time datetime="2026-09-20">2026-09-20</time></span><span class="card__t">総務を探すときの検索条件とターゲティング</span></span></a></li></ul>
+      <p class="more"><a href="/media/hub/scout-shokushu/">「職種別のスカウト」の記事一覧を見る →</a></p></section>
+    <section class="side__box"><h2 class="side__h">カテゴリ</h2><p class="side__p"><a href="/media/scout/">スカウト代行</a></p><ul class="side__cats"><li><a href="/media/hub/scout-unyo/"><span>運用・費用</span><span class="count">130</span></a></li><li><a href="/media/hub/scout-kaizen/"><span>返信率の改善</span><span class="count">60</span></a></li><li><a href="/media/hub/scout-baitai/"><span>中途媒体別</span><span class="count">120</span></a></li><li><a href="/media/hub/scout-shinsotsu/"><span>新卒媒体別</span><span class="count">60</span></a></li><li><a href="/media/hub/scout-shokushu/"><span>職種別のスカウト</span><span class="count">303</span></a></li></ul>
+      <p class="side__p side__p--other"><a href="/media/rpo/">採用代行の記事 →</a><a href="/media/fukugyo/">人事副業の記事 →</a></p></section>
+    <div class="side__stick"><div class="side__box ob-side"><p class="side__h">Green運用代行｜運営会社</p>
+<a href="https://green.agent-best.net/?utm_source=eraberu&amp;utm_medium=article&amp;utm_campaign=side&amp;utm_content=scout-embedded-engineer-henshin-go" target="_blank" rel="noopener" data-own="green" data-pos="side"><img src="/assets/own/green.svg" width="600" height="300" alt="エージェントベストのGreen運用代行" loading="lazy"></a>
+<a class="ob-btn" href="https://green.agent-best.net/?utm_source=eraberu&amp;utm_medium=article&amp;utm_campaign=side&amp;utm_content=scout-embedded-engineer-henshin-go" target="_blank" rel="noopener" data-own="green" data-pos="side">無料で相談する ›</a></div><div class="side__box side__cta"><p class="side__h">困りごとから、任せられるサービスを知る</p><p class="side__l">応募不足、日程調整、スカウトの改善。課題ごとの記事で、頼める業務とサービス候補を紹介しています。</p>
+    <a class="cta__btn" href="/compare/">課題に合うサービスを記事で探す</a></div></div>
+  </aside>
+  </div>
+</main><footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <div class="foot-brand">エラベル</div>
+        <div style="margin-top:6px">採用代行・RPO比較メディア</div>
+      </div>
+      <div class="foot-links">
+        <a href="/media/">メディア</a>
+        <a href="/media/rpo/">採用代行</a>
+        <a href="/media/scout/">スカウト代行</a>
+        <a href="/media/fukugyo/">人事副業</a>
+        <a href="/media/all/">記事一覧</a>
+        <a href="/media/all/rpo/">記事一覧（採用代行）</a>
+        <a href="/media/all/scout/">記事一覧（スカウト代行）</a>
+        <a href="/media/all/fukugyo/">記事一覧（人事副業）</a>
+        <a href="/media/search/">記事を検索</a>
+        <a href="/compare/">課題別サービスガイド</a>
+        <a href="/compare/">課題からサービスを探す</a>
+        <a href="/editorial.html">掲載・広告ポリシー</a>
+        <a href="/media/fukugyo/">人事副業の実務情報</a>
+        <a href="/privacy.html">プライバシーポリシー</a>
+        <a href="https://www.agent-best.net/" target="_blank" rel="noopener">運営会社</a>
+      </div>
+    </div>
+    <div class="foot-copy">運営：株式会社エージェントベスト（厚生労働大臣許可 13-ユ-316964）</div>
+  <!-- ab-network:start --><nav class="abn" aria-label="エージェントベストのサイト一覧"><style>.abn{margin:32px 0 0;padding:24px 0 0;border-top:1px solid rgba(127,127,127,.28);font-size:13px;line-height:1.6;text-align:left;color:inherit}.abn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:20px 32px}.abn-h{margin:0 0 8px;font-size:12px;font-weight:700;letter-spacing:.06em;opacity:.9}.abn ul{list-style:none;margin:0;padding:0}.abn li{margin:0 0 4px;padding:0}.abn li:before{content:none}.abn a{color:inherit;opacity:.78;text-decoration:none;border:0;background:none}.abn a:hover,.abn a:focus-visible{opacity:1;text-decoration:underline}.abn-op{margin:16px 0 0;font-size:12px;opacity:.75}</style><div class="abn-grid"><div><p class="abn-h">転職のご相談（特化サイト）</p><ul><li><a href="https://lp.pmtenshoku.com/" target="_blank" rel="noopener">PM・プロジェクトマネージャーの転職</a></li><li><a href="https://eng.agent-best.net/" target="_blank" rel="noopener">エンジニアからコンサルへの転職</a></li><li><a href="https://lp.matenshoku.com/" target="_blank" rel="noopener">未経験からM&amp;A業界へ</a></li><li><a href="https://lp.consultenshoku.com/" target="_blank" rel="noopener">未経験からコンサルへ</a></li><li><a href="https://engineertenshoku.com/" target="_blank" rel="noopener">未経験からエンジニアへ</a></li><li><a href="https://lp.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込みエンジニアの転職</a></li><li><a href="https://fde.agent-best.net/" target="_blank" rel="noopener">FDE（フォワードデプロイドエンジニア）</a></li><li><a href="https://consultingcareerchange50.agent-best.net/" target="_blank" rel="noopener">コンサルファーム出身者の次のキャリア</a></li><li><a href="https://student.agent-best.net/" target="_blank" rel="noopener">学生のキャリア支援</a></li><li><a href="https://skill.agent-best.net/genba/" target="_blank" rel="noopener">医療・介護・現場の仕事からの転職</a></li><li><a href="https://n1.agent-best.net/" target="_blank" rel="noopener">日本在住・日本語N1の外国籍の方の転職</a></li></ul></div><div><p class="abn-h">求人・情報を探す</p><ul><li><a href="https://jobs.agent-best.net/" target="_blank" rel="noopener">中途・ハイクラスの求人</a></li><li><a href="https://skill.agent-best.net/" target="_blank" rel="noopener">未経験・第二新卒の求人</a></li><li><a href="https://shinsotsu.agent-best.net/" target="_blank" rel="noopener">新卒・インターンの求人</a></li><li><a href="https://freelanceanken.com/" target="_blank" rel="noopener">フリーランス案件（エンジニア・コンサル）</a></li><li><a href="https://www.pmtenshoku.com/" target="_blank" rel="noopener">PM転職の求人検索</a></li><li><a href="https://www.consultenshoku.com/" target="_blank" rel="noopener">コンサル転職の求人検索</a></li><li><a href="https://www.matenshoku.com/" target="_blank" rel="noopener">M&amp;A転職の求人検索</a></li><li><a href="https://www.eigyotenshoku.com/" target="_blank" rel="noopener">営業転職の求人検索</a></li><li><a href="https://www.kumikomitenshoku.com/" target="_blank" rel="noopener">IoT・組込み転職の求人検索</a></li><li><a href="https://zaiseikatenshoku.com/" target="_blank" rel="noopener">財政課・自治体経験を活かす転職</a></li><li><a href="https://www.agent-best.net/media/" target="_blank" rel="noopener">転職メディア</a></li><li><a href="https://www.agent-best.net/cases/" target="_blank" rel="noopener">転職事例集</a></li><li><a href="https://www.agent-hi-kaku.com/" target="_blank" rel="noopener">転職エージェント比較</a></li></ul></div><div><p class="abn-h">採用ご担当者さまへ</p><ul><li><a href="https://www.agent-best.net/business/" target="_blank" rel="noopener">人材紹介（求人のご依頼）</a></li><li><a href="https://scout.agent-best.net/" target="_blank" rel="noopener">スカウト代行</a></li><li><a href="https://offerboxapp.com/" target="_blank" rel="noopener">OfferBox運用代行</a></li><li><a href="https://green.agent-best.net/" target="_blank" rel="noopener">Green運用代行</a></li><li><a href="https://infra.agent-best.net/" target="_blank" rel="noopener">長期インターン採用（Infra）</a></li><li><a href="https://saiyo-media.agent-best.net/" target="_blank" rel="noopener">求人広告代理店（求人媒体の比較・申込）</a></li></ul></div></div><p class="abn-op">運営：<a href="https://www.agent-best.net/" target="_blank" rel="noopener">株式会社エージェントベスト</a></p></nav><!-- ab-network:end --></div>
+</footer>
+<!-- ab-chat:start --><script src="/ab-chat.js" defer data-ab-chat data-site="eraberu" data-mode="business" data-label="エラベル"></script><!-- ab-chat:end -->
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[data-own]');if(a&&window.gtag)gtag('event','own_lp_click',{service:a.dataset.own,position:a.dataset.pos,link_url:a.href});var p=e.target.closest&&e.target.closest('a[data-service]');if(p&&window.gtag&&!a)gtag('event','service_click',{service:p.dataset.service,link_url:p.href});});</script>
+</body>
+</html>
