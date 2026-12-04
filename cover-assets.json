@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-11-27",
   "tool": "built-in image_gen",
-  "design": "42 AI-generated editorial artworks across 21 categories; stable per-article artwork and one of 3 HTML headline layouts. Not 2000 individually AI-generated images.",
+  "design": "200 editorial artworks across 21 categories: 42 original illustrations and 158 motif-based illustrations.",
   "assets": {
     "rpo-kadai": {
       "image": "/assets/media-covers/rpo-kadai.webp",
@@ -317,92 +317,1360 @@
       "height": 1024,
       "reference": "fukugyo-keireki",
       "prompt": "Use case: precise-object-edit. Reference image is the existing Eraberu editorial artwork. Create a SECOND, clearly distinguishable but closely related composition for a different article in the SAME category (fukugyo-keireki). Preserve the tactile paper-and-clay materials, professional magazine style, original dark background hue, ivory/orange/gold palette and the same recruiting or HR subject matter. Recompose the physical scene: use a different three-quarter viewpoint, rearrange supporting objects and proportions of the primary motif, reduce duplicated details, add one related blank note card or simple sculptural ring. This must be newly rendered artwork, not a crop, mirror or recolor of the reference. Subject stays on the RIGHT 55 percent; LEFT 45 percent remains empty dark space for website headline text. Landscape 3:2. No text, letters, numbers, logos, watermark, charts, earnings promises or split-screen. Do not add a headline."
+    },
+    "rpo-kadai-art-01": {
+      "image": "/assets/media-covers/rpo-kadai-art-01.webp",
+      "social": "/assets/media-covers/rpo-kadai-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "funnel"
+    },
+    "rpo-kadai-art-02": {
+      "image": "/assets/media-covers/rpo-kadai-art-02.webp",
+      "social": "/assets/media-covers/rpo-kadai-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "rpo-kadai-art-03": {
+      "image": "/assets/media-covers/rpo-kadai-art-03.webp",
+      "social": "/assets/media-covers/rpo-kadai-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "target"
+    },
+    "rpo-kadai-art-04": {
+      "image": "/assets/media-covers/rpo-kadai-art-04.webp",
+      "social": "/assets/media-covers/rpo-kadai-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chat"
+    },
+    "rpo-kadai-art-05": {
+      "image": "/assets/media-covers/rpo-kadai-art-05.webp",
+      "social": "/assets/media-covers/rpo-kadai-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "clock"
+    },
+    "rpo-kadai-art-06": {
+      "image": "/assets/media-covers/rpo-kadai-art-06.webp",
+      "social": "/assets/media-covers/rpo-kadai-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chart"
+    },
+    "rpo-kadai-art-07": {
+      "image": "/assets/media-covers/rpo-kadai-art-07.webp",
+      "social": "/assets/media-covers/rpo-kadai-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "rpo-kadai-art-08": {
+      "image": "/assets/media-covers/rpo-kadai-art-08.webp",
+      "social": "/assets/media-covers/rpo-kadai-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
+    },
+    "rpo-erabikata-art-01": {
+      "image": "/assets/media-covers/rpo-erabikata-art-01.webp",
+      "social": "/assets/media-covers/rpo-erabikata-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "compass"
+    },
+    "rpo-erabikata-art-02": {
+      "image": "/assets/media-covers/rpo-erabikata-art-02.webp",
+      "social": "/assets/media-covers/rpo-erabikata-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "rpo-erabikata-art-03": {
+      "image": "/assets/media-covers/rpo-erabikata-art-03.webp",
+      "social": "/assets/media-covers/rpo-erabikata-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "handshake"
+    },
+    "rpo-erabikata-art-04": {
+      "image": "/assets/media-covers/rpo-erabikata-art-04.webp",
+      "social": "/assets/media-covers/rpo-erabikata-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "scale"
+    },
+    "rpo-erabikata-art-05": {
+      "image": "/assets/media-covers/rpo-erabikata-art-05.webp",
+      "social": "/assets/media-covers/rpo-erabikata-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "search"
+    },
+    "rpo-erabikata-art-06": {
+      "image": "/assets/media-covers/rpo-erabikata-art-06.webp",
+      "social": "/assets/media-covers/rpo-erabikata-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "folder"
+    },
+    "rpo-erabikata-art-07": {
+      "image": "/assets/media-covers/rpo-erabikata-art-07.webp",
+      "social": "/assets/media-covers/rpo-erabikata-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "layers"
+    },
+    "rpo-erabikata-art-08": {
+      "image": "/assets/media-covers/rpo-erabikata-art-08.webp",
+      "social": "/assets/media-covers/rpo-erabikata-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "coins"
+    },
+    "rpo-hiyou-art-01": {
+      "image": "/assets/media-covers/rpo-hiyou-art-01.webp",
+      "social": "/assets/media-covers/rpo-hiyou-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "invoice"
+    },
+    "rpo-hiyou-art-02": {
+      "image": "/assets/media-covers/rpo-hiyou-art-02.webp",
+      "social": "/assets/media-covers/rpo-hiyou-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "coins"
+    },
+    "rpo-hiyou-art-03": {
+      "image": "/assets/media-covers/rpo-hiyou-art-03.webp",
+      "social": "/assets/media-covers/rpo-hiyou-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "scale"
+    },
+    "rpo-hiyou-art-04": {
+      "image": "/assets/media-covers/rpo-hiyou-art-04.webp",
+      "social": "/assets/media-covers/rpo-hiyou-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calculator"
+    },
+    "rpo-hiyou-art-05": {
+      "image": "/assets/media-covers/rpo-hiyou-art-05.webp",
+      "social": "/assets/media-covers/rpo-hiyou-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chart"
+    },
+    "rpo-hiyou-art-06": {
+      "image": "/assets/media-covers/rpo-hiyou-art-06.webp",
+      "social": "/assets/media-covers/rpo-hiyou-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "shield"
+    },
+    "rpo-hiyou-art-07": {
+      "image": "/assets/media-covers/rpo-hiyou-art-07.webp",
+      "social": "/assets/media-covers/rpo-hiyou-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "folder"
+    },
+    "rpo-hiyou-art-08": {
+      "image": "/assets/media-covers/rpo-hiyou-art-08.webp",
+      "social": "/assets/media-covers/rpo-hiyou-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
+    },
+    "rpo-phase-art-01": {
+      "image": "/assets/media-covers/rpo-phase-art-01.webp",
+      "social": "/assets/media-covers/rpo-phase-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "route"
+    },
+    "rpo-phase-art-02": {
+      "image": "/assets/media-covers/rpo-phase-art-02.webp",
+      "social": "/assets/media-covers/rpo-phase-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "flag"
+    },
+    "rpo-phase-art-03": {
+      "image": "/assets/media-covers/rpo-phase-art-03.webp",
+      "social": "/assets/media-covers/rpo-phase-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calendar"
+    },
+    "rpo-phase-art-04": {
+      "image": "/assets/media-covers/rpo-phase-art-04.webp",
+      "social": "/assets/media-covers/rpo-phase-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "funnel"
+    },
+    "rpo-phase-art-05": {
+      "image": "/assets/media-covers/rpo-phase-art-05.webp",
+      "social": "/assets/media-covers/rpo-phase-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "target"
+    },
+    "rpo-phase-art-06": {
+      "image": "/assets/media-covers/rpo-phase-art-06.webp",
+      "social": "/assets/media-covers/rpo-phase-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "rpo-phase-art-07": {
+      "image": "/assets/media-covers/rpo-phase-art-07.webp",
+      "social": "/assets/media-covers/rpo-phase-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "clock"
+    },
+    "rpo-phase-art-08": {
+      "image": "/assets/media-covers/rpo-phase-art-08.webp",
+      "social": "/assets/media-covers/rpo-phase-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "coins"
+    },
+    "rpo-gyomu-art-01": {
+      "image": "/assets/media-covers/rpo-gyomu-art-01.webp",
+      "social": "/assets/media-covers/rpo-gyomu-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calendar"
+    },
+    "rpo-gyomu-art-02": {
+      "image": "/assets/media-covers/rpo-gyomu-art-02.webp",
+      "social": "/assets/media-covers/rpo-gyomu-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "envelope"
+    },
+    "rpo-gyomu-art-03": {
+      "image": "/assets/media-covers/rpo-gyomu-art-03.webp",
+      "social": "/assets/media-covers/rpo-gyomu-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "rpo-gyomu-art-04": {
+      "image": "/assets/media-covers/rpo-gyomu-art-04.webp",
+      "social": "/assets/media-covers/rpo-gyomu-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "clock"
+    },
+    "rpo-gyomu-art-05": {
+      "image": "/assets/media-covers/rpo-gyomu-art-05.webp",
+      "social": "/assets/media-covers/rpo-gyomu-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "folder"
+    },
+    "rpo-gyomu-art-06": {
+      "image": "/assets/media-covers/rpo-gyomu-art-06.webp",
+      "social": "/assets/media-covers/rpo-gyomu-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "rpo-gyomu-art-07": {
+      "image": "/assets/media-covers/rpo-gyomu-art-07.webp",
+      "social": "/assets/media-covers/rpo-gyomu-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "rpo-gyomu-art-08": {
+      "image": "/assets/media-covers/rpo-gyomu-art-08.webp",
+      "social": "/assets/media-covers/rpo-gyomu-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
+    },
+    "rpo-shokushu-art-01": {
+      "image": "/assets/media-covers/rpo-shokushu-art-01.webp",
+      "social": "/assets/media-covers/rpo-shokushu-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "rpo-shokushu-art-02": {
+      "image": "/assets/media-covers/rpo-shokushu-art-02.webp",
+      "social": "/assets/media-covers/rpo-shokushu-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "briefcase"
+    },
+    "rpo-shokushu-art-03": {
+      "image": "/assets/media-covers/rpo-shokushu-art-03.webp",
+      "social": "/assets/media-covers/rpo-shokushu-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "rpo-shokushu-art-04": {
+      "image": "/assets/media-covers/rpo-shokushu-art-04.webp",
+      "social": "/assets/media-covers/rpo-shokushu-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "search"
+    },
+    "rpo-shokushu-art-05": {
+      "image": "/assets/media-covers/rpo-shokushu-art-05.webp",
+      "social": "/assets/media-covers/rpo-shokushu-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "badge"
+    },
+    "rpo-shokushu-art-06": {
+      "image": "/assets/media-covers/rpo-shokushu-art-06.webp",
+      "social": "/assets/media-covers/rpo-shokushu-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chat"
+    },
+    "rpo-shokushu-art-07": {
+      "image": "/assets/media-covers/rpo-shokushu-art-07.webp",
+      "social": "/assets/media-covers/rpo-shokushu-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "target"
+    },
+    "rpo-shokushu-art-08": {
+      "image": "/assets/media-covers/rpo-shokushu-art-08.webp",
+      "social": "/assets/media-covers/rpo-shokushu-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "coins"
+    },
+    "rpo-gyokai-art-01": {
+      "image": "/assets/media-covers/rpo-gyokai-art-01.webp",
+      "social": "/assets/media-covers/rpo-gyokai-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "buildings"
+    },
+    "rpo-gyokai-art-02": {
+      "image": "/assets/media-covers/rpo-gyokai-art-02.webp",
+      "social": "/assets/media-covers/rpo-gyokai-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "briefcase"
+    },
+    "rpo-gyokai-art-03": {
+      "image": "/assets/media-covers/rpo-gyokai-art-03.webp",
+      "social": "/assets/media-covers/rpo-gyokai-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "rpo-gyokai-art-04": {
+      "image": "/assets/media-covers/rpo-gyokai-art-04.webp",
+      "social": "/assets/media-covers/rpo-gyokai-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "shield"
+    },
+    "rpo-gyokai-art-05": {
+      "image": "/assets/media-covers/rpo-gyokai-art-05.webp",
+      "social": "/assets/media-covers/rpo-gyokai-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "rpo-gyokai-art-06": {
+      "image": "/assets/media-covers/rpo-gyokai-art-06.webp",
+      "social": "/assets/media-covers/rpo-gyokai-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "route"
+    },
+    "rpo-gyokai-art-07": {
+      "image": "/assets/media-covers/rpo-gyokai-art-07.webp",
+      "social": "/assets/media-covers/rpo-gyokai-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "badge"
+    },
+    "rpo-gyokai-art-08": {
+      "image": "/assets/media-covers/rpo-gyokai-art-08.webp",
+      "social": "/assets/media-covers/rpo-gyokai-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
+    },
+    "rpo-chiiki-art-01": {
+      "image": "/assets/media-covers/rpo-chiiki-art-01.webp",
+      "social": "/assets/media-covers/rpo-chiiki-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "pin"
+    },
+    "rpo-chiiki-art-02": {
+      "image": "/assets/media-covers/rpo-chiiki-art-02.webp",
+      "social": "/assets/media-covers/rpo-chiiki-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "map"
+    },
+    "rpo-chiiki-art-03": {
+      "image": "/assets/media-covers/rpo-chiiki-art-03.webp",
+      "social": "/assets/media-covers/rpo-chiiki-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "buildings"
+    },
+    "rpo-chiiki-art-04": {
+      "image": "/assets/media-covers/rpo-chiiki-art-04.webp",
+      "social": "/assets/media-covers/rpo-chiiki-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "compass"
+    },
+    "rpo-chiiki-art-05": {
+      "image": "/assets/media-covers/rpo-chiiki-art-05.webp",
+      "social": "/assets/media-covers/rpo-chiiki-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "route"
+    },
+    "rpo-chiiki-art-06": {
+      "image": "/assets/media-covers/rpo-chiiki-art-06.webp",
+      "social": "/assets/media-covers/rpo-chiiki-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "rpo-chiiki-art-07": {
+      "image": "/assets/media-covers/rpo-chiiki-art-07.webp",
+      "social": "/assets/media-covers/rpo-chiiki-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "target"
+    },
+    "rpo-chiiki-art-08": {
+      "image": "/assets/media-covers/rpo-chiiki-art-08.webp",
+      "social": "/assets/media-covers/rpo-chiiki-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "coins"
+    },
+    "rpo-baitai-art-01": {
+      "image": "/assets/media-covers/rpo-baitai-art-01.webp",
+      "social": "/assets/media-covers/rpo-baitai-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "rpo-baitai-art-02": {
+      "image": "/assets/media-covers/rpo-baitai-art-02.webp",
+      "social": "/assets/media-covers/rpo-baitai-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "envelope"
+    },
+    "rpo-baitai-art-03": {
+      "image": "/assets/media-covers/rpo-baitai-art-03.webp",
+      "social": "/assets/media-covers/rpo-baitai-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chart"
+    },
+    "rpo-baitai-art-04": {
+      "image": "/assets/media-covers/rpo-baitai-art-04.webp",
+      "social": "/assets/media-covers/rpo-baitai-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "search"
+    },
+    "rpo-baitai-art-05": {
+      "image": "/assets/media-covers/rpo-baitai-art-05.webp",
+      "social": "/assets/media-covers/rpo-baitai-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "megaphone"
+    },
+    "rpo-baitai-art-06": {
+      "image": "/assets/media-covers/rpo-baitai-art-06.webp",
+      "social": "/assets/media-covers/rpo-baitai-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "folder"
+    },
+    "rpo-baitai-art-07": {
+      "image": "/assets/media-covers/rpo-baitai-art-07.webp",
+      "social": "/assets/media-covers/rpo-baitai-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "rpo-baitai-art-08": {
+      "image": "/assets/media-covers/rpo-baitai-art-08.webp",
+      "social": "/assets/media-covers/rpo-baitai-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
+    },
+    "scout-unyo-art-01": {
+      "image": "/assets/media-covers/scout-unyo-art-01.webp",
+      "social": "/assets/media-covers/scout-unyo-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "envelope"
+    },
+    "scout-unyo-art-02": {
+      "image": "/assets/media-covers/scout-unyo-art-02.webp",
+      "social": "/assets/media-covers/scout-unyo-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "scout-unyo-art-03": {
+      "image": "/assets/media-covers/scout-unyo-art-03.webp",
+      "social": "/assets/media-covers/scout-unyo-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calendar"
+    },
+    "scout-unyo-art-04": {
+      "image": "/assets/media-covers/scout-unyo-art-04.webp",
+      "social": "/assets/media-covers/scout-unyo-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chat"
+    },
+    "scout-unyo-art-05": {
+      "image": "/assets/media-covers/scout-unyo-art-05.webp",
+      "social": "/assets/media-covers/scout-unyo-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "target"
+    },
+    "scout-unyo-art-06": {
+      "image": "/assets/media-covers/scout-unyo-art-06.webp",
+      "social": "/assets/media-covers/scout-unyo-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "scout-unyo-art-07": {
+      "image": "/assets/media-covers/scout-unyo-art-07.webp",
+      "social": "/assets/media-covers/scout-unyo-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "scout-unyo-art-08": {
+      "image": "/assets/media-covers/scout-unyo-art-08.webp",
+      "social": "/assets/media-covers/scout-unyo-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "coins"
+    },
+    "scout-kaizen-art-01": {
+      "image": "/assets/media-covers/scout-kaizen-art-01.webp",
+      "social": "/assets/media-covers/scout-kaizen-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chart"
+    },
+    "scout-kaizen-art-02": {
+      "image": "/assets/media-covers/scout-kaizen-art-02.webp",
+      "social": "/assets/media-covers/scout-kaizen-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "target"
+    },
+    "scout-kaizen-art-03": {
+      "image": "/assets/media-covers/scout-kaizen-art-03.webp",
+      "social": "/assets/media-covers/scout-kaizen-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "search"
+    },
+    "scout-kaizen-art-04": {
+      "image": "/assets/media-covers/scout-kaizen-art-04.webp",
+      "social": "/assets/media-covers/scout-kaizen-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chat"
+    },
+    "scout-kaizen-art-05": {
+      "image": "/assets/media-covers/scout-kaizen-art-05.webp",
+      "social": "/assets/media-covers/scout-kaizen-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "funnel"
+    },
+    "scout-kaizen-art-06": {
+      "image": "/assets/media-covers/scout-kaizen-art-06.webp",
+      "social": "/assets/media-covers/scout-kaizen-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "scout-kaizen-art-07": {
+      "image": "/assets/media-covers/scout-kaizen-art-07.webp",
+      "social": "/assets/media-covers/scout-kaizen-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "compass"
+    },
+    "scout-kaizen-art-08": {
+      "image": "/assets/media-covers/scout-kaizen-art-08.webp",
+      "social": "/assets/media-covers/scout-kaizen-art-08.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
+    },
+    "scout-baitai-art-01": {
+      "image": "/assets/media-covers/scout-baitai-art-01.webp",
+      "social": "/assets/media-covers/scout-baitai-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "scout-baitai-art-02": {
+      "image": "/assets/media-covers/scout-baitai-art-02.webp",
+      "social": "/assets/media-covers/scout-baitai-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "search"
+    },
+    "scout-baitai-art-03": {
+      "image": "/assets/media-covers/scout-baitai-art-03.webp",
+      "social": "/assets/media-covers/scout-baitai-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "envelope"
+    },
+    "scout-baitai-art-04": {
+      "image": "/assets/media-covers/scout-baitai-art-04.webp",
+      "social": "/assets/media-covers/scout-baitai-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chart"
+    },
+    "scout-baitai-art-05": {
+      "image": "/assets/media-covers/scout-baitai-art-05.webp",
+      "social": "/assets/media-covers/scout-baitai-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "folder"
+    },
+    "scout-baitai-art-06": {
+      "image": "/assets/media-covers/scout-baitai-art-06.webp",
+      "social": "/assets/media-covers/scout-baitai-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "scout-baitai-art-07": {
+      "image": "/assets/media-covers/scout-baitai-art-07.webp",
+      "social": "/assets/media-covers/scout-baitai-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "megaphone"
+    },
+    "scout-shinsotsu-art-01": {
+      "image": "/assets/media-covers/scout-shinsotsu-art-01.webp",
+      "social": "/assets/media-covers/scout-shinsotsu-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
+    },
+    "scout-shinsotsu-art-02": {
+      "image": "/assets/media-covers/scout-shinsotsu-art-02.webp",
+      "social": "/assets/media-covers/scout-shinsotsu-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "scout-shinsotsu-art-03": {
+      "image": "/assets/media-covers/scout-shinsotsu-art-03.webp",
+      "social": "/assets/media-covers/scout-shinsotsu-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chat"
+    },
+    "scout-shinsotsu-art-04": {
+      "image": "/assets/media-covers/scout-shinsotsu-art-04.webp",
+      "social": "/assets/media-covers/scout-shinsotsu-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calendar"
+    },
+    "scout-shinsotsu-art-05": {
+      "image": "/assets/media-covers/scout-shinsotsu-art-05.webp",
+      "social": "/assets/media-covers/scout-shinsotsu-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "envelope"
+    },
+    "scout-shinsotsu-art-06": {
+      "image": "/assets/media-covers/scout-shinsotsu-art-06.webp",
+      "social": "/assets/media-covers/scout-shinsotsu-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "flag"
+    },
+    "scout-shinsotsu-art-07": {
+      "image": "/assets/media-covers/scout-shinsotsu-art-07.webp",
+      "social": "/assets/media-covers/scout-shinsotsu-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "badge"
+    },
+    "scout-shokushu-art-01": {
+      "image": "/assets/media-covers/scout-shokushu-art-01.webp",
+      "social": "/assets/media-covers/scout-shokushu-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "briefcase"
+    },
+    "scout-shokushu-art-02": {
+      "image": "/assets/media-covers/scout-shokushu-art-02.webp",
+      "social": "/assets/media-covers/scout-shokushu-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "scout-shokushu-art-03": {
+      "image": "/assets/media-covers/scout-shokushu-art-03.webp",
+      "social": "/assets/media-covers/scout-shokushu-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "search"
+    },
+    "scout-shokushu-art-04": {
+      "image": "/assets/media-covers/scout-shokushu-art-04.webp",
+      "social": "/assets/media-covers/scout-shokushu-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "scout-shokushu-art-05": {
+      "image": "/assets/media-covers/scout-shokushu-art-05.webp",
+      "social": "/assets/media-covers/scout-shokushu-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chat"
+    },
+    "scout-shokushu-art-06": {
+      "image": "/assets/media-covers/scout-shokushu-art-06.webp",
+      "social": "/assets/media-covers/scout-shokushu-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "envelope"
+    },
+    "scout-shokushu-art-07": {
+      "image": "/assets/media-covers/scout-shokushu-art-07.webp",
+      "social": "/assets/media-covers/scout-shokushu-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "badge"
+    },
+    "fukugyo-hajimekata-art-01": {
+      "image": "/assets/media-covers/fukugyo-hajimekata-art-01.webp",
+      "social": "/assets/media-covers/fukugyo-hajimekata-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "compass"
+    },
+    "fukugyo-hajimekata-art-02": {
+      "image": "/assets/media-covers/fukugyo-hajimekata-art-02.webp",
+      "social": "/assets/media-covers/fukugyo-hajimekata-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "flag"
+    },
+    "fukugyo-hajimekata-art-03": {
+      "image": "/assets/media-covers/fukugyo-hajimekata-art-03.webp",
+      "social": "/assets/media-covers/fukugyo-hajimekata-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "briefcase"
+    },
+    "fukugyo-hajimekata-art-04": {
+      "image": "/assets/media-covers/fukugyo-hajimekata-art-04.webp",
+      "social": "/assets/media-covers/fukugyo-hajimekata-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calendar"
+    },
+    "fukugyo-hajimekata-art-05": {
+      "image": "/assets/media-covers/fukugyo-hajimekata-art-05.webp",
+      "social": "/assets/media-covers/fukugyo-hajimekata-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "search"
+    },
+    "fukugyo-hajimekata-art-06": {
+      "image": "/assets/media-covers/fukugyo-hajimekata-art-06.webp",
+      "social": "/assets/media-covers/fukugyo-hajimekata-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chat"
+    },
+    "fukugyo-hajimekata-art-07": {
+      "image": "/assets/media-covers/fukugyo-hajimekata-art-07.webp",
+      "social": "/assets/media-covers/fukugyo-hajimekata-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "fukugyo-hatarakikata-art-01": {
+      "image": "/assets/media-covers/fukugyo-hatarakikata-art-01.webp",
+      "social": "/assets/media-covers/fukugyo-hatarakikata-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "clock"
+    },
+    "fukugyo-hatarakikata-art-02": {
+      "image": "/assets/media-covers/fukugyo-hatarakikata-art-02.webp",
+      "social": "/assets/media-covers/fukugyo-hatarakikata-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calendar"
+    },
+    "fukugyo-hatarakikata-art-03": {
+      "image": "/assets/media-covers/fukugyo-hatarakikata-art-03.webp",
+      "social": "/assets/media-covers/fukugyo-hatarakikata-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "fukugyo-hatarakikata-art-04": {
+      "image": "/assets/media-covers/fukugyo-hatarakikata-art-04.webp",
+      "social": "/assets/media-covers/fukugyo-hatarakikata-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "route"
+    },
+    "fukugyo-hatarakikata-art-05": {
+      "image": "/assets/media-covers/fukugyo-hatarakikata-art-05.webp",
+      "social": "/assets/media-covers/fukugyo-hatarakikata-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "layers"
+    },
+    "fukugyo-hatarakikata-art-06": {
+      "image": "/assets/media-covers/fukugyo-hatarakikata-art-06.webp",
+      "social": "/assets/media-covers/fukugyo-hatarakikata-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "shield"
+    },
+    "fukugyo-hatarakikata-art-07": {
+      "image": "/assets/media-covers/fukugyo-hatarakikata-art-07.webp",
+      "social": "/assets/media-covers/fukugyo-hatarakikata-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "fukugyo-hoshu-art-01": {
+      "image": "/assets/media-covers/fukugyo-hoshu-art-01.webp",
+      "social": "/assets/media-covers/fukugyo-hoshu-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "coins"
+    },
+    "fukugyo-hoshu-art-02": {
+      "image": "/assets/media-covers/fukugyo-hoshu-art-02.webp",
+      "social": "/assets/media-covers/fukugyo-hoshu-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "invoice"
+    },
+    "fukugyo-hoshu-art-03": {
+      "image": "/assets/media-covers/fukugyo-hoshu-art-03.webp",
+      "social": "/assets/media-covers/fukugyo-hoshu-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calculator"
+    },
+    "fukugyo-hoshu-art-04": {
+      "image": "/assets/media-covers/fukugyo-hoshu-art-04.webp",
+      "social": "/assets/media-covers/fukugyo-hoshu-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chart"
+    },
+    "fukugyo-hoshu-art-05": {
+      "image": "/assets/media-covers/fukugyo-hoshu-art-05.webp",
+      "social": "/assets/media-covers/fukugyo-hoshu-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "scale"
+    },
+    "fukugyo-hoshu-art-06": {
+      "image": "/assets/media-covers/fukugyo-hoshu-art-06.webp",
+      "social": "/assets/media-covers/fukugyo-hoshu-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "briefcase"
+    },
+    "fukugyo-hoshu-art-07": {
+      "image": "/assets/media-covers/fukugyo-hoshu-art-07.webp",
+      "social": "/assets/media-covers/fukugyo-hoshu-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "target"
+    },
+    "fukugyo-seido-art-01": {
+      "image": "/assets/media-covers/fukugyo-seido-art-01.webp",
+      "social": "/assets/media-covers/fukugyo-seido-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "shield"
+    },
+    "fukugyo-seido-art-02": {
+      "image": "/assets/media-covers/fukugyo-seido-art-02.webp",
+      "social": "/assets/media-covers/fukugyo-seido-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "scale"
+    },
+    "fukugyo-seido-art-03": {
+      "image": "/assets/media-covers/fukugyo-seido-art-03.webp",
+      "social": "/assets/media-covers/fukugyo-seido-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "folder"
+    },
+    "fukugyo-seido-art-04": {
+      "image": "/assets/media-covers/fukugyo-seido-art-04.webp",
+      "social": "/assets/media-covers/fukugyo-seido-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "fukugyo-seido-art-05": {
+      "image": "/assets/media-covers/fukugyo-seido-art-05.webp",
+      "social": "/assets/media-covers/fukugyo-seido-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "handshake"
+    },
+    "fukugyo-seido-art-06": {
+      "image": "/assets/media-covers/fukugyo-seido-art-06.webp",
+      "social": "/assets/media-covers/fukugyo-seido-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "invoice"
+    },
+    "fukugyo-seido-art-07": {
+      "image": "/assets/media-covers/fukugyo-seido-art-07.webp",
+      "social": "/assets/media-covers/fukugyo-seido-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "badge"
+    },
+    "fukugyo-skill-art-01": {
+      "image": "/assets/media-covers/fukugyo-skill-art-01.webp",
+      "social": "/assets/media-covers/fukugyo-skill-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "badge"
+    },
+    "fukugyo-skill-art-02": {
+      "image": "/assets/media-covers/fukugyo-skill-art-02.webp",
+      "social": "/assets/media-covers/fukugyo-skill-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
+    },
+    "fukugyo-skill-art-03": {
+      "image": "/assets/media-covers/fukugyo-skill-art-03.webp",
+      "social": "/assets/media-covers/fukugyo-skill-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "target"
+    },
+    "fukugyo-skill-art-04": {
+      "image": "/assets/media-covers/fukugyo-skill-art-04.webp",
+      "social": "/assets/media-covers/fukugyo-skill-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "checklist"
+    },
+    "fukugyo-skill-art-05": {
+      "image": "/assets/media-covers/fukugyo-skill-art-05.webp",
+      "social": "/assets/media-covers/fukugyo-skill-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "layers"
+    },
+    "fukugyo-skill-art-06": {
+      "image": "/assets/media-covers/fukugyo-skill-art-06.webp",
+      "social": "/assets/media-covers/fukugyo-skill-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chart"
+    },
+    "fukugyo-skill-art-07": {
+      "image": "/assets/media-covers/fukugyo-skill-art-07.webp",
+      "social": "/assets/media-covers/fukugyo-skill-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "compass"
+    },
+    "fukugyo-gyomu-art-01": {
+      "image": "/assets/media-covers/fukugyo-gyomu-art-01.webp",
+      "social": "/assets/media-covers/fukugyo-gyomu-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "folder"
+    },
+    "fukugyo-gyomu-art-02": {
+      "image": "/assets/media-covers/fukugyo-gyomu-art-02.webp",
+      "social": "/assets/media-covers/fukugyo-gyomu-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "laptop"
+    },
+    "fukugyo-gyomu-art-03": {
+      "image": "/assets/media-covers/fukugyo-gyomu-art-03.webp",
+      "social": "/assets/media-covers/fukugyo-gyomu-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "calendar"
+    },
+    "fukugyo-gyomu-art-04": {
+      "image": "/assets/media-covers/fukugyo-gyomu-art-04.webp",
+      "social": "/assets/media-covers/fukugyo-gyomu-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "people"
+    },
+    "fukugyo-gyomu-art-05": {
+      "image": "/assets/media-covers/fukugyo-gyomu-art-05.webp",
+      "social": "/assets/media-covers/fukugyo-gyomu-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chat"
+    },
+    "fukugyo-gyomu-art-06": {
+      "image": "/assets/media-covers/fukugyo-gyomu-art-06.webp",
+      "social": "/assets/media-covers/fukugyo-gyomu-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "envelope"
+    },
+    "fukugyo-gyomu-art-07": {
+      "image": "/assets/media-covers/fukugyo-gyomu-art-07.webp",
+      "social": "/assets/media-covers/fukugyo-gyomu-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "handshake"
+    },
+    "fukugyo-keireki-art-01": {
+      "image": "/assets/media-covers/fukugyo-keireki-art-01.webp",
+      "social": "/assets/media-covers/fukugyo-keireki-art-01.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "briefcase"
+    },
+    "fukugyo-keireki-art-02": {
+      "image": "/assets/media-covers/fukugyo-keireki-art-02.webp",
+      "social": "/assets/media-covers/fukugyo-keireki-art-02.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "badge"
+    },
+    "fukugyo-keireki-art-03": {
+      "image": "/assets/media-covers/fukugyo-keireki-art-03.webp",
+      "social": "/assets/media-covers/fukugyo-keireki-art-03.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "chart"
+    },
+    "fukugyo-keireki-art-04": {
+      "image": "/assets/media-covers/fukugyo-keireki-art-04.webp",
+      "social": "/assets/media-covers/fukugyo-keireki-art-04.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "route"
+    },
+    "fukugyo-keireki-art-05": {
+      "image": "/assets/media-covers/fukugyo-keireki-art-05.webp",
+      "social": "/assets/media-covers/fukugyo-keireki-art-05.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "folder"
+    },
+    "fukugyo-keireki-art-06": {
+      "image": "/assets/media-covers/fukugyo-keireki-art-06.webp",
+      "social": "/assets/media-covers/fukugyo-keireki-art-06.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "flag"
+    },
+    "fukugyo-keireki-art-07": {
+      "image": "/assets/media-covers/fukugyo-keireki-art-07.webp",
+      "social": "/assets/media-covers/fukugyo-keireki-art-07.jpg",
+      "width": 1536,
+      "height": 1024,
+      "motif": "graduation"
     }
   },
   "groups": {
     "rpo-kadai": [
       "rpo-kadai",
-      "rpo-kadai-v2"
+      "rpo-kadai-v2",
+      "rpo-kadai-art-01",
+      "rpo-kadai-art-02",
+      "rpo-kadai-art-03",
+      "rpo-kadai-art-04",
+      "rpo-kadai-art-05",
+      "rpo-kadai-art-06",
+      "rpo-kadai-art-07",
+      "rpo-kadai-art-08"
     ],
     "rpo-erabikata": [
       "rpo-erabikata",
-      "rpo-erabikata-v2"
+      "rpo-erabikata-v2",
+      "rpo-erabikata-art-01",
+      "rpo-erabikata-art-02",
+      "rpo-erabikata-art-03",
+      "rpo-erabikata-art-04",
+      "rpo-erabikata-art-05",
+      "rpo-erabikata-art-06",
+      "rpo-erabikata-art-07",
+      "rpo-erabikata-art-08"
     ],
     "rpo-hiyou": [
       "rpo-hiyou",
-      "rpo-hiyou-v2"
+      "rpo-hiyou-v2",
+      "rpo-hiyou-art-01",
+      "rpo-hiyou-art-02",
+      "rpo-hiyou-art-03",
+      "rpo-hiyou-art-04",
+      "rpo-hiyou-art-05",
+      "rpo-hiyou-art-06",
+      "rpo-hiyou-art-07",
+      "rpo-hiyou-art-08"
     ],
     "rpo-phase": [
       "rpo-phase",
-      "rpo-phase-v2"
+      "rpo-phase-v2",
+      "rpo-phase-art-01",
+      "rpo-phase-art-02",
+      "rpo-phase-art-03",
+      "rpo-phase-art-04",
+      "rpo-phase-art-05",
+      "rpo-phase-art-06",
+      "rpo-phase-art-07",
+      "rpo-phase-art-08"
     ],
     "rpo-gyomu": [
       "rpo-gyomu",
-      "rpo-gyomu-v2"
+      "rpo-gyomu-v2",
+      "rpo-gyomu-art-01",
+      "rpo-gyomu-art-02",
+      "rpo-gyomu-art-03",
+      "rpo-gyomu-art-04",
+      "rpo-gyomu-art-05",
+      "rpo-gyomu-art-06",
+      "rpo-gyomu-art-07",
+      "rpo-gyomu-art-08"
     ],
     "rpo-shokushu": [
       "rpo-shokushu",
-      "rpo-shokushu-v2"
+      "rpo-shokushu-v2",
+      "rpo-shokushu-art-01",
+      "rpo-shokushu-art-02",
+      "rpo-shokushu-art-03",
+      "rpo-shokushu-art-04",
+      "rpo-shokushu-art-05",
+      "rpo-shokushu-art-06",
+      "rpo-shokushu-art-07",
+      "rpo-shokushu-art-08"
     ],
     "rpo-gyokai": [
       "rpo-gyokai",
-      "rpo-gyokai-v2"
+      "rpo-gyokai-v2",
+      "rpo-gyokai-art-01",
+      "rpo-gyokai-art-02",
+      "rpo-gyokai-art-03",
+      "rpo-gyokai-art-04",
+      "rpo-gyokai-art-05",
+      "rpo-gyokai-art-06",
+      "rpo-gyokai-art-07",
+      "rpo-gyokai-art-08"
     ],
     "rpo-chiiki": [
       "rpo-chiiki",
-      "rpo-chiiki-v2"
+      "rpo-chiiki-v2",
+      "rpo-chiiki-art-01",
+      "rpo-chiiki-art-02",
+      "rpo-chiiki-art-03",
+      "rpo-chiiki-art-04",
+      "rpo-chiiki-art-05",
+      "rpo-chiiki-art-06",
+      "rpo-chiiki-art-07",
+      "rpo-chiiki-art-08"
     ],
     "rpo-baitai": [
       "rpo-baitai",
-      "rpo-baitai-v2"
+      "rpo-baitai-v2",
+      "rpo-baitai-art-01",
+      "rpo-baitai-art-02",
+      "rpo-baitai-art-03",
+      "rpo-baitai-art-04",
+      "rpo-baitai-art-05",
+      "rpo-baitai-art-06",
+      "rpo-baitai-art-07",
+      "rpo-baitai-art-08"
     ],
     "scout-unyo": [
       "scout-unyo",
-      "scout-unyo-v2"
+      "scout-unyo-v2",
+      "scout-unyo-art-01",
+      "scout-unyo-art-02",
+      "scout-unyo-art-03",
+      "scout-unyo-art-04",
+      "scout-unyo-art-05",
+      "scout-unyo-art-06",
+      "scout-unyo-art-07",
+      "scout-unyo-art-08"
     ],
     "scout-kaizen": [
       "scout-kaizen",
-      "scout-kaizen-v2"
+      "scout-kaizen-v2",
+      "scout-kaizen-art-01",
+      "scout-kaizen-art-02",
+      "scout-kaizen-art-03",
+      "scout-kaizen-art-04",
+      "scout-kaizen-art-05",
+      "scout-kaizen-art-06",
+      "scout-kaizen-art-07",
+      "scout-kaizen-art-08"
     ],
     "scout-baitai": [
       "scout-baitai",
-      "scout-baitai-v2"
+      "scout-baitai-v2",
+      "scout-baitai-art-01",
+      "scout-baitai-art-02",
+      "scout-baitai-art-03",
+      "scout-baitai-art-04",
+      "scout-baitai-art-05",
+      "scout-baitai-art-06",
+      "scout-baitai-art-07"
     ],
     "scout-shinsotsu": [
       "scout-shinsotsu",
-      "scout-shinsotsu-v2"
+      "scout-shinsotsu-v2",
+      "scout-shinsotsu-art-01",
+      "scout-shinsotsu-art-02",
+      "scout-shinsotsu-art-03",
+      "scout-shinsotsu-art-04",
+      "scout-shinsotsu-art-05",
+      "scout-shinsotsu-art-06",
+      "scout-shinsotsu-art-07"
     ],
     "scout-shokushu": [
       "scout-shokushu",
-      "scout-shokushu-v2"
+      "scout-shokushu-v2",
+      "scout-shokushu-art-01",
+      "scout-shokushu-art-02",
+      "scout-shokushu-art-03",
+      "scout-shokushu-art-04",
+      "scout-shokushu-art-05",
+      "scout-shokushu-art-06",
+      "scout-shokushu-art-07"
     ],
     "fukugyo-hajimekata": [
       "fukugyo-hajimekata",
-      "fukugyo-hajimekata-v2"
+      "fukugyo-hajimekata-v2",
+      "fukugyo-hajimekata-art-01",
+      "fukugyo-hajimekata-art-02",
+      "fukugyo-hajimekata-art-03",
+      "fukugyo-hajimekata-art-04",
+      "fukugyo-hajimekata-art-05",
+      "fukugyo-hajimekata-art-06",
+      "fukugyo-hajimekata-art-07"
     ],
     "fukugyo-hatarakikata": [
       "fukugyo-hatarakikata",
-      "fukugyo-hatarakikata-v2"
+      "fukugyo-hatarakikata-v2",
+      "fukugyo-hatarakikata-art-01",
+      "fukugyo-hatarakikata-art-02",
+      "fukugyo-hatarakikata-art-03",
+      "fukugyo-hatarakikata-art-04",
+      "fukugyo-hatarakikata-art-05",
+      "fukugyo-hatarakikata-art-06",
+      "fukugyo-hatarakikata-art-07"
     ],
     "fukugyo-hoshu": [
       "fukugyo-hoshu",
-      "fukugyo-hoshu-v2"
+      "fukugyo-hoshu-v2",
+      "fukugyo-hoshu-art-01",
+      "fukugyo-hoshu-art-02",
+      "fukugyo-hoshu-art-03",
+      "fukugyo-hoshu-art-04",
+      "fukugyo-hoshu-art-05",
+      "fukugyo-hoshu-art-06",
+      "fukugyo-hoshu-art-07"
     ],
     "fukugyo-seido": [
       "fukugyo-seido",
-      "fukugyo-seido-v2"
+      "fukugyo-seido-v2",
+      "fukugyo-seido-art-01",
+      "fukugyo-seido-art-02",
+      "fukugyo-seido-art-03",
+      "fukugyo-seido-art-04",
+      "fukugyo-seido-art-05",
+      "fukugyo-seido-art-06",
+      "fukugyo-seido-art-07"
     ],
     "fukugyo-skill": [
       "fukugyo-skill",
-      "fukugyo-skill-v2"
+      "fukugyo-skill-v2",
+      "fukugyo-skill-art-01",
+      "fukugyo-skill-art-02",
+      "fukugyo-skill-art-03",
+      "fukugyo-skill-art-04",
+      "fukugyo-skill-art-05",
+      "fukugyo-skill-art-06",
+      "fukugyo-skill-art-07"
     ],
     "fukugyo-gyomu": [
       "fukugyo-gyomu",
-      "fukugyo-gyomu-v2"
+      "fukugyo-gyomu-v2",
+      "fukugyo-gyomu-art-01",
+      "fukugyo-gyomu-art-02",
+      "fukugyo-gyomu-art-03",
+      "fukugyo-gyomu-art-04",
+      "fukugyo-gyomu-art-05",
+      "fukugyo-gyomu-art-06",
+      "fukugyo-gyomu-art-07"
     ],
     "fukugyo-keireki": [
       "fukugyo-keireki",
-      "fukugyo-keireki-v2"
+      "fukugyo-keireki-v2",
+      "fukugyo-keireki-art-01",
+      "fukugyo-keireki-art-02",
+      "fukugyo-keireki-art-03",
+      "fukugyo-keireki-art-04",
+      "fukugyo-keireki-art-05",
+      "fukugyo-keireki-art-06",
+      "fukugyo-keireki-art-07"
     ]
+  },
+  "expansion": {
+    "date": "2026-12-05",
+    "method": "Pillow editorial illustrations"
   }
 }
