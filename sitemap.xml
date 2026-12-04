@@ -121,6 +121,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-calendar-scope-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-calendar-scope-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-calendar-scope-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-continued-routine-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-dual-inbox-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-dual-inbox-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-dual-inbox-exception/</loc></url>
@@ -141,6 +151,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-fixed-hours-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-fixed-hours-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-fixed-hours-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-handoff-comment-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-holiday-window-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-holiday-window-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-holiday-window-exception/</loc></url>
@@ -151,6 +171,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-holiday-window-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-holiday-window-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-holiday-window-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-interview-scheduling-kit-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-manual-return-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-manual-return-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-manual-return-exception/</loc></url>
@@ -161,6 +191,76 @@
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-manual-return-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-manual-return-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-manual-return-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-meeting-notes-share-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-one-off-inspection-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-out-of-hours-reply-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-outcome-record-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-partial-delivery-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-progress-voice-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-project-folder-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-qa-log-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-qa-log-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-qa-log-exception/</loc></url>
@@ -201,6 +301,26 @@
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-screen-share-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-screen-share-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-screen-share-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-source-of-truth-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-starting-week-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-status-at-exit-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-status-at-exit-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-status-at-exit-exception/</loc></url>
@@ -211,6 +331,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-status-at-exit-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-status-at-exit-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-status-at-exit-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-support-intake-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-task-reestimate-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-task-reestimate-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-task-reestimate-exception/</loc></url>
@@ -221,6 +351,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-task-reestimate-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-task-reestimate-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-task-reestimate-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-tool-access-begin-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-trial-scope-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-trial-scope-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-trial-scope-exception/</loc></url>
@@ -241,6 +381,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-weekly-bundle-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-weekly-bundle-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-weekly-bundle-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/fukugyo-work-sample-safe-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-batch-correction-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-batch-correction-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-batch-correction-exception/</loc></url>
@@ -261,6 +411,26 @@
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-calendar-disconnect-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-calendar-disconnect-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-calendar-disconnect-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-feedback-loop-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-candidate-materials-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-channel-link-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-channel-link-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-channel-link-exception/</loc></url>
@@ -301,6 +471,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-feedback-reconcile-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-feedback-reconcile-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-feedback-reconcile-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-first-call-notes-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-handoff-id-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-handoff-id-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-handoff-id-exception/</loc></url>
@@ -331,6 +511,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-intake-reopen-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-intake-reopen-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-intake-reopen-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-access-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-mode-switch-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-mode-switch-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-mode-switch-exception/</loc></url>
@@ -341,6 +531,56 @@
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-mode-switch-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-mode-switch-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-interview-mode-switch-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-board-expiry-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-family-map-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-preview-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-job-shadow-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-local-route-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-offer-revision-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-offer-revision-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-offer-revision-exception/</loc></url>
@@ -381,6 +621,56 @@
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-backup-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-backup-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-backup-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-panel-brief-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-portfolio-request-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-post-offer-checkin-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-recruiting-signoff-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-referral-followthrough-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-requisition-merge-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-requisition-merge-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-requisition-merge-exception/</loc></url>
@@ -411,6 +701,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-retry-queue-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-retry-queue-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-retry-queue-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-role-shadowing-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-schedule-timezone-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-schedule-timezone-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-schedule-timezone-exception/</loc></url>
@@ -431,6 +731,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-scorecard-version-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-scorecard-version-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-scorecard-version-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-season-start-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-start-date-change-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-start-date-change-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-start-date-change-exception/</loc></url>
@@ -441,6 +751,56 @@
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-start-date-change-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-start-date-change-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/rpo-start-date-change-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-training-day-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vacancy-demand-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-vendor-coverage-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/rpo-work-sample-rubric-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-batch-reply-assignment-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-campaign-overlap-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-campaign-overlap-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-campaign-overlap-exception/</loc></url>
@@ -461,6 +821,26 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-draft-reason-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-draft-reason-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-draft-reason-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-english-opener-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-evening-response-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-first-question-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-first-question-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-first-question-exception/</loc></url>
@@ -471,6 +851,46 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-first-question-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-first-question-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-first-question-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-hybrid-detail-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-link-preview-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-location-map-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-job-stage-detail-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-meeting-followup-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-meeting-followup-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-meeting-followup-exception/</loc></url>
@@ -491,6 +911,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-message-correction-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-message-correction-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-message-correction-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-negative-signal-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-optout-sync-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-optout-sync-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-optout-sync-exception/</loc></url>
@@ -501,6 +931,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-optout-sync-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-optout-sync-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-optout-sync-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-portfolio-opener-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-positive-deferral-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-positive-deferral-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-positive-deferral-exception/</loc></url>
@@ -511,6 +951,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-positive-deferral-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-positive-deferral-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-positive-deferral-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-profile-date-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-recruiter-absence-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-recruiter-absence-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-recruiter-absence-exception/</loc></url>
@@ -531,6 +981,26 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-reply-cohort-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-reply-cohort-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-reply-cohort-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-return-reply-weekly-table/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-role-brief-copy-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-role-fallback-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-role-fallback-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-role-fallback-exception/</loc></url>
@@ -541,6 +1011,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-role-fallback-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-role-fallback-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-role-fallback-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-salary-question-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-second-search-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-second-search-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-second-search-exception/</loc></url>
@@ -561,6 +1041,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-send-pause-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-send-pause-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-send-pause-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-short-meeting-choice-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-silent-segment-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-silent-segment-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-silent-segment-exception/</loc></url>
@@ -581,6 +1071,16 @@
   <url><loc>https://eraberusaiyodaiko.com/media/scout-source-note-recovery/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-source-note-report/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-source-note-roles/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-boundary/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-brief/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-checklist/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-decision/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-message/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-quality-review/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-retro/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-rollout/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-run-through/</loc></url>
+  <url><loc>https://eraberusaiyodaiko.com/media/scout-team-intro-weekly-table/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-variant-version-audit/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-variant-version-change/</loc></url>
   <url><loc>https://eraberusaiyodaiko.com/media/scout-variant-version-exception/</loc></url>
