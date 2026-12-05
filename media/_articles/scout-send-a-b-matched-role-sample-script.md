@@ -1,0 +1,35 @@
+---
+title: "複数職種でスカウト文面のA/B比較を行う方法｜確認依頼の文面例"
+description: "複数職種でスカウト文面のA/B比較を行う方法について、相手に伝える内容と順番を具体例と図解で整理します。"
+pillar: "scout"
+series: "改善"
+target: "複数職種でスカウト文面のA/B比較を行う方法"
+reader: "company"
+tags: ["改善","スカウト代行"]
+slug: "scout-send-a-b-matched-role-sample-script"
+related: ["scout-send-a-b-matched-role-tracker","scout-send-a-b-matched-role-postmortem","scout-send-a-b-matched-role-handover-card"]
+pubDate: 2026-12-05
+reviewedAt: 2026-12-05
+---
+
+「担当職種の違いを文面差だと取り違える」という事態を防ぐには、担当者が判断に使う情報と、作業を終える条件を共有します。この記事では、相手に伝える内容と順番を具体例とともに整理します。
+
+## 確認依頼を短く書く
+
+「対象の案件について、下記の前提で作業予定です。変更や不足があれば、確認できる時期とあわせてお知らせください」と書き、対象と回答期限を添えます。
+
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜相手に伝える内容と順番</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認したい資料</strong><span>求人ID・送信条件・対象者の経験区分</span></li>
+    <li><strong>予定している作業</strong><span>同じ求人の対象を二群に分けて文面を比較する</span></li>
+    <li><strong>返答後に確かめること</strong><span>職種構成の違いが結果に混ざっていないか確認できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 営業職と技術職で返信率が違う場合は、全体平均だけで文面の良し悪しを決めない。</p>
+</figure>
+
+## 誰に送るかで内容を調整する
+
+担当者向けには、どの記録を見れば答えられるかを示します。候補者向けに書く場合は、相手が知る必要のある事実、取る行動、問い合わせ先に絞ります。
+
+[関連するスカウト代行の実務記事](/media/hub/scout-kaizen/)

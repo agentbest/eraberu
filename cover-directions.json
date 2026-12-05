@@ -20001,6 +20001,2006 @@
     "fukugyo-handover-q-and-a-postmortem": {
       "asset": "fukugyo-gyomu-art-05",
       "layout": 0
+    },
+    "rpo-interview-early-arrival-setup": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-interview-early-arrival-exceptions": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-interview-early-arrival-handover-card": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-interview-early-arrival-qa-review": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-interview-early-arrival-review-points": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-interview-early-arrival-two-options": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-interview-early-arrival-sample-script": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-interview-early-arrival-tracker": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-interview-early-arrival-test-case": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-interview-early-arrival-postmortem": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-interview-role-recusal-setup": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-interview-role-recusal-exceptions": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-interview-role-recusal-handover-card": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-interview-role-recusal-qa-review": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-interview-role-recusal-review-points": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-interview-role-recusal-two-options": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-interview-role-recusal-sample-script": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-interview-role-recusal-tracker": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-interview-role-recusal-test-case": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-interview-role-recusal-postmortem": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-interview-subtitle-fallback-setup": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-interview-subtitle-fallback-exceptions": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-interview-subtitle-fallback-handover-card": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-interview-subtitle-fallback-qa-review": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-interview-subtitle-fallback-review-points": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-interview-subtitle-fallback-two-options": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-interview-subtitle-fallback-sample-script": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-interview-subtitle-fallback-tracker": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-interview-subtitle-fallback-test-case": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-interview-subtitle-fallback-postmortem": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-interview-address-building-setup": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-interview-address-building-exceptions": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-interview-address-building-handover-card": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-interview-address-building-qa-review": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-interview-address-building-review-points": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-interview-address-building-two-options": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-interview-address-building-sample-script": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-interview-address-building-tracker": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-interview-address-building-test-case": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-interview-address-building-postmortem": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-reference-contact-scope-setup": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 0
+    },
+    "rpo-reference-contact-scope-exceptions": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 1
+    },
+    "rpo-reference-contact-scope-handover-card": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 2
+    },
+    "rpo-reference-contact-scope-qa-review": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 0
+    },
+    "rpo-reference-contact-scope-review-points": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 1
+    },
+    "rpo-reference-contact-scope-two-options": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 2
+    },
+    "rpo-reference-contact-scope-sample-script": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 0
+    },
+    "rpo-reference-contact-scope-tracker": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 1
+    },
+    "rpo-reference-contact-scope-test-case": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 2
+    },
+    "rpo-reference-contact-scope-postmortem": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 0
+    },
+    "rpo-job-application-time-estimate-setup": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-job-application-time-estimate-exceptions": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-job-application-time-estimate-handover-card": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-job-application-time-estimate-qa-review": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-job-application-time-estimate-review-points": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-job-application-time-estimate-two-options": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-job-application-time-estimate-sample-script": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-job-application-time-estimate-tracker": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-job-application-time-estimate-test-case": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-job-application-time-estimate-postmortem": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-duplicate-rejection-notice-setup": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-duplicate-rejection-notice-exceptions": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-duplicate-rejection-notice-handover-card": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-duplicate-rejection-notice-qa-review": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-duplicate-rejection-notice-review-points": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-duplicate-rejection-notice-two-options": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-duplicate-rejection-notice-sample-script": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-duplicate-rejection-notice-tracker": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-duplicate-rejection-notice-test-case": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-duplicate-rejection-notice-postmortem": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-market-event-backfill-setup": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-market-event-backfill-exceptions": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-market-event-backfill-handover-card": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-market-event-backfill-qa-review": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-market-event-backfill-review-points": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-market-event-backfill-two-options": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-market-event-backfill-sample-script": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-market-event-backfill-tracker": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-market-event-backfill-test-case": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-market-event-backfill-postmortem": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-job-publish-queued-setup": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 0
+    },
+    "rpo-job-publish-queued-exceptions": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 1
+    },
+    "rpo-job-publish-queued-handover-card": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 2
+    },
+    "rpo-job-publish-queued-qa-review": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 0
+    },
+    "rpo-job-publish-queued-review-points": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 1
+    },
+    "rpo-job-publish-queued-two-options": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 2
+    },
+    "rpo-job-publish-queued-sample-script": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 0
+    },
+    "rpo-job-publish-queued-tracker": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 1
+    },
+    "rpo-job-publish-queued-test-case": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 2
+    },
+    "rpo-job-publish-queued-postmortem": {
+      "asset": "rpo-gyomu-art-01",
+      "layout": 0
+    },
+    "rpo-first-week-recruit-feedback-setup": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 0
+    },
+    "rpo-first-week-recruit-feedback-exceptions": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 1
+    },
+    "rpo-first-week-recruit-feedback-handover-card": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 2
+    },
+    "rpo-first-week-recruit-feedback-qa-review": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 0
+    },
+    "rpo-first-week-recruit-feedback-review-points": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 1
+    },
+    "rpo-first-week-recruit-feedback-two-options": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 2
+    },
+    "rpo-first-week-recruit-feedback-sample-script": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 0
+    },
+    "rpo-first-week-recruit-feedback-tracker": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 1
+    },
+    "rpo-first-week-recruit-feedback-test-case": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 2
+    },
+    "rpo-first-week-recruit-feedback-postmortem": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 0
+    },
+    "rpo-job-transfer-stop-setup": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-job-transfer-stop-exceptions": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-job-transfer-stop-handover-card": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-job-transfer-stop-qa-review": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-job-transfer-stop-review-points": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-job-transfer-stop-two-options": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-job-transfer-stop-sample-script": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-job-transfer-stop-tracker": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-job-transfer-stop-test-case": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-job-transfer-stop-postmortem": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-work-sample-feedback-window-setup": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-work-sample-feedback-window-exceptions": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-work-sample-feedback-window-handover-card": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-work-sample-feedback-window-qa-review": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-work-sample-feedback-window-review-points": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-work-sample-feedback-window-two-options": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-work-sample-feedback-window-sample-script": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-work-sample-feedback-window-tracker": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-work-sample-feedback-window-test-case": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-work-sample-feedback-window-postmortem": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-multi-language-invite-setup": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-multi-language-invite-exceptions": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-multi-language-invite-handover-card": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-multi-language-invite-qa-review": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-multi-language-invite-review-points": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-multi-language-invite-two-options": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-multi-language-invite-sample-script": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-multi-language-invite-tracker": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-multi-language-invite-test-case": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-multi-language-invite-postmortem": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-shared-screen-candidate-prep-setup": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-shared-screen-candidate-prep-exceptions": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-shared-screen-candidate-prep-handover-card": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-shared-screen-candidate-prep-qa-review": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-shared-screen-candidate-prep-review-points": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-shared-screen-candidate-prep-two-options": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-shared-screen-candidate-prep-sample-script": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-shared-screen-candidate-prep-tracker": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 1
+    },
+    "rpo-shared-screen-candidate-prep-test-case": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 2
+    },
+    "rpo-shared-screen-candidate-prep-postmortem": {
+      "asset": "rpo-gyomu-art-06",
+      "layout": 0
+    },
+    "rpo-evaluator-note-roundup-setup": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 0
+    },
+    "rpo-evaluator-note-roundup-exceptions": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 1
+    },
+    "rpo-evaluator-note-roundup-handover-card": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 2
+    },
+    "rpo-evaluator-note-roundup-qa-review": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 0
+    },
+    "rpo-evaluator-note-roundup-review-points": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 1
+    },
+    "rpo-evaluator-note-roundup-two-options": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 2
+    },
+    "rpo-evaluator-note-roundup-sample-script": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 0
+    },
+    "rpo-evaluator-note-roundup-tracker": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 1
+    },
+    "rpo-evaluator-note-roundup-test-case": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 2
+    },
+    "rpo-evaluator-note-roundup-postmortem": {
+      "asset": "rpo-gyomu-art-03",
+      "layout": 0
+    },
+    "rpo-recruitment-inbox-alias-setup": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-recruitment-inbox-alias-exceptions": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-recruitment-inbox-alias-handover-card": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-recruitment-inbox-alias-qa-review": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-recruitment-inbox-alias-review-points": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-recruitment-inbox-alias-two-options": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-recruitment-inbox-alias-sample-script": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-recruitment-inbox-alias-tracker": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 1
+    },
+    "rpo-recruitment-inbox-alias-test-case": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 2
+    },
+    "rpo-recruitment-inbox-alias-postmortem": {
+      "asset": "rpo-gyomu-art-02",
+      "layout": 0
+    },
+    "rpo-emergency-office-closure-setup": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-emergency-office-closure-exceptions": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-emergency-office-closure-handover-card": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-emergency-office-closure-qa-review": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-emergency-office-closure-review-points": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-emergency-office-closure-two-options": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-emergency-office-closure-sample-script": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-emergency-office-closure-tracker": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 1
+    },
+    "rpo-emergency-office-closure-test-case": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 2
+    },
+    "rpo-emergency-office-closure-postmortem": {
+      "asset": "rpo-gyomu-art-04",
+      "layout": 0
+    },
+    "rpo-vendor-start-data-map-setup": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 0
+    },
+    "rpo-vendor-start-data-map-exceptions": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 1
+    },
+    "rpo-vendor-start-data-map-handover-card": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 2
+    },
+    "rpo-vendor-start-data-map-qa-review": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 0
+    },
+    "rpo-vendor-start-data-map-review-points": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 1
+    },
+    "rpo-vendor-start-data-map-two-options": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 2
+    },
+    "rpo-vendor-start-data-map-sample-script": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 0
+    },
+    "rpo-vendor-start-data-map-tracker": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 1
+    },
+    "rpo-vendor-start-data-map-test-case": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 2
+    },
+    "rpo-vendor-start-data-map-postmortem": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 0
+    },
+    "rpo-parallel-interviewer-debrief-setup": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-parallel-interviewer-debrief-exceptions": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-parallel-interviewer-debrief-handover-card": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-parallel-interviewer-debrief-qa-review": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-parallel-interviewer-debrief-review-points": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-parallel-interviewer-debrief-two-options": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-parallel-interviewer-debrief-sample-script": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-parallel-interviewer-debrief-tracker": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 1
+    },
+    "rpo-parallel-interviewer-debrief-test-case": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 2
+    },
+    "rpo-parallel-interviewer-debrief-postmortem": {
+      "asset": "rpo-gyomu-art-07",
+      "layout": 0
+    },
+    "rpo-candidate-prep-material-version-setup": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 0
+    },
+    "rpo-candidate-prep-material-version-exceptions": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 1
+    },
+    "rpo-candidate-prep-material-version-handover-card": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 2
+    },
+    "rpo-candidate-prep-material-version-qa-review": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 0
+    },
+    "rpo-candidate-prep-material-version-review-points": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 1
+    },
+    "rpo-candidate-prep-material-version-two-options": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 2
+    },
+    "rpo-candidate-prep-material-version-sample-script": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 0
+    },
+    "rpo-candidate-prep-material-version-tracker": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 1
+    },
+    "rpo-candidate-prep-material-version-test-case": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 2
+    },
+    "rpo-candidate-prep-material-version-postmortem": {
+      "asset": "rpo-gyomu-art-05",
+      "layout": 0
+    },
+    "scout-profile-skill-synonyms-setup": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 0
+    },
+    "scout-profile-skill-synonyms-exceptions": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 1
+    },
+    "scout-profile-skill-synonyms-handover-card": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 2
+    },
+    "scout-profile-skill-synonyms-qa-review": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 0
+    },
+    "scout-profile-skill-synonyms-review-points": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 1
+    },
+    "scout-profile-skill-synonyms-two-options": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 2
+    },
+    "scout-profile-skill-synonyms-sample-script": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 0
+    },
+    "scout-profile-skill-synonyms-tracker": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 1
+    },
+    "scout-profile-skill-synonyms-test-case": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 2
+    },
+    "scout-profile-skill-synonyms-postmortem": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 0
+    },
+    "scout-redacted-work-description-setup": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-redacted-work-description-exceptions": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-redacted-work-description-handover-card": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-redacted-work-description-qa-review": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-redacted-work-description-review-points": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-redacted-work-description-two-options": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-redacted-work-description-sample-script": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-redacted-work-description-tracker": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-redacted-work-description-test-case": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-redacted-work-description-postmortem": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-role-candidate-selfselect-setup": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-role-candidate-selfselect-exceptions": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-role-candidate-selfselect-handover-card": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-role-candidate-selfselect-qa-review": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-role-candidate-selfselect-review-points": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-role-candidate-selfselect-two-options": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-role-candidate-selfselect-sample-script": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-role-candidate-selfselect-tracker": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-role-candidate-selfselect-test-case": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-role-candidate-selfselect-postmortem": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-scout-response-handoff-note-setup": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-scout-response-handoff-note-exceptions": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-scout-response-handoff-note-handover-card": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-scout-response-handoff-note-qa-review": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-scout-response-handoff-note-review-points": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-scout-response-handoff-note-two-options": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-scout-response-handoff-note-sample-script": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-scout-response-handoff-note-tracker": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-scout-response-handoff-note-test-case": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-scout-response-handoff-note-postmortem": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-scout-tracking-source-scope-setup": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 0
+    },
+    "scout-scout-tracking-source-scope-exceptions": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 1
+    },
+    "scout-scout-tracking-source-scope-handover-card": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 2
+    },
+    "scout-scout-tracking-source-scope-qa-review": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 0
+    },
+    "scout-scout-tracking-source-scope-review-points": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 1
+    },
+    "scout-scout-tracking-source-scope-two-options": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 2
+    },
+    "scout-scout-tracking-source-scope-sample-script": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 0
+    },
+    "scout-scout-tracking-source-scope-tracker": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 1
+    },
+    "scout-scout-tracking-source-scope-test-case": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 2
+    },
+    "scout-scout-tracking-source-scope-postmortem": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 0
+    },
+    "scout-send-a-b-matched-role-setup": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 0
+    },
+    "scout-send-a-b-matched-role-exceptions": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 1
+    },
+    "scout-send-a-b-matched-role-handover-card": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 2
+    },
+    "scout-send-a-b-matched-role-qa-review": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 0
+    },
+    "scout-send-a-b-matched-role-review-points": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 1
+    },
+    "scout-send-a-b-matched-role-two-options": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 2
+    },
+    "scout-send-a-b-matched-role-sample-script": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 0
+    },
+    "scout-send-a-b-matched-role-tracker": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 1
+    },
+    "scout-send-a-b-matched-role-test-case": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 2
+    },
+    "scout-send-a-b-matched-role-postmortem": {
+      "asset": "scout-kaizen-art-01",
+      "layout": 0
+    },
+    "scout-scout-destination-outdated-setup": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-destination-outdated-exceptions": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-destination-outdated-handover-card": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-destination-outdated-qa-review": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-destination-outdated-review-points": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-destination-outdated-two-options": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-destination-outdated-sample-script": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-destination-outdated-tracker": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-destination-outdated-test-case": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-destination-outdated-postmortem": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-stated-interest-language-setup": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-stated-interest-language-exceptions": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-stated-interest-language-handover-card": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-stated-interest-language-qa-review": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-stated-interest-language-review-points": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-stated-interest-language-two-options": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-stated-interest-language-sample-script": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-stated-interest-language-tracker": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-stated-interest-language-test-case": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-stated-interest-language-postmortem": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-reply-referral-alternative-setup": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-reply-referral-alternative-exceptions": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-reply-referral-alternative-handover-card": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-reply-referral-alternative-qa-review": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-reply-referral-alternative-review-points": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-reply-referral-alternative-two-options": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-reply-referral-alternative-sample-script": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-reply-referral-alternative-tracker": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 1
+    },
+    "scout-reply-referral-alternative-test-case": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 2
+    },
+    "scout-reply-referral-alternative-postmortem": {
+      "asset": "scout-kaizen-art-04",
+      "layout": 0
+    },
+    "scout-scout-unanswered-questions-log-setup": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-unanswered-questions-log-exceptions": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-unanswered-questions-log-handover-card": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-unanswered-questions-log-qa-review": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-unanswered-questions-log-review-points": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-unanswered-questions-log-two-options": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-unanswered-questions-log-sample-script": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-unanswered-questions-log-tracker": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-unanswered-questions-log-test-case": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-unanswered-questions-log-postmortem": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-candidate-profile-relevance-note-setup": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 0
+    },
+    "scout-candidate-profile-relevance-note-exceptions": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 1
+    },
+    "scout-candidate-profile-relevance-note-handover-card": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 2
+    },
+    "scout-candidate-profile-relevance-note-qa-review": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 0
+    },
+    "scout-candidate-profile-relevance-note-review-points": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 1
+    },
+    "scout-candidate-profile-relevance-note-two-options": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 2
+    },
+    "scout-candidate-profile-relevance-note-sample-script": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 0
+    },
+    "scout-candidate-profile-relevance-note-tracker": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 1
+    },
+    "scout-candidate-profile-relevance-note-test-case": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 2
+    },
+    "scout-candidate-profile-relevance-note-postmortem": {
+      "asset": "scout-kaizen-art-03",
+      "layout": 0
+    },
+    "scout-scout-shift-handoff-handover-setup": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-shift-handoff-handover-exceptions": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-shift-handoff-handover-handover-card": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-shift-handoff-handover-qa-review": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-shift-handoff-handover-review-points": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-shift-handoff-handover-two-options": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-shift-handoff-handover-sample-script": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-scout-shift-handoff-handover-tracker": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 1
+    },
+    "scout-scout-shift-handoff-handover-test-case": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 2
+    },
+    "scout-scout-shift-handoff-handover-postmortem": {
+      "asset": "scout-kaizen-art-06",
+      "layout": 0
+    },
+    "scout-profile-location-city-source-setup": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 0
+    },
+    "scout-profile-location-city-source-exceptions": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 1
+    },
+    "scout-profile-location-city-source-handover-card": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 2
+    },
+    "scout-profile-location-city-source-qa-review": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 0
+    },
+    "scout-profile-location-city-source-review-points": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 1
+    },
+    "scout-profile-location-city-source-two-options": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 2
+    },
+    "scout-profile-location-city-source-sample-script": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 0
+    },
+    "scout-profile-location-city-source-tracker": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 1
+    },
+    "scout-profile-location-city-source-test-case": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 2
+    },
+    "scout-profile-location-city-source-postmortem": {
+      "asset": "scout-kaizen-art-07",
+      "layout": 0
+    },
+    "scout-scarce-send-single-message-setup": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-scarce-send-single-message-exceptions": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-scarce-send-single-message-handover-card": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-scarce-send-single-message-qa-review": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-scarce-send-single-message-review-points": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-scarce-send-single-message-two-options": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-scarce-send-single-message-sample-script": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-scarce-send-single-message-tracker": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 1
+    },
+    "scout-scarce-send-single-message-test-case": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 2
+    },
+    "scout-scarce-send-single-message-postmortem": {
+      "asset": "scout-kaizen-art-02",
+      "layout": 0
+    },
+    "scout-reply-decline-stop-queue-setup": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 0
+    },
+    "scout-reply-decline-stop-queue-exceptions": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 1
+    },
+    "scout-reply-decline-stop-queue-handover-card": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 2
+    },
+    "scout-reply-decline-stop-queue-qa-review": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 0
+    },
+    "scout-reply-decline-stop-queue-review-points": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 1
+    },
+    "scout-reply-decline-stop-queue-two-options": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 2
+    },
+    "scout-reply-decline-stop-queue-sample-script": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 0
+    },
+    "scout-reply-decline-stop-queue-tracker": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 1
+    },
+    "scout-reply-decline-stop-queue-test-case": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 2
+    },
+    "scout-reply-decline-stop-queue-postmortem": {
+      "asset": "scout-kaizen-art-05",
+      "layout": 0
+    },
+    "fukugyo-job-copy-factual-owner-setup": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 0
+    },
+    "fukugyo-job-copy-factual-owner-exceptions": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 1
+    },
+    "fukugyo-job-copy-factual-owner-handover-card": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 2
+    },
+    "fukugyo-job-copy-factual-owner-qa-review": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 0
+    },
+    "fukugyo-job-copy-factual-owner-review-points": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 1
+    },
+    "fukugyo-job-copy-factual-owner-two-options": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 2
+    },
+    "fukugyo-job-copy-factual-owner-sample-script": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 0
+    },
+    "fukugyo-job-copy-factual-owner-tracker": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 1
+    },
+    "fukugyo-job-copy-factual-owner-test-case": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 2
+    },
+    "fukugyo-job-copy-factual-owner-postmortem": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 0
+    },
+    "fukugyo-source-interview-note-limit-setup": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-source-interview-note-limit-exceptions": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-source-interview-note-limit-handover-card": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-source-interview-note-limit-qa-review": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-source-interview-note-limit-review-points": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-source-interview-note-limit-two-options": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-source-interview-note-limit-sample-script": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-source-interview-note-limit-tracker": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-source-interview-note-limit-test-case": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-source-interview-note-limit-postmortem": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-review-file-local-copy-setup": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 0
+    },
+    "fukugyo-review-file-local-copy-exceptions": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 1
+    },
+    "fukugyo-review-file-local-copy-handover-card": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 2
+    },
+    "fukugyo-review-file-local-copy-qa-review": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 0
+    },
+    "fukugyo-review-file-local-copy-review-points": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 1
+    },
+    "fukugyo-review-file-local-copy-two-options": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 2
+    },
+    "fukugyo-review-file-local-copy-sample-script": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 0
+    },
+    "fukugyo-review-file-local-copy-tracker": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 1
+    },
+    "fukugyo-review-file-local-copy-test-case": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 2
+    },
+    "fukugyo-review-file-local-copy-postmortem": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 0
+    },
+    "fukugyo-client-one-day-slot-setup": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-client-one-day-slot-exceptions": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-client-one-day-slot-handover-card": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-client-one-day-slot-qa-review": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-client-one-day-slot-review-points": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-client-one-day-slot-two-options": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-client-one-day-slot-sample-script": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-client-one-day-slot-tracker": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-client-one-day-slot-test-case": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-client-one-day-slot-postmortem": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-work-session-prepare-setup": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 0
+    },
+    "fukugyo-work-session-prepare-exceptions": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 1
+    },
+    "fukugyo-work-session-prepare-handover-card": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 2
+    },
+    "fukugyo-work-session-prepare-qa-review": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 0
+    },
+    "fukugyo-work-session-prepare-review-points": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 1
+    },
+    "fukugyo-work-session-prepare-two-options": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 2
+    },
+    "fukugyo-work-session-prepare-sample-script": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 0
+    },
+    "fukugyo-work-session-prepare-tracker": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 1
+    },
+    "fukugyo-work-session-prepare-test-case": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 2
+    },
+    "fukugyo-work-session-prepare-postmortem": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 0
+    },
+    "fukugyo-weekly-delivery-naming-setup": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-weekly-delivery-naming-exceptions": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-weekly-delivery-naming-handover-card": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-weekly-delivery-naming-qa-review": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-weekly-delivery-naming-review-points": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-weekly-delivery-naming-two-options": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-weekly-delivery-naming-sample-script": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-weekly-delivery-naming-tracker": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-weekly-delivery-naming-test-case": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-weekly-delivery-naming-postmortem": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-project-client-access-approval-setup": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 0
+    },
+    "fukugyo-project-client-access-approval-exceptions": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 1
+    },
+    "fukugyo-project-client-access-approval-handover-card": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 2
+    },
+    "fukugyo-project-client-access-approval-qa-review": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 0
+    },
+    "fukugyo-project-client-access-approval-review-points": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 1
+    },
+    "fukugyo-project-client-access-approval-two-options": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 2
+    },
+    "fukugyo-project-client-access-approval-sample-script": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 0
+    },
+    "fukugyo-project-client-access-approval-tracker": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 1
+    },
+    "fukugyo-project-client-access-approval-test-case": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 2
+    },
+    "fukugyo-project-client-access-approval-postmortem": {
+      "asset": "fukugyo-gyomu-art-02",
+      "layout": 0
+    },
+    "fukugyo-deadline-before-original-material-setup": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-deadline-before-original-material-exceptions": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-deadline-before-original-material-handover-card": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-deadline-before-original-material-qa-review": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-deadline-before-original-material-review-points": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-deadline-before-original-material-two-options": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-deadline-before-original-material-sample-script": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-deadline-before-original-material-tracker": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-deadline-before-original-material-test-case": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-deadline-before-original-material-postmortem": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-unplanned-survey-work-setup": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 0
+    },
+    "fukugyo-unplanned-survey-work-exceptions": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 1
+    },
+    "fukugyo-unplanned-survey-work-handover-card": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 2
+    },
+    "fukugyo-unplanned-survey-work-qa-review": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 0
+    },
+    "fukugyo-unplanned-survey-work-review-points": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 1
+    },
+    "fukugyo-unplanned-survey-work-two-options": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 2
+    },
+    "fukugyo-unplanned-survey-work-sample-script": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 0
+    },
+    "fukugyo-unplanned-survey-work-tracker": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 1
+    },
+    "fukugyo-unplanned-survey-work-test-case": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 2
+    },
+    "fukugyo-unplanned-survey-work-postmortem": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 0
+    },
+    "fukugyo-several-reviewers-one-window-setup": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 0
+    },
+    "fukugyo-several-reviewers-one-window-exceptions": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 1
+    },
+    "fukugyo-several-reviewers-one-window-handover-card": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 2
+    },
+    "fukugyo-several-reviewers-one-window-qa-review": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 0
+    },
+    "fukugyo-several-reviewers-one-window-review-points": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 1
+    },
+    "fukugyo-several-reviewers-one-window-two-options": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 2
+    },
+    "fukugyo-several-reviewers-one-window-sample-script": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 0
+    },
+    "fukugyo-several-reviewers-one-window-tracker": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 1
+    },
+    "fukugyo-several-reviewers-one-window-test-case": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 2
+    },
+    "fukugyo-several-reviewers-one-window-postmortem": {
+      "asset": "fukugyo-gyomu-art-04",
+      "layout": 0
+    },
+    "fukugyo-rank-backlog-impact-setup": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-rank-backlog-impact-exceptions": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-rank-backlog-impact-handover-card": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-rank-backlog-impact-qa-review": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-rank-backlog-impact-review-points": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-rank-backlog-impact-two-options": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-rank-backlog-impact-sample-script": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-rank-backlog-impact-tracker": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 1
+    },
+    "fukugyo-rank-backlog-impact-test-case": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 2
+    },
+    "fukugyo-rank-backlog-impact-postmortem": {
+      "asset": "fukugyo-gyomu-art-03",
+      "layout": 0
+    },
+    "fukugyo-closing-delivery-receipt-setup": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 0
+    },
+    "fukugyo-closing-delivery-receipt-exceptions": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 1
+    },
+    "fukugyo-closing-delivery-receipt-handover-card": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 2
+    },
+    "fukugyo-closing-delivery-receipt-qa-review": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 0
+    },
+    "fukugyo-closing-delivery-receipt-review-points": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 1
+    },
+    "fukugyo-closing-delivery-receipt-two-options": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 2
+    },
+    "fukugyo-closing-delivery-receipt-sample-script": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 0
+    },
+    "fukugyo-closing-delivery-receipt-tracker": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 1
+    },
+    "fukugyo-closing-delivery-receipt-test-case": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 2
+    },
+    "fukugyo-closing-delivery-receipt-postmortem": {
+      "asset": "fukugyo-gyomu-art-07",
+      "layout": 0
+    },
+    "fukugyo-source-update-outside-hours-setup": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-source-update-outside-hours-exceptions": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-source-update-outside-hours-handover-card": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-source-update-outside-hours-qa-review": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-source-update-outside-hours-review-points": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-source-update-outside-hours-two-options": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-source-update-outside-hours-sample-script": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-source-update-outside-hours-tracker": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 1
+    },
+    "fukugyo-source-update-outside-hours-test-case": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 2
+    },
+    "fukugyo-source-update-outside-hours-postmortem": {
+      "asset": "fukugyo-gyomu-art-01",
+      "layout": 0
+    },
+    "fukugyo-faq-turnaround-proposal-setup": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 0
+    },
+    "fukugyo-faq-turnaround-proposal-exceptions": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 1
+    },
+    "fukugyo-faq-turnaround-proposal-handover-card": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 2
+    },
+    "fukugyo-faq-turnaround-proposal-qa-review": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 0
+    },
+    "fukugyo-faq-turnaround-proposal-review-points": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 1
+    },
+    "fukugyo-faq-turnaround-proposal-two-options": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 2
+    },
+    "fukugyo-faq-turnaround-proposal-sample-script": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 0
+    },
+    "fukugyo-faq-turnaround-proposal-tracker": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 1
+    },
+    "fukugyo-faq-turnaround-proposal-test-case": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 2
+    },
+    "fukugyo-faq-turnaround-proposal-postmortem": {
+      "asset": "fukugyo-gyomu-art-05",
+      "layout": 0
+    },
+    "fukugyo-delayed-reply-notification-setup": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 0
+    },
+    "fukugyo-delayed-reply-notification-exceptions": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 1
+    },
+    "fukugyo-delayed-reply-notification-handover-card": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 2
+    },
+    "fukugyo-delayed-reply-notification-qa-review": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 0
+    },
+    "fukugyo-delayed-reply-notification-review-points": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 1
+    },
+    "fukugyo-delayed-reply-notification-two-options": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 2
+    },
+    "fukugyo-delayed-reply-notification-sample-script": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 0
+    },
+    "fukugyo-delayed-reply-notification-tracker": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 1
+    },
+    "fukugyo-delayed-reply-notification-test-case": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 2
+    },
+    "fukugyo-delayed-reply-notification-postmortem": {
+      "asset": "fukugyo-gyomu-art-06",
+      "layout": 0
     }
   }
 }
