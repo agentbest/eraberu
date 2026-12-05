@@ -263,7 +263,7 @@ function mdToHtml(src) {
 
 /* ---------- ページの外枠 ---------- */
 const BRAND = `<a class="brand" href="/">
-      <span class="mk"><svg width="20" height="20" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 20h24M20 32h18M20 44h24" stroke="#E4572E" stroke-width="7" stroke-linecap="round"/></svg></span>
+      <span class="mk"><svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true"><path d="M22 19h23M22 32h18M22 45h23M22 19v26" fill="none" stroke="#d6ec95" stroke-width="6"/></svg></span>
       <span class="nm">エラベル<small>ERABERU</small></span>
     </a>`;
 
@@ -700,6 +700,20 @@ function tagCloud(tags) {
     `<li><a href="/media/tag/${t.slug}/">${esc(t.label)}<span class="count">${t.count}</span></a></li>`).join('')}</ul>`;
 }
 
+/* トップの一覧用：同じシリーズ（タイトルの「｜」より前）は1本まで、同じハブは2本までで選ぶ。足りなければ残りから順に埋める（決定的） */
+function diverse(list, n) {
+  const out = [], series = new Set(), hubs = new Map();
+  for (const a of list) {
+    const k = String(a.title).split(/[｜|]/)[0].trim();
+    const h = (hubOf(a) || {}).slug || '';
+    if (series.has(k) || (hubs.get(h) || 0) >= 2) continue;
+    series.add(k); hubs.set(h, (hubs.get(h) || 0) + 1); out.push(a);
+    if (out.length >= n) return out;
+  }
+  for (const a of list) { if (out.length >= n) break; if (!out.includes(a)) out.push(a); }
+  return out;
+}
+
 /* ---------- メディアトップ ---------- */
 function topHtml(all, ctx) {
   const title = '採用代行・RPOの実務ガイド｜エラベル';
@@ -707,7 +721,7 @@ function topHtml(all, ctx) {
   const company = all.filter(a => a.reader === 'company');
   const starters = ['rpo-erabikata', 'rpo-hiyou-souba', 'rpo-mitsumori-mikata'].map(slug => ctx.bySlug.get(slug)).filter(Boolean);
   /* 注目枠：大1本＝「まず読んでおきたい記事」の先頭、小＝その残り＋採用担当者向けの最新記事で3本まで（決定的に決まる） */
-  const featured = starters.concat(company.filter(a => !starters.includes(a))).slice(0, 4);
+  const featured = starters.concat(diverse(company.filter(a => !starters.includes(a)), 4 - starters.length));
   const [big, ...smalls] = featured;
   /* サイドバーの「注目の記事」：まず読んでおきたい記事＋「課題から探す」の各ハブの最新記事。アクセス数ではない */
   const picks = [];
@@ -729,14 +743,14 @@ function topHtml(all, ctx) {
   ${big ? `<div class="hero"><ul class="hero__big">${card(big, { size: 'lg', desc: true, cls: 'card--big' })}</ul>
     <ul class="hero__sub">${smalls.map(a => card(a, { size: 'sm', cls: 'card--mini' })).join('')}</ul></div>` : ''}
   ${sech('latest', '新着記事（採用担当者向け）', '/media/rpo/', '採用代行の記事をすべて見る')}
-  ${cardGrid(company.slice(0, LATEST))}
+  ${cardGrid(diverse(company.filter(a => !featured.includes(a)), LATEST))}
   ${sech('', '課題から探す')}
   <ul class="grid"><li><a href="/media/hub/rpo-kadai/"><span class="grid__n">応募・選考の課題を整理したい</span><span class="grid__d">応募不足や辞退の原因と、外注の使いどころ。</span></a></li><li><a href="/media/hub/rpo-gyomu/"><span class="grid__n">任せられる業務を知りたい</span><span class="grid__d">日程調整、求人票、スカウトなど工程別に読む。</span></a></li><li><a href="/media/hub/rpo-hiyou/"><span class="grid__n">費用・契約の見方を知りたい</span><span class="grid__d">料金体系、見積もり、契約条件を整理する。</span></a></li><li><a href="/media/hub/scout-kaizen/"><span class="grid__n">スカウトの返信を増やしたい</span><span class="grid__d">対象者、件名、文面と運用の見直し。</span></a></li></ul>
-  ${PILLARS.filter(p=>p.key!=='fukugyo').map(p=>`<section class="catsec">${sech(p.key, `${p.name}の実務ガイド`, `/media/${p.key}/`)}<p class="note">${esc(p.lead)}</p>${cardGrid(ctx.byPillar[p.key].slice(0, 6))}<h3 class="catsec__h">テーマから探す</h3>${hubGrid(HUBS.filter(h=>h.pillar===p.key),ctx.hubCount)}<p class="more"><a href="/media/${p.key}/">${esc(p.name)}の全記事を見る →</a></p></section>`).join('')}
+  ${PILLARS.filter(p=>p.key!=='fukugyo').map(p=>`<section class="catsec">${sech(p.key, `${p.name}の実務ガイド`, `/media/${p.key}/`)}<p class="note">${esc(p.lead)}</p>${cardGrid(diverse(ctx.byPillar[p.key], 6))}<h3 class="catsec__h">テーマから探す</h3>${hubGrid(HUBS.filter(h=>h.pillar===p.key),ctx.hubCount)}<p class="more"><a href="/media/${p.key}/">${esc(p.name)}の全記事を見る →</a></p></section>`).join('')}
   ${OB.listBanner('scout', 'top', '/media/')}
   ${sech('', 'サービス選びに進む')}
   <p class="lead">課題の記事を読みながら、任せられる業務とサービス候補を知ることができます。</p><p class="go"><a class="btn btn-primary" href="/compare/">困りごと別のサービス紹介記事へ →</a></p>
-  <section class="catsec">${sech('archive', '人事副業の実務アーカイブ', '/media/fukugyo/')}<p class="note">人事経験を副業で活かす方向けの既存記事を残しています。採用代行を発注する方向けの記事とは分けてご覧ください。エラベルでの担当者登録・案件紹介は受け付けていません。</p>${cardGrid(ctx.byPillar.fukugyo.slice(0, 4))}<p class="more"><a href="/media/fukugyo/">人事副業の記事を読む →</a></p></section>
+  <section class="catsec">${sech('archive', '人事副業の実務アーカイブ', '/media/fukugyo/')}<p class="note">人事経験を副業で活かす方向けの既存記事を残しています。採用代行を発注する方向けの記事とは分けてご覧ください。エラベルでの担当者登録・案件紹介は受け付けていません。</p>${cardGrid(diverse(ctx.byPillar.fukugyo, 4))}<p class="more"><a href="/media/fukugyo/">人事副業の記事を読む →</a></p></section>
   ${sech('tag', 'テーマから探す')}<details><summary>タグの一覧を開く</summary>${ctx.tagGroups.map(g=>`<div class="group"><h3>${esc(g.name)}</h3>${tagCloud(g.tags)}</div>`).join('')}</details>
   </div>
   <aside class="side" aria-label="サイドバー">
