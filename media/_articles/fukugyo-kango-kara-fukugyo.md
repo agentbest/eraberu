@@ -27,6 +27,16 @@ related: ["fukugyo-kango-kara-hajimekata", "fukugyo-kango-kara-teian", "fukugyo-
 
 表から読み取ってほしいのは、依頼側が医療機関や介護の事業所に限らない点です。訪問看護や健康関連の事業を始める会社、看護師を採用したい一般企業なども、医療職の採用に慣れていないことが多くあります。医療職の働き方を知っている人事は、こうした会社にとって頼りになる相手です。定着の考え方は[定着まで見る](/media/fukugyo-skill-teichaku/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜看護師から人事に移った人が売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>病棟の忙しさや夜勤の負担を知っている</strong><span>医療職の求人で、勤務の形と負担を誤解なく伝える書き方を整える ／ 求人が条件の羅列で、働く姿が伝わらない</span></li>
+    <li><strong>新人や異動してきた人を現場で支えてきた</strong><span>医療職の入職後の受け入れと、最初の期間の面談の型をつくる ／ 入職してすぐに辞めてしまう</span></li>
+    <li><strong>看護師として面接を受け、人事として面接をしてきた</strong><span>医療職の面接で聞く質問と、確かめる観点をそろえる ／ 面接で現場との相性が見極められない</span></li>
+    <li><strong>職場の人間関係で辞める人を見てきた</strong><span>辞める前の兆しを拾う面談と、記録の仕組みを整える ／ 辞める理由が分からないまま人が抜ける</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 看護師から人事に移った人が売りにくいのは、人事としての年数が浅いこと、医療以外の業界の採用の経験が少ないこと、そして看護師の資格があることで健康に関わる相談まで期待されやすいことです。

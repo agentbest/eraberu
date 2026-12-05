@@ -22,6 +22,15 @@ related: ["scout-sokuryoushi-bunmen", "scout-sokuryoushi-henshin-go", "scout-bac
 
 出てくる人が少ない一方で、出てきた人の中身はばらばら、というのが、資格と「測量」だけで検索したときによく起きることです。検索の言葉を、経験者が経歴に書く言葉に合わせて組み直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格と「測量」だけで検索すると何が起きるか</strong><span>資格で検索すると、資格を経歴に登録している人だけが出てきます。</span></li>
+    <li><strong>言葉を三つの層で組む</strong><span>一つ目は測量の種類の言葉、二つ目は機器や作業の言葉、三つ目は職場の言葉です。</span></li>
+    <li><strong>出てきた人を測量の種類と外業・内業で読み分ける</strong><span>検索で出てきた人は、測量の種類と、外業と内業のどちらに比重があったかで読み分けます。</span></li>
+  </ul>
+</figure>
+
 ## 言葉を三つの層で組む
 
 検索の言葉は、三つの層で組みます。一つ目は測量の種類の言葉、二つ目は機器や作業の言葉、三つ目は職場の言葉です。

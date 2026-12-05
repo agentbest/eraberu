@@ -57,6 +57,14 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 **立ち上げが速い。**同ページのよくある質問には「お申込書の取り交わしから**最短2〜3営業日で掲載・スカウト配信が可能**です」との記載があります。**契約から配信までが短い**ので、時期を逃しそうなときの立ち上げに使えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜通数制限がないことの意味</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通数の配分 → 用途の配分</strong><span>インターン集客・説明会案内・面談案内を、時期ごとにどう割り当てるか</span></li>
+    <li><strong>チケット残数 → 担当者の稼働</strong><span>送れば送るほど、選定と返信対応の負荷が上がる</span></li>
+  </ul>
+</figure>
+
 ## 用途で割る年間の設計
 
 通数ではなく**用途**で割ります。公式サイトが挙げている用途は、インターンシップの集客、会社説明会の案内、面談の案内です。

@@ -54,6 +54,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 年齢で絞りたい理由を、一度言葉にしてみてください。「チームに若手が少ない」という理由なら、例外事由3号のイの要件（無期雇用・職業経験不問）を満たす募集にできるかを検討します。「この年齢なら経験があるはず」という理由なら、年齢ではなく、求める経験やスキルで検索条件を作るほうが、法律の考え方にも、採用の質にも合っています。年齢は経験の代わりにはなりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年齢制限が認められる例外</strong><span>年齢については、厚生労働省令で例外が定められています。</span></li>
+    <li><strong>表現で気をつけること</strong><span>厚生労働省のQ&amp;Aは、求人広告の表現についても考え方を示しています。</span></li>
+    <li><strong>検索条件と文面の作り方</strong><span>法律の考え方に沿ってスカウトを運用するために、次の手順で検索条件と文面を作ることをおすすめします。</span></li>
+  </ul>
+</figure>
+
 ## 表現で気をつけること
 
 厚生労働省のQ&Aは、求人広告の表現についても考え方を示しています。スカウトの文面にもそのまま当てはまります。

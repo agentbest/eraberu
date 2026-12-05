@@ -22,6 +22,15 @@ related: ["rpo-dai2-sougyo-keikaku", "rpo-dai2-sougyo-rpo", "rpo-dai2-sougyo-shi
 
 目的を一つに絞らずに始めると、すべての工程を一度に戻そうとして、社内の手が足りなくなります。第二創業期は、新しい事業の立ち上げで社内の手がもともと足りていない時期です。目的を絞ることで、戻す工程も絞れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内製化の目的を一つに絞る</strong><span>内製化を考えたきっかけを、まず言葉にしておきます。</span></li>
+    <li><strong>先代のころのやり方と、代行先の記録を棚卸しする</strong><span>社内に戻す前に、これまで採用がどう進んでいたかを書き出します。</span></li>
+    <li><strong>後継者が持つ工程と、社員に渡す工程を分ける</strong><span>内製化した後、すべての工程を後継者が担うと、後継者の時間が採用に取られ、新しい事業や経営の仕事が進まなくなります。</span></li>
+  </ul>
+</figure>
+
 ## 先代のころのやり方と、代行先の記録を棚卸しする
 
 社内に戻す前に、これまで採用がどう進んでいたかを書き出します。第二創業期の会社では、先代や古くからの幹部が、紹介や地域のつながりで人を採っていたことがあり、その部分は代行先の記録にも残っていません。

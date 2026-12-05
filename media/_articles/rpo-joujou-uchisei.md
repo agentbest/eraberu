@@ -22,6 +22,16 @@ related: ["rpo-joujou-rpo", "rpo-joujou-shippai", "rpo-joujou-taisei", "rpo-jouj
 
 きっかけを経営と人事で確かめ、内製化の目的として書き出しておくと、途中で方針がぶれることを防げます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で整える手順と記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手順</strong><span>応募から入社までの作業の順番と担当 ／ 誰が担っても同じ結果になるか</span></li>
+    <li><strong>判断の基準</strong><span>書類選考、面接の評価の基準 ／ 判断の理由を後から説明できるか</span></li>
+    <li><strong>記録</strong><span>候補者の情報、選考の経過、判断の理由 ／ 必要な期間、見てよい人だけが見られるか</span></li>
+    <li><strong>承認の流れ</strong><span>内定や条件の決定を誰が承認するか ／ 承認の記録が残るか</span></li>
+  </ul>
+</figure>
+
 ## 社内で整える手順と記録
 
 内製化した採用を社内の決まりに沿って運用するには、手順と記録を整えます。委託先が担っていたときは、委託先の手順書や仕組みに頼っていた部分も、社内のものとして持ち直します。

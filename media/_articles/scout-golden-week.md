@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 連休は、一週間から十日ほどですが、前後の忙しさを含めると、運用が鈍る期間は二週間から三週間になります。この期間を計画に織り込まないと、月の送信数も面談数も崩れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>連休前後で起きること</strong><span>大型連休の前後で、次のことが起きます。</span></li>
+    <li><strong>連休前の一週間：連休明けの面談を仮で押さえる</strong><span>連休前の最後の一週間は、新規の面談を組む週ではなく、連休明けの面談を仮で押さえる週にします。</span></li>
+    <li><strong>連休中：送信を絞り、返信対応を保つ</strong><span>連休明けに送ったほうが、目に留まります。</span></li>
+  </ul>
+</figure>
+
 ## 連休前の一週間：連休明けの面談を仮で押さえる
 
 連休前の最後の一週間は、新規の面談を組む週ではなく、連休明けの面談を仮で押さえる週にします。

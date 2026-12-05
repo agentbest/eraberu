@@ -22,6 +22,16 @@ related: ["fukugyo-kyouin-keiken-hajimekata", "fukugyo-kyouin-keiken-fukugyo", "
 
 一方で、依頼主は教員経験者に対して、「学校のやり方を持ち込まれるのでは」「講義ばかりの研修になるのでは」という不安を持つこともあります。提案では、この不安にも先に答えておきます。大人の社員に向けて、受ける人が考えて話す時間を中心に組むことを、設計の中で見せます。困りごとの聞き取り方は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜授業づくりの経験を、提案に書ける型に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>単元の目標から授業を組んできた</strong><span>研修のあとに何ができるようになるかから順番を逆算する設計 ／ 学校で使っていた指導案や教材そのもの</span></li>
+    <li><strong>観点ごとに評価してきた</strong><span>新人の到達の目安を、観点と段階で言葉にする型 ／ 生徒の成績や評価の記録</span></li>
+    <li><strong>生徒や保護者と面談してきた</strong><span>面談の前に目的を決め、記録を残す進め方 ／ 面談の中身や家庭の事情</span></li>
+    <li><strong>うまくいかなかった授業をやり直してきた</strong><span>研修のあとに振り返り、次の回を組み直す流れ ／ 特定の学級や生徒の話</span></li>
+  </ul>
+</figure>
+
 ## 授業づくりの経験を、提案に書ける型に分ける
 
 提案に書く前に、教員の経験を「どの職場でも通じる進め方の型」と「学校や生徒に属する情報」に分けます。教員の経験は、生徒や保護者との関わりと結びついているため、事例として話すと、守秘に触れる情報が混ざりやすくなります。

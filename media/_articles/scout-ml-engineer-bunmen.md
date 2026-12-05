@@ -22,6 +22,15 @@ related: ["scout-ml-engineer-kensaku", "scout-ml-engineer-henshin-go", "scout-ba
 
 避けたいのは、「急募」「高待遇」「最先端」のような、どの会社でも使える言葉で件名を埋めることです。候補者にとっては情報が無いのと同じで、むしろ一斉送信の印象を強めます。件名で避けたい書き方は[スカウトの件名で避けたいこと](/media/scout-kenmei-ng/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の三つの型と架空の例</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>課題型</strong><span>解く課題が具体的で、候補者の経験と近い ／ 需要予測モデルの本番化／検証段階から一緒に作る方を探しています</span></li>
+    <li><strong>接点型</strong><span>候補者の経歴に、課題と直結する経験がある ／ 推薦モデルの運用経験を拝見し、再学習の自動化をご相談したく</span></li>
+    <li><strong>環境型</strong><span>課題より、仕事の進め方や体制が強みになる ／ モデル監視の仕組みを作る役割／機械学習の担当者と二人で進めます</span></li>
+  </ul>
+</figure>
+
 ## 件名の三つの型と架空の例
 
 件名は、目的によって三つの型を使い分けます。下の表は、架空の会社を想定した例です。会社名や事業は、実際の文面では自社の事実に置き換えてください。

@@ -29,6 +29,16 @@ related: ["rpo-kagaku-kenkyu-kyujin", "rpo-kagaku-kenkyu-rpo", "rpo-kagaku-kenky
 
 この表で全体の見当をつけたら、次の順番で一つずつ確かめていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が応募するまでの流れで、どこで止まっているかを見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>出会っていない</strong><span>閲覧が少ない、スカウトの対象者が少ない ／ 対象とする分野の幅と、経路</span></li>
+    <li><strong>読まれて閉じられる</strong><span>閲覧はあるが応募が無い ／ 求人票の研究の中身</span></li>
+    <li><strong>比べて選ばれない</strong><span>返信や応募はあるが辞退が多い ／ 勤務地、働き方、条件の伝え方</span></li>
+    <li><strong>選考の途中で離れる</strong><span>面接の日程が決まらない、連絡が遅い ／ 選考の速さと研究所の関与</span></li>
+  </ul>
+</figure>
+
 ## 見直す順番の一番目：対象とする分野の幅が狭すぎないか
 
 化学系の研究職では、求める分野を細かく指定しすぎて、対象となる人がもともと少ないことがよくあります。「特定の樹脂の重合の経験」「特定の装置での分析の経験」のように、自社の研究そのものの経験を求めると、それを持つ人は同業の数社にしかいません。

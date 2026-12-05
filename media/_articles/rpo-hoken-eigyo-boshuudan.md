@@ -20,6 +20,16 @@ related: ["rpo-hoken-eigyo-kyujin", "rpo-hoken-eigyo-agent", "rpo-hoken-eigyo-ca
 
 閲覧そのものが少ない場合は、経路や掲載の条件を先に見直します。ただ、保険営業の求人は、業界への印象から、閲覧した後に離れていく人の割合が高くなりやすいので、まず原稿が不安に答えているかを確かめる方が、手を打つ順番として効率がよいことが多いでしょう。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜不安の種を、原稿で一つずつ答えていく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>給与が成果で大きく変わるのでは</strong><span>入社直後の給与の決まり方と、その後の変わり方 ／ 変わる部分があるなら、その仕組みを書く</span></li>
+    <li><strong>知人や家族に勧めなければならないのでは</strong><span>見込み客をどう集めるか（紹介、来店、法人の窓口など） ／ 実態と違うことは書かない</span></li>
+    <li><strong>雇用ではなく委託なのでは</strong><span>契約の形と、社会保険などの扱い ／ 形が複数あるなら分けて書く</span></li>
+    <li><strong>未経験で続けられるのか</strong><span>研修の進め方、営業を始めるまでの段階 ／ 登録の手続きの流れも添える</span></li>
+  </ul>
+</figure>
+
 ## 不安の種を、原稿で一つずつ答えていく
 
 候補者が抱きやすい不安と、原稿で答える内容を表にまとめます。表の上から順に、原稿に書かれているかを確かめてください。上ほど、応募をためらう理由になりやすい不安です。

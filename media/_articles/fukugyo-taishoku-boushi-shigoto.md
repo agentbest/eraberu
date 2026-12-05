@@ -91,6 +91,15 @@ related: ["fukugyo-taishoku-boushi-fukugyo", "fukugyo-taishoku-boushi-hajimekata
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜設計と実行の進行：動く形、記録、最初の三か月の確認</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>説明（会社の責任者が、動く人に。自分は資料と進行の補助）</strong><span>最初に一度 ／ 自分が説明する</span></li>
+    <li><strong>最初の三か月の確認（実施率、動かなかった理由（型・時間・その他））</strong><span>月に一度 ／ 動かなかった人を責める</span></li>
+    <li><strong>記録（実施の記録と、この間の離職（時期と理由））</strong><span>月に一度 ／ 離職を個人で記録する</span></li>
+  </ul>
+</figure>
+
 ## 設計と実行の進行：動く形、記録、最初の三か月の確認
 
 会社が選んだ施策を、動く形に設計し、最初の三か月の進行を支えます。実行は会社です。

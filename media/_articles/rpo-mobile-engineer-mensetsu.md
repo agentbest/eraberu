@@ -42,6 +42,16 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜公開と運用の経験を確かめる質問</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>公開への関わり</strong><span>審査で差し戻されたときのことを教えてください ／ 原因の調べ方と、誰と相談して直したか</span></li>
+    <li><strong>端末・OSの違い</strong><span>古いOSの版への対応で迷った場面はありますか ／ 対応を続けるかの判断に関わったか</span></li>
+    <li><strong>公開後の不具合</strong><span>公開後に見つかった不具合で、印象に残っているものは ／ 原因を突き止めるまでの手順と、再発の防ぎ方</span></li>
+    <li><strong>他の職種とのやりとり</strong><span>デザインの仕様と実装がぶつかったときはどうしましたか ／ 相手の意図を聞いて折り合いをつけたか</span></li>
+  </ul>
+</figure>
+
 ## 公開と運用の経験を確かめる質問
 
 経歴書から読み取れない四つの点を確かめる質問を、表にまとめます。質問は、過去の具体的な場面を聞く形にしています。「どうしますか」と仮の話を聞くより、「どうしましたか」と実際の話を聞くほうが、経験の有無が分かりやすくなります。

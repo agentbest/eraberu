@@ -27,6 +27,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **二番目は、伝える義務があるというより、伝えたほうがよい場面があるという話**です。以下ではこちらを扱います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>二つの話が混ざっている</strong><span>一.個人情報の取り扱いに関する説明。</span></li>
+    <li><strong>個別に伝えない運用が一般的な理由</strong><span>自社の窓口として連絡している場合、毎回「委託先です」と伝える運用は一般的ではありません。</span></li>
+    <li><strong>聞かれたときの答え方</strong><span>候補者から直接聞かれる場面もあります。</span></li>
+  </ul>
+</figure>
+
 ## 個別に伝えない運用が一般的な理由
 
 自社の窓口として連絡している場合、毎回「委託先です」と伝える運用は一般的ではありません。理由です。

@@ -29,6 +29,16 @@ related: ["rpo-editor-writer-agent", "rpo-editor-writer-casual", "rpo-editor-wri
 
 表の中で、差がつきやすいのは確認の体制です。原稿を読む編集者がいるのか、専門的な内容を確かめる社内の担当がいるのか、それとも書いた人がそのまま公開するのかは、候補者にとって大きな違いです。確認の体制が無いなら、それも正直に書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が求人票で見比べていること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>読者と媒体の目的</strong><span>「自社メディアの運営」 ／ 誰が、どんな場面で読み、読んだ後に何をしてほしいかを書く</span></li>
+    <li><strong>一本の記事に関わる範囲</strong><span>「企画から執筆まで」 ／ 企画・取材・執筆・編集・公開後の見直しのどこを担うかを書く</span></li>
+    <li><strong>確認の体制</strong><span>記載なし ／ 原稿を誰が読み、何を確かめるかを書く</span></li>
+    <li><strong>記事の量の考え方</strong><span>「月◯本」だけ ／ 本数の目安と、一本にかける手間の両方を書く</span></li>
+  </ul>
+</figure>
+
 ## 読者と媒体の目的を最初に書く
 
 求人票の冒頭には、媒体の読者と目的を書きます。「中小企業の経理担当者が、月末の作業で迷ったときに読む記事を作っています」のように、読者の立場と読む場面まで書くと、候補者は自分の経験が生かせるかを判断できます。会社の説明から始めるよりも、記事の読者から始めるほうが、文章の仕事をしている人には伝わります。

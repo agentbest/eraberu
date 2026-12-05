@@ -29,6 +29,15 @@ related: ["fukugyo-ihan-shinai", "fukugyo-kotowaru", "fukugyo-marunage", "fukugy
 
 違いの要点は、「退職・解雇は、副業の人が関わる構造になっていない」ことです。法令の判断が要り、当事者の生活に関わり、外部の人が関わること自体が問題になりうる。人事の経験があるからといって、関われる領域ではありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜関わってよい範囲と、関わらない範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「それは専門家（社会保険労務士・弁護士）にご確認ください」と伝える</strong><span>進め方を助言する</span></li>
+    <li><strong>依頼側が「辞めてもらいたい」と言ったとき、「その判断は専門家と」と返す</strong><span>退職勧奨や解雇の文面を作る</span></li>
+    <li><strong>依頼側の労務担当や顧問がいれば、そこにつなぐ</strong><span>自分が窓口になる</span></li>
+  </ul>
+</figure>
+
 ## 関わってよい範囲と、関わらない範囲
 
 線を具体的に引きます。

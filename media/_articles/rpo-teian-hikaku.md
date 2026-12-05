@@ -39,6 +39,15 @@ serviceConfirm_marugoto: "設計と実務の範囲、今回の担当、初期計
 
 **どれが良いという話ではありません**。ただ、**提案書の構成は、その会社が何を売りにしているかを表しています**。そして、自社が必要としているものと一致するとは限りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>提案書には各社の得意が出る</strong><span>同じ依頼文を渡しても、返ってくる提案の構成は違います。</span></li>
+    <li><strong>提案書を読むときの三つの観点</strong><span>一.自社の情報がどれだけ反映されているか</span></li>
+    <li><strong>社内で判断するときの進め方</strong><span>満たさなければ選ばない条件を、比較の前に決めます。</span></li>
+  </ul>
+</figure>
+
 ## 提案書を読むときの三つの観点
 
 **一.自社の情報がどれだけ反映されているか**

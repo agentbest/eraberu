@@ -82,6 +82,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 出席者は、担当者と、対象・文面を変える判断ができる人の二人。それ以上は要りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜月次との分担</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見る数字</strong><span>今週の五つ（送信・返信・一次対応・面談設定・進行中） ／ 月の段階ごとの数字、前月比、面談実施以降、媒体・職種別</span></li>
+    <li><strong>判断</strong><span>来週一つ変える（対象・一段落目・日程の出し方） ／ 方向を変えるか（対象の層、媒体、稼働、業務範囲）</span></li>
+    <li><strong>出席者</strong><span>担当者と決める人 ／ 担当者と決める人、必要なら面談者</span></li>
+    <li><strong>記録</strong><span>変えたこと一行と、その結果 ／ 決めたこと、理由、却下した案、発注側の宿題</span></li>
+  </ul>
+</figure>
+
 ## 月次との分担
 
 週次と月次で、見るものと決めるものを分けます。

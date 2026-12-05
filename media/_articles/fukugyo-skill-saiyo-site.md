@@ -48,6 +48,15 @@ related: ["fukugyo-skill-koho-kikaku", "fukugyo-skill-shain-interview", "fukugyo
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜材料は三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件の一枚</strong><span>役割ごとのページの「任せる仕事」「求める経験」</span></li>
+    <li><strong>ターゲット像の一枚</strong><span>「この会社で働く理由」を動く理由に対応させる。「迷う理由」に先回りするページの構成</span></li>
+    <li><strong>いまうまくやっている人の言葉</strong><span>「一緒に働く人」「任せる仕事の実態」「最初の三か月」</span></li>
+  </ul>
+</figure>
+
 ## 材料は三つ
 
 | 材料 | 何に使うか |

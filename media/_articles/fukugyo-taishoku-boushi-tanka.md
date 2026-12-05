@@ -44,6 +44,15 @@ sources:
 
 この中で見積もりがずれやすいのは、聞き取りと理由の整理です。退職の記録がきちんと残っている会社なら材料の確認は短く済みますが、記録がない会社では、聞き取りから材料を作るところから始まります。初回の打ち合わせで、退職者の一覧と面談記録がどこまであるかを必ず聞いてください。理由の整理の進め方そのものは[離職分析の実務スキル](/media/fukugyo-skill-rishoku-bunseki/)で詳しく書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の組み立て方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分析だけを一括で受ける</strong><span>辞めた理由を整理した報告書がほしい ／ 報告書の範囲（対象期間・対象部署）を先に決める</span></li>
+    <li><strong>分析と設計を一括で受ける</strong><span>何をやるかまで決めてほしい ／ 制度の変更を含むかで時間が倍近く変わる</span></li>
+    <li><strong>月の稼働時間で受ける</strong><span>施策の実行にも伴走してほしい ／ 月ごとにやったことを報告し、続けるかを決める</span></li>
+  </ul>
+</figure>
+
 ## 単価の組み立て方
 
 単価は、上の工程ごとに時間を見積もり、自分の時間単価を掛けて合計する形で組み立てます。時間単価の決め方は[本業の年収と副業単価の関係](/media/fukugyo-honnngyou-hikaku/)を参考にしてください。そのうえで、受け方は大きく三つに分かれます。

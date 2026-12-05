@@ -28,6 +28,16 @@ serviceProfile: "scout"
 
 表のどの段階で止まる人が多いかを見ると、直す場所が分かります。返信の後の返事で止まる人が多ければ返事の中身や速さを、面談の後で止まる人が多ければ面談で渡す情報や次の一歩の示し方を見直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信から応募までを、段階に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信</strong><span>興味はあるが、サロンをよく知らない ／ スタイルの写真、声をかけた理由 ／ 面談の日程</span></li>
+    <li><strong>面談</strong><span>サロンの様子と条件を知りたい ／ 教育の流れ、お客様の様子、給与の決まり方 ／ 見学または体験</span></li>
+    <li><strong>見学・体験</strong><span>働く姿を想像したい ／ 営業中の店内、スタッフとの会話 ／ 応募と面接</span></li>
+    <li><strong>応募</strong><span>選考に進むと決めた ／ 選考の流れ、結果が出るまでの期間 ／ 面接・実技</span></li>
+  </ul>
+</figure>
+
 ## 最初の返事に入れること
 
 返信への最初の返事は、短く、次の一歩がすぐに分かる形にします。美容師が返事を読むのは、施術の合間や営業の後の短い時間です。長い会社紹介や、サロンの理念の説明は読まれにくくなります。返事に入れるのは、次の三つに絞ります。

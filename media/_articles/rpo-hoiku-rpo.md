@@ -48,6 +48,15 @@ serviceCheckedAt: "2026-11-15"
 
 次に、募集の掲載や送信、連絡、日程、評価、承認・通知のうち未対応の作業を確認します。期間と実施量、工程別の分母・件数と日付を整理し、辞退理由は確認できた内容と不明を分けます。詳しくは[保育業界の採用課題](/media/rpo-hoiku-kadai/)を参照してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>園別の職務と不足する採用業務を整理する</strong><span>施設の種類と所在地、担当する作業、勤務時間、賃金、募集人数と必要時期をそろえます。</span></li>
+    <li><strong>依頼範囲は提案・確認・承認・実行で分ける</strong><span>外部がどこまで担えるかは、今回の担当経験と契約・実施体制を個別確認します。</span></li>
+    <li><strong>説明・評価・見学を担当経験と安全から設計する</strong><span>保育方針、一日の作業、行事や記録業務、持ち帰りの有無、担任等の分担を、現在の実態に合わせて説明します。</span></li>
+  </ul>
+</figure>
+
 ## 依頼範囲は提案・確認・承認・実行で分ける
 
 次の表は業務分担を検討する例です。外部がどこまで担えるかは、今回の担当経験と契約・実施体制を個別確認します。

@@ -22,6 +22,15 @@ related: ["rpo-jugyoin-100-hiyou", "rpo-jugyoin-100-keikaku", "rpo-jugyoin-100-r
 
 どれも、一人で回していたときのやり方を、そのまま人数を増やして続けていることから起きます。人数が増えたら、運用の決まりを先に作っておく必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜媒体と職種の組み合わせごとに担当を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体Aで開発職</strong><span>人事の担当者 ／ 検索の型、送る曜日、面談に出る人</span></li>
+    <li><strong>媒体Aで営業職</strong><span>外部の代行先 ／ 検索の型、候補の確認の流れ</span></li>
+    <li><strong>媒体Bで管理職</strong><span>人事の責任者 ／ 候補の選び方、経営者との連携</span></li>
+  </ul>
+</figure>
+
 ## 媒体と職種の組み合わせごとに担当を決める
 
 最初に、どの媒体でどの職種を探すかを決め、組み合わせごとに担当者を割り当てます。媒体ごとに候補者の層が違うため、職種によって向く媒体が変わります。

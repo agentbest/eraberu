@@ -20,6 +20,15 @@ related: ["rpo-embedded-engineer-boshuudan", "rpo-embedded-engineer-rpo", "rpo-e
 
 もう一つは、製品の領域の違いが見落とされることです。車載の機器と家電では、守るべき決まりや開発の進め方が違います。言語が同じでも、領域が違えば、入社後に覚えることが多くなります。逆に、言語の経験が少し違っても、同じ領域で同じ層を担ってきた人なら、短い期間で活躍できることもあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つの軸で範囲を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ハードウェアに近い層</strong><span>機器を動かすための土台をつくる、回路図を読んで確かめる ／ 「ドライバの開発」「基板の立ち上げ」</span></li>
+    <li><strong>中間の層</strong><span>機器の資源を管理し、複数の処理を動かす ／ 「OSの移植」「通信の処理の実装」</span></li>
+    <li><strong>機能の層</strong><span>製品の機能をつくり、画面や操作とつなぐ ／ 「アプリケーションの開発」「制御の処理の実装」</span></li>
+  </ul>
+</figure>
+
 ## 二つの軸で範囲を決める
 
 要件を作る前に、担う層と製品の領域の二つの軸で、自社が求める範囲を決めます。表は、担う層ごとの仕事の中身と、経歴での現れ方の例です。

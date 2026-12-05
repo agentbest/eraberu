@@ -31,6 +31,15 @@ related: ["fukugyo-mikeiken-jinji-tanka", "fukugyo-chuushoukigyou-shindanshi-fuk
 
 売れるものの要点は、「人事の肩書きは無くても、採用の工程に触れていない人は少ない」ことです。面接官、応募者の対応、求人の文章、受け入れのどれかに、部門の立場で関わった経験があれば、それは採用の工程の経験です。「人事ではなかった」と括らず、工程で棚卸しします。転用できる技能は、工程と組み合わせて売ります。営業の文面の技能は、スカウト文面の工程で売れます。棚卸しの仕方は[副業用の職務経歴書](/media/fukugyo-shokumu-keirekisho/)に、隣の経験ごとの売れる業務は[人事未経験でも受けられる仕事はあるか](/media/fukugyo-mikeiken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜売りにくい点とその扱い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断の経験が無い</strong><span>「採用の可否や条件の判断を任せられない」 ／ 判断を任される工程を売らない。判断は依頼側が持ち、自分は工程の中の作業と材料を担う、と最初から線を引く</span></li>
+    <li><strong>人事の用語と仕組みを知らない</strong><span>「話が通じないのでは」 ／ 主要な用語と工程の流れを、事前に一通り学ぶ。分からない用語は、その場で聞く。知ったふりをしない</span></li>
+    <li><strong>信用の根拠が無い</strong><span>「人事の実績が無いのに、なぜ頼めるのか」 ／ 肩書きではなく、工程の実績で示す。「部門の面接官として〇年、評価の観点を整理した」「営業で初対面の相手に返信をもらう文面を書いてきた」</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点とその扱い
 
 人事未経験で売りにくい点は三つあり、それぞれ扱い方があります。

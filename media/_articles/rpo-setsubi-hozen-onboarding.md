@@ -25,6 +25,15 @@ serviceProfile: "operations"
 
 三つ目は、製造部門の人との関係です。保全の仕事は、設備を止めてもらう交渉や、異常の連絡を受けることから始まるため、製造部門の誰に何を聞けばよいかが分からないと、仕事が進みません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に担当する設備を一つ決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験に近い設備</strong><span>早く一人で対応できる範囲をつくりたいとき ／ 工場ごとの癖や改造の経緯は別に伝える</span></li>
+    <li><strong>故障が少なく安定した設備</strong><span>工場の保全の進め方を落ち着いて覚えてほしいとき ／ 故障の対応の経験が積みにくい</span></li>
+    <li><strong>改善の余地が大きい設備</strong><span>経験者に予防保全の見直しから入ってほしいとき ／ 本人に任せる範囲と期限を明確にする</span></li>
+  </ul>
+</figure>
+
 ## 最初に担当する設備を一つ決める
 
 立ち上がりを早くするには、入社後に最初に担当する設備を一つに絞って決めておきます。その設備について、点検から故障の対応、部品の手配までを一通り経験してもらうことで、工場の保全の進め方を一つの設備を通して覚えられます。

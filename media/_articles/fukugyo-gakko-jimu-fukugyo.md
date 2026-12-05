@@ -55,6 +55,15 @@ related: ["fukugyo-gakko-jimu-hajimekata", "fukugyo-gakko-jimu-teian", "fukugyo-
 
 探し方は、副業の案件を扱う登録型のサービスや、知人の紹介が中心になります。プロフィールには「応募の管理と日程調整」「説明会の運営」「入社までの段取り」と、受けられる工程を具体的に書きます。日程調整の仕事の中身は[日程調整の副業](/media/fukugyo-nittei-chousei-fk-fukugyo/)に、入社手続きの支援の範囲は[入社手続きの副業](/media/fukugyo-nyusha-tetsuzuki-fk-fukugyo/)に、教員の採用など教育機関の人事の経験は[教育機関の人事が副業でできること](/media/fukugyo-kyouiku-jinji-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の決まり方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>継続の運営</strong><span>応募の管理、日程調整、候補者への連絡 ／ 月の時間か、扱う候補者の数</span></li>
+    <li><strong>催しの運営</strong><span>説明会の準備と当日の進行 ／ 回数と準備の時間</span></li>
+    <li><strong>仕組みづくり</strong><span>応募の管理表、連絡の文面の型、入社までの段取りの一覧 ／ 成果物一式</span></li>
+  </ul>
+</figure>
+
 ## 単価の決まり方
 
 単価は、具体的な金額ではなく、何を単位に値付けするかで考えます。運営の工程の仕事は、作業の量が件数や時間で見えやすいため、見積もりの根拠を説明しやすい形です。

@@ -55,6 +55,15 @@ doda ダイレクトの法人向けページには、doda ダイレクト経由�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社者の声から見える、返信が来る型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>任せたい業務範囲が自分の職務経験と合致していた</strong><span>任せたい業務と、相手の経験の重なりを具体的に書く</span></li>
+    <li><strong>レジュメを見たうえで送ってくれていると分かった</strong><span>レジュメの中で目に留まった経験を引用する</span></li>
+    <li><strong>自分の実績や経験をどこで発揮してほしいかが書かれていた</strong><span>入社後に期待する役割や、任せたい場面を書く</span></li>
+  </ul>
+</figure>
+
 ## 企業から見える情報の範囲を踏まえる
 
 文面を書くときは、企業から見える情報の範囲を知っておく必要があります。dodaのヘルプによれば、氏名・生年月日（年齢は公開）・住所（都道府県のみ公開）・電話番号・メールアドレスは、スカウトサービスを利用する企業に公開されないとされています。また、会員専用ページにアップロードされた職務経歴書の情報は参照されず、企業が見られるのは登録情報（Web履歴書）とされています。

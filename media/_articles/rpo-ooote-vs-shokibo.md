@@ -35,6 +35,15 @@ serviceConfirm_caster: "対象工程と実務担当、管理・報告、確保�
 
 **確認の質問**は、「立ち上げの一か月で何をどこまで進めますか」。**大手は標準の工程が、小規模は案件に合わせた計画が出てきます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>場面一：立ち上げ</strong><span>手順が標準化されているため、進め方が決まっています。</span></li>
+    <li><strong>場面二：日々の運用</strong><span>日々の運用でいちばん違いが出るのは、範囲外の相談への対応です。</span></li>
+    <li><strong>場面三：問題が起きたとき</strong><span>担当者の交代、管理層の関与、体制の変更といった選択肢があります。</span></li>
+  </ul>
+</figure>
+
 ## 場面二：日々の運用
 
 | | 大手 | 小規模 |

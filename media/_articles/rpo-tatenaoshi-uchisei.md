@@ -29,6 +29,16 @@ related: ["rpo-tatenaoshi-keikaku", "rpo-tatenaoshi-scout", "rpo-tatenaoshi-rpo"
 
 四行目の欠員の影響は、金額で正確に出すのは難しいですが、どの職種で欠員が続くとどの仕事が止まるかを現場に聞いておくだけでも、判断の材料になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜内製化で減るものと増えるものを並べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>代行の費用</strong><span>減る ／ 契約の金額と、終了までの期間から</span></li>
+    <li><strong>社内の担当者の時間</strong><span>増える ／ 代行の報告にある作業の量を、社内で担う人の時間に置き換える</span></li>
+    <li><strong>媒体の費用</strong><span>変わらないか、契約の名義が変わる ／ 代行先経由の契約かどうかを確かめる</span></li>
+    <li><strong>欠員の影響</strong><span>採用が遅れれば増える ／ 欠員が続いたときに止まる仕事と、その影響を現場に聞く</span></li>
+  </ul>
+</figure>
+
 ## 戻す工程は、止めやすいものから
 
 社内に戻す工程は、戻した後にうまくいかなくても影響が小さく、すぐに外に戻せる工程から始めます。たとえば、選考の記録の管理、応募者への合否の連絡、面接の日程調整のような工程は、社内の担当者が覚えやすく、遅れが出ても短い期間で取り戻せます。

@@ -53,6 +53,15 @@ serviceConfirm_leggenda: "クロージング設計と実務の分担、面談資
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内に残すことと、外部に任せられること</strong><span>条件提示とオファー面談の仕事は、次のように分けられます。</span></li>
+    <li><strong>労働条件の明示に関する決まり</strong><span>条件を伝えるときは、労働条件の明示に関する決まりを踏まえる必要があります。</span></li>
+    <li><strong>承諾までの期間で工数が変わる</strong><span>条件提示からの工数は、候補者が承諾するまでの期間で変わります。</span></li>
+  </ul>
+</figure>
+
 ## 労働条件の明示に関する決まり
 
 条件を伝えるときは、労働条件の明示に関する決まりを踏まえる必要があります。労働基準法第15条第1項は、使用者は、労働契約の締結に際し、労働者に対して**賃金、労働時間その他の労働条件を明示しなければならない**とし、賃金や労働時間に関する事項などは厚生労働省令で定める方法により明示しなければならないと定めています。また同条第2項は、明示された労働条件が事実と相違する場合には、労働者は即時に労働契約を解除することができるとしています。

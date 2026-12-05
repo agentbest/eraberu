@@ -28,6 +28,15 @@ related: ["fukugyo-nettowaku", "fukugyo-shoukai-ryou", "fukugyo-shoukai-tanomu",
 
 仕組みの要点は、「思い出す材料が相手の側にあるか」です。声をかける人は、案件が出た瞬間に、頭の中の候補から選びます。そのとき、範囲が分かっていて、連絡先が分かっていて、受けられる条件が分かっている人が選ばれます。どれか一つでも欠けていると、「あの人はどうだったか」で止まり、別の人に行きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜思い出してもらえる三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>範囲が一言で言える</strong><span>「スカウト運用と求人票」「日程調整と候補者対応」のように、相手が復唱できる ／ 「採用全般」「人事の副業」。相手は何を頼めばよいか分からない</span></li>
+    <li><strong>見つかる場所にいる</strong><span>登録先のプロフィールが整っている。発信の場所か経歴の場所が一つある。連絡先が分かる ／ 相手が思い出しても、連絡の手段が無い。プロフィールが空</span></li>
+    <li><strong>受けられる条件が分かる</strong><span>週の稼働の目安、時間帯、リモートか対面か、いつから受けられるかが、聞かなくても分かる ／ 「相談してください」だけ。相手は条件が合うか分からず、声をかけるのをためらう</span></li>
+  </ul>
+</figure>
+
 ## 思い出してもらえる三つの条件
 
 三つの条件を、自分の状態に当てはめて見ます。

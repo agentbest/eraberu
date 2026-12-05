@@ -28,6 +28,15 @@ related: ["fukugyo-koukei-ikusei-fukugyo", "fukugyo-koukei-ikusei-shigoto", "fuk
 
 この五つを、プロフィールと提案の最初に書きます。個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：経験の定義・計画の型・記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験の定義</strong><span>役割ごとに要る経験を、資質ではなく経験の言葉で、積める機会と一緒に、どう定義したか ／ 「リーダーシップ」ではなく「〇〇を一人で担った経験」で書けるか</span></li>
+    <li><strong>計画の型</strong><span>候補者ごとに、要る経験・ある・無い・積む機会・時期を、どういう型にしたか。機会（異動、案件、代理）を会社にどう決めてもらったか ／ 研修だけでなく、担う機会の設計にできるか</span></li>
+    <li><strong>記録</strong><span>進捗を事実（積んだ機会、揃った経験）でどう記録し、年に一度の見直しの場をどう進行し、会社が何を決めたか ／ 評価の言葉を入れず、判断を会社に残せるか</span></li>
+  </ul>
+</figure>
+
 ## 経験を棚卸しする：経験の定義・計画の型・記録
 
 依頼側が読むのは、「人を見る目」ではなく、「次の人が要る役割に、経験を積んだ人が間に合う仕組みを作れるか」です。社内の経験を三つに分けて書き出します。

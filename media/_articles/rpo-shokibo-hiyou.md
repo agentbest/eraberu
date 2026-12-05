@@ -72,6 +72,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 担当者を選ぶときは、急ぎの採用を大きく請け負う人より、求人の中身を経営者と一緒に具体的に書き直し、応募への返事を速くするといった小さな作業から受け持てる人かどうかを見てください。日ごろから求人を整えておけば、急に人が必要になったときも、無料の経路で応募を集めやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経営者が手放してよい作業と、残すべき判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手放してよい作業</strong><span>求人の文面の書き直し、応募への一次連絡、面接の日程の調整、応募者の記録 ／ 外に出して、経営者の時間を空ける</span></li>
+    <li><strong>残すべき判断</strong><span>誰と会うか、誰を採るか、条件をどうするか ／ 経営者が担う</span></li>
+    <li><strong>一緒に進める作業</strong><span>求める人の像を言葉にする、職場の様子を求人に書く ／ 経営者が話し、担当者が文章にする</span></li>
+  </ul>
+</figure>
+
 ## 経営者が手放してよい作業と、残すべき判断
 
 小規模事業者が採用代行を使うなら、作業だけを小さく頼む形が合います。

@@ -38,6 +38,14 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 止まりやすいのは、「構築も運用も両方」と書くときです。両方をやる役割なら、割合を書きます。「立ち上げが七割、運用は既存メンバーと分担」のように。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「構築か運用か」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>構築・移行・設計</strong><span>「〇〇から〇〇への移行の設計」「〇〇基盤の立ち上げ」 ／ これから作るもの、技術選定への関わり、現状の課題</span></li>
+    <li><strong>運用・監視・改善</strong><span>「〇〇規模の基盤の運用と改善」 ／ いまの構成の安定度、当番の頻度、改善に使える時間</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 インフラエンジニアが件名で見るのは、「自分の環境（基盤、規模、構成）を見ているか」「構築か運用か」の二つです。

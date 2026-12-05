@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四段階で、確認の量を変えてください**。ずっと全件を見る形だと、確認が運用の律速になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>段階で分ける</strong><span>書き分けの部分も、最初の数件は見ます。</span></li>
+    <li><strong>何を見るか</strong><span>その候補者の経歴に合った内容になっているか。</span></li>
+    <li><strong>型の確認と個別の確認を分ける</strong><span>文面の骨組み、会社の説明、募集の内容、締めの一文。</span></li>
+  </ul>
+</figure>
+
 ## 何を見るか
 
 **一.事実の誤り**。会社の情報、条件、事業の内容。**最も重要な確認項目です**。

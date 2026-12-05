@@ -42,6 +42,16 @@ serviceConfirm_recruitexec: "後継者候補の探索への対応、役割と移
 
 後継者の問題は、採用の問題である前に、承継の問題です。採用は、承継の設計の一部です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜判断の前に並べる三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内部に候補がいて、時間がある</strong><span>内部を育てる。外部の支援を付ける</span></li>
+    <li><strong>内部に候補がいて、時間が短い</strong><span>内部の候補に、外から経営の一部を担う人を迎えて支える</span></li>
+    <li><strong>内部に候補がいなくて、時間がある</strong><span>外から迎えて、継がせる期間を長く取る。または、内部の若手を長期で育てる</span></li>
+    <li><strong>内部に候補がいなくて、時間が短い</strong><span>外から迎えて、継がせる期間を集中する。または、承継の形そのものを変える（事業の譲渡、統合など。専門家に確認）</span></li>
+  </ul>
+</figure>
+
 ## 判断の前に並べる三つ
 
 「採る・採らない」の前に、三つを並べます。

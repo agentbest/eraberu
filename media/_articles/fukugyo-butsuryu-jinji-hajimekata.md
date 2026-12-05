@@ -28,6 +28,16 @@ related: ["fukugyo-butsuryu-jinji-teian", "fukugyo-butsuryu-jinji-fukugyo", "fuk
 
 副業を始める前に、一年のうち本業が落ち着いている時期と、一週間のうち安定して空く時間帯を書き出します。副業の打ち合わせや依頼側とのやり取りを、その時間帯に収められる仕事を選ぶと、両立しやすくなります。本業と副業を合わせた労働の時間が長くなりすぎないかも考えておきます。時間の作り方は[副業の時間の確保](/media/fukugyo-jikan-kakuho/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴の見せ方：「一拠点分」で区切って示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>拠点ごとに通勤圏と時間帯で求人を出し分けてきた</strong><span>一つの拠点の求人を、通える範囲と働ける時間帯の目線で書き直す ／ 一拠点分の求人の書き直し案</span></li>
+    <li><strong>資格が要る職種の募集を組んできた</strong><span>運転や機械の操作に資格が要る職種の要件を整理する ／ 資格職の要件と募集の書き方の整理</span></li>
+    <li><strong>拠点の責任者が面接する体制を支えてきた</strong><span>現場の責任者が使える短い面接の手引きを作る ／ 面接の手引きと記録の型</span></li>
+    <li><strong>入社直後の安全の説明と受け入れを整えてきた</strong><span>入社した日から最初の期間に何を伝えるかを決める ／ 受け入れの段取りの一覧</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：「一拠点分」で区切って示す
 
 物流業の人事の経験は、そのまま書くと「全国の拠点の大量採用」のように規模の大きな話になりがちです。依頼側の多くは、拠点が一つか数か所の会社です。経験を一拠点分の作業に区切って見せると、依頼側は自社に当てはめやすくなります。

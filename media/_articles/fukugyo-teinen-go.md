@@ -28,6 +28,15 @@ related: ["fukugyo-fukugyo-kinshi", "fukugyo-fukusuu-anken", "fukugyo-ikkyuu", "
 
 位置づけが決まれば、受ける業務、稼働、価格の考え方が決まります。「現役と同じように」ではなく、「定年後の形で」。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>定年後の副業の位置づけ</strong><span>定年後の副業は、現役の副業と、位置づけが違います。</span></li>
+    <li><strong>経験の翻訳：売れるものと売れないもの</strong><span>長い経験の中には、いまの採用に効くものと、効きにくいものがあります。</span></li>
+    <li><strong>向く業務と契約の形</strong><span>定年後の副業に向く業務と、契約の形です。</span></li>
+  </ul>
+</figure>
+
 ## 経験の翻訳：売れるものと売れないもの
 
 長い経験の中には、いまの採用に効くものと、効きにくいものがあります。分けて、効くものを売ります。

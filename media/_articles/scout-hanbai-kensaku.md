@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「販売経験者」で商材と時間帯を決めないときと、「全店で募集」にして勤務地を決めないときです。決め方は[販売スタッフの採用要件の作り方](/media/rpo-hanbai-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「商材と客層」「足りない時間帯と土日祝」「勤務地」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>商材と客層</strong><span>相談を受けて売る接客（家電、化粧品、高単価）と、レジと品出しが主（食品、雑貨）は、接客の形が違う。近い商材は文面で触れれば対象</span></li>
+    <li><strong>足りない時間帯と土日祝</strong><span>時間帯が合わない人は動かない。土日祝に出られない人（子育て中、学生）には平日の枠を</span></li>
+    <li><strong>勤務地</strong><span>通える範囲の人。販売は店舗の場所で生活が決まる</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組む
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（販売、店舗スタッフ、接客、レジ、サービス、飲食のホール、受付）を入れるか、入れずにプロフィールの言葉で読みます。

@@ -53,6 +53,15 @@ related: ["rpo-fintech-boshuudan", "rpo-fintech-jirei", "rpo-fintech-kyujin", "r
 
 最後に、職種群ごとに外に出す工程を選びます。エンジニアの採用の進め方は[セキュリティエンジニアの採用代行](/media/rpo-security-engineer-rpo/)や[バックエンドエンジニアの採用代行](/media/rpo-backend-engineer-rpo/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の使いどころ：探索と日程は外、見極めと要件は社内</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>エンジニア・プロダクト</strong><span>スカウト送信、返事の管理、日程調整 ／ 技術の見極め、合否、条件</span></li>
+    <li><strong>管理部門</strong><span>紹介会社との連絡、日程調整、書類の回収 ／ 要件づくり、経験の見極め、合否</span></li>
+    <li><strong>事業開発・提携</strong><span>探索、声かけ、面談の設定 ／ 事業の方向との相性の判断、条件</span></li>
+  </ul>
+</figure>
+
 ## 外注の使いどころ：探索と日程は外、見極めと要件は社内
 
 外に出しやすいのは、候補者を探して声をかける工程と、日程や連絡の管理です。エンジニアや事業開発の候補者は、待っていても集まりにくいため、スカウトの送信と返事の管理を代行に任せると効果が出やすくなります。管理部門では、金融機関の経験者に強い紹介会社とのやりとりをまとめてもらう方法もあります。

@@ -22,6 +22,15 @@ related: ["rpo-security-engineer-casual", "rpo-security-engineer-kyujin", "rpo-s
 
 もう一つの理由は、候補者の側の事情です。経験のあるセキュリティエンジニアは、転職市場で声がかかりやすく、紹介会社の担当者も候補者に複数の求人を紹介しています。候補者に自社を選んでもらうには、担当者が候補者に自社の魅力を具体的に伝えられる材料が必要です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社がこの職種で迷う理由</strong><span>紹介会社の担当者がセキュリティエンジニアの推薦で迷うのは、同じ職種名の中に、まったく違う仕事が含まれているからです。</span></li>
+    <li><strong>依頼の前に社内で決める三つのこと</strong><span>紹介会社に依頼する前に、社内で次の三つを決めておきます。</span></li>
+    <li><strong>渡す情報と出し方の線引き</strong><span>紹介会社には、求人票に書けない情報を渡すと推薦の質が上がります。</span></li>
+  </ul>
+</figure>
+
 ## 依頼の前に社内で決める三つのこと
 
 紹介会社に依頼する前に、社内で次の三つを決めておきます。

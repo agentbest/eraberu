@@ -43,6 +43,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「直したい工程が決まっていない」ことです。決まれば、要る機能は一つか二つに絞れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選ぶ前に決める四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>崩れている工程</strong><span>返信の対応、記録、通数、複数の役割と媒体、のどこが崩れているか。記録で特定 ／ 要る機能が分からず、機能の多さで選ぶ</span></li>
+    <li><strong>使う媒体</strong><span>今の媒体と、これから足す媒体。ツールがその媒体と接続できるか ／ 接続できないツールを入れ、転記が増える</span></li>
+    <li><strong>記録の所在</strong><span>送信ログ、検索の条件、文面の型、候補者の情報を、ツールの中に置くか、自社の表に置くか ／ ツールをやめたときに記録が消える</span></li>
+    <li><strong>やめるときの出口</strong><span>契約の期間、解約の条件、記録の持ち出しの形式 ／ やめられない、または記録を失う</span></li>
+  </ul>
+</figure>
+
 ## 選ぶ前に決める四つ
 
 ツールを比べる前に、自社で決めておくことです。

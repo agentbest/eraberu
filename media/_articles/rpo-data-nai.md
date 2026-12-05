@@ -41,6 +41,16 @@ serviceConfirm_caster: "自社のATS・管理表への対応、入力と集計�
 
 数字が無いことの問題は、「判断が感覚になる」ことです。感覚の判断は、当たることもありますが、外れたときに理由が分からず、次に活かせません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に取る四つの数字</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募</strong><span>応募が来た数。経路ごと、求人ごと ／ 経路が効いているか。求人票が届いているか</span></li>
+    <li><strong>面接</strong><span>書類を通って面接に進んだ数。段階ごと ／ 応募の質（要件に合う人が来ているか）。書類の判断の速さ</span></li>
+    <li><strong>内定</strong><span>内定を出した数。承諾した数 ／ 面接の質。内定の承諾率</span></li>
+    <li><strong>辞退</strong><span>各段階で辞退した数と、理由 ／ どの段階で、なぜ離れているか</span></li>
+  </ul>
+</figure>
+
 ## 最初に取る四つの数字
 
 最初に取るのは、四つです。

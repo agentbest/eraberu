@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、状況を決めずに「財務経験者」で探すときです。一覧が混ざります。決め方は[財務の採用要件の作り方](/media/rpo-zaimu-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「状況」と「委ねる範囲」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>調達</strong><span>金融機関や投資家との交渉を準備し実行した ／ 事業会社の財務、銀行、投資の会社</span></li>
+    <li><strong>投資・配分</strong><span>投資の評価と資金の配分の案を作り、判断に関わった ／ 事業会社の財務や経営企画、投資の会社、コンサルティング</span></li>
+    <li><strong>立て直し</strong><span>資金繰りを設計し、金融機関と調整した ／ 立て直しの経験者、銀行</span></li>
+    <li><strong>上場の準備</strong><span>開示と内部の仕組みを整えた ／ 監査法人、上場準備の経験者</span></li>
+  </ul>
+</figure>
+
 ## 肩書ではなく経験で組む
 
 条件に入れるのは、肩書ではなく、要件の必須に当たる経験です。肩書は「または」で複数（財務、経理部長、経営企画、CFO、銀行、融資、監査法人、会計士、投資、コンサルタント）を入れるか、入れずにプロフィールの言葉で読みます。

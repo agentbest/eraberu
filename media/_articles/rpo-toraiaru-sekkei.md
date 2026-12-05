@@ -38,6 +38,15 @@ serviceConfirm_marugoto: "限定依頼の可否、要件整理と成果物、担
 
 **このうち、六番目が選定では特に重要です**。代行を入れる目的の一つは社内の時間を空けることなので、トライアル中に自社の手間がどれだけ発生したかを記録しておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選定のためのトライアルは何を見るか</strong><span>期間が短いため、成果では判断できません。</span></li>
+    <li><strong>条件をそろえる</strong><span>複数社を試すなら、同じ条件で行います。</span></li>
+    <li><strong>何を依頼するか</strong><span>選定のためのトライアルでは、成果物として納品できるものを依頼します。</span></li>
+  </ul>
+</figure>
+
 ## 条件をそろえる
 
 複数社を試すなら、同じ条件で行います。

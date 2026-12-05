@@ -99,6 +99,16 @@ Findyの法人向けページは、自らを「ハイスキルなエンジニア
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜3か月目に、続けるか条件を変えるかを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の改訂回数と改訂前後の反応</strong><span>改訂を終える ／ 反応の差を記録 ／ 次の改訂に使う</span></li>
+    <li><strong>返信率</strong><span>仮置きの値と比べる ／ 文面の型ごとに分ける ／ 型を絞る</span></li>
+    <li><strong>経路別の面談数</strong><span>記録を始める ／ スカウトと紹介を分ける ／ 費用と突き合わせる</span></li>
+    <li><strong>条件に合う未接触者の残り</strong><span>商談の数字から出す ／ 実数で置き直す ／ 尽きる時期を見積もる</span></li>
+  </ul>
+</figure>
+
 ## 3か月目に、続けるか条件を変えるかを決める
 
 3か月目の判断では、採用数だけを見ると判断を誤ります。媒体側の仕組みが厚いぶん、どこで止まっているかを段階ごとに分けて見ないと、直すべき場所が分かりません。月ごとに見る数字を、次のように置いておきます。

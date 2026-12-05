@@ -112,6 +112,16 @@ MRの採用に特有なのが、この段階です。候補者は複数の会社
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>領域と製品と施設、エリアと転勤、評価、方針の開示範囲、実態、工夫を営業本部と経営者が出す ／ 聞き取って候補者に伝わる言葉にする。「MR業務全般」を消す。規範に沿った表現に（専門家の確認を挟む）</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断。紹介の見返りの設計。市場に出た層への方針の示し方 ／ 領域と製品に合わせた経路の提案、運用、数の整理。紹介の仕組みの運用</span></li>
+    <li><strong>スカウト</strong><span>領域と製品と施設とエリアの確定 ／ 領域と製品で分けた検索、担当してきた領域に触れた一行目の個別化、送信、当日の一次対応</span></li>
+    <li><strong>面接</strong><span>営業所長が情報提供の質と医師との関係を聞き、評価と方針と実態を話す。合否 ／ 営業所長の予定の確保、当日の一次対応、領域と製品と経路の分類、聞くことと聞かないことの整理（専門家の確認を挟む）、内定後の連絡</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

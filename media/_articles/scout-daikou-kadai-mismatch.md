@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三つとも、経歴の文面だけでは判断できません。「〇〇の経験」という言葉は同じで、中身が違うからです。だから、書類の段階で完全に防ぐことはできません。できるのは、ずれる確率を下げることと、面談の早い段階で見つけることです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ずれの三つの型</strong><span>「要件と違う」の中身は、たいてい次の三つのどれかです。</span></li>
+    <li><strong>送る前にずれを減らす：判断材料の渡し方</strong><span>担当者は、経歴の言葉で対象を選びます。</span></li>
+    <li><strong>返信のやり取りで確かめる</strong><span>送る前に判断しきれないことは、返信のやり取りで確かめられます。</span></li>
+  </ul>
+</figure>
+
 ## 送る前にずれを減らす：判断材料の渡し方
 
 担当者は、経歴の言葉で対象を選びます。深さ・範囲・文脈を読み分けるには、そのための材料が要ります。

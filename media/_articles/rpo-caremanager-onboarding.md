@@ -48,6 +48,15 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜記録と書類のきまりを先に渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入職直後</strong><span>記録の様式、月ごとの書類の締め切り、連絡の当番 ／ 締め切りの一覧を渡し、最初の月末は他のケアマネジャーが一緒に確認する</span></li>
+    <li><strong>慣れてきた頃</strong><span>会議の進め方、関係先とのやりとりの慣習 ／ 会議に同席してもらい、進め方を見てもらう</span></li>
+    <li><strong>担当を増やす段階</strong><span>事業所としての判断の基準、困難な事例の相談の流れ ／ 事例検討の場で、判断の考え方を共有する</span></li>
+  </ul>
+</figure>
+
 ## 記録と書類のきまりを先に渡す
 
 記録の様式、書類の締め切り、会議の進め方、夜間の連絡の当番などのきまりは、入職前か入職直後にまとめて渡します。とくに、月ごとの書類の締め切りは、知らないまま入職すると最初の月末に追われることになります。いつまでに何を出すかを、一枚にまとめておきます。

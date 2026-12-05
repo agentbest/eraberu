@@ -41,6 +41,15 @@ serviceConfirm_caster: "要件整理だけの依頼可否、打ち合わせの�
 
 構造が分かれば、「もっと話し合えば固まる」のではなく、「考え方を変えれば固まる」と分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件が固まらない構造</strong><span>採用要件が固まらないのは、次の構造で起きます。</span></li>
+    <li><strong>固まらない原因の切り分け</strong><span> 「何をする人か」が決まっていないなら、要件の前に役割を決めます。</span></li>
+    <li><strong>役割から逆算する手順</strong><span>「理想の人」ではなく、役割から逆算する手順です。</span></li>
+  </ul>
+</figure>
+
 ## 固まらない原因の切り分け
 
 固まらない原因を、切り分けます。

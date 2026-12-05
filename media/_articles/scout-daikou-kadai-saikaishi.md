@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三つとも、止めるときに手を打てるものです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>再開でゼロからになる理由</strong><span>再開時にゼロからになるのは、止めたときに次の三つが起きているからです。</span></li>
+    <li><strong>止める前に整えること</strong><span>止めると決めたら、再開を前提に、次を整えます。</span></li>
+    <li><strong>止めている間にできること</strong><span>止めている間、何もしないと、再開時の距離は広がります。</span></li>
+  </ul>
+</figure>
+
 ## 止める前に整えること
 
 止めると決めたら、再開を前提に、次を整えます。

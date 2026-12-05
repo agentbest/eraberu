@@ -28,6 +28,16 @@ serviceProfile: "team"
 
 迷いの中身が分かれば、面談の時間をその話に使えます。全員に同じ会社説明をするより、候補者にとって意味のある時間になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談を希望する人は、何に迷っているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>今の店に不満がある経験者</strong><span>目標の重さ、シフトの自由さ、評価のされ方 ／ 目標と評価の実態、シフトの決まり方</span></li>
+    <li><strong>別の業態から移りたい経験者</strong><span>扱う商材や客層が変わってもやれるか ／ 客層と接客の仕方、商品知識の身につけ方</span></li>
+    <li><strong>販売が初めての人</strong><span>自分に接客ができるか、覚えられるか ／ 最初に任せる作業、教わり方</span></li>
+    <li><strong>店長や副店長の候補</strong><span>どこまで任されるか、本部との関わり ／ 店長の役割、本部の支援の範囲</span></li>
+  </ul>
+</figure>
+
 ## 店舗で行うか、オンラインで行うか
 
 販売スタッフのカジュアル面談は、店舗で行うと売り場の様子を見せられます。売り場の広さ、商品の並べ方、お客様の様子、働く人の雰囲気は、言葉で説明するより見てもらうほうが伝わります。とくに販売が初めての人には、店舗で行う効果が大きくなります。

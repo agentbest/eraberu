@@ -27,6 +27,16 @@ related: ["rpo-franchise-keikaku", "rpo-franchise-rpo", "rpo-franchise-shippai",
 
 表で見てほしいのは、スカウトに工数をかける採用を絞ることです。限られた時間を、待つだけでは採れない採用に集中させるほうが、店舗の運営への影響を抑えながら手応えを得られます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜スカウトが効く採用を見極める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>アルバイト・パート（一般）</strong><span>立地と条件によって来る ／ 応募が足りない時間帯に限って補う</span></li>
+    <li><strong>アルバイト・パート（経験者）</strong><span>来にくいことがある ／ 同じ業態の経験がある人に絞って送る</span></li>
+    <li><strong>店長・店長候補</strong><span>来にくい ／ スカウトの主な対象にする</span></li>
+    <li><strong>複数店舗を見る社員</strong><span>来にくい ／ オーナーが差出人になって送る</span></li>
+  </ul>
+</figure>
+
 ## 通勤圏と時間帯で送る相手を絞る
 
 加盟店のスカウトで最も大切な条件は、店舗に通えるかどうかです。経験や意欲が合っていても、通勤に時間がかかる人は、働き始めてからの継続が難しくなる傾向があります。スカウト媒体の検索では、まず希望の勤務地や住まいの地域で絞り、店舗に無理なく通える人を対象にします。

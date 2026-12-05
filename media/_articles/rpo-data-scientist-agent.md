@@ -22,6 +22,16 @@ related: ["rpo-data-scientist-boshuudan", "rpo-data-scientist-casual", "rpo-data
 
 型を伝えるときは、技術の名前より仕事の中身で話します。紹介会社の担当者の中には、データの分野の技術に詳しくない人もいるため、「どんな仕事を、誰のためにするか」を一文で伝えるほうが、候補者への説明にもそのまま使えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜推薦書類で見る点を共有する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分析の目的</strong><span>誰の、どんな判断のための分析だったかが書かれているか ／ 候補者が分析の目的を説明できるか</span></li>
+    <li><strong>分析の後</strong><span>分析の結果が何に使われ、何が変わったかが書かれているか ／ 結果が使われた経験を候補者が話せるか</span></li>
+    <li><strong>データとの関わり</strong><span>データを集める・整える段階にどこまで関わったか ／ 整っていないデータを扱った経験があるか</span></li>
+    <li><strong>型との合い方</strong><span>中心の型の仕事をどのくらいしてきたか ／ 候補者の希望する型が求人の型と合うか</span></li>
+  </ul>
+</figure>
+
 ## 推薦書類で見る点を共有する
 
 紹介会社が推薦を出す前に、企業が書類で何を見ているかを共有しておくと、推薦の精度が上がります。データサイエンティストの書類で見る点の一例を表にまとめます。

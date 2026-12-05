@@ -28,6 +28,16 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-henshin-go"
 
 この三つは、長い説明でなくてかまいません。各一文で十分です。大切なのは、面談に出ると何が分かるのかを、日程を選ぶ前に候補者が知っていることです。あわせて、日程の変更に応じられることも一言添えておくと、出張の多い候補者が日程を選びやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談に出る人を、候補者の経験で決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>装置の制御設計</strong><span>制御設計を担う設計者 ／ 扱う装置の種類、制御の組み立て方、立ち上げの進め方</span></li>
+    <li><strong>製品の回路設計</strong><span>電気設計のリーダー ／ 自社の仕事と回路設計の経験の重なり、入社後に覚えること</span></li>
+    <li><strong>盤の設計や製作</strong><span>盤設計を担う設計者と製作の担当 ／ 設計と製作の分担、設計に移るときの道筋</span></li>
+    <li><strong>設計の経験が浅い</strong><span>人事と若手の設計者 ／ 教育の進め方、最初に任せる仕事</span></li>
+  </ul>
+</figure>
+
 ## 面談に出る人を、候補者の経験で決める
 
 面談に出る人は、候補者の経験に合わせて選ぶと、話がかみ合いやすくなります。電気設計の候補者は、経験の中身によって知りたいことが違うからです。下の表は、返信してきた候補者の経験ごとに、誰が出て何を中心に話すかを決める例です。

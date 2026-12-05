@@ -28,6 +28,16 @@ related: ["fukugyo-kyouin-keiken-teian", "fukugyo-kyouin-keiken-fukugyo", "fukug
 
 経験は、事例ではなく、進め方の型として使います。「ある生徒がこう変わった」ではなく、「相手の理解に合わせて順番を組み、変化を見て次の手を考える進め方」として示します。守秘の考え方は[守秘義務の考え方](/media/fukugyo-himitsu-hoji/)に、個人情報の扱いは[個人情報保護法と採用実務](/media/fukugyo-law-kojin-jouhou/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順3：学校の言葉を企業の言葉に置き換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>指導案・単元の計画</strong><span>研修の設計書、研修の目標と順番 ／ 新人研修の設計書（目標・順番・振り返り）</span></li>
+    <li><strong>評価規準・観点別の評価</strong><span>評価の観点と段階を言葉にした基準 ／ 新人の到達の目安を書いた一枚の表</span></li>
+    <li><strong>生徒や保護者との面談</strong><span>上司と部下の面談、一対一の面談 ／ 面談の進め方と記録の型</span></li>
+    <li><strong>進路の相談</strong><span>新卒採用での学生の迷いへの理解 ／ 説明会で学生に伝えることの整理</span></li>
+  </ul>
+</figure>
+
 ## 手順3：学校の言葉を企業の言葉に置き換える
 
 教員の経験は、学校の言葉で書かれていると、企業の人事には伝わりにくくなります。経歴を書く前に、学校の言葉を企業の言葉に置き換えます。

@@ -41,6 +41,15 @@ serviceCheckedAt: "2026-11-09"
 
 役割そのものの違いは[採用代行と有料職業紹介の違い](/media/rpo-yuryou-shokugyo-shokai/)にまとめています。ここでは費用の計算に絞ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>発生の仕方が違う</strong><span>人材紹介では、採用等の契約上の成果に応じて手数料を支払う契約があります。</span></li>
+    <li><strong>一名あたりの総額に直す</strong><span>比較するときは、次の順で計算します。</span></li>
+    <li><strong>支払いの時期が違う</strong><span>総額が同じでも、支払いの時期が違うと資金繰りへの影響が変わります。</span></li>
+  </ul>
+</figure>
+
 ## 一名あたりの総額に直す
 
 比較するときは、次の順で計算します。

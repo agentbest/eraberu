@@ -22,6 +22,15 @@ related: ["rpo-kankyo-boshuudan", "rpo-kankyo-jirei", "rpo-kankyo-kadai", "rpo-k
 
 冒頭には、その仕事に向いている人の姿も一文で添えます。「決まった順路を安全に回ることが得意な方」「黙々と手を動かし、細かい違いに気づける方」のように、性格や得意なことで書くと、経験のない人も自分に重ねて考えやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>題名と冒頭は、業界の名前より仕事の動きで書く</strong><span>求人の一覧で、候補者が最初に目にするのは題名と冒頭の数行です。</span></li>
+    <li><strong>扱うものを、具体的に示す</strong><span>業界の外の人が最も気にすることの一つは、何を扱うのかです。</span></li>
+    <li><strong>業界の言葉を、言い換えて添える</strong><span>求人票の中で業界の言葉を使う場合は、初めて出てくるところで言い換えを添えます。</span></li>
+  </ul>
+</figure>
+
 ## 扱うものを、具体的に示す
 
 業界の外の人が最も気にすることの一つは、何を扱うのかです。「廃棄物」という言葉からは、生ごみや汚れたものを想像する人が多くいます。実際には、扱うものは会社や工程によって大きく違い、紙や金属、プラスチック、建設現場から出る資材、工場から出る原料の残りなど、さまざまです。

@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 三つ目は、話し相手としての感触です。経営企画は経営者や役員と議論する仕事のため、面談に出た人と話がかみ合うか、意見を言いやすい雰囲気かを感じ取ろうとしています。この三つに応える面談にするには、誰が出て、何を話すかの準備が欠かせません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜誰が面談に出るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者</strong><span>経営の考え、課題、経営企画への期待 ／ 候補者の経験が自社の求める役割に近い場合</span></li>
+    <li><strong>経営企画や管理部門の責任者</strong><span>部署の仕事の中身、数字の扱い、日々の働き方 ／ 仕事の進め方を具体的に知りたい候補者の場合</span></li>
+    <li><strong>人事</strong><span>選考の流れ、待遇、働き方の制度 ／ 上の二人と組んで、最後の案内を担う</span></li>
+  </ul>
+</figure>
+
 ## 誰が面談に出るか
 
 経営企画のカジュアル面談には、経営の考えを話せる人が出ることが大切です。人事だけが出ると、会社の概要は伝えられても、経営の考えや経営企画への期待は伝えにくくなります。

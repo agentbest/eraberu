@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 この三つは、経験年数が同じでも人によって大きく違います。面接の時間は、疾患名や経験年数の確認ではなく、この三つを確かめることに使います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当した症例を題材に、考え方を順に聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>評価</strong><span>課題の捉え方と、評価の根拠 ／ 「最初の評価で、何を一番の課題と考えましたか。そう考えた理由は何ですか」</span></li>
+    <li><strong>目標設定</strong><span>生活や退院後の場所を見据えているか ／ 「目標は、患者さんやご家族の希望とどうすり合わせましたか」</span></li>
+    <li><strong>治療の組み立て</strong><span>評価と治療のつながり ／ 「治療の内容は、評価のどの結果をもとに決めましたか」</span></li>
+    <li><strong>見直し</strong><span>自分の判断を振り返れるか ／ 「思ったように改善しなかったとき、何を見直しましたか」</span></li>
+  </ul>
+</figure>
+
 ## 担当した症例を題材に、考え方を順に聞く
 
 臨床での考え方を確かめるには、候補者が実際に担当した症例を一つ選んでもらい、順に聞いていくのが有効です。症例の話をしてもらうときは、患者が特定できる情報は話さなくてよいことを最初に伝えます。

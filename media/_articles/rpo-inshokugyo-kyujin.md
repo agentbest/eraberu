@@ -21,6 +21,15 @@ serviceProfile: "attraction"
 
 業界の経験者向けの求人票は、この三つを「分かっている前提」で書いています。経験者にはそれで十分ですが、業界の外から人を呼びたいなら、三つのつまずきを一つずつ外していく書き方が必要です。業界の外から母集団を作る考え方は[飲食業界の母集団形成](/media/rpo-inshokugyo-boshuudan/)で扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業界を知らない読み手は、どこでつまずくか</strong><span>業界の外の候補者が飲食の求人票を読むとき、つまずく場所はおおむね三つに分かれます。</span></li>
+    <li><strong>業界の言葉を、説明の言葉に置き換える</strong><span>まず、求人票に出てくる業界の言葉を洗い出し、説明の言葉に置き換えます。</span></li>
+    <li><strong>一日と一年の流れを書く</strong><span>業界の外の人が最も知りたいのは、働く時間の実際です。</span></li>
+  </ul>
+</figure>
+
 ## 業界の言葉を、説明の言葉に置き換える
 
 まず、求人票に出てくる業界の言葉を洗い出し、説明の言葉に置き換えます。言葉を消すのではなく、最初に出てくる箇所で一言添える形にすると、業界の言葉に慣れてもらう入口にもなります。

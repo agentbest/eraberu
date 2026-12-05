@@ -33,6 +33,15 @@ related: ["fukugyo-career-mendan-fukugyo", "fukugyo-career-mendan-shigoto", "fuk
 
 評価する立場の面談の経験も無駄にはなりません。社員がどんな場面で本音を言いにくくなるかを知っていることは、評価しない場を設計するときの材料になります。書き出すときは、面談の数より、面談の目的をどう決めたか、記録をどう扱ったか、面談で出た声をどう施策につなげたかを具体的に書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順2：三つの見本を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>案内の文面</strong><span>誰が聞くか、何のための場か、話の扱い、安全に関わる話のつなぎ先 ／ 社員に安心して申し込んでもらえるか</span></li>
+    <li><strong>記録の型</strong><span>話題、二度以上触れたこと、本人の希望、会社に伝えてよいこと ／ 評価や印象を残さない形になっているか</span></li>
+    <li><strong>報告の型</strong><span>不安の種類と多さ、会社への期待、打ち手の選択肢 ／ 個人を特定せずに次の打ち手が分かるか</span></li>
+  </ul>
+</figure>
+
 ## 手順2：三つの見本を作る
 
 実績が無い段階で会社に見せられるのは、見本です。用意するのは、社員向けの案内の文面、面談の記録の型、会社への報告の型の三つです。下の表は、それぞれの見本で会社が何を確かめるかを並べたものです。

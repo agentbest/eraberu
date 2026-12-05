@@ -28,6 +28,15 @@ related: ["fukugyo-hasshin-hindo", "fukugyo-hasshin-neta", "fukugyo-honmyou-hass
 
 五つの要点は、「依頼側と候補者」が守秘、「本業」が持ち出し、「契約の条件」が信頼、「保証」が誤解、と理由が違うことです。理由が違うので、一つの線で判断しようとすると漏れます。投稿を書いたら、五つそれぞれで見直します。情報の種類ごとの線は[個人情報の扱い](/media/fukugyo-kojin-jouhou/)と[情報の取り扱いと端末の分離](/media/fukugyo-security/)にも書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書いてはいけない五つの領域</strong><span>五つの領域は、それぞれ理由が違います。</span></li>
+    <li><strong>見落としやすい書き方</strong><span>会社名や候補者の名前を書かないことは分かっていても、書き方によって五つの線を越えていることがあります。</span></li>
+    <li><strong>書いてよいものとの線</strong><span>五つを避けると、書けるものが無くなるように感じますが、残るものが発信の中心です。</span></li>
+  </ul>
+</figure>
+
 ## 見落としやすい書き方
 
 会社名や候補者の名前を書かないことは分かっていても、書き方によって五つの線を越えていることがあります。

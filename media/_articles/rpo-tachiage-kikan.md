@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象媒体と工程、原稿・文面の確認、権�
 
 **このうち、一番目と二番目が期間を決めます**。三番目以降は、前の工程が終わっていれば比較的短く進みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上げの工程</strong><span>事業と組織の理解、募集職種の役割、求める人物像、落とす理由。</span></li>
+    <li><strong>期間が長くなる要因</strong><span>ヒアリングをしても、社内で意見が割れている。</span></li>
+    <li><strong>自社の準備で短くする</strong><span>文面や条件の初稿が出たとき、確認が遅れると次の工程も遅れます。</span></li>
+  </ul>
+</figure>
+
 ## 期間が長くなる要因
 
 **要件が固まっていない**。ヒアリングをしても、社内で意見が割れている。**要件が決まるまで、文面も条件も作れません**。

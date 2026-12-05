@@ -27,6 +27,15 @@ serviceProfile: "attraction"
 
 一本の求人票ですべての読み手に向けて書くと、どの読み手にも半分しか響かない文章になりがちです。保育を離れた人や業界の外の人を呼びたいなら、その人向けの求人票を別に用意するか、少なくとも一つの見出しをその人向けの情報にあてます。業界の外から母集団を広げる全体の考え方は[保育業界の母集団形成](/media/rpo-hoiku-boshuudan/)で扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜誰が読むかで、書くことが変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>いま働いている保育士</strong><span>保育の仕事、現場の言葉 ／ 園の方針、条件、前の園との違い</span></li>
+    <li><strong>保育を離れている有資格者</strong><span>保育の基本、離れる前の現場 ／ 負担の扱い、勤務の時間の選び方、復帰の支え</span></li>
+    <li><strong>資格を持たない人</strong><span>ほとんど知らない ／ 担う仕事、一日の流れ、子どもとの関わり方</span></li>
+  </ul>
+</figure>
+
 ## 子どもの一日と、職員の一日を二本で書く
 
 保育の求人票でよく見るのは、登園から降園までの子どもの一日の流れです。これは保育の様子を伝えるのに役立ちますが、業界を知らない人には、その間に自分が何をしているのかが分かりません。そこで、子どもの一日と並べて、職員の一日を書きます。

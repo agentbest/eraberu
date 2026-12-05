@@ -37,6 +37,16 @@ CTOの求人で任せる内容が抽象的になるのは、社内でCTOの役�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す二番目：応募以外の入口を増やす</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウト媒体</strong><span>経歴から候補者を絞り込み、直接声をかけたい ／ 経営者が文面に関わり、返信した人と話す</span></li>
+    <li><strong>人材紹介会社</strong><span>幹部の紹介に強い会社と、要件を共有できる ／ 要件の説明と、紹介された人の判断</span></li>
+    <li><strong>経営者や社員のつながり</strong><span>信頼できる人からの紹介を受けたい ／ 周囲に「CTOを探している」と伝え続ける</span></li>
+    <li><strong>技術の発信や勉強会</strong><span>自社の技術に関心を持つ人を増やしたい ／ 発信の内容を考え、続ける</span></li>
+  </ul>
+</figure>
+
 ## 見直す二番目：応募以外の入口を増やす
 
 求人の中身を直したら、候補者と出会う入口を増やします。CTOの採用では、応募を待つより、会社から声をかける入口のほうが大きな役割を持ちます。入口ごとに向く場面と手間が違うため、自社の状況に合わせて組み合わせます。

@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 紹介で頼む場合は、手数料の仕組みも確かめます。手数料の考え方や返金の条件は会社ごとに違うため、契約の前に必ずご確認ください。採用する人の段階によっては、紹介より求人媒体での募集の方が合うこともあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜対応の相手と段階を、仕事の言葉で伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>対応の相手</strong><span>社内の社員、およそ何部署からの問い合わせ ／ 社内向けか社外向けかの経験</span></li>
+    <li><strong>対応の段階</strong><span>一次の受け付けが中心、手順書のない問い合わせの切り分けも担う ／ 手順書の範囲を超えた対応の経験</span></li>
+    <li><strong>問い合わせの中身</strong><span>パソコン、アカウント、会議のツール、新しい社員の機器の準備 ／ 似た問い合わせの経験</span></li>
+    <li><strong>一緒に働く人</strong><span>ヘルプデスクは数名、情報システムの担当に引き継ぐ ／ チームでの対応と引き継ぎの経験</span></li>
+  </ul>
+</figure>
+
 ## 対応の相手と段階を、仕事の言葉で伝える
 
 紹介会社に依頼するときは、ヘルプデスクという言葉ではなく、入社後にする仕事で伝えます。特に、対応の相手と段階を明確にします。

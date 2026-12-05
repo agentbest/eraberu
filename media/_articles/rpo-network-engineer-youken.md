@@ -22,6 +22,15 @@ related: ["rpo-network-engineer-agent", "rpo-network-engineer-boshuudan", "rpo-n
 
 要件を作るときは、まず挙がった項目を二つに分け、経験の段階に関わる項目だけで必須と歓迎を決めます。働き方の条件は、後で説明するように、別の欄で扱います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担ってほしい段階から必須を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運用</strong><span>機器の状態の確認と障害の一次対応の経験 ／ 手順に沿った設定変更の経験</span></li>
+    <li><strong>構築</strong><span>機器の設定を自分で行い、切り替え作業を担った経験 ／ 手順書を作った経験、設計の一部に関わった経験</span></li>
+    <li><strong>設計</strong><span>構成を検討し、機器を選び、要件をまとめた経験 ／ 複数の拠点や利用者向けの設備を扱った経験</span></li>
+  </ul>
+</figure>
+
 ## 担ってほしい段階から必須を決める
 
 経験の段階の項目は、入社後に担ってほしい段階から必須を決めます。ネットワークの仕事は、運用、構築、設計の段階に分けて考えることが多く、担ってほしい段階によって欠かせない経験が変わります。下の表は、段階ごとに必須と歓迎の候補を並べたものです。自社の仕事に合わせて調整してください。

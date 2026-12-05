@@ -81,6 +81,16 @@ serviceConfirm_marugoto: "求人別の人数と期限、優先順位、募集準
 
 手順の要点は、「役割の単位で数える」ことです。「人が欲しい」を「この役割で何人」に変えれば、根拠が付きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜目標と体制と予算の対応</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種ごとの人数と時期</strong><span>その職種を採るのに要る、人事の時間、面接官の時間、経路 ／ 経路ごとの費用、代行や紹介の費用</span></li>
+    <li><strong>年間の合計</strong><span>合計を回すのに要る、人事の人数（または代行の範囲） ／ 年間の採用費用</span></li>
+    <li><strong>採用にかかる期間</strong><span>期間内に回すための、選考の速さと面接の枠 ／ —</span></li>
+    <li><strong>内部で埋める数</strong><span>育成の担当と時間 ／ 育成の費用</span></li>
+  </ul>
+</figure>
+
 ## 目標と体制と予算の対応
 
 目標が積み上がったら、体制と予算を対応させます。

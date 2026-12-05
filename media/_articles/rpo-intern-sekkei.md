@@ -42,6 +42,15 @@ serviceConfirm_kcareer: "インターンシップの業務を依頼できるか�
 
 構造の大半は、「五つを決めていない」ことです。決めれば、機能します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>インターンが機能しない構造</strong><span>インターンが機能しないのは、次の構造で起きます。</span></li>
+    <li><strong>目的の決め方</strong><span>インターンの目的を、最初に決めます。</span></li>
+    <li><strong>期間と形の型</strong><span>目的に合わせて、期間と形を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 目的の決め方
 
 インターンの目的を、最初に決めます。目的で、期間も中身も変わります。

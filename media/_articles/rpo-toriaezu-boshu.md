@@ -42,6 +42,15 @@ serviceConfirm_helpyou: "対象媒体・管理環境、更新の元情報、応�
 
 とりあえず募集は、「何もしていない」より悪いことがあります。費用が出て、信用が減り、本気の求人まで巻き込むからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>とりあえず募集で起きていること</strong><span>とりあえず募集を出している会社では、次のことが起きています。</span></li>
+    <li><strong>止まっている求人の見分け方</strong><span>出している求人のうち、止まっているものを見分けます。</span></li>
+    <li><strong>止めるか動かすかの判断</strong><span>止まっている求人は、「止める」か「動かす」かを決めます。</span></li>
+  </ul>
+</figure>
+
 ## 止まっている求人の見分け方
 
 出している求人のうち、止まっているものを見分けます。

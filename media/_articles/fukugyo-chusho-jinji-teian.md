@@ -20,6 +20,15 @@ related: ["fukugyo-chusho-jinji-fukugyo", "fukugyo-chusho-jinji-hajimekata", "fu
 
 この三つの不安は、中小企業の人事として働いてきた人なら、本業の会社で経営者から何度も聞いてきたものかもしれません。外部の業者の提案を経営者と一緒に検討し、「結局うちでは回らない」と断った経験がある人もいるでしょう。その経験こそが、提案を書くときの強みになります。依頼主の不安を先回りして、提案の中で答えておけるからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜中小企業の人事の経験を強みとして書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>少ない予算で採用してきた</strong><span>費用をかけた分の変化があるか ／ 費用をかける前に、今の媒体と求人で直せる部分から始めます</span></li>
+    <li><strong>他の仕事と兼ねながら採用を回してきた</strong><span>担当者の手間が増えないか ／ 担当者の方が週に少しの時間で回せる形にします</span></li>
+    <li><strong>外部の業者の提案を断ったことがある</strong><span>いなくなった後も続けられるか ／ 私が抜けた後も担当者の方が自分で更新できる形で渡します</span></li>
+  </ul>
+</figure>
+
 ## 中小企業の人事の経験を強みとして書く
 
 中小企業の人事の経験は、そのまま書くと地味に見えますが、依頼主の不安に答える形に言い換えると強みになります。

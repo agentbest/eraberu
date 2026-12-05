@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 JDの引き継ぎは、文章の受け渡しではなく、JDを直し続けるための材料の受け渡しだと考えると、何を渡すべきかが見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>完成したJDだけを渡すと何が起きるか</strong><span>完成したJDだけを受け取った側は、次の採用でそのJDを使うことはできます。</span></li>
+    <li><strong>引き継ぎ資料に書く項目</strong><span>引き継ぎ資料に入れる項目を並べます。</span></li>
+    <li><strong>外部へ渡すときの進め方</strong><span>社内から外部へJDの作成を渡すときは、まずJDごとの状態を一覧にします。</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぎ資料に書く項目
 
 引き継ぎ資料に入れる項目を並べます。表の右の列は、その項目が無いときに起きることです。

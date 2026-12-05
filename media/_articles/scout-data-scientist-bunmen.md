@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、問いが無いまま「データを活用したい」で書くときです。問いが無い会社に、データ職は来ません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「最初の問い」と「役割」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分析</strong><span>最初の問いと、結果を使う人 ／ 事業の問いに答えてきた人</span></li>
+    <li><strong>モデル</strong><span>組み込む先と、いまのデータの量と質 ／ 予測や推定を本番に入れた人</span></li>
+    <li><strong>基盤</strong><span>データの散らばり具合と、整える優先順位 ／ データを集めて整えた人</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 データ職が件名で見るのは、「自分のデータと問いを見ているか」「この会社に問いがあるか」の二つです。

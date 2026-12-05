@@ -29,6 +29,15 @@ serviceProfile: "process"
 
 自社で求める仕事が顧客に向く仕事なら、顧客への報告を深く聞くことに時間を使います。仕組みに向く仕事なら、監査と手順の改定を深く聞きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴書の「品質保証」が指す仕事を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客に向く仕事</strong><span>苦情や不具合の報告、顧客の監査への対応 ／ 報告を書いて説明した経験</span></li>
+    <li><strong>仕組みに向く仕事</strong><span>規格に沿った仕組みの運用、手順書の管理、内部監査 ／ 手順を変えて社内に通した経験</span></li>
+    <li><strong>出荷に向く仕事</strong><span>出荷の可否の判断、変更の管理、記録の確認 ／ 判断の根拠をどう示したか</span></li>
+  </ul>
+</figure>
+
 ## 顧客への報告を一件、書いた順に話してもらう
 
 顧客に向く仕事を求める場合、面接の中心は、顧客への報告を一件たどることです。「顧客から不具合の連絡を受けて、報告を返すまでを、一件選んで順に話してください」と頼みます。前の会社の顧客名や製品名、具体的な数値は話さなくてよいことを、質問の前に伝えます。

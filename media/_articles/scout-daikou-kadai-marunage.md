@@ -40,6 +40,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 五つ以上に答えられないなら、判断が代行側に移っています。代行側が良い判断をしていれば結果は出ますが、それは担当者の質に依存した状態で、担当者が替われば崩れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>丸投げの見分け方</strong><span>「任せている」と「丸投げ」は、外から見ると同じです。</span></li>
+    <li><strong>なぜ丸投げになるか</strong><span>丸投げは、意図して起きるものではありません。</span></li>
+    <li><strong>戻すべき判断の三つ</strong><span>戻すのは、社内でしか決められない三つです。</span></li>
+  </ul>
+</figure>
+
 ## なぜ丸投げになるか
 
 丸投げは、意図して起きるものではありません。たいてい、次の流れで起きます。

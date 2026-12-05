@@ -32,6 +32,15 @@ related: ["fukugyo-startup-keiken", "fukugyo-daikigyo-keiken", "fukugyo-jisseki-
 
 これらは、企業の採用支援の副業で、そのまま使える経験です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人材紹介の経験の中身</strong><span>人材紹介会社での経験には、企業の人事には無いものがあります。</span></li>
+    <li><strong>評価される場面</strong><span>人材紹介の経験が評価されるのは、次の場面です。</span></li>
+    <li><strong>評価されにくい場面</strong><span>一方で、次の場面には、評価されにくい。</span></li>
+  </ul>
+</figure>
+
 ## 評価される場面
 
 人材紹介の経験が評価されるのは、次の場面です。

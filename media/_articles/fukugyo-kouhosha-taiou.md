@@ -28,6 +28,16 @@ related: ["fukugyo-daimei", "fukugyo-kaisha-daihyou", "fukugyo-1nenme", "fukugyo
 
 見え方の要点は、「候補者にとって、副業の人は会社そのもの」ということです。副業だからという言い訳は、候補者には通じません。会社の人として振る舞い、会社の人として答えられないことは、依頼側につなぎます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの観点</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>名乗り</strong><span>誰の名前で、どの肩書で、どのアカウントから ／ 依頼側と決める。「〇〇社 採用担当」か、依頼側のドメインで自分の名前。副業であることは言わない</span></li>
+    <li><strong>速さ</strong><span>一次返信の目安、本返信の目安、誰が日中を担うか ／ 一次返信は依頼側の日中の定型、本返信は自分の稼働の枠で。目安を候補者に伝える文面に</span></li>
+    <li><strong>言葉</strong><span>丁寧さの水準、テンプレートの型、避ける表現 ／ 依頼側の文面の型に合わせる。無ければ型を作って依頼側に確認</span></li>
+    <li><strong>線</strong><span>答えてよいこと、答えないこと、依頼側につなぐこと ／ 選考の流れと日程は答える。合否・条件・評価は依頼側。社内の内情は答えない</span></li>
+  </ul>
+</figure>
+
 ## 四つの観点
 
 候補者対応で決めておく四つの観点と、それぞれの型を整理します。

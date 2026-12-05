@@ -50,6 +50,15 @@ serviceProfile: "scout"
 
 関心の向きを聞くのは、候補者を選別するためではなく、面談の中身を合わせるためであることを伝えます。選別のように受け取られると、候補者は構えてしまいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜関心に合わせて面談の相手を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新しい手法を試したい</strong><span>現場の機械学習エンジニア ／ 手法の選び方、試した例、発表の扱い</span></li>
+    <li><strong>事業の課題を解きたい</strong><span>機械学習エンジニアと事業の担当者 ／ モデルの使われ方、事業の側の期待</span></li>
+    <li><strong>仕組みを作りたい</strong><span>機械学習エンジニアと基盤の担当者 ／ 基盤の状態、手作業の部分、整えたいところ</span></li>
+  </ul>
+</figure>
+
 ## 関心に合わせて面談の相手を選ぶ
 
 返信の段階で分かった関心の向きに合わせて、面談に出る相手を選びます。誰が出るかで、候補者が得られる情報が変わります。

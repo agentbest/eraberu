@@ -28,6 +28,16 @@ serviceProfile: "operations"
 
 一枚の求人票で全員に答えるのは難しいため、経験者向けと未経験者向けで求人票を分けるか、一枚の中で読む場所を分けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者は求人票の何を見比べているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験者</strong><span>領域と段階、担当の持ち方、出張 ／ 担当する試験の姿と働き方の実態</span></li>
+    <li><strong>未経験者</strong><span>育成の体制、独り立ちまでの段取り ／ 研修の流れと、先輩と組む期間</span></li>
+    <li><strong>製薬会社から移る人</strong><span>受託機関での働き方の違い ／ 依頼元との関わり方と担当の範囲</span></li>
+    <li><strong>受託機関から移る人</strong><span>担当の幅と、先の道筋 ／ 試験の全体に関わる機会</span></li>
+  </ul>
+</figure>
+
 ## 担当する試験と、担当の持ち方を書く
 
 経験者が最初に見るのは、どんな試験を担当するかです。疾患の領域と試験の段階は、守秘に触れない範囲で書けることが多くあります。複数の領域にまたがる場合は、主な領域を書き、ほかの領域にも関わる可能性があると添えます。

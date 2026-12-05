@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「経理経験者」で水準を決めないときです。一覧が混ざり、文面も混ざります。決め方は[経理の採用要件の作り方](/media/rpo-keiri-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「水準」「規模」「体制と分担」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>水準</strong><span>記帳までの人に決算は任せられない。決算を回してきた人に記帳だけは物足りない</span></li>
+    <li><strong>規模</strong><span>大企業の分業の一部と、小さな会社の一人経理は、必要な力が違う</span></li>
+    <li><strong>体制と分担</strong><span>一人経理なら「一人で回した」経験、チームなら「分担の中で担った」経験</span></li>
+  </ul>
+</figure>
+
 ## 資格やソフトや年数ではなく経験で組む
 
 条件に入れるのは、資格やソフトや年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（経理、経理担当、会計、財務経理、会計事務所の担当者）を入れるか、入れずにプロフィールの言葉で読みます。

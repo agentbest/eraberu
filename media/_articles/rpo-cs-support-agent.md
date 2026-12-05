@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 もう一つの理由は、経験の範囲の違いです。決まった案内に沿って受け付ける一次対応が中心だった人と、自分で調べて回答まで担ってきた人の違いは、経歴書の言葉だけでは分かりにくく、担当者も見分けにくい点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の初回に渡す窓口の情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>窓口の種類</strong><span>メールとチャットが中心で、電話はほとんどない ／ 話す力と書く力のどちらの経験が合うか</span></li>
+    <li><strong>問い合わせの中身と相手</strong><span>法人のお客様からの、サービスの設定や不具合の質問 ／ 必要な知識の種類と、言葉づかいの経験</span></li>
+    <li><strong>任せる対応の範囲</strong><span>自分で調べて回答し、解決しないものを開発に引き継ぐ ／ 一次対応と回答まで担った経験の違い</span></li>
+    <li><strong>経験の読み替え方</strong><span>他の職種でも、文章で正確に説明してきた経験があれば推薦してほしい ／ カスタマーサポートの経験がない候補者の推薦の可否</span></li>
+  </ul>
+</figure>
+
 ## 依頼の初回に渡す窓口の情報
 
 依頼の初回には、求人票に加えて、窓口の具体的な情報を渡します。担当者が候補者の経歴と照らし合わせて判断できるよう、次の四つを中心に伝えます。

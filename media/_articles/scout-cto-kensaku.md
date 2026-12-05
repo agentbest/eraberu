@@ -20,6 +20,15 @@ related: ["scout-cto-bunmen", "scout-cto-henshin-go", "scout-backend-engineer-ke
 
 役職名だけで絞ると、この三つの問題を抱えたまま探すことになります。対象を広げ、競合を減らし、自社に合う人に近づくには、役職名を手放して、役割で探す必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜役割の型ごとに、検索の言葉を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術の方針を決める人</strong><span>アーキテクト、技術選定、基盤の刷新、移行 ／ 構成の設計や移行を、自分の判断で進めたか</span></li>
+    <li><strong>開発組織を作る人</strong><span>エンジニアリングマネージャー、開発部長、VPoE、採用、評価制度 ／ チームの採用・評価・分け方を担ったか</span></li>
+    <li><strong>開発の中心になる人</strong><span>テックリード、リードエンジニア、立ち上げ、少人数 ／ 少人数のチームで、作る判断と実装の両方を担ったか</span></li>
+  </ul>
+</figure>
+
 ## 役割の型ごとに、検索の言葉を変える
 
 CTOに求める役割は、大きく三つの型に分けられます。技術の方針を決める人、開発組織を作る人、開発の中心になって自分も手を動かす人です。型ごとに、プロフィールに出やすい言葉が違うため、検索の言葉も変えます。

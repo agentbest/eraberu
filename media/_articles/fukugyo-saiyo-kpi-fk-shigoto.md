@@ -53,6 +53,16 @@ related: ["fukugyo-saiyo-kpi-fk-fukugyo", "fukugyo-saiyo-kpi-fk-hajimekata", "fu
 
 定義の一覧は、会社の人が読んで同じ数字を出せる形にします。専門用語を避け、「書類がそろった時点で一件と数える」のように、数える手順を書きます。あわせて、記録の項目を採用管理システムや表計算に設定する手順も作ります。設定そのものは会社の担当者が行い、外部の担当者は手順を示すところまでにする分担にすると、権限の扱いがすっきりします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜定例の立ち上げ：見る順番と決める人</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>前回決めた打ち手が実行されたか ／ 続けるか、やめるか</span></li>
+    <li><strong>二</strong><span>詰まっている工程の指標の動き ／ 打ち手が効いているか</span></li>
+    <li><strong>三</strong><span>ほかの工程に新しい詰まりが出ていないか ／ 次に見る工程を変えるか</span></li>
+    <li><strong>四</strong><span>次回までの打ち手 ／ 誰が、いつまでに、何をするか</span></li>
+  </ul>
+</figure>
+
 ## 定例の立ち上げ：見る順番と決める人
 
 設計が終わったら、数字を見る場を立ち上げます。定例では、指標を全部並べて報告するより、見る順番を決めておきます。下の表は、定例の進め方の一例です。

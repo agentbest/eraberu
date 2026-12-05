@@ -27,6 +27,16 @@ related: ["rpo-seisan-kanri-rpo", "rpo-seisan-kanri-youken", "rpo-seisan-kanri-k
 
 媒体の管理画面で、求人の閲覧の数と応募の数が見られるなら、どこで止まっているかの見当がつきます。見られない場合は、媒体の担当者に聞くか、題名を変えたときの反応で推し量ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜まず「どこで止まっているか」を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人が見られていない</strong><span>検索で出てこない、題名で選ばれない ／ 題名と職種の分類、検索される言葉が入っているか</span></li>
+    <li><strong>見られているが応募がない</strong><span>中身を読んで判断できない、条件が合わない ／ 求人票の仕事の説明、勤務地と働き方</span></li>
+    <li><strong>応募はあるが合わない人ばかり</strong><span>対象の書き方が広すぎる、または狭すぎて別の層が来る ／ 歓迎する経験の書き方</span></li>
+    <li><strong>応募後に連絡が取れなくなる</strong><span>連絡が遅い、面接までの手間が多い ／ 応募から最初の連絡までの時間</span></li>
+  </ul>
+</figure>
+
 ## 一番目：求人票に「この会社の生産管理」が書かれているか
 
 最初に見直すのは求人票の中身です。生産管理の求人票は、「生産計画の立案、工程管理、納期調整、在庫管理」のように、どの会社でも同じ言葉が並びがちです。経験者はこの言葉を見ても、自分の経験が合うかを判断できません。

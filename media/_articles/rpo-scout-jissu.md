@@ -40,6 +40,15 @@ serviceConfirm_agentbest: "対象媒体とプラン、送信数の定義と前�
 
 **だから、「月に何件送れますか」という質問だけでは足りません**。どの作り込みで何件か、を聞く必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送信数を決める三つの要素</strong><span>候補者の検索、条件の設計、文面の作成、送信。</span></li>
+    <li><strong>件数だけを約束させる危険</strong><span>送信件数を契約の条件にすると、運用が量に寄ります。</span></li>
+    <li><strong>確認する質問</strong><span>週にどのくらいの稼働で、何件を想定していますか</span></li>
+  </ul>
+</figure>
+
 ## 件数だけを約束させる危険
 
 送信件数を契約の条件にすると、運用が量に寄ります。

@@ -52,6 +52,16 @@ serviceConfirm_leggenda: "接点設計と実務の範囲、入社までの体制
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工数は期間と内定者の数で決まる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定から入社までの期間</strong><span>期間が長いほど、連絡や接点の回数が増える。新卒は期間が長くなりやすい</span></li>
+    <li><strong>内定者の数</strong><span>内定者が多いほど、連絡の件数が増える</span></li>
+    <li><strong>接点の種類</strong><span>定期的な連絡、面談、懇親会、研修など、接点の種類が多いほど準備の工数が増える</span></li>
+    <li><strong>個別の対応</strong><span>不安や迷いを抱える内定者への個別の面談</span></li>
+  </ul>
+</figure>
+
 ## 外部が担える連絡と、社内に残す関わり
 
 内定者フォローは、次のように分けて考えてください。

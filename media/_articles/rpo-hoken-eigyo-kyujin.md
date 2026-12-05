@@ -30,6 +30,16 @@ serviceProfile: "attraction"
 | どんな顧客を担当するのか | 幅広いお客様 | 個人か法人か、主な年代や相談の内容 |
 | 一人の顧客とどう関わるか | 寄り添った提案 | 相談から契約後の見直しまでのどこを担うか |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事内容の欄：顧客の見つけ方を最初に書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客はどう見つけるのか</strong><span>会社のサポートで安心 ／ 来店・提携先・引き継ぎ・問い合わせのどれが中心か</span></li>
+    <li><strong>知り合いに売り込むのか</strong><span>人脈は不要 ／ 知り合いへの提案を前提にするか、本人に任せる範囲</span></li>
+    <li><strong>どんな顧客を担当するのか</strong><span>幅広いお客様 ／ 個人か法人か、主な年代や相談の内容</span></li>
+    <li><strong>一人の顧客とどう関わるか</strong><span>寄り添った提案 ／ 相談から契約後の見直しまでのどこを担うか</span></li>
+  </ul>
+</figure>
+
 ## 給与の欄：決まり方と研修の期間の扱いを書く
 
 給与の欄では、保険営業の候補者がもっとも気にする点に答えます。それは、収入が何で決まり、いつから変動するのかです。

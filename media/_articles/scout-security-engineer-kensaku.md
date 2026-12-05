@@ -35,6 +35,15 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 類型の決め方と、社内で持つ判断の線は、[セキュリティエンジニア採用を代行に出す判断基準](/media/rpo-security-engineer-rpo/)で扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に「自社のセキュリティエンジニア」の類型を決める</strong><span>検索条件を組む前に、入社する人に何を任せるかを類型で決めます。</span></li>
+    <li><strong>肩書ではなく、仕事を表す言葉で組む</strong><span>セキュリティの仕事をしてきた人のすべてが、「セキュリティエンジニア」という肩書を名乗っているわけではありません。</span></li>
+    <li><strong>プロフィールを「類型・規模・立場」で読む</strong><span>検索の結果に出た人のプロフィールは、三つの点で読みます。</span></li>
+  </ul>
+</figure>
+
 ## 肩書ではなく、仕事を表す言葉で組む
 
 セキュリティの仕事をしてきた人のすべてが、「セキュリティエンジニア」という肩書を名乗っているわけではありません。インフラエンジニア、社内SE、開発エンジニアの肩書で、セキュリティに関わる仕事をしてきた人もいます。検索条件は、肩書より、仕事の中身を表す言葉で組みます。

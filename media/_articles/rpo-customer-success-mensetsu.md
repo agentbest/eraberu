@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 そのため、面接では経歴書の言葉を手がかりに、候補者が実際に何をしていたかを場面で確かめる必要があります。カスタマーサクセスで求める経験の整理は[カスタマーサクセスの採用要件](/media/rpo-customer-success-youken/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に確かめる：担当していた顧客と関わり方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客の種類</strong><span>どんな業界・規模の顧客を担当していましたか ／ 自社の顧客との近さ</span></li>
+    <li><strong>担当の持ち方</strong><span>一人で何社くらいを、どんな形で担当していましたか ／ 一社に深く関わるか、多くの顧客を仕組みで支えるか</span></li>
+    <li><strong>接する手段</strong><span>顧客とはどんな手段で、どのくらいの頻度で接していましたか ／ 対面・オンライン・メールなど関わり方の比重</span></li>
+    <li><strong>担っていた範囲</strong><span>導入から更新まで、どの段階を担当していましたか ／ 自社で任せる範囲との違い</span></li>
+  </ul>
+</figure>
+
 ## 最初に確かめる：担当していた顧客と関わり方
 
 最初に、候補者がどんな顧客を、どんな形で担当していたかを確かめます。ここが分かると、候補者の経験を自社の仕事に当てはめやすくなります。

@@ -36,6 +36,14 @@ sources:
 
 **介護も対象。**育児だけでなく、家族の介護を行う労働者に関する制度の利用も対象です。介護は、育児と違って予告なく始まり、期間も読めません。依頼先の管理職が「介護は個人の事情」と考えていることがあるので、制度の利用に関する言動が対象になることを伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜根拠と、二つの類型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>制度等の利用への言動</strong><span>産前休業、育児休業などの制度や措置の利用に関する言動により就業環境が害されるもの</span></li>
+    <li><strong>状態への言動</strong><span>女性労働者が妊娠したこと、出産したことなどに関する言動により就業環境が害されるもの</span></li>
+  </ul>
+</figure>
+
 ## 事業主が講ずべき五つの措置
 
 厚生労働省のページでは、事業主が講ずべき措置として次の五つが示されています。

@@ -51,6 +51,15 @@ doda Xは、ハイクラス層の会員に企業から直接スカウトを送�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失敗二：契約プランのデータベースを確かめない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>doda Xの会員を閲覧できないプランを契約する</strong><span>狙ったハイクラス層に送れない</span></li>
+    <li><strong>代行会社の見積もりの前提のプランを確かめない</strong><span>送れる相手が見積もりの前提と違う</span></li>
+    <li><strong>社内と代行でプランの理解がずれる</strong><span>検索の条件や配信の計画が合わない</span></li>
+  </ul>
+</figure>
+
 ## 失敗二：契約プランのデータベースを確かめない
 
 二つ目も、契約の段階の失敗です。doda ダイレクトの法人向けページによれば、スカウト会員のデータベースはdodaとdoda Xの会員データベースの合算とされる一方、料金プランによって閲覧やスカウトができるデータベースが異なるとされています。

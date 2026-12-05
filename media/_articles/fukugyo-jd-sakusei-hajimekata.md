@@ -26,6 +26,15 @@ related: ["fukugyo-jd-sakusei-fukugyo", "fukugyo-jd-sakusei-shigoto", "fukugyo-j
 
 いちばん差がつくのは三つ目です。「JDを整備しました」ではなく、「六項目のJDから面接の観点と質問を作って面接官に渡したら、面接官ごとに聞くことが違う状態が無くなった」と、展開したことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：六項目・一枚・展開</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>六項目</strong><span>責任者と担当者に別々に聞いたか。「何を決めてよいか・誰と最も話すか・どこまで担うか・最初の三か月・詰まるもの・どう評価されるか」で聞いたか。抽象語をどう掘ったか ／ 業務の一覧ではなく、役割の定義として聞けるか</span></li>
+    <li><strong>一枚</strong><span>何項目、何枚に収めたか。削ったものをどう別紙にしたか。責任者と担当者の両方に確認したか ／ 読まれて使われる文書にできるか</span></li>
+    <li><strong>展開</strong><span>JDを求人票・面接・評価のどれに展開し、何が変わったか（箇条書きが消えた、面接官のばらつきが減った、評価の面談で使われた） ／ 文書を作って終わりにしないか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：問いの一覧・一枚の記入例・展開の例
 
 JDの作成は、成果物が文書なので、見本を見せやすい仕事です。「六項目の問いの一覧」「一枚のJDの記入例」「展開の例」の三つを、会社が特定できない形で作ります。

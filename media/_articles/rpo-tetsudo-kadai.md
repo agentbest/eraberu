@@ -26,6 +26,15 @@ related: ["rpo-tetsudo-boshuudan", "rpo-tetsudo-jirei", "rpo-tetsudo-kyujin", "r
 
 書き出したら、それぞれについて工程ごとの件数を並べます。応募、選考の通過、内定、内定の承諾、入社、養成の修了、配置後の一定期間の在籍、のように分けます。記録が無い場合は、今年の採用から取り始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜症状の確認：どの採用で困っているのかを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒（駅務・乗務の候補など）</strong><span>説明会の参加は多いのに応募が伸びない、内定後に辞退する ／ 説明会から応募、内定から入社</span></li>
+    <li><strong>新卒・中途（技術職）</strong><span>要件に合う応募が少ない、他業界と競合する ／ 応募、書類選考</span></li>
+    <li><strong>関連会社（保守・工事・駅業務の受託など）</strong><span>応募がほとんど来ない、入社後すぐ辞める ／ 応募、入社後の早い時期</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：順番を決めて確かめる
 
 工程ごとの件数が並んだら、人が減っている工程について、次の順番で原因を確かめます。順番を決めておくのは、変えやすいことから確かめ、条件そのものの見直しのように時間のかかる話を後に回すためです。

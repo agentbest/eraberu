@@ -27,6 +27,16 @@ related: ["rpo-seisan-kanri-agent", "rpo-seisan-kanri-casual", "rpo-seisan-kanri
 | 繁忙の波 | 「繁忙期があります」では程度が分からない | 忙しい時期と落ち着く時期、その間の動き方を話す |
 | 通勤 | 求人票の所在地だけでは判断しにくい | 通勤の手段と時間帯を一緒に確かめる |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜生産管理の候補者が内定の前に迷うこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製造の現場との関係</strong><span>「良好です」と言われても判断できない ／ 現場の責任者と話す、朝の打ち合わせを見る</span></li>
+    <li><strong>営業からの要望</strong><span>「調整しています」では実態が分からない ／ 最近あった急な要望とその対応を話す</span></li>
+    <li><strong>繁忙の波</strong><span>「繁忙期があります」では程度が分からない ／ 忙しい時期と落ち着く時期、その間の動き方を話す</span></li>
+    <li><strong>通勤</strong><span>求人票の所在地だけでは判断しにくい ／ 通勤の手段と時間帯を一緒に確かめる</span></li>
+  </ul>
+</figure>
+
 ## 製造の現場との関係を見せる
 
 生産管理の担当者は、毎日のように製造の現場とやり取りします。現場の班長や責任者との関係が、仕事のしやすさを大きく左右します。そのため、候補者は面接で「現場の人はどんな人たちか」を知りたいと考えています。

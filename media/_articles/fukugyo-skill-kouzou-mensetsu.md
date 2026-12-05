@@ -25,6 +25,16 @@ related: ["fukugyo-skill-hyouka-sheet", "fukugyo-skill-mensetsu-sekkei", "fukugy
 
 揃えるのは四つで、質問の言葉と深掘りの仕方は面接官の自由です。この線を最初に示すと、拒まれにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「台本」と誤解されると拒まれる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>全員が同じ質問を同じ順で読む</strong><span>「機械的」「候補者が身構える」と拒む</span></li>
+    <li><strong>深掘りを禁じる</strong><span>「本当の姿が見えない」と拒む</span></li>
+    <li><strong>点数を付けるだけの評価表</strong><span>点数の根拠が書かれず、ばらつきは残る</span></li>
+    <li><strong>人事が作って現場に配る</strong><span>現場の観点が入っておらず、使われない</span></li>
+  </ul>
+</figure>
+
 ## 揃える四つ
 
 | 揃えるもの | 中身 | 揃えないと |

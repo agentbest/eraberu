@@ -22,6 +22,15 @@ related: ["rpo-fudosan-eigyo-agent", "rpo-fudosan-eigyo-boshuudan", "rpo-fudosan
 
 もう一つ効きにくいのは、「アットホーム」「風通しが良い」といった、確かめようのない職場の雰囲気の訴求です。不動産営業の候補者は、雰囲気よりも、目標の決め方や集客の仕組みなど、働き方を左右する具体的な点を知りたいと考えていることが多いためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜層ごとに抱えている不満と、答える訴求</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>賃貸から売買へ移りたい人</strong><span>単価の低い仕事が続く、売買の経験を積めない ／ 売買の未経験者をどう育てるか、最初に担当する仕事</span></li>
+    <li><strong>同業の売買営業</strong><span>集客を自分で開拓する負担、歩合の決まり方への不満 ／ 反響の集め方、歩合の計算の考え方、担当する物件</span></li>
+    <li><strong>他業界の営業</strong><span>商材の単価や裁量への不満、不動産業界への不安 ／ 前の営業経験の生かし方、研修と資格取得の支援</span></li>
+  </ul>
+</figure>
+
 ## 層ごとに抱えている不満と、答える訴求
 
 不動産営業の候補者が会社を移る理由は、層によって違います。スカウトでは、層ごとに想定される不満に答える訴求を選びます。次の表は、三つの層ごとの例です。右の列の訴求は、自社に事実としてある場合だけ使ってください。

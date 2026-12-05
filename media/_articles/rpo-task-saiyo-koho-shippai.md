@@ -29,6 +29,16 @@ related: ["rpo-task-saiyo-koho-daikou", "rpo-task-saiyo-koho-hikitsugi", "rpo-ta
 
 表から分かるのは、外注で起きやすい失敗の多くが、外部と社内の間の段取りから来ていることです。外部の制作の質が高くても、宛先と確認の段取りが社内で決まっていなければ、記事は会社の採用とつながりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜企画から公開後まで、どこで失敗するか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企画</strong><span>書きやすいテーマばかりになる ／ 一般的な採用広報の型に沿った企画になる</span></li>
+    <li><strong>取材と制作</strong><span>取材が一部の社員に偏る ／ 社員の言葉が整えられすぎて会社らしさが消える</span></li>
+    <li><strong>公開前の確認</strong><span>確認者が多く、公開が止まる ／ 社内の確認の窓口が決まらず、差し戻しが続く</span></li>
+    <li><strong>公開後</strong><span>更新が止まる、効果を見ない ／ 本数や閲覧数の報告だけで、採用とのつながりが見えない</span></li>
+  </ul>
+</figure>
+
 ## 企画の失敗：宛先が決まっていない
 
 一つ目の失敗は、記事の宛先が決まっていないことです。「社員の魅力を伝える」「会社の雰囲気を伝える」という目的は、誰に向けたものかがあいまいです。宛先が決まっていないと、記事は誰にとっても少しずつ役に立つが、誰の迷いにも答えないものになります。

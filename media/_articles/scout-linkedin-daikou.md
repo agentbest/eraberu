@@ -55,6 +55,16 @@ RPS／RPS+は、人材会社などが採用活動に使うRecruiterの製品区�
 
 契約に含まれる運営側のサポートも確認し、実務の代行を含むと推測せず、足りない作業を切り出します。委託範囲の一般的な考え方は[スカウト代行の範囲](/media/scout-daikou-hanni/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜契約の前に：製品プランと作業の委託先を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品や機能の条件が分からない</strong><span>LinkedInの担当者 ／ 契約に適した製品、操作・ライセンスと機能条件</span></li>
+    <li><strong>検索・選定・送信の工数が足りない</strong><span>支援会社 ／ 実際に任せる作業と担当者、承認・報告</span></li>
+    <li><strong>日本語や英語の文面・返信が必要</strong><span>支援会社 ／ 必要言語で担当できる工程と確認者</span></li>
+    <li><strong>ATSや選考の受け渡しを整えたい</strong><span>社内と支援会社 ／ 連携の可否、情報管理と工程別の担当</span></li>
+  </ul>
+</figure>
+
 ## 通数の条項：管理画面の使用制限と同じ数字を書く
 
 LinkedInのInMailクレジットは契約ごとにプールされ、その契約のすべてのライセンス保有者が使えるとされています。ヘルプは、クレジットを他のユーザーに転送できるかという問いに「いいえ」と答え、特定の個人に割り当てることはできないとしています。一方で、管理者は契約の各ユーザーに使用制限を設定でき、使用状況の画面では契約全体の残数と、使用制限が設定されている場合の割り当て分の残数を確かめられます。

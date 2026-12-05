@@ -24,6 +24,16 @@ IRの候補者が辞退する理由は、大きく三つに分けられます。
 
 三つ目は、体制への不安です。IRの担当が一人か少人数の会社では、決算の時期に仕事が集中したときにどうするか、開示の実務を誰と分担するかが気になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の段階ごとに確かめること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次面接の後</strong><span>範囲の説明が候補者の希望と合っているか ／ 面接の終わりに、気になった点を聞く</span></li>
+    <li><strong>二次面接の後</strong><span>他社の選考の状況と、判断の軸 ／ 窓口の担当者が短い連絡の場で聞く</span></li>
+    <li><strong>最終面接の前</strong><span>経営者に聞きたいこと ／ 事前に質問を受け付け、経営者に渡す</span></li>
+    <li><strong>条件提示の場</strong><span>残っている不安 ／ 条件の説明の後に、判断に足りない情報を聞く</span></li>
+  </ul>
+</figure>
+
 ## 選考の段階ごとに確かめること
 
 辞退の芽は、選考の途中で見つけて手を打ちます。段階ごとに確かめたいことを表にまとめます。

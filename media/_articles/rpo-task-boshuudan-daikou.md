@@ -47,6 +47,15 @@ serviceConfirm_neo: "募集区分・媒体と職種への対応、広告・送�
 
 八つのうち、一、三の最終判断と費用、八は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>母集団形成の中にある工程</strong><span>母集団形成を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「経路の選定」の案は外に出せるが、最終判断と費用は会社に残ることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、経路が媒体一つだけで、応募が来ないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

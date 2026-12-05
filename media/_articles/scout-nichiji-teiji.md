@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「候補者に考えさせている」ことと「枠を先に押さえていない」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日程で往復が増える構造</strong><span>日程の調整で往復が増えるのは、次の構造で起きます。</span></li>
+    <li><strong>一往復で決める提示の型</strong><span>日程を、一往復で決める提示の型です。</span></li>
+    <li><strong>候補の出し方</strong><span> 返信の翌日から三日以内に最初の候補。</span></li>
+  </ul>
+</figure>
+
 ## 一往復で決める提示の型
 
 日程を、一往復で決める提示の型です。

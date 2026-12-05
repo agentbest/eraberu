@@ -55,6 +55,16 @@ related: ["rpo-pdm-agent", "rpo-pdm-casual", "rpo-pdm-hiyou", "rpo-pdm-kyujin"]
 
 ケース課題を使うなら、面接の中で、自社の事業に近い題材を一緒に考える形を勧めます。たとえば「利用者からこんな要望が多く寄せられているが、開発の人手は限られている。どう考えるか」のような題材を出し、候補者の質問に答えながら進めます。候補者がどんな情報を求めるかを見ることで、根拠の集め方が分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接官の役割の分け方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>エンジニアの責任者</strong><span>技術の制約を理解して判断しているか、開発チームとの話し合いの進め方</span></li>
+    <li><strong>デザイナー</strong><span>利用者の視点をどう取り入れているか、デザインの判断にどう関わるか</span></li>
+    <li><strong>事業の責任者</strong><span>事業の目標とプロダクトの判断をどうつなげているか、数字の見方</span></li>
+    <li><strong>経営または最終面接官</strong><span>プロダクトの方向性への考え方、役割の範囲と権限のすり合わせ</span></li>
+  </ul>
+</figure>
+
 ## 面接官の役割の分け方
 
 プロダクトマネージャーは、エンジニア、デザイナー、事業の担当者、経営など、多くの関係者と働きます。面接でも、それぞれの立場から、一緒に働けるかを確かめます。

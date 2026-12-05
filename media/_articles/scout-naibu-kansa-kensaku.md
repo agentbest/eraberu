@@ -20,6 +20,16 @@ related: ["scout-naibu-kansa-bunmen", "scout-naibu-kansa-henshin-go", "scout-bac
 
 一行が決まると、検索で拾いたい経験もはっきりします。店舗の業務監査なら、多拠点の業務を見て回った経験が近い経験になります。内部統制の評価なら、評価の手順や文書化に関わった経験が近くなります。採用要件の整理は[内部監査の採用要件の作り方](/media/rpo-naibu-kansa-youken/)で扱っているので、要件が固まっていない場合は先にそちらを確かめてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜キーワードは監査の種類で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務監査</strong><span>業務監査、拠点監査、往査、監査計画、改善提案 ／ 対象の業務の種類と、拠点の数の多さ</span></li>
+    <li><strong>内部統制の評価</strong><span>内部統制、J-SOX、評価、文書化、運用テスト ／ 評価する側だったか、構築を支援する側だったか</span></li>
+    <li><strong>IT統制</strong><span>IT全般統制、システム監査、アクセス管理 ／ 監査の経験か、情報システムの運用の経験か</span></li>
+    <li><strong>子会社・海外の監査</strong><span>子会社監査、海外拠点、往査、英語 ／ 現地に出向いた経験か、書面での確認が中心か</span></li>
+  </ul>
+</figure>
+
 ## キーワードは監査の種類で分ける
 
 内部監査の候補者は、職務経歴書に書く言葉が監査の種類によって違います。一つの検索条件にすべての言葉を入れると、求める監査と違う人が混ざるため、監査の種類ごとに検索条件を分けて保存します。主な種類と、経歴に出やすい言葉を表にまとめます。

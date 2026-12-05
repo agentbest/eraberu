@@ -30,6 +30,15 @@ related: ["fukugyo-2kenme", "fukugyo-3nenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 構造の大半は、「周りと比べて急いでいる」ことです。一年目は、急がずに土台を作る時期です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一年目の経験の中身</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>型を作った</strong><span>文面の型、対象の基準、手順を、自分で設計した ／ 一年目にはほぼ無い。あれば売れる</span></li>
+    <li><strong>型に沿って動いた</strong><span>先輩の型に沿って、スカウトを送った、応募者に連絡した、日程を調整した、記録を書いた ／ 売れる。「型に沿って正確に動く」経験</span></li>
+    <li><strong>見ていた</strong><span>先輩の面接に同席した、会議で採用の議論を聞いた ／ 売れないが、二年目以降の理解の土台</span></li>
+  </ul>
+</figure>
+
 ## 一年目の経験の中身
 
 一年目にやったことを、「型を作った」「型に沿って動いた」「見ていた」の三つに分けます。副業で売れるのは、二つ目です。

@@ -45,6 +45,15 @@ serviceConfirm_manpower: "対象の検査・ATS、案内と未受検者対応、
 
 七つのうち、一と二の決定、六の判断、七の決まりは会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「使い方を決める」と「回す」を分ける</strong><span>適性検査の運用を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「結果の使い方の基準」が会社の側にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、応募が多く、受検案内と期限の管理と未受検者への連絡で人事の時間が取られているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

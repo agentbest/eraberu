@@ -44,6 +44,16 @@ serviceProfile: "operations"
 
 事前の質問がなかった場合は、多くの候補者が気にする話題（仕事の量、締切の時期、在宅の勤務、職場の雰囲気）について、会社の側から順に話します。「よく聞かれることをお話しします」と前置きすると、候補者は聞きにくかったことを聞けたと感じます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の中盤：一日の流れと扱う書類を見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一日の流れの説明</strong><span>仕事の量と、時間の使い方</span></li>
+    <li><strong>書類の例</strong><span>扱う書類の種類と、英語の使い方</span></li>
+    <li><strong>繁忙期の様子の説明</strong><span>締切が重なる時期の忙しさと、乗り越え方</span></li>
+    <li><strong>手順書や引き継ぎの資料</strong><span>仕事の覚え方と、支えの有無</span></li>
+  </ul>
+</figure>
+
 ## 面談の中盤：一日の流れと扱う書類を見せる
 
 面談の中盤では、貿易事務の担当者が一日の仕事の流れを話します。朝にメールを確かめ、受注の内容を確認し、書類を作り、フォワーダーに手配し、夕方に取引先へ書類を送る、といった流れを、具体的な場面とともに話します。忙しい日と落ち着いた日の違いも話すと、仕事の波が伝わります。

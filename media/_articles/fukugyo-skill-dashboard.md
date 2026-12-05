@@ -27,6 +27,15 @@ related: ["fukugyo-skill-ats-sekkei", "fukugyo-skill-spreadsheet", "fukugyo-skil
 
 ダッシュボードは、道具ではなく、「週に一度、決める人が見て、一つ決める」ための場です。場の設計が先で、画面は後です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作る前に決める三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>誰が見るか</strong><span>一人か、少人数。決める人と人事の担当 ／ 採用の責任者と人事の担当の二人</span></li>
+    <li><strong>いつ見るか</strong><span>曜日と時間。会議の冒頭など、既にある場に置く ／ 毎週月曜の採用の打ち合わせの最初の五分</span></li>
+    <li><strong>何を見て何を決めるか</strong><span>三つの数字を見て、止まっている候補者の次の一歩を決める ／ KPIの件数を先週と比べ、止まっている候補者の担当に次の一歩を振る</span></li>
+  </ul>
+</figure>
+
 ## 作る前に決める三つ
 
 | 決めること | 中身 | 例 |

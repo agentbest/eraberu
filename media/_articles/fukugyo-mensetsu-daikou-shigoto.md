@@ -56,6 +56,16 @@ related: ["fukugyo-mensetsu-daikou-fukugyo", "fukugyo-mensetsu-daikou-hajimekata
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜第2週以降：進行・記録・評価の整理・週次の報告</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接前の準備（応募書類を読み、型の項目ごとに掘る点を決める）</strong><span>面接ごとに、直前ではなく前日まで ／ 応募書類を読まずに入り、書いてあることを聞く</span></li>
+    <li><strong>記録（事実・所感・確認が要る点。項目ごと。面接中にほぼ埋める）</strong><span>面接中と直後 ／ 後回しにして事実が所感に置き換わる</span></li>
+    <li><strong>評価の整理を渡す（項目ごとの事実、所感、確認が要る点。決定は会社）</strong><span>面接の当日か翌日まで ／ 「通過でよいと思います」と決定に踏み込む</span></li>
+    <li><strong>次の連絡の担当への引き渡し（候補者から出た質問、伝えた次の連絡の時期）</strong><span>整理と同時に ／ 候補者が放置される</span></li>
+  </ul>
+</figure>
+
 ## 第2週以降：進行・記録・評価の整理・週次の報告
 
 第2週から面接に出ます。ここからは、進める、聞く、記録する、整理を渡す、の繰り返しです。

@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "対象ツールへの対応、自動化の構築・保�
 
 **この六つは、判断が絡まず繰り返しが多い作業です**。自動化の効果が見えやすい。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自動化しやすい作業</strong><span>候補者が空いている時間を選べる形にする。</span></li>
+    <li><strong>効果が大きい順</strong><span>往復のやりとりが最も多く、時間もかかる工程です。</span></li>
+    <li><strong>自動化が向かない場面</strong><span>定型で送ることはできますが、選考に時間を割いた候補者への連絡は、文面の質が印象に残ります。</span></li>
+  </ul>
+</figure>
+
 ## 効果が大きい順
 
 **一.日程調整**。往復のやりとりが最も多く、時間もかかる工程です。**候補者と面接官の両方の予定を合わせる作業が減ります**。

@@ -62,6 +62,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務と計画を整理し、契約の実態を確認する</strong><span>作品・公演等の計画がある場合は、確定した部分と見込みを分け、役割、担当期間、必要な技能と体制を整理します。</span></li>
+    <li><strong>採用実務と、制作・入社後の支出を分ける</strong><span>採用経路を比較するための費用と、総予算に必要な支出を区別します。</span></li>
+    <li><strong>勤務と発注の条件は、専門確認に必要な範囲を整理する</strong><span>厚生労働省の上限規制の案内は、時間外労働の原則に加え、特別な事情がある場合の年上限、休日労働を含む単月・複数月の条件等を示しています。</span></li>
+  </ul>
+</figure>
+
 ## 採用実務と、制作・入社後の支出を分ける
 
 採用経路を比較するための費用と、総予算に必要な支出を区別します。代行へ頼んでも、作品や職務情報の確認、評価や採否承認等の社内作業が残る場合があります。減る時間だけでなく、準備・管理と引き継ぎに必要な時間も確認します。

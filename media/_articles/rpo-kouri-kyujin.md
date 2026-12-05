@@ -28,6 +28,16 @@ serviceProfile: "attraction"
 
 表は一般的な傾向の例で、同じ業態でも会社や店の形によって違います。自社の店で、一日の時間を何にどれくらい使っているかを店長に聞き、仕事の中心を書き出すと、求人票に書く中身が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業態によって仕事の中心が違うことを書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>食品スーパー</strong><span>品出し、鮮度の管理、売場の維持 ／ 接客より、商品と売場を整える時間が長いこと</span></li>
+    <li><strong>ドラッグストア</strong><span>品出し、レジ、商品の相談への対応 ／ 医薬品の扱いに関わる決まりがあること</span></li>
+    <li><strong>衣料品の店</strong><span>お客様への提案、売場の見せ方 ／ 提案の力と、売場づくりの工夫が求められること</span></li>
+    <li><strong>家電の店</strong><span>商品の説明、購入の相談、配送や設置の手配 ／ 商品の知識を学び続ける仕事であること</span></li>
+  </ul>
+</figure>
+
 ## 店舗の仕事の幅を書く
 
 小売の店舗の仕事は、接客だけではありません。品出し、在庫の管理、発注、売場づくり、売上の数字の確認、スタッフのシフトの作成など、さまざまな仕事があります。社員として働く場合は、これらの仕事を段階的に任されていくことが多いです。

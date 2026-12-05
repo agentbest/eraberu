@@ -22,6 +22,16 @@ related: ["rpo-pdm-agent", "rpo-pdm-hiyou", "rpo-pdm-kyujin", "rpo-pdm-mensetsu"
 
 会社の側が「まずは会社を知ってもらう場」と考えて、事業の沿革や組織図の説明に時間を使うと、候補者が知りたいことに届かないまま時間が終わります。面談の目的を、会社の説明ではなく候補者の確認に答えることに置き直すと、準備する中身が変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の前に、話せる範囲を社内で決めておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ロードマップ</strong><span>今期に重視しているテーマと、その理由 ／ 具体的な機能の計画と時期</span></li>
+    <li><strong>事業の数字</strong><span>伸びている指標と、伸び悩んでいる指標の種類 ／ 実際の数値と推移</span></li>
+    <li><strong>プロダクトの課題</strong><span>課題の種類と、これまで試したこと ／ 課題の背景にある社内の事情</span></li>
+    <li><strong>意思決定の仕組み</strong><span>誰が最終判断をするかと、その流れ ／ 過去に判断が割れた具体的な事例</span></li>
+  </ul>
+</figure>
+
 ## 面談の前に、話せる範囲を社内で決めておく
 
 プロダクトマネージャーとの面談では、ロードマップ、事業の数字、プロダクトの課題といった、ふだん社外に出さない話題に触れることが多くなります。その場で出す・出さないを判断すると、話し手によって答えがぶれたり、言ってはいけないことまで話してしまったりします。面談の前に、話せる範囲を社内で決めておきます。

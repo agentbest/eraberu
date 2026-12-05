@@ -55,6 +55,15 @@ Greenでスカウトを送っても返信が少ないとき、まず考えがち
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す点二：「気になる」「会いたい」「スカウト」の順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>気になる</strong><span>メッセージなしで興味と求人を伝える。回数の制限なし ／ 広く興味を伝え、自社を知ってもらう入口</span></li>
+    <li><strong>会いたい</strong><span>「気になる」を送ってきた求職者に面談を打診する ／ 自社に興味を示した人と、まず面談で話す</span></li>
+    <li><strong>スカウト</strong><span>メッセージを送る。求職者の次の行動は応募 ／ 「会いたい」に反応がなかった人への追いかけ</span></li>
+  </ul>
+</figure>
+
 ## 見直す点二：「気になる」「会いたい」「スカウト」の順番
 
 二つ目は、声のかけ方の順番です。Greenには、「気になる」「会いたい」「スカウト」の三つの声のかけ方があります。

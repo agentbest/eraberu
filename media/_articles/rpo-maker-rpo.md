@@ -38,6 +38,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 四つのうち、代行で解決できるのは母集団形成と速さで、要件と見極めと勤務地の判断は社内の関わりが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜メーカー業界の採用が難しい四つの理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種の型で経路と要件が違う</strong><span>技術職（設計・生産技術・品質・研究開発）はスカウトと紹介、現場職（製造・保全）は掲載型と地域の経路、事務職は掲載型。同じ代行で全部は回らない ／ 職種の型ごとに代行の型が要る</span></li>
+    <li><strong>勤務地で候補者が絞られる</strong><span>工場や拠点が地方にあり、通える範囲か転居できる人に限られる ／ 母集団が小さい。地域の経路と、転居の条件を先に出す必要</span></li>
+    <li><strong>製品と工程の知識が要件に入る</strong><span>「〇〇の製品の〇〇の工程」の経験が必須になり、代行が経歴の言葉に直しにくい ／ 要件の整理に社内の技術者の時間が要る</span></li>
+    <li><strong>採用の担当が兼務</strong><span>総務や人事が採用も見ていて、返事と日程が遅れる ／ 一次対応と日程を外に出すと効きやすい</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 任せられるか | 理由 |

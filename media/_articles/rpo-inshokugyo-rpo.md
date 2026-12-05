@@ -54,6 +54,15 @@ serviceCheckedAt: "2026-11-15"
 
 応募や面接の数は、集計期間・分母・進行中の件数を併記します。入職直後の人と長期間勤務した人を同じ観察期間の定着実績として比べないようにします。[飲食業の採用課題](/media/rpo-inshokugyo-kadai/)も、相談前の整理に使えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店舗ごとの記録から依頼したい仕事を探す</strong><span>まず同じ期間・店舗・職務・雇用形態・媒体で記録をそろえます。</span></li>
+    <li><strong>作成・実行・評価・承認・通知を分ける</strong><span>社内か社外かだけを決めると、外部が作った原稿を誰も承認しない、面接記録はあるのに採否が決まらない、といった受渡しが残ります。</span></li>
+    <li><strong>連絡と面接枠は実際に守れる運用へ</strong><span>応募への連絡は、受付時間・稼働時間・返信までの起点と終点を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 作成・実行・評価・承認・通知を分ける
 
 社内か社外かだけを決めると、外部が作った原稿を誰も承認しない、面接記録はあるのに採否が決まらない、といった受渡しが残ります。工程ごとに次を明記します。

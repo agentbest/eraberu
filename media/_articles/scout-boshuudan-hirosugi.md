@@ -43,6 +43,14 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「絞る基準が言葉になっていない」ことです。言葉にすれば、担当者が替わっても同じ絞りができます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「絞る」と「順番をつける」の違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>絞る</strong><span>「送らない人」を決める。要件を満たさない人、送ってはいけない人、活動していない人を外す ／ 母集団が「送ってよい人」になる</span></li>
+    <li><strong>順番をつける</strong><span>「送ってよい人」の中で、先に送る人を決める。要件への近さ、転職の動きの見え方、返信が来やすい層 ／ 枠の範囲で、上から送る</span></li>
+  </ul>
+</figure>
+
 ## 「絞る」と「順番をつける」の違い
 
 広い母集団を扱うとき、二つの作業を分けます。

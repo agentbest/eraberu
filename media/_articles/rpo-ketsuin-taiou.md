@@ -82,6 +82,15 @@ serviceConfirm_caster: "引き継ぐ求人・媒体、応募者対応と日程�
 
 「同じ人を採る」は、この全部を一人で担える人を探すことです。市場にいません。分ければ、それぞれに合った埋め方があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜埋め方の三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内部で埋める</strong><span>判断の役割、関係が要る役割、汎用の作業 ／ 埋める人の負担を、範囲と期限で明確に。埋める人の元の仕事を、誰かが引き取る</span></li>
+    <li><strong>外から採る</strong><span>専門の役割、継続する役割、内部に担える人がいない役割 ／ 「辞める人と同じ人」ではなく、「この役割の人」を採る。要件は役割から</span></li>
+    <li><strong>一時的に外に出す</strong><span>単発の役割、専門の作業、外から採れるまでのつなぎ ／ 業務委託、副業、派遣、採用代行。契約の形と法令上の扱いは専門家に確認。「一時的」の期限を決める</span></li>
+  </ul>
+</figure>
+
 ## 埋め方の三つ
 
 役割ごとに、三つの埋め方を並べます。

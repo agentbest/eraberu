@@ -40,6 +40,15 @@ serviceConfirm_neo: "質問・評価シートだけの依頼可否、社内面�
 
 構造が揃っていなければ、面接官を研修しても、ばらつきは残ります。「見る目」を揃えるのではなく、「見る対象と基準と記録」を揃えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ばらつきが起きる構造</strong><span>評価のばらつきは、次の構造で起きます。</span></li>
+    <li><strong>観点を揃える</strong><span>最初に揃えるのは、「何を見るか」です。</span></li>
+    <li><strong>通す基準を書面にする</strong><span>観点が揃っても、「どこで通すか」が揃っていなければ、判定はばらつきます。</span></li>
+  </ul>
+</figure>
+
 ## 観点を揃える
 
 最初に揃えるのは、「何を見るか」です。

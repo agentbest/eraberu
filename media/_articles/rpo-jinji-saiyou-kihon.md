@@ -43,6 +43,15 @@ serviceConfirm_helpyou: "対象作業と件数、連絡文面・手順、管理�
 
 **要件が固まっていないまま母集団形成に進むと、来る候補者が毎回変わります**。まず一番目を固めるのが順番になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の工程</strong><span>採用という言葉のなかに、性質の違う作業が入っています。</span></li>
+    <li><strong>最初にやること</strong><span>使っている媒体、契約している紹介会社</span></li>
+    <li><strong>優先順位</strong><span>時間が限られている場合、何を優先するか。</span></li>
+  </ul>
+</figure>
+
 ## 最初にやること
 
 **一.現状を把握する**

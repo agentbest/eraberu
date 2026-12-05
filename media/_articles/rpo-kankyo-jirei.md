@@ -20,6 +20,16 @@ related: ["rpo-kankyo-kadai", "rpo-kankyo-boshuudan", "rpo-kankyo-kyujin", "rpo-
 
 この想定例では、収集運搬のドライバーと、選別施設の作業者を募集しています。人事の専任者はおらず、総務の担当者が他の仕事と兼ねて採用を見ています。応募が来ても連絡が遅れがちで、現場の責任者は面接に時間を取りにくい状態です。外部には、求人の作成と掲載の運用、応募者への連絡、面接と見学の日程調整を任せることを考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼前の段階：材料と要件がそろっているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種ごとの要件</strong><span>ドライバーと選別作業者で、必須の資格と歓迎する経験が分かれている ／ 「現場スタッフ」の一つの要件しか無い</span></li>
+    <li><strong>一日の流れ</strong><span>始業から終業までの流れを現場の責任者が書いている ／ 外部が想像で流れを書いている</span></li>
+    <li><strong>安全と設備の情報</strong><span>使う設備、保護具、安全教育の内容が文章になっている ／ 「安全第一」の一言だけ</span></li>
+    <li><strong>勤務条件</strong><span>始業時刻、休日の決まり方、繁忙期が書かれている ／ 面接で口頭で伝える前提になっている</span></li>
+  </ul>
+</figure>
+
 ## 依頼前の段階：材料と要件がそろっているか
 
 依頼の前に決めておくことは、職種ごとの要件と、求人に書く現場の材料です。ここが決まっていれば外部は作業を始められますが、決まっていないと外部は他の業界の求人を参考に書くしかありません。

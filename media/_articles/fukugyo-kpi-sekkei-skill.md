@@ -29,6 +29,15 @@ related: ["fukugyo-ats-skill", "fukugyo-data-skill", "fukugyo-fasiritation", "fu
 
 場面の要点は、「上長への報告の材料が要る」ことが、依頼側の担当者にとって最も切実だということです。担当者は、上長に「採用はどうか」と聞かれ、数字で答えたいのに答えられません。KPIは、採用を良くする道具である前に、担当者が社内で説明する道具です。担当者が使える形にすることが、設計の第一の条件です。依頼側の型の有無は[どんな会社から依頼が来るのか](/media/fukugyo-qa-11/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>KPI設計が求められる場面</strong><span>副業の担当者にKPIの設計が求められるのは、依頼側に型が無いか、型が使われていないときです。</span></li>
+    <li><strong>工程で分けて出口を数える</strong><span>採用のKPIは、採用を工程に分け、各工程の出口を数えるところから始めます。</span></li>
+    <li><strong>測れる指標だけを置く理由</strong><span>指標の候補は多くありますが、置くのは「依頼側の記録で毎月測れるもの」だけです。</span></li>
+  </ul>
+</figure>
+
 ## 工程で分けて出口を数える
 
 採用のKPIは、採用を工程に分け、各工程の出口を数えるところから始めます。

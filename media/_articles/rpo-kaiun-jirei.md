@@ -20,6 +20,15 @@ related: ["rpo-kaiun-boshuudan", "rpo-kaiun-kadai", "rpo-kaiun-kyujin", "rpo-kai
 
 想定例Aは、陸上の運航管理職を他業界の経験者から採りたいケースです。想定例Bは、海上職の応募者との連絡が追いつかないケースです。どちらも、社内の採用担当者が他の業務と兼務している状態を前提にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>この記事で使う想定例の前提</strong><span>ここで使う想定例は、陸上職と海上職の両方を募集している海運会社を想定した、一般化した例です。</span></li>
+    <li><strong>機能しやすい条件・機能しにくい条件</strong><span>まず、二つの想定例に共通する条件を表に並べます。</span></li>
+    <li><strong>想定例A：陸上の運航管理職を他業界から採る</strong><span>この想定例では、運航管理職の求人を出しても、業界内の経験者からの応募が少なく、物流や商社の経験者に広げたいと考えています。</span></li>
+  </ul>
+</figure>
+
 ## 機能しやすい条件・機能しにくい条件
 
 まず、二つの想定例に共通する条件を表に並べます。左の列が機能しやすい状態、右の列が機能しにくい状態です。どちらか一方に完全に当てはまる会社は少なく、多くは項目ごとに混ざっています。

@@ -48,6 +48,16 @@ serviceCheckedAt: "2026-11-16"
 
 保有資格や経験についてプロフィールに記載があっても、今回必要な条件をすべて満たすと判断したことにはなりません。勤務地も、現在の居住地だけで通勤可否を確定せず、本人の示す希望等を確認します。媒体で検索できる項目と、その項目を今回使う理由は分けて検討してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜個別化は、確認できる経歴と仕事の接点を書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当業務の記載</strong><span>今回のどの業務と接点があるか ／ 同じ施設種別だから独り立ちできると断定する</span></li>
+    <li><strong>他職種での職務経験</strong><span>話を聞きたい具体的な経験と、今回の仕事の説明 ／ 職種名だけで介助の能力があると判断する</span></li>
+    <li><strong>勤務条件の希望</strong><span>今回提示できる条件と、確認したい差異 ／ 本人の事情や制約を想像して決める</span></li>
+    <li><strong>研修・資格の記載</strong><span>今回確認が必要な条件と照会の流れ ／ 研修修了だけで配置等に適合すると断定する</span></li>
+  </ul>
+</figure>
+
 ## 個別化は、確認できる経歴と仕事の接点を書く
 
 | 確認できたこと | 文面で扱う内容 | 避ける広げ方 |

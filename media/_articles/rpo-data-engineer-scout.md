@@ -29,6 +29,16 @@ related: ["rpo-data-engineer-agent", "rpo-data-engineer-boshuudan", "rpo-data-en
 
 どのきっかけを想定するかは、候補者のプロフィールからある程度読み取れます。依頼への対応の経験が多く書かれている人、設計の見直しに関わった経験を強調している人など、書き方から関心のありかを推し量り、訴求を選びます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜転職を考えるきっかけから訴求を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼への対応に追われ、仕組みを作れない</strong><span>依頼の窓口と優先順位の決め方、作る仕事に使える時間の考え方 ／ 「データ活用を推進する重要なポジション」</span></li>
+    <li><strong>設計を自分で決められない</strong><span>道具や構成を選ぶ権限の範囲、最近の見直しの例 ／ 「モダンな技術スタック」</span></li>
+    <li><strong>作ったデータが使われているか分からない</strong><span>データを使う人と用途、使われ方を知る機会 ／ 「データドリブンな組織」</span></li>
+    <li><strong>品質の問題の責任だけを負わされる</strong><span>品質を誰がどう見ているか、問題が起きたときの体制 ／ 「裁量が大きく、何でも任せられる」</span></li>
+  </ul>
+</figure>
+
 ## 外しやすい訴求に共通すること
 
 外しやすい訴求には、三つの共通点があります。一つ目は、どの会社でも書ける言葉であることです。二つ目は、確かめる方法が無いことです。三つ目は、仕事の良い面だけを書き、候補者が気にする面に触れていないことです。

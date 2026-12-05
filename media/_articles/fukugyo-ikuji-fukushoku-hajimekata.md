@@ -26,6 +26,15 @@ related: ["fukugyo-ikuji-fukushoku-fukugyo", "fukugyo-ikuji-fukushoku-teian", "f
 
 表で伝えたいのは、復職の直後に急いで副業を始めないことです。子どもの体調の変化や園からの連絡など、予定外のことが起きやすい時期に副業を重ねると、本業と副業の両方で約束を守りにくくなります。最初の1件を受けるのは、一日の流れが見えてからでも遅くありません。子育てとの両立の考え方は[子育てと副業を両立する](/media/fukugyo-kodomo/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜復職の段階によって、副業を考える時期は変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>復職の前</strong><span>生活の形がまだ決まっておらず、本業の働き方も確定していない ／ 規定を確かめ、経験の棚卸しをする準備の時期にする</span></li>
+    <li><strong>復職の直後</strong><span>本業の仕事の勘と、家庭の新しい生活の両方に慣れる途中 ／ 副業は始めず、本業と生活を整えることを優先する</span></li>
+    <li><strong>落ち着いてきた時期</strong><span>本業と家庭の一日の流れが見え、使える時間が分かってきた ／ 稼働の枠が決まった仕事を一つ受ける時期にする</span></li>
+  </ul>
+</figure>
+
 ## 規定の確認：復職後の勤務形態と副業の関係
 
 始める前に、本業の就業規則と兼業の規定を読みます。副業が届出制か許可制か、同業や取引先との関わりを制限しているかは、会社によって異なります。規定の読み方は[就業規則で副業がどう扱われるか](/media/fukugyo-law-shugyo-kisoku/)に整理しています。

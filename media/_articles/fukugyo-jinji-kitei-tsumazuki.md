@@ -29,6 +29,15 @@ related: ["fukugyo-jinji-kitei-fukugyo", "fukugyo-jinji-kitei-hajimekata", "fuku
 
 表のとおり、受けやすいのは見直しの前後の工程です。条文そのものに触れる工程は専門家に任せ、受ける側はそこに渡す材料を整えます。就業規則の作成や変更に関わる仕事の全体像は[就業規則の整備の副業案件](/media/fukugyo-shugyo-kisoku-fukugyo/)に、社会保険労務士の業務の考え方は[社会保険労務士の副業](/media/fukugyo-sharoushi-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「見直し」という依頼の中身を分ける</strong><span>人事規程の見直しという依頼には、いくつもの工程が含まれています。</span></li>
+    <li><strong>条文の書き換えを頼まれる</strong><span>論点の整理まで進むと、依頼側から「この方針で条文も直してもらえませんか」と頼まれることがあります。</span></li>
+    <li><strong>労働条件の変更にあたる論点を軽く扱う</strong><span>規程の見直しでとくに注意が要るのは、見直しの結果、社員の労働条件が下がる方向に変わる場合です。</span></li>
+  </ul>
+</figure>
+
 ## 条文の書き換えを頼まれる
 
 論点の整理まで進むと、依頼側から「この方針で条文も直してもらえませんか」と頼まれることがあります。条文の言い回しを整えるくらいなら簡単だと感じるかもしれませんが、規程の条文は一語の違いで解釈が変わり、ほかの規程や法令との関係にも影響します。報酬を得て他社の就業規則を作成し変更することは、社会保険労務士の業務に触れる場合があると整理されています。

@@ -38,6 +38,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜受ける範囲を三つに分けて見積もる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>確認の仕組み</strong><span>在留カードの確認の手順、在留資格と仕事の中身の照らし合わせ、更新期限の管理表 ／ 在籍者が多い、在留資格の種類が多い</span></li>
+    <li><strong>届出の段取り</strong><span>雇い入れ・離職のときの届出の流れを決め、社内の担当が出せるようにする ／ 拠点が複数ある、入退社が多い</span></li>
+    <li><strong>受け入れ体制</strong><span>雇用契約や就業規則の要点の説明資料、生活面の相談先の整理、社内向けの案内 ／ やさしい日本語や母語の資料が要る</span></li>
+  </ul>
+</figure>
+
 ## 受ける範囲を三つに分けて見積もる
 
 外国人雇用の労務は、大きく次の三つに分けると見積もりやすくなります。時間を工程ごとに出し、自分の時間単価を掛けて合計してください。時間単価の決め方は[本業の年収と副業単価の関係](/media/fukugyo-honnngyou-hikaku/)を参考にしてください。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「依頼が増えて未合意の追加稼働が発生する」状態がいつから起きたかを調べます。最終正常時点以降の記録を「残時間と締切が近いタスク」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>依頼が増えて未合意の追加稼働が発生する</span></li>
+    <li><strong>状況の照合</strong><span>残時間と締切が近いタスク</span></li>
+    <li><strong>復旧した状態</strong><span>追加の着手前に可否と優先順位が記録される</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「今月の必須作業と翌月へ回せる作業をすり合わせる」を行い、処理結果を確認してから範囲を広げます。

@@ -29,6 +29,15 @@ related: ["fukugyo-jisseki-shimeshikata", "fukugyo-agent-keiken", "fukugyo-daiki
 
 転職用の職務経歴書を送ると、依頼側は「経歴は分かったが、うちに何をしてくれるのか」で止まります。副業用は、「うちの課題に、こう効く」が最初に見える形にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>転職用との違い</strong><span>転職用と副業用の職務経歴書は、次の点で違います。</span></li>
+    <li><strong>副業用の構成</strong><span>副業用の職務経歴書は、次の順で構成します。</span></li>
+    <li><strong>書き方の要点</strong><span>副業用の職務経歴書を書くときの要点です。</span></li>
+  </ul>
+</figure>
+
 ## 副業用の構成
 
 副業用の職務経歴書は、次の順で構成します。

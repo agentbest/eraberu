@@ -23,6 +23,16 @@ serviceProfile: "scout"
 
 送る相手を絞る理由は、工数を減らすことだけではありません。送る相手が絞れていれば、一通ごとに候補者の経歴に触れる時間が取れ、文面が具体的になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜文面では、働き方より仕事を先に書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一番目</strong><span>候補者の経歴のどこに関心を持ったか ／ なぜ自分に声がかかったかを伝える</span></li>
+    <li><strong>二番目</strong><span>任せたい仕事の中身 ／ 仕事に関心を持つ人からの返信を得る</span></li>
+    <li><strong>三番目</strong><span>リモートでの働き方の実態 ／ 働き方の期待と実態のずれを減らす</span></li>
+    <li><strong>四番目</strong><span>面談の案内 ／ オンラインで気軽に話せることを伝える</span></li>
+  </ul>
+</figure>
+
 ## 文面では、働き方より仕事を先に書く
 
 フルリモートの会社のスカウトの文面で、フルリモートであることを最初に大きく書くと、働き方に惹かれた返信が増えます。それ自体は悪いことではありませんが、仕事の中身への関心が薄いまま面談に進むと、選考の途中で辞退が増えたり、入社後に仕事が合わずに辞めたりすることがあります。

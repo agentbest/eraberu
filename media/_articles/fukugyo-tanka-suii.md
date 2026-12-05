@@ -39,6 +39,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの移り変わりのパターン</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業から設計へ</strong><span>決められた手順で作業をする ／ 手順そのものをつくる ／ 作業の時間 → 仕組みの価値</span></li>
+    <li><strong>時間払いから成果物へ</strong><span>使った時間で報酬を受ける ／ 渡す成果物で報酬を受ける ／ 時間 → 成果物の価値</span></li>
+    <li><strong>単発から継続へ</strong><span>一つの作業を一回だけ受ける ／ 月の伴走として続けて受ける ／ 一回の作業 → 続く関係の価値</span></li>
+    <li><strong>実務から相談へ</strong><span>実務を担う ／ 判断の相談に乗る ／ 手を動かす時間 → 判断の質</span></li>
+  </ul>
+</figure>
+
 ## パターン一：作業から設計へ
 
 始めのころは、応募者への連絡や日程調整など、依頼先が決めた手順で作業を受けます。作業を続ける中で、手順の無駄や抜けに気づいたら、改善の提案をします。提案が採用されると、次は手順そのものをつくる仕事を頼まれるようになります。

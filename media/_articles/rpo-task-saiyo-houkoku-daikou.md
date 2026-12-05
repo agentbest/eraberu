@@ -47,6 +47,15 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>代行に出せる工程と出せない工程</strong><span>代行に出しやすいのは、数字の集計と資料づくりです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>使っている媒体や紹介会社が多く、数字を集めるだけで時間がかかっている場合は、代行に出す意味が大きくなります。</span></li>
+    <li><strong>代行に出さないほうがよい状況</strong><span>採用の人数が少なく、報告が「今月は何人応募があり、何人面接した」程度で足りるなら、代行に出す必要は薄いでしょう。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出したほうがよい状況
 
 使っている媒体や紹介会社が多く、数字を集めるだけで時間がかかっている場合は、代行に出す意味が大きくなります。担当者が報告の準備に追われて、数字を読んで次の手を考える時間が無いなら、集計を外に出して、考える時間をつくるほうがよいと考えます。

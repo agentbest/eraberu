@@ -29,6 +29,15 @@ serviceProfile: "scout"
 
 送る相手を分けておくと、文面を三つの型で用意すればよくなり、一通ごとに一から書く手間が減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送る相手を、経歴の種類で三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>海外の実務経験がある国内在住の人</strong><span>経験を生かせる仕事があること ／ 海外に行く頻度や期間 ／ 担う範囲と、出張や駐在の見込み</span></li>
+    <li><strong>海外に住んでいて帰国を考えている人</strong><span>日本に戻っても海外と関わる仕事ができること ／ 帰国の時期と、日本での働き方 ／ 入社の時期の相談ができるか</span></li>
+    <li><strong>日本に住む外国籍の人</strong><span>母国や語学を生かせる仕事があること ／ 在留資格や、日本の職場での扱い ／ 任せたい仕事と、受け入れの体制</span></li>
+  </ul>
+</figure>
+
 ## 文面では、進出の段階を正直に書く
 
 海外進出中の会社のスカウトで気をつけたいのは、進出の段階を実際より進んで見せないことです。拠点を立ち上げたばかりなのに、海外の事業が軌道に乗っているかのように書くと、面談で実態を知った候補者が離れていきます。

@@ -49,6 +49,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種の型ごとに費用の物差しを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施工管理</strong><span>スカウト、人材紹介 ／ 受けられない現場の利益、断った工事の数</span></li>
+    <li><strong>技能職</strong><span>地域の経路、学校、知人の紹介、ハローワーク ／ 協力会社に頼んだ場合の費用、工期の遅れ</span></li>
+    <li><strong>設計</strong><span>人材紹介、学校 ／ 外部の設計事務所に頼んだ場合の費用</span></li>
+    <li><strong>事務</strong><span>求人広告 ／ 現場の人が事務を兼ねている時間</span></li>
+  </ul>
+</figure>
+
 ## 職種の型ごとに費用の物差しを分ける
 
 建設業界の採用は、職種の型によって使う経路も比べる相手も違います。

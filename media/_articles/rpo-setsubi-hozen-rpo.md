@@ -24,6 +24,15 @@ related: ["rpo-setsubi-hozen-boshuudan", "rpo-setsubi-hozen-youken", "rpo-setsub
 
 これらは、保全の責任者が当たり前に知っていることですが、外部の担当者や人事には見えにくい部分です。伝えないまま探すと、経験の中身が合わない人が上がってきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>設備保全の採用で、外部に伝えにくいこと</strong><span>設備保全の採用で外部に伝えにくいのは、次のような点です。</span></li>
+    <li><strong>外部に渡す「設備と保全の一覧」</strong><span>外部に渡す説明は、次の項目を一枚にまとめると使いやすくなります。</span></li>
+    <li><strong>工程ごとの任せ方</strong><span>採用の工程を、外部が担える範囲と社内が持つ判断に分けて並べます。</span></li>
+  </ul>
+</figure>
+
 ## 外部に渡す「設備と保全の一覧」
 
 外部に渡す説明は、次の項目を一枚にまとめると使いやすくなります。

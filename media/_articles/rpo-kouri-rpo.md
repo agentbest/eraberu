@@ -80,6 +80,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 「当日の返事の体制」が、小売で最も詰まります。店長に残したまま代行を使っても、返事の遅さで流れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜店舗と本部で代行の型が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店舗のパート・アルバイト</strong><span>地域の媒体の運用、一次対応（当日の返事、日程）、記録 ／ 店長の見極め、シフト、受け入れ。販売スタッフの採用要件の作り方</span></li>
+    <li><strong>店舗の正社員・店長候補</strong><span>掲載型とスカウトの母集団形成、一次対応 ／ 登用の判断、見極め</span></li>
+    <li><strong>本部（バイヤー・企画・店舗開発）</strong><span>スカウトと紹介の母集団形成、一次対応 ／ 部門の責任者の要件と見極め</span></li>
+    <li><strong>本部（管理・事務）</strong><span>掲載型、一次対応 ／ 部門の責任者の見極め</span></li>
+  </ul>
+</figure>
+
 ## 店舗と本部で代行の型が違う
 
 | 型 | 代行に向く工程 | 社内に残す度合い |

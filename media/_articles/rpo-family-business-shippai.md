@@ -56,6 +56,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>結果と実施状況を、同じ条件の記録で見る</strong><span>応募が少ない、面接に進まない、採否が決まらない、内定後に辞退される、入社後に離れる、を分けて見ます。</span></li>
+    <li><strong>基準のずれは、職務と確認方法へ戻って点検する</strong><span>「いい人」「雰囲気が合う」等の言葉が出た場合は、今回の仕事に必要な適性・能力とどう関係するかを確認します。</span></li>
+    <li><strong>変更が続く場合は、承認と適用の履歴を確認する</strong><span>要件や条件の変更自体を、すべて失敗や気まぐれと扱いません。</span></li>
+  </ul>
+</figure>
+
 ## 基準のずれは、職務と確認方法へ戻って点検する
 
 「いい人」「雰囲気が合う」等の言葉が出た場合は、今回の仕事に必要な適性・能力とどう関係するかを確認します。経営者の好みだけを採用基準へ置き換えず、担当業務、必要技能と時期、支援体制から条件を整理します。

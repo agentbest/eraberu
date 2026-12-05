@@ -29,6 +29,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 違いの要点は、「面談で決めたことを、担当と一緒に運用に落とす」場だということです。面談の相手が経営者で、日々の担当が別の人なら、担当は面談の内容を知らないことがあります。初回打ち合わせで、担当と一緒に確認し直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談と初回打ち合わせの違い</strong><span>二つの場は目的が違うので、聞くことも決めることも違います。</span></li>
+    <li><strong>事前の準備</strong><span>初回打ち合わせの前に、自分の側で用意するものを整理します。</span></li>
+    <li><strong>当日の進行と、八つの確認項目</strong><span>初回打ち合わせの進行を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 事前の準備
 
 初回打ち合わせの前に、自分の側で用意するものを整理します。

@@ -60,6 +60,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜要件の課題：工事の型と規模が言葉になっていない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「施工管理の経験五年以上」</strong><span>「〇〇の工事（建築・土木・設備・改修など）の〇〇の規模で、〇〇（工程・安全・品質・原価）を担った経験」（年数は歓迎に）</span></li>
+    <li><strong>「一級の資格」だけ</strong><span>資格は区分（必須・取得の支援・歓迎）で。担った範囲を必須に</span></li>
+    <li><strong>「現場をまとめられる人」</strong><span>面接で確かめる項目に。「協力会社と工程で意見が分かれた件を合意まで持っていった場面」</span></li>
+  </ul>
+</figure>
+
 ## 要件の課題：工事の型と規模が言葉になっていない
 
 | ずれている要件 | 直した要件 |

@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **三番目が入っているレポートは多くありません**。ただ、ここがないと判断の材料としては足りません。数字を見て次を考えるのは発注側の仕事ですが、実務を担っている側の見立てがあると精度が上がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>レポートは三つの層で作る</strong><span>判断に使えるレポートは、次の三つが入っています。</span></li>
+    <li><strong>稼働の内訳をどう出してもらうか</strong><span>「採用支援業務」で一行にまとまった報告からは、何も分かりません。</span></li>
+    <li><strong>成果物の量を並記してもらう</strong><span>時間と量が並ぶと、時間あたりの処理量が出ます。</span></li>
+  </ul>
+</figure>
+
 ## 稼働の内訳をどう出してもらうか
 
 「採用支援業務」で一行にまとまった報告からは、何も分かりません。工程で割ってもらいます。

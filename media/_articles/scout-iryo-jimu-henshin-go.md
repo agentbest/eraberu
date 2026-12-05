@@ -27,6 +27,15 @@ serviceProfile: "scout"
 
 条件の確認の返信には、条件を具体的に答え、面談で詳しく話せることを伝えます。仕事の中身の確認の返信には、業務の担い方やシステムを答え、窓口を見てもらえることを伝えます。時期が未定の返信には、急がせずに情報を送り、時期を空けて連絡してよいかを聞きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜医療事務のスカウトへの返信に多い三つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条件の確認</strong><span>勤務の曜日や時間、給与を知りたい ／ 今の生活と両立できるか</span></li>
+    <li><strong>仕事の中身の確認</strong><span>レセプトは担当しますか、どのシステムですか ／ 経験を生かせるか、務まるか</span></li>
+    <li><strong>時期が未定</strong><span>今すぐではないが話は聞いてみたい ／ 情報を集めておきたい</span></li>
+  </ul>
+</figure>
+
 ## 最初の返信の型を用意しておく
 
 三つの型ごとに、最初の返信の型を用意しておくと、返事を早く送れます。型には、返信へのお礼、質問への答え、次の一歩の提案、を入れます。質問への答えは型の中に空欄を残し、候補者ごとに書き足します。

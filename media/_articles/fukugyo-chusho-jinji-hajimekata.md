@@ -47,6 +47,15 @@ related: ["fukugyo-chusho-jinji-fukugyo", "fukugyo-chusho-jinji-teian", "fukugyo
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴の見せ方：同じ規模の会社の言葉で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用ブランディングの強化</strong><span>求人を見た人に、会社の良さが伝わる書き方に直します</span></li>
+    <li><strong>選考プロセスの最適化</strong><span>応募から面接までの連絡が遅れない流れを作ります</span></li>
+    <li><strong>オンボーディングの設計</strong><span>入社した人が最初の週に困らない準備の一覧を作ります</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：同じ規模の会社の言葉で書く
 
 プロフィールや自己紹介は、同じ規模の会社の経営者が普段使う言葉で書きます。人事の専門用語や横文字は、中小企業の経営者には伝わりにくいことがあります。

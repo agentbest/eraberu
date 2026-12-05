@@ -47,6 +47,16 @@ related: ["fukugyo-skill-kensaku", "fukugyo-skill-list", "fukugyo-skill-scout-bu
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜テンプレートに入れる四つの要素</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受け取ったことの確認</strong><span>「ご返信ありがとうございます。〇〇についてのご質問ですね」 ／ 何に答えているか分からない</span></li>
+    <li><strong>答え</strong><span>型ごとの答え。答えられないなら「担当から改めて」 ／ 候補者が待たされる</span></li>
+    <li><strong>次の一歩</strong><span>面談の形、日程の取り方、資料の送付など、一つだけ ／ 会話が止まる</span></li>
+    <li><strong>期限</strong><span>「〇日までに」「〇営業日以内に」 ／ 待つ側が不安になる。担当者も忘れる</span></li>
+  </ul>
+</figure>
+
 ## テンプレートに入れる四つの要素
 
 | 要素 | 書くこと | 無いと起きること |

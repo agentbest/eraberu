@@ -26,6 +26,16 @@ related: ["fukugyo-gaikokujin-saiyo-tantou-teian", "fukugyo-gaikokujin-saiyo-tan
 
 候補者の情報は、特に慎重に扱います。外国籍の候補者の情報には、在留の状況や家族の事情など、配慮が必要なものが含まれます。本業で知った候補者の情報は副業に持ち込まず、副業で依頼側の候補者の情報を見る場合も、必要な範囲に限ります。分け方は[案件ごとの情報の分け方](/media/fukugyo-jouhou-bunri/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴を「会社側の準備」の言葉に置き換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>外国籍の候補者に向けた募集をしてきた</strong><span>言葉や前提の違う相手に伝わる求人の書き方を整える ／ やさしい日本語や英語を意識した求人票の案</span></li>
+    <li><strong>面接で働き方の前提をすり合わせてきた</strong><span>面接で確かめることと、伝えておくことを決める ／ 面接で確かめる項目の一覧</span></li>
+    <li><strong>入社後の生活や職場への受け入れを支えてきた</strong><span>入社前後に誰が何をするかの段取りを決める ／ 受け入れの段取り表</span></li>
+    <li><strong>現場の上司や同僚との橋渡しをしてきた</strong><span>受け入れる職場の側の準備を整える ／ 職場向けの説明資料の骨子</span></li>
+  </ul>
+</figure>
+
 ## 経歴を「会社側の準備」の言葉に置き換える
 
 外国人採用の担当の経歴は、「入管の手続きに詳しい」と見られやすい一方で、本当に売れるのは会社側の準備を整える力です。依頼側の多くは、外国人を採りたいが、募集の見せ方も、面接で何を確かめるかも、入社後に誰が何をするかも決まっていません。経歴を、その準備の言葉に置き換えます。

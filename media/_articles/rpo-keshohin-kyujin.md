@@ -40,6 +40,16 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜想像しやすい仕事と、実際の仕事の中心の違いを書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究・処方開発</strong><span>新しい化粧品を自由に生み出す ／ 試作と評価の繰り返し、安定性の確認、記録の作成</span></li>
+    <li><strong>商品企画</strong><span>自分のアイデアで商品をつくる ／ 市場の調べもの、社内の各部署との調整、原価と日程の管理</span></li>
+    <li><strong>品質管理</strong><span>商品の良し悪しを見極める ／ 決められた手順での検査、記録、規格外が出たときの原因調査</span></li>
+    <li><strong>店頭の販売</strong><span>美容の知識を生かして提案する ／ 接客に加え、在庫の管理、売場づくり、売上の目標への取り組み</span></li>
+  </ul>
+</figure>
+
 ## 想像しやすい仕事と、実際の仕事の中心の違いを書く
 
 化粧品の仕事は、候補者が想像する姿と、実際の仕事の中心がずれやすいものです。求人票では、このずれを正直に書いておくと、入社後の戸惑いを減らせます。

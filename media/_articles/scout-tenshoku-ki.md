@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この仕組みを理解しておくと、一般論の季節性が「なぜそうなるか」が分かり、自社に当てはまるかどうかを判断しやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>季節性が生まれる仕組み</strong><span>転職の季節性は、候補者の都合と、会社の都合の両方から生まれます。</span></li>
+    <li><strong>一般論と自社の差</strong><span>一般論の季節性は、市場全体の平均です。</span></li>
+    <li><strong>自社の山と谷を見つける</strong><span>自社の季節性は、過去の数字で見つけます。</span></li>
+  </ul>
+</figure>
+
 ## 一般論と自社の差
 
 一般論の季節性は、市場全体の平均です。自社の職種と対象の層では、次の理由でずれます。

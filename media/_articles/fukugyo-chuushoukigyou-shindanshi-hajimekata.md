@@ -20,6 +20,16 @@ related: ["fukugyo-chuushoukigyou-shindanshi-fukugyo", "fukugyo-chuushoukigyou-s
 
 資格の更新に必要な実務の要件や、資格を名乗って活動するときの決まりも、公式の情報で確かめておきます。副業で受けた案件が実務の要件に数えられるかどうかなども、自分で確かめるべき点です。本業で知った取引先の経営の情報や、社内の人事の情報は副業に持ち込まず、持ち出すのは特定の会社を含まない考え方だけにします。分け方は[案件ごとの情報の分け方](/media/fukugyo-jouhou-bunri/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経営の言葉を、人事の成果物に変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の計画に人の手当てが追いついていない</strong><span>計画に合わせて、いつどんな人を採るかを決める ／ 事業計画に沿った採用の計画表</span></li>
+    <li><strong>社長に判断が集中している</strong><span>誰が何を決めるかを分け、任せる範囲を決める ／ 役割と決める範囲の整理表</span></li>
+    <li><strong>新しい事業を始めたいが人がいない</strong><span>社内で担える人と、外から採る人を分ける ／ 必要な役割と人の当てはめの一覧</span></li>
+    <li><strong>社員が定着しない</strong><span>辞める理由を工程ごとに見て、手を打つ順番を決める ／ 定着の課題の整理と打ち手の順番</span></li>
+  </ul>
+</figure>
+
 ## 経営の言葉を、人事の成果物に変える
 
 中小企業診断士の強みは、経営の全体を見て、課題の根っこを整理できることです。ただ、人事の副業では、その整理を「人と組織で何をするか」まで落とし込んで見せないと、依頼側は頼む中身を想像できません。経営の言葉と、人事の成果物をつなげておきます。

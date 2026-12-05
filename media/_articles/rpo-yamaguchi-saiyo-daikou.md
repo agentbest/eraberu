@@ -53,6 +53,15 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に、前月比と前年同月比を分けて書き出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>令和8年7月</strong><span>1.20倍 ／ — ／ 現在の水準</span></li>
+    <li><strong>令和8年6月</strong><span>1.17倍 ／ 0.03ポイント上昇 ／ 直近は持ち直している</span></li>
+    <li><strong>令和7年7月</strong><span>1.34倍 ／ 0.14ポイント低下 ／ 1年で見れば下がっている</span></li>
+  </ul>
+</figure>
+
 ## 次に、拠点のハローワークで募集職種の行を探す
 
 県全体の向きをつかんだら、バランスシートを開きます。名称のとおり、県内のハローワークごとに、職種別の求人・求職の数と賃金の状況が掛け合わさった資料です。県計の職業別データを公表している県は他にもありますが、ハローワーク単位で職種別に見られるのはこの県の資料の特徴です。

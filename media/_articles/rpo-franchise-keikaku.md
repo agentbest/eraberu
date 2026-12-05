@@ -20,6 +20,16 @@ related: ["rpo-franchise-rpo", "rpo-franchise-scout", "rpo-franchise-shippai", "
 
 本部がどこまで加盟店の採用に関わるか、本部の支援の中身や費用は、フランチャイズ契約やチェーンごとの決まりによって異なります。自店の契約で何が定められているかを確かめたうえで計画を立ててください。雇用の責任の所在など、契約の解釈に迷う点は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜店舗のシフトの不足から人数を出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>学生の卒業・就職</strong><span>年度の終わり ／ 年度の終わりの前に入れ替わりの採用を始める</span></li>
+    <li><strong>学生の試験期間・帰省</strong><span>試験の時期や長期休みの時期 ／ その時期に働ける主婦・主夫層やシニア層を厚くする</span></li>
+    <li><strong>働き方の調整</strong><span>年の終わりが近づく時期 ／ 本人に早めに意向を聞いておく</span></li>
+    <li><strong>繁忙期の需要増</strong><span>業態によって異なる ／ 繁忙期の前に短期の募集をかける</span></li>
+  </ul>
+</figure>
+
 ## 店舗のシフトの不足から人数を出す
 
 加盟店の採用計画は、何人採るかから考えるのではなく、店舗の営業に必要なシフトがどれだけ埋まらないかから考えます。アルバイトやパートは、一人ひとりが働ける曜日や時間帯が違うため、人数だけを数えても不足は見えません。

@@ -32,6 +32,15 @@ related: ["fukugyo-saitei-hoshou", "fukugyo-choka-kadou", "fukugyo-koushin", "fu
 
 月額固定と組み合わせる形（月額を低くして成果報酬を乗せる）と、成果報酬のみの形があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>成果報酬型の仕組み</strong><span>成果報酬型は、「何かが起きたら、いくら」という報酬の形です。</span></li>
+    <li><strong>受けてよい条件</strong><span>成果報酬型を受けてよいのは、次の三つが揃うときです。</span></li>
+    <li><strong>受けてはいけない条件</strong><span> 面接の合否も、条件提示も、承諾も、依頼側の判断です。</span></li>
+  </ul>
+</figure>
+
 ## 受けてよい条件
 
 成果報酬型を受けてよいのは、次の三つが揃うときです。

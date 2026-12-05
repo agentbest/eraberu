@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象媒体・地域への対応、文面と回答の�
 
 対象が広がる利点を活かすには、実態の記述で候補者に絞り込んでもらう形にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フルリモート求人で起きること</strong><span>フルリモートの求人をスカウトで送ると、次のことが起きます。</span></li>
+    <li><strong>文面で示す働き方の実態</strong><span>「フルリモート可」の一言では、候補者は判断できません。</span></li>
+    <li><strong>対象の広がりと絞り方</strong><span>対象が全国に広がると、母数は増えますが、絞り方が要ります。</span></li>
+  </ul>
+</figure>
+
 ## 文面で示す働き方の実態
 
 「フルリモート可」の一言では、候補者は判断できません。次を具体的に書きます。

@@ -67,6 +67,14 @@ related: ["rpo-editor-writer-rpo", "rpo-editor-writer-scout", "rpo-editor-writer
 
 経路を選ぶときは、運用できる工数に合わせます。編集者・ライターの候補者は、公開記事を読んでから声をかける必要があるため、スカウトの一件あたりの手間が大きくなります。経路を増やすより、選んだ経路で丁寧に声をかけるほうが、応募につながりやすいと考えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業務委託から始める選択肢</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初から社員として募集する</strong><span>役割と媒体の方針が固まっている ／ 求人で媒体と読者を具体的に示す</span></li>
+    <li><strong>業務委託から始めて相談する</strong><span>互いに合うかを仕事で確かめたい ／ 切り替えを約束せず、相談の時期を伝える</span></li>
+  </ul>
+</figure>
+
 ## 業務委託から始める選択肢
 
 社員としての応募が集まらないときは、業務委託の書き手として一緒に仕事をし、互いに合うと分かってから社員の採用を相談する、という道もあります。仕事の進め方や記事の質を、実際の仕事を通じて確かめられる利点があります。

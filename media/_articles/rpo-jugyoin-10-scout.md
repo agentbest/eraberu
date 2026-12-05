@@ -69,6 +69,15 @@ related: ["rpo-jugyoin-10-hiyou", "rpo-jugyoin-10-keikaku", "rpo-jugyoin-10-rpo"
 
 返信の通知を、経営者だけでなく、事務の担当者など毎日画面を見られる人にも届くようにします。その人が、決まった文面で面談の日程候補を送り、経営者は面談に出る、という分け方にすると、返信への対応が早くなります。面談の日程候補は、あらかじめ経営者の予定から週の決まった枠を押さえておきます。返信のあとの分担は[返信が来たあとの対応分担](/media/scout-daikou-henshin-taiou/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行に任せる範囲と、社内に残す判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送信まで任せる</strong><span>検索、候補の選定、文面の作成、送信 ／ 候補の最終確認、面談</span></li>
+    <li><strong>候補探しだけ任せる</strong><span>検索、候補の一覧づくり ／ 文面、送信、面談</span></li>
+    <li><strong>返信対応だけ任せる</strong><span>返信への一次対応、日程調整 ／ 検索、文面、送信、面談</span></li>
+  </ul>
+</figure>
+
 ## 代行に任せる範囲と、社内に残す判断
 
 スカウトの作業のうち、外部に任せやすいのは、候補者の検索、プロフィールの一次確認、型の部分の文面づくり、送信、返信への一次対応と日程調整です。経営者の時間が限られている場合は、これらを任せ、声をかけた理由の確認と面談に経営者の時間を集める形があります。

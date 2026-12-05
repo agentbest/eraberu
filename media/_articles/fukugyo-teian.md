@@ -31,6 +31,15 @@ related: ["fukugyo-kadai-teigi", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-an
 
 理由の要点は、「判断する人が、何を決めればよいか分からない提案は通らない」ことです。決めることを一つにし、決めるための材料を六つそろえれば、判断は数分で済みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>提案が通らない理由</strong><span>まず、提案が通らない典型を見ておくと、何を避けるかが分かります。</span></li>
+    <li><strong>一枚に収める六つの項目</strong><span>提案の一枚に入れる六つの項目と、それぞれの分量の目安です。</span></li>
+    <li><strong>書く順番</strong><span>一枚を書く順番を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 一枚に収める六つの項目
 
 提案の一枚に入れる六つの項目と、それぞれの分量の目安です。

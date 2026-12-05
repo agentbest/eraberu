@@ -20,6 +20,15 @@ related: ["rpo-task-reference-check-daikou", "rpo-task-reference-check-hiyou", "
 
 運用を始めた時期から目的が変わっている場合もあります。最初は一部の職種だけだったのに、いつの間にか全員に行っている、聞く項目が少しずつ増えている、といった変化は、引き継ぎを機に見直すとよい点です。目的と範囲の決め方は[リファレンスチェックの進め方](/media/rpo-task-reference-check-susumekata/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>引き継ぎの前に、目的と範囲を言葉にしておく</strong><span>リファレンスチェックの引き継ぎで最初にやることは、資料を作ることではなく、いまの運用の目的と範囲を言葉にすることです。</span></li>
+    <li><strong>引き継ぎ資料に入れるもの</strong><span>資料は三つのまとまりに分けると、受け取る側が読みやすくなります。</span></li>
+    <li><strong>途中の案件は一件ずつ担当を決める</strong><span>引き継ぎの日に、同意を得たばかりの候補者、推薦者からの回答を待っている候補者、回答がそろって結果を読む段階の候補者が混在していることがよくあります。</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぎ資料に入れるもの
 
 資料は三つのまとまりに分けると、受け取る側が読みやすくなります。次の表は、まとまりごとの中身と、どちらの向きの引き継ぎで特に重要になるかを並べたものです。渡すときと戻すときで、重みの置き方が変わる点に注目してください。

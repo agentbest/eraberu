@@ -22,6 +22,16 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-henshin-go"
 
 この二つを読み分けずに、どの返信にも同じ日程調整の文面を返すと、関心の中身に答えないまま面談を求めることになります。建築設計の候補者は、自分の手がけたい建物の種類がはっきりしていることが多いため、関心に答えた一言があるかどうかで、面談に進むかどうかが変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の種類ごとに最初の返し方を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「話を聞きたい」だけの短い返信</strong><span>どんな会社か、何を任されるか ／ 代表的な作品の資料と、任せる範囲を添えて日程の候補を出す</span></li>
+    <li><strong>特定の作品や用途に触れた返信</strong><span>その用途の案件がどのくらいあるか ／ その用途の担当者が面談に出られるかを確かめて返す</span></li>
+    <li><strong>条件や働き方を先に聞く返信</strong><span>残業、休日、在宅の可否、資格手当など ／ 分かる範囲で文章で答え、詳しくは面談で話すと伝える</span></li>
+    <li><strong>「今は忙しい」と時期を示す返信</strong><span>急がされないか ／ 連絡してよい時期を確かめ、その時期まで資料だけ送っておく</span></li>
+  </ul>
+</figure>
+
 ## 返信の種類ごとに最初の返し方を決める
 
 返信の種類ごとに、最初に返す内容を決めておくと、担当者が替わっても対応がそろいます。よく見られる返信と、最初の返し方を並べます。左の列で返信を分け、右の列で最初に渡すものを決めておく使い方です。

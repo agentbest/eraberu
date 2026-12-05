@@ -22,6 +22,16 @@ related: ["rpo-najimenai", "rpo-ukeire-ninzu", "rpo-annai-mail", "rpo-baitai-kat
 
 情報が途切れる場所は、採用の担当から配属先の上司への間、採用の担当から研修や育成の担当への間、配属先の上司から日々の指導をする社員への間、のどこかであることが多くあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ情報が渡らないのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>渡す情報が決まっていない</strong><span>何を渡せばよいか分からず、渡さないままになる ／ 渡す情報の中身を決める</span></li>
+    <li><strong>渡す時期と方法が決まっていない</strong><span>内定後の慌ただしさの中で、渡す機会が無い ／ 渡す時期・方法・相手を決める</span></li>
+    <li><strong>情報が記録に残っていない</strong><span>採用の担当者の頭の中にしか無く、渡しようが無い ／ 選考の記録を残す</span></li>
+    <li><strong>渡してよい範囲が分からない</strong><span>選考の情報を育成の担当に渡してよいか迷う ／ 渡す範囲と扱いを決める</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ情報が渡らないのか
 
 情報が渡らない理由は、次のようなものが多くあります。

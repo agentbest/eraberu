@@ -26,6 +26,15 @@ related: ["rpo-task-scout-soushin-daikou", "rpo-task-scout-soushin-hikitsugi", "
 | 送っている最中 | 同じ人に複数の担当から届く | 送信の記録が一か所にまとまっていない |
 | 送った後 | 返信があっても面談に進まない | 返信後の連絡の担当と期限が無い |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失敗を三つの場面に分けて見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送る前</strong><span>合わない人に大量に送る ／ 対象の条件が要件と結びついていない</span></li>
+    <li><strong>送っている最中</strong><span>同じ人に複数の担当から届く ／ 送信の記録が一か所にまとまっていない</span></li>
+    <li><strong>送った後</strong><span>返信があっても面談に進まない ／ 返信後の連絡の担当と期限が無い</span></li>
+  </ul>
+</figure>
+
 ## 送る前の失敗：対象の条件が要件とずれている
 
 最も多い失敗は、検索の条件が採用の要件と結びついていないことです。たとえば「営業経験」という条件で検索すると、法人営業も個人営業も、新規開拓も既存顧客の対応も、すべて候補に入ります。採りたいのが既存顧客を深く担当する営業なら、条件はもっと具体的にする必要があります。

@@ -52,6 +52,15 @@ related: ["rpo-insatsu-rpo", "rpo-insatsu-kadai", "rpo-insatsu-boshuudan", "rpo-
 
 基準が決まっていれば、代行は書類の一次確認を基準に沿って行い、責任者は絞られた候補者の面接に集中できます。面接の枠も、立ち上げの時期に週のどこかで固定しておくと、日程の調整が速くなります。現場の協力の得方は[現場が採用に協力してくれない](/media/rpo-genba-kyouryoku/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運用中：段ごとの数字を一緒に見て、上流から直す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工場職の面接辞退が多い</strong><span>勤務の形の記載、見学の有無 ／ 記載内容は社内、見学の手配は代行</span></li>
+    <li><strong>営業の内定辞退が多い</strong><span>面接での仕事の説明 ／ 説明の中身は社内、辞退理由の聞き取りは代行</span></li>
+    <li><strong>書類通過が少ない</strong><span>基準と要件の合い方 ／ 基準の見直しは社内、母集団の調整は代行</span></li>
+  </ul>
+</figure>
+
 ## 運用中：段ごとの数字を一緒に見て、上流から直す
 
 運用中の分かれ目は、代行の報告をどう受け取るかです。応募数だけの報告を受け取って安心していると、面接に来ない、内定を断られる、といった下流の問題に気づくのが遅れます。応募、面接、内定、承諾、入社の段ごとの数字を、職種ごとに分けて報告してもらい、月に一度程度、担当者と現場の責任者と代行で一緒に見ます。

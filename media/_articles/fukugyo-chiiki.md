@@ -33,6 +33,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 切り分けの要点は、「依頼側の需要が多い業務ほど、遠隔で完結する」ことです。人事が一人の会社が手が回らないのは、スカウトの送信、応募者への連絡、記録といった、日々の量のある業務で、これらは場所を選びません。現地が要る業務は、依頼側もそもそも副業の人に頼むことが少ない。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>場所が影響する業務と、しない業務</strong><span>人事の業務を、現地が要るかどうかで分けると、地方在住で受けられる範囲が見えます。</span></li>
+    <li><strong>遠隔で受けるための条件</strong><span>遠隔で受けるには、依頼側との間で整えることがあります。</span></li>
+    <li><strong>地元の会社と、都市部の会社の選び方</strong><span>地方在住の人が受ける相手は、地元の会社と、都市部の会社（遠隔）の二つに分かれます。</span></li>
+  </ul>
+</figure>
+
 ## 遠隔で受けるための条件
 
 遠隔で受けるには、依頼側との間で整えることがあります。面談で確認し、書面に入れます。

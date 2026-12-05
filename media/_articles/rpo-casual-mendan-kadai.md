@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象の管理環境、日程と連絡・入力の範�
 
 面談が選考になると、候補者は「騙された」と感じます。応募の前の段階で信用を失い、応募に進まず、口コミに書かれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談が選考になる構造</strong><span>カジュアル面談が選考になるのは、次の構造で起きます。</span></li>
+    <li><strong>面談と選考の線引き</strong><span>線引きの要点は、「通す・通さないを会社が決めない」ことです。</span></li>
+    <li><strong>面談の目的と進め方の型</strong><span>面談を「見極めをしない場」として設計する型です。</span></li>
+  </ul>
+</figure>
+
 ## 面談と選考の線引き
 
 面談と選考を、明確に分けます。

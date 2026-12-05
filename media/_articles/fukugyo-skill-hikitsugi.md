@@ -71,6 +71,16 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-engagement", "fukugyo-skill-exit-
 
 「消した」と書くことで、依頼側は個人情報が残っていない安心を持て、担当者は後で「持っているのでは」と疑われずに済みます。扱いは[個人情報の扱い](/media/fukugyo-kojin-jouhou/)と[アカウント管理のしかた](/media/fukugyo-account-kanri/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜判断の所在を残す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社が決めたこと</strong><span>要件の必須、条件の幅、優先順位、媒体の選定。「〇日に〇〇が決めた」</span></li>
+    <li><strong>担当者が決めてよかったこと</strong><span>優先度、文面の一段落目、日程の候補。「担当者の範囲」</span></li>
+    <li><strong>保留になっていること</strong><span>決まっていない判断。誰が決めるか</span></li>
+    <li><strong>専門家に確認した（する）こと</strong><span>確認の窓口と、確認済みか未確認か</span></li>
+  </ul>
+</figure>
+
 ## 判断の所在を残す
 
 | 残すこと | 中身 |

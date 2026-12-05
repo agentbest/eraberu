@@ -48,6 +48,15 @@ serviceCheckedAt: "2026-11-16"
 
 一括で確認するか、段階的に始めるかは、共通の確認事項、工程間の依存、社内の手続き、実行可能な範囲から決めます。一括なら止まる、段階導入なら速い、という結論へ固定しません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼順序の前に、部門と工程の不足を確認する</strong><span>対象部門、採用区分、職種、人数、期限、使用する媒体や管理環境をそろえます。</span></li>
+    <li><strong>工程名ではなく、情報と判断の範囲を確認する</strong><span>日程調整も、連絡先や予定以外の情報を扱う場合があります。</span></li>
+    <li><strong>社内と外部を、案作成・実行・評価・承認へ分ける</strong><span>工程ごとに、情報提供、案作成、実行、専門的な評価、採否や条件の承認、通知を分けます。</span></li>
+  </ul>
+</figure>
+
 ## 工程名ではなく、情報と判断の範囲を確認する
 
 | 工程 | 確認する情報・操作の例 | 役割と承認の確認 |

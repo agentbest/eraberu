@@ -53,6 +53,15 @@ serviceConfirm_enbsearch: "掲載型かダイレクトか、媒体側との重�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に、媒体側の支援を差し引く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウト追加</strong><span>デイリースカウトの送信可能数を随時追加できる ／ なし（枠を増やすもの）</span></li>
+    <li><strong>スカウト代行サービス</strong><span>文面作成や配信をエン転職側が代行。文面や配信条件は最大6回まで変更可、土日も配信可 ／ 文面作成、配信</span></li>
+    <li><strong>ターゲットオファー</strong><span>500〜10,000通を一括配信。文面作成や配信はエン転職側が代行 ／ 文面作成、配信</span></li>
+  </ul>
+</figure>
+
 ## 見積もりで確認する項目
 
 見積もりでは、次の項目を確かめてください。

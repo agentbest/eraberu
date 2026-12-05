@@ -25,6 +25,15 @@ serviceProfile: "engineer"
 
 どちらに時間がかかっているかで、外部に任せる意味が変わります。前者が大きいなら作業の代行で効果が出やすく、後者が大きいなら評価の進め方そのものを見直す必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工程を「作業」「判断」「評価」の三層で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業</strong><span>媒体の運用、検索と送信、日程調整、連絡、記録の整理 ／ 外部に任せやすい</span></li>
+    <li><strong>判断</strong><span>検索条件、文面の型、書類の振り分けの基準、選考の流れ ／ 外部が案を出し、社内が承認する</span></li>
+    <li><strong>評価</strong><span>技術面接、設計や障害対応の経験の見極め、採否、条件 ／ 社内に残す</span></li>
+  </ul>
+</figure>
+
 ## 工程を「作業」「判断」「評価」の三層で分ける
 
 工程ごとに、手順にできる作業、方針を決める判断、技術を見極める評価の三層に分けると、外部と社内の分担を決めやすくなります。

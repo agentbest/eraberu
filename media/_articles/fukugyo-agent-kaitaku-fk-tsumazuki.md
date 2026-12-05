@@ -22,6 +22,15 @@ related: ["fukugyo-agent-kaitaku-fk-fukugyo", "fukugyo-agent-kaitaku-fk-hajimeka
 
 候補者の話を持ちかけられたら、紹介会社から会社へ正式な推薦として出してもらう流れに戻します。知人の話は、会社の社員紹介の制度や公開されている応募の窓口を案内するに留めます。どこからが職業紹介にあたるかは事案によるため、個別の判断は専門家にご確認ください。概要は[職業安定法の基本](/media/fukugyo-law-shokuan-hou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜報酬を誰から受け取るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側の会社から、稼働や成果物に応じて受け取る</strong><span>範囲が明確で、利害も分かりやすい ／ 基本の形として扱いやすい</span></li>
+    <li><strong>依頼側の会社から、採用の決定に応じて受け取る</strong><span>決定に結びついた報酬が、紹介の対価に近く見えることがある ／ 成果の置き方と契約の形を専門家に確かめる</span></li>
+    <li><strong>紹介会社から、企業をつないだ謝礼を受け取る</strong><span>会社に勧める紹介会社が謝礼で左右されているように見える ／ 会社に隠したまま受け取る形は避ける</span></li>
+  </ul>
+</figure>
+
 ## 報酬を誰から受け取るか
 
 開拓支援では、会社と紹介会社の両方と関わるため、報酬の流れが二つに分かれる誘いが出てくることがあります。紹介会社から「良い企業をつないでくれたら謝礼を出します」と言われる、会社から「紹介会社経由で決まったら成果報酬を払います」と言われる、といった形です。

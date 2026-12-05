@@ -28,6 +28,16 @@ related: ["fukugyo-shinsotsu-sekkei-hajimekata", "fukugyo-shinsotsu-sekkei-shigo
 
 線の詳細は[候補者の個人情報の扱い](/media/fukugyo-kojin-jouhou/)と[副業で法令違反をしないために](/media/fukugyo-ihan-shinai/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜新卒採用の設計の案件の四つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年間の設計</strong><span>人数と職種と理由の整理の支援、年間の計画（時期・母集団の経路・説明の場・選考の段階・内定期間の接点・入社）、必要な資源（社員の時間、費用の枠）の一覧 ／ 人数と職種と理由の決定、費用、社員の時間 ／ 作る工程。数週間で区切れる。繁忙期の前に</span></li>
+    <li><strong>説明の場と選考の運用</strong><span>社員が語る説明の場の設計と進行、選考の段階ごとの型（書類、面接、課題）、複数の候補者を同時に動かす運用（連絡、日程、記録）、辞退の兆しの記録 ／ 語る社員、面接官、合否、条件 ／ 繁忙期に集中。平日の日中の連絡が要る</span></li>
+    <li><strong>内定から入社までの繋ぎ</strong><span>内定期間の接点の設計（月に一度の連絡、社員との接点、内定者同士の場、入社前の準備）、不安を聞く型、入社後の三か月への接続 ／ 接点に出る社員、条件の書面、家族への材料 ／ 内定から入社までの数か月。月次</span></li>
+    <li><strong>型作りと引き継ぎ</strong><span>年間の計画の型、説明の場の型、選考の型、繋ぎの型、記録の型を作り、社内で回せるようにする ／ 以後の運用 ／ 期間が決まっている。終わったら手を離す</span></li>
+  </ul>
+</figure>
+
 ## 新卒採用の設計の案件の四つの型
 
 募集文は「新卒採用の立ち上げ」「新卒採用の企画運営」「採用イベントの企画」と書かれていることが多いですが、任される範囲は四つに分かれます。受ける前に、どの型かを確かめます。

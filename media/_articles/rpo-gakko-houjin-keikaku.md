@@ -22,6 +22,15 @@ related: ["rpo-gakko-houjin-rpo", "rpo-gakko-houjin-scout", "rpo-gakko-houjin-sh
 
 教員の採用では、担当する教科や校種に応じた免許を持っているかの確認が欠かせません。どの免許で何を担当できるかの整理は制度によって決まっており、学校の種類や個別の状況によって判断が分かれることもあります。迷う場合は、所管の窓口や専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人数は「確定分」と「見込み分」に分けて枠をつくる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>確定分</strong><span>定年退職、すでに申し出のあった退職、決まっている新設の担当 ／ 最も早い時期に募集を始める</span></li>
+    <li><strong>見込み分</strong><span>毎年一定の割合で出る自己都合の退職、生徒数の増減に伴う増減 ／ 過去の傾向から枠だけ置き、候補者との接点を先につくる</span></li>
+    <li><strong>不確定分</strong><span>産休・育休の代替、病気休職の代替 ／ 非常勤や期限付きの経路を別に用意しておく</span></li>
+  </ul>
+</figure>
+
 ## 人数は「確定分」と「見込み分」に分けて枠をつくる
 
 人数がなかなか決まらない理由は、退職の申し出が出そろう時期と、生徒数や授業の編成が固まる時期が、募集を始めたい時期よりも遅いことにあります。すべてが決まってから動くと、候補者の多くがすでに他の学校に決まった後になってしまいます。

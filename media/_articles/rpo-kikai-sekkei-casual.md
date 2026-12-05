@@ -51,6 +51,16 @@ related: ["rpo-kikai-sekkei-kyujin", "rpo-kikai-sekkei-agent", "rpo-kikai-sekkei
 
 候補者と年齢や経験の近い設計者が出ると、候補者は気軽に質問しやすくなります。役職の高い人だけが出ると、候補者は選考の場と受け取りやすいため、出る場合は、話の中心を設計者に任せる進め方にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考になりやすい言い方を言い換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>その設計で、公差はどう決めましたか</strong><span>今はどんな製品の設計をされていますか。うちのこの製品と近いところはありそうですか</span></li>
+    <li><strong>なぜ転職を考えているのですか</strong><span>今回、どんなことを知りたくて来ていただきましたか</span></li>
+    <li><strong>うちでどんな貢献ができますか</strong><span>うちの設計の進め方で、気になるところはありますか</span></li>
+    <li><strong>CADは何年使っていますか</strong><span>普段どんな道具で設計されていますか。うちはこれを使っています</span></li>
+  </ul>
+</figure>
+
 ## 選考になりやすい言い方を言い換える
 
 カジュアル面談では、会社の側が意図しなくても、言い方によって選考のように感じられることがあります。機械設計の面談では、設計者が候補者の経験に関心を持ち、技術の質問を重ねてしまうことが多くあります。下の表は、選考に聞こえやすい言い方と、面談に向いた言い方の例です。面談に出る人であらかじめ共有しておきます。

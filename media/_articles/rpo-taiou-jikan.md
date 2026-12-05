@@ -98,6 +98,16 @@ serviceConfirm_helpyou: "対象作業・件数、対応曜日と時間帯、作�
 
 **この四つで、答えの信頼度はかなり判断できます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜体制による違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通常時の速さ</strong><span>担当者が空いていれば速い ／ 誰かが対応するので安定</span></li>
+    <li><strong>担当者不在時</strong><span>止まる ／ 続く</span></li>
+    <li><strong>対応の質</strong><span>文脈を知っている ／ 一次対応は定型になりやすい</span></li>
+    <li><strong>繁忙期</strong><span>遅れやすい ／ 分散できる</span></li>
+  </ul>
+</figure>
+
 ## 体制による違い
 
 | | 一人担当 | 複数名・当番制 |

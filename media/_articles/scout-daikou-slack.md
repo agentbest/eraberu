@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **分けていないと、四番目が日々の連絡に混ざります**。そして、代行は都度対応することになり、稼働が読めなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>連絡を四つに分ける</strong><span>返信が来た、候補者から急ぎの連絡があった。</span></li>
+    <li><strong>返信の通知</strong><span>スカウト特有の、最も重要な連絡です。</span></li>
+    <li><strong>条件の変更を伝える</strong><span>要件が変わったとき、代行に伝わるまでに時間がかかることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 返信の通知
 
 **スカウト特有の、最も重要な連絡です**。

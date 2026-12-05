@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、配置する現場を決めずに「施工管理経験者」で探すときです。一覧が混ざり、文面も混ざります。決め方は[施工管理の採用要件の作り方](/media/rpo-sekou-kanri-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「配置する現場」と「条件の実態」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工事の種類（建築・土木・設備、新築・改修）</strong><span>種類が違う人は「自分の工事ではない」と閉じる。隣の種類は文面で触れれば対象</span></li>
+    <li><strong>規模</strong><span>大規模の一部を担った人と、小規模を一人で回した人は、必要な力が違う</span></li>
+    <li><strong>場所と転勤</strong><span>転勤があるなら転勤できる人。無いなら場所が近い人</span></li>
+    <li><strong>条件の実態</strong><span>いまの条件より悪い会社には動かない。自社の条件が「その人のいまより良い」人に送る</span></li>
+  </ul>
+</figure>
+
 ## 資格や年数ではなく経験で組む
 
 条件に入れるのは、資格や年数ではなく、要件の必須に当たる経験です。資格は、配置に法令上必要な場合だけ必須にし、それ以外は歓迎にします。肩書は「または」で複数（施工管理、現場監督、工事担当、現場代理人、監理技術者、主任技術者）を入れるか、入れずにプロフィールの言葉で読みます。

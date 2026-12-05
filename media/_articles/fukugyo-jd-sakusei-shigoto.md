@@ -51,6 +51,16 @@ JDは、「一枚」と軽く見られやすい一方で、「ジョブ型への
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ずれの整理と決定：責任者が決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>責任者は「決めてよい」と言い、担当者は「実際は上に聞いている」</strong><span>権限が渡っていないか、担当者が渡されていると知らない ／ この役割に決めさせるか、責任者が持つか</span></li>
+    <li><strong>責任者は「〇〇まで担う」と言い、担当者は「〇〇は別の人がやっている」</strong><span>役割の境目が曖昧 ／ 境目をどこに置くか</span></li>
+    <li><strong>責任者の「評価」と担当者の「良くやったと思うとき」がずれる</strong><span>評価の基準が伝わっていない ／ 何で評価するかを、担当者に伝わる言葉で</span></li>
+    <li><strong>担当者の「回らないもの」が、責任者の六項目に無い</strong><span>責任者が見えていない負荷 ／ 役割に含めるか、別の役割に渡すか</span></li>
+  </ul>
+</figure>
+
 ## ずれの整理と決定：責任者が決める
 
 責任者と担当者の答えを六項目で並べると、ずれが出ます。ずれを一覧にし、責任者に決めてもらいます。自分で裁定しません。

@@ -65,6 +65,16 @@ related: ["rpo-shanai-se-agent", "rpo-shanai-se-hiyou", "rpo-shanai-se-kyujin", 
 
 一方で、セキュリティに関わる細かな情報は、選考前の面談で話す必要はありません。どの製品を使っているか、どこに弱点があるかといった話は、候補者が入社した後に共有すれば十分です。面談では「端末の管理を仕組み化できていない」のような粒度で話します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の反応ごとの次の案内</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考に進みたいと言う</strong><span>早く次の段階に進みたい ／ 選考の流れと面接で聞くことを説明し、日程の候補を送る</span></li>
+    <li><strong>もう少し話を聞きたいと言う</strong><span>判断の材料が足りない ／ 現場の別の社内SEや業務部門の社員と話す場を設ける</span></li>
+    <li><strong>今すぐではないと言う</strong><span>時期が来たら考えたい ／ 情報の更新を送ってよいかを聞き、時期を空けて連絡する</span></li>
+    <li><strong>反応がはっきりしない</strong><span>迷っているが言葉にしていない ／ 面談の要点を送り、気になった点があれば聞く場を設けると伝える</span></li>
+  </ul>
+</figure>
+
 ## 候補者の反応ごとの次の案内
 
 面談の終わりには、候補者の反応に合わせて次の案内を変えます。全員に同じように「ご応募をお待ちしています」と伝えるより、候補者がどの段階にいるかに合わせたほうが、次の一歩を踏み出しやすくなります。下の表は、面談の終わりによく見られる反応と、次の案内の例を並べたものです。

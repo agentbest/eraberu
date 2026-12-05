@@ -29,6 +29,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 種類の要点は、「受けたい業務と同じテーマの、小規模な会が、最も接点になる」ことです。人数の多い交流会は、名刺は増えますが、何の人かは伝わりません。少人数で、受けたい業務のテーマなら、型の話ができ、覚えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>場の種類と、起きること</strong><span>勉強会やイベントと呼ばれるものは、性質で分かれます。</span></li>
+    <li><strong>参加前に準備すること</strong><span>勉強会やイベントで接点を作るには、当日より、参加前の準備で決まります。</span></li>
+    <li><strong>当日の動き方と、後日のつなぎ方</strong><span>準備ができたら、当日と翌日以降の動きを番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 参加前に準備すること
 
 勉強会やイベントで接点を作るには、当日より、参加前の準備で決まります。準備するのは三つです。

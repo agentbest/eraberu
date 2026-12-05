@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 「担当者が合わないと言っている」だけでは、条件になりません。母数の数字と、返信の内容という根拠が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>切り替えを検討してよい条件</strong><span>切り替えの検討に入るのは、次の条件が揃ったときです。</span></li>
+    <li><strong>「足す」で試す：三か月の設計</strong><span>切り替えると決める前に、新しい媒体を足して、三か月比べます。</span></li>
+    <li><strong>比べる数字</strong><span>一つの数字だけで判断しないでください。</span></li>
+  </ul>
+</figure>
+
 ## 「足す」で試す：三か月の設計
 
 切り替えると決める前に、新しい媒体を足して、三か月比べます。いきなり替えると、新しい媒体でも同じ結果だったときに、戻る場所がありません。

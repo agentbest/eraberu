@@ -38,6 +38,14 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜建築を学ぶ学生と、そうでない学生で入口を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>建築を学ぶ学生</strong><span>設計の実例、施工の現場、学んだことが生きる場面 ／ 設計、施工管理、インテリア ／ 学んだことをお客様の暮らしにどう生かしたいか</span></li>
+    <li><strong>それ以外の学生</strong><span>家族の暮らしに関わる仕事、人と長く関わる仕事 ／ 営業、インテリア、アフターサービス ／ 人の話を聞き、長く関わった経験</span></li>
+  </ul>
+</figure>
+
 ## 建築を学ぶ学生と、そうでない学生で入口を分ける
 
 住宅会社の新卒採用には、建築を学ぶ学生と、そうでない学生の両方が来ます。両者は関心の持ち方も、選考で見るべき点も違うため、入口を分けて考えます。下の表は、入口の分け方の例です。

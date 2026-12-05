@@ -22,6 +22,16 @@ related: ["scout-seizou-operator-bunmen", "scout-seizou-operator-henshin-go", "s
 
 距離の範囲を広げるのは、近い範囲で人が足りないときに限ります。広げたときは、文面で通勤の手段や時間を具体的に書かないと、遠い人は判断できません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜検索の軸の優先順位</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>通える距離 ／ 住まいの地域、通勤の希望の範囲 ／ 通勤の手段（車・電車・送迎）で範囲を決める</span></li>
+    <li><strong>二</strong><span>希望の働き方 ／ 日勤・夜勤・交替勤務・短時間の希望 ／ 希望が書かれていない人も多いので外しすぎない</span></li>
+    <li><strong>三</strong><span>経験 ／ 製造、組立、検査、物流などの言葉 ／ 製造の言葉だけで絞ると少なくなる</span></li>
+    <li><strong>四</strong><span>資格 ／ フォークリフトなど ／ 担当する工程で要るときだけ条件にする</span></li>
+  </ul>
+</figure>
+
 ## 検索の軸の優先順位
 
 検索の軸を、優先する順に並べます。表にしたのは、軸ごとに絞り方と、気をつけることが違うためです。

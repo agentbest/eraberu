@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四つのうち、三番目と四番目が判断しやすい項目です**。数字は市場の要因にも左右されますが、この二つは運用の質を反映します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見る四つ</strong><span>候補者の検索と文面の作成に使っていた時間が減ったか。</span></li>
+    <li><strong>母数の枯渇という要因</strong><span>同じ条件で送り続けると、該当する候補者に一巡します。</span></li>
+    <li><strong>判断の前に確認すること</strong><span>返信から候補日の提示までの日数、文面の確認にかかった日数。</span></li>
+  </ul>
+</figure>
+
 ## 母数の枯渇という要因
 
 **スカウト特有の論点です**。

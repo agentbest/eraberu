@@ -22,6 +22,15 @@ related: ["rpo-kyuu-seichou-rpo", "rpo-kyuu-seichou-scout", "rpo-kyuu-seichou-sh
 
 受け入れの上限が分かれば、採用の計画の上限もそこに置きます。事業の計画が求める人数が上限を超える場合は、受け入れる側を増やす手（教える役の社員を増やす、入社の時期を分散させる）を合わせて計画します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜部門の要望に優先順位をつける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最優先</strong><span>その人がいないと事業の計画が止まる役割 ／ 時期を早め、採用の手を厚くする</span></li>
+    <li><strong>優先</strong><span>事業を伸ばすために必要だが、少し遅れても止まらない役割 ／ 受け入れの枠に合わせて時期を決める</span></li>
+    <li><strong>様子を見る</strong><span>あると助かるが、今の人員で工夫できる役割 ／ 次の見直しの時期まで保留にする</span></li>
+  </ul>
+</figure>
+
 ## 部門の要望に優先順位をつける
 
 急成長期には、各部門から採用の要望が一斉に上がります。要望をそのまま足し合わせると、受け入れの上限を超えたり、採用の担当者の手が回らなくなったりします。要望には優先順位をつけます。

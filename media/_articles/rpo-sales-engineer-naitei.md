@@ -31,6 +31,15 @@ serviceProfile: "operations"
 
 表のとおり、迷いを一度にすべて確かめるのではなく、段階ごとに一つずつ確かめると、候補者も自分の考えを整理しながら選考を進められます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜セールスエンジニアの候補者が抱える三つの迷い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術から離れる不安</strong><span>一次面接 ／ 前職で技術にどう関わっていたか、これからどう関わりたいかを聞き、自社の開発との距離を伝える</span></li>
+    <li><strong>数字の責任</strong><span>二次面接 ／ 評価の仕組みを具体的に説明し、候補者の受け止め方を聞く</span></li>
+    <li><strong>営業との関係</strong><span>最終面接の前 ／ 組む予定の営業担当と話す場を設ける</span></li>
+  </ul>
+</figure>
+
 ## 一次面接：技術との関わり方を聞く
 
 一次面接では、候補者が前職で技術にどう関わっていたかと、これからどう関わりたいかを聞きます。「セールスエンジニアになっても、技術のどんな部分には関わり続けたいですか」と聞くと、候補者の不安の中身が見えてきます。

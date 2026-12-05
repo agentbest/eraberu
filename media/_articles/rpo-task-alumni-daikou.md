@@ -47,6 +47,15 @@ serviceConfirm_officialalumni: "関係構築と再雇用の目的、対象者と
 
 八つのうち、二の判断、三、五の決定、六の判定、七の説明そのもの、四の個別の連絡は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「判断する・迎える」と「型を作り回す」を分ける</strong><span>アルムナイ採用を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「関係を続ける運用」で、同意を得た人への案内は外の人ができるが、戻ってきてほしい人への個別の連絡は会社の人が行うことです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、退職時の面談が形だけで、理由も同意も記録されていないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

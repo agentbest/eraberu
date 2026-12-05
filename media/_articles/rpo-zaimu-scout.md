@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この四つから、文面の型が決まります。財務であって経理ではないと示す、委ねる範囲を書く、状況を示す、形容詞を使わない。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>財務がスカウトを読まない理由</strong><span>他の職種と共通する理由（定型文は読まれない）に加えて、財務に特有の理由があります。</span></li>
+    <li><strong>先に決めるのは対象：状況と転向元で絞る</strong><span>財務では、「自社の状況」と「それに合う転向元」の決定が、対象の絞り込みです。</span></li>
+    <li><strong>文面の型：一行目は候補者の状況、二行目は財務であることと委ねる範囲</strong><span>型の要点は、「二で財務であることと委ねる範囲を、会社の紹介より前に書く」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 先に決めるのは対象：状況と転向元で絞る
 
 文面の前に、誰に送るかを決めます。財務では、「自社の状況」と「それに合う転向元」の決定が、対象の絞り込みです。

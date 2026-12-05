@@ -46,6 +46,15 @@ serviceConfirm_leggenda: "年度計画の成果物、インターンシップと
 
 つまり、守らなければ罰則がある種類のものではありません。ただし、要請に沿って動くことが学生と大学からの信頼に関わり、「オワハラ」等の防止に向けた取組みの要請も同時に行われています。同資料は、都道府県労働局・ハローワークが学生からの相談を受け付け、事実確認の上で適切に対処すること、大学のキャリアセンター等と連携することにも触れています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜日程の原則</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>広報活動開始</strong><span>卒業・修了年度に入る直前の3月1日以降</span></li>
+    <li><strong>採用選考活動開始</strong><span>卒業・修了年度の6月1日以降</span></li>
+    <li><strong>正式な内定日</strong><span>卒業・修了年度の10月1日以降</span></li>
+  </ul>
+</figure>
+
 ## 実態は早期化している
 
 同じ資料には、政府が把握している実態も書かれています。要点は、原則の日程と実際の動きがずれている、ということです。

@@ -49,6 +49,15 @@ OpenWorkリクルーティングで運用代行を考えるとき、機能の数
 
 会社紹介コンテンツは、求人掲載やスカウト送付を始める前に作成を求められるものです。OpenWorkやスカウトを通じて知った候補者が、社員クチコミと合わせて確認する公式情報になるとされています。内容の決定は社内の仕事です。契約の条項として範囲を書く形は[スカウト代行として任せられる範囲](/media/scout-openwork-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>機能ごとに担当を割り当てる</strong><span>機能を並べて、誰がやるかを決めます。</span></li>
+    <li><strong>社内に残すべき三つ</strong><span>機能の数が多くても、社内に残すものは三つに絞れます。</span></li>
+    <li><strong>「気になる」への対応を誰が見るか</strong><span>候補者からの「気になる」は、候補者が気になる求人をブックマークできる機能です。</span></li>
+  </ul>
+</figure>
+
 ## 社内に残すべき三つ
 
 機能の数が多くても、社内に残すものは三つに絞れます。

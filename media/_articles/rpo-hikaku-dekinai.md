@@ -42,6 +42,15 @@ serviceConfirm_bsearch: "比較情報を誰が集めるか、取材と原稿作�
 
 構造の大半は、「項目に分けて、事実で並べていない」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>比べられない構造</strong><span>自社が他社と比べてどうかが分からないのは、次の構造で起きます。</span></li>
+    <li><strong>候補者が比べる項目</strong><span>候補者が、複数社を比べるときの項目です。</span></li>
+    <li><strong>事実で並べる方法</strong><span>項目ごとに、自社と他社を、事実で並べます。</span></li>
+  </ul>
+</figure>
+
 ## 候補者が比べる項目
 
 候補者が、複数社を比べるときの項目です。候補者によって重さが違いますが、項目はほぼ共通です。

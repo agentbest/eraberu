@@ -58,6 +58,15 @@ related: ["fukugyo-shosha-jinji-hajimekata", "fukugyo-shosha-jinji-teian", "fuku
 
 副業の案件を扱う登録型のサービスや、知人からの紹介で探す場合も、プロフィールには「海外展開や新組織の立ち上げ期の採用設計」と書き、変化の場面を前に出します。案件の探し方は[副業案件の探し方](/media/fukugyo-anken-sagashi/)に、プロフィールの書き方は[プロフィールの書き方](/media/fukugyo-profile/)に整理しています。外資系の人事の経験と重なる部分は[外資系の人事が副業でできること](/media/fukugyo-gaishi-jinji-fukugyo/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の決まり方：成果物と伴走を分けて考える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>成果物で受ける</strong><span>職種ごとの要件の整理、求人票の書き分け、海外で働く人の選考基準 ／ 成果物の範囲と修正の回数を決めて一式で見積もる</span></li>
+    <li><strong>伴走で受ける</strong><span>新組織の採用の立ち上げ、面接への同席、選考の振り返り ／ 月の稼働時間と打ち合わせの回数で見積もる</span></li>
+    <li><strong>受けない、または専門家と組む</strong><span>海外赴任の規程作成、税や社会保険の手続き ／ 専門家に任せる範囲として、見積もりから外す</span></li>
+  </ul>
+</figure>
+
 ## 単価の決まり方：成果物と伴走を分けて考える
 
 単価は、具体的な金額ではなく、何で値付けするかの構造で考えます。商社の人事の経験で受けやすい仕事は、形のある成果物と、継続して関わる伴走の二つに分かれます。

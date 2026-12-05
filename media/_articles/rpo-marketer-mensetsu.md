@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 この三つを面接で確かめるには、施策の名前や成果の数字ではなく、施策の中で本人が何を考え、何を決めたかを聞く必要があります。マーケターで求める経験の整理は[マーケターの採用要件](/media/rpo-marketer-youken/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>マーケターの経歴書で見分けにくいこと</strong><span>マーケターの経歴書で見分けにくいことは、主に三つあります。</span></li>
+    <li><strong>観点1：担っていた領域と、自分で決めていた範囲</strong><span>最初に、候補者が担っていた領域と、その中で自分で決めていた範囲を確かめます。</span></li>
+    <li><strong>観点2：施策の成果をどう測り、どう判断したか</strong><span>次に、候補者が施策の成果をどう測り、その結果をもとにどう判断していたかを聞きます。</span></li>
+  </ul>
+</figure>
+
 ## 観点1：担っていた領域と、自分で決めていた範囲
 
 最初に、候補者が担っていた領域と、その中で自分で決めていた範囲を確かめます。領域ごとに確かめる質問を整理します。

@@ -47,6 +47,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この八つを足したものが、成果が見えるまでの期間になります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程を積み上げる</strong><span>何を採りたいか、どういう人は見送るか。</span></li>
+    <li><strong>各工程で時間がかかる要因</strong><span>母数が想定より少なく、条件の組み直しが発生</span></li>
+    <li><strong>遅れの多くは自社側</strong><span>代行側の作業は、自社の準備が終わってから始まる部分が多い。</span></li>
+  </ul>
+</figure>
+
 ## 各工程で時間がかかる要因
 
 **一.要件の共有**

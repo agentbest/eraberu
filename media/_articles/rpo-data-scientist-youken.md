@@ -91,6 +91,16 @@ serviceCheckedAt: "2026-11-14"
 
 要件を外した後に応募が増えても、媒体・時期や待遇が変わっていれば、その変更だけの効果とは言えません。選考で必要技能を確認できたか、教育の工数は見込んだ範囲かを点検します。問いから要件を作れば数週間遅れるが採用が進む、と固定の期間や結果を置かない進め方です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部へは整理・文書と運用の範囲を相談する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務・要件の整理</strong><span>聞き取り、必要事項と案の文書化 ／ 実態、必要技能と教育・分担</span></li>
+    <li><strong>評価方法</strong><span>質問票や記録、専門確認の案 ／ 基準、担当と未確認事項の扱い</span></li>
+    <li><strong>原稿と記録</strong><span>承認した条件の反映、版と入力の整理 ／ 表示内容、権限と変更承認</span></li>
+    <li><strong>振り返り</strong><span>進行・滞留の集計と改善案 ／ 比較条件、要件変更と採否</span></li>
+  </ul>
+</figure>
+
 ## 外部へは整理・文書と運用の範囲を相談する
 
 | 工程 | 相談を検討する支援 | 社内で確認・承認する内容 |

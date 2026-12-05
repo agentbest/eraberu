@@ -22,6 +22,15 @@ related: ["scout-embedded-engineer-bunmen", "scout-backend-engineer-kensaku", "s
 
 この三つの決め方は、採用の要件と同じものです。要件がまだ固まっていない場合は、[組み込みエンジニアの採用要件の作り方](/media/rpo-embedded-engineer-youken/)を参考に、先に要件を固めてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜言語ではなく、層を見分ける言葉で組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ハードウェアに近い層</strong><span>ドライバ、基板の立ち上げ、マイコン、回路図 ／ 言語の名前だけ</span></li>
+    <li><strong>中間の層</strong><span>OSの移植、通信の処理、リアルタイムOS ／ 「システム開発」</span></li>
+    <li><strong>機能の層</strong><span>制御の処理、機器のアプリケーション、画面の処理 ／ 「アプリ開発」だけ</span></li>
+  </ul>
+</figure>
+
 ## 言語ではなく、層を見分ける言葉で組む
 
 検索の言葉は、言語の名前ではなく、担う層を見分けられる言葉を中心に選びます。言語の名前は、層の違う人にも共通して使われるため、それだけで絞ると関係の薄い人が混ざります。表は、層ごとに検索に使いやすい言葉の例です。

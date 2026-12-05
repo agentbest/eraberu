@@ -20,6 +20,15 @@ related: ["scout-kaigai-eigyo-bunmen", "scout-kaigai-eigyo-henshin-go", "scout-b
 
 二つ目は、競合が多いことです。同じ条件は多くの会社が使っているため、見つかった人には同じようなスカウトが集中します。三つ目は、仕事の中身が合わないことです。海外営業の職種名には、代理店の管理、直接の開拓、海外拠点との調整など、中身の違う仕事が含まれています。職種名だけで探すと、仕事の形が合わない人にも送ることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの軸で条件を組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>取引の形</strong><span>代理店、販売店、新規開拓、展示会、現地法人、輸出 ／ 開拓か、管理か、拠点との調整か</span></li>
+    <li><strong>担当した地域</strong><span>地域名や国名、アジア、欧州、北米、中東 ／ 同じ地域か、商習慣の近い地域か</span></li>
+    <li><strong>扱った商材</strong><span>部品、素材、機械、消費財、食品、ソフトウェア ／ 法人向けか個人向けか、専門性の深さ</span></li>
+  </ul>
+</figure>
+
 ## 三つの軸で条件を組む
 
 条件は、取引の形、担当した地域、扱った商材の三つの軸で組みます。軸ごとに、プロフィールで使われやすい言葉を検索に使います。

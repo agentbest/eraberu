@@ -41,6 +41,15 @@ serviceConfirm_caster: "今回の配置と担当範囲、窓口・管理者、�
 
 一人なら情報は落ちませんが、止まったときの代替がない。複数名なら止まっても続きますが、情報の共有に設計が要る。**どちらのリスクを取るかという判断になります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何が変わるか</strong><span>最も大きい違いは、情報の落ちにくさと、止まったときの影響です。</span></li>
+    <li><strong>専任一人が噛み合う場面</strong><span>量が超えると、そもそも成立しません。</span></li>
+    <li><strong>複数名体制が噛み合う場面</strong><span>担当者が替わる可能性を織り込むなら、引き継げる体制が要ります。</span></li>
+  </ul>
+</figure>
+
 ## 専任一人が噛み合う場面
 
 **依頼の量が一人分に収まる**。週の稼働時間で足りる規模。**量が超えると、そもそも成立しません**。

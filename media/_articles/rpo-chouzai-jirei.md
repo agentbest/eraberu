@@ -53,6 +53,15 @@ related: ["rpo-chouzai-kadai", "rpo-chouzai-rpo", "rpo-chouzai-boshuudan", "rpo-
 
 機能しにくいのは、店舗の希望が決まっていないまま募集を始める場合です。候補者の希望を聞いてから店舗に相談するため、返事が遅れ、候補者を待たせることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜機能する条件と機能しない条件を並べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社</strong><span>推薦の受け付けと記録を任せ、重なったときの扱いを決めている ／ 契約や条件の交渉まで外部に任せようとする</span></li>
+    <li><strong>店舗見学</strong><span>店舗ごとの受け入れ時間を渡し、当日の案内は店舗が担う ／ 見学のたびに店舗の都合を一から聞く</span></li>
+    <li><strong>パート勤務</strong><span>店舗ごとに入ってほしい時間帯を一覧にして渡している ／ 店舗の希望が決まらないまま募集を始める</span></li>
+  </ul>
+</figure>
+
 ## 機能する条件と機能しない条件を並べる
 
 三つの場面を通して、機能する条件と機能しない条件を並べます。どの場面でも、薬局の側で決めておくことがあると、外部が判断に迷わず動けることが分かります。

@@ -22,6 +22,16 @@ related: ["fukugyo-chiho-zaiju-jinji-fukugyo", "fukugyo-chiho-zaiju-jinji-hajime
 
 提案では、相手の困りごとを、相手が使った言葉のまま最初に書きます。そのうえで、自分の経験のどこが、その困りごとに効くのかを示します。困りごとの聞き取り方は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜地方の採用経験を、提案に書ける型に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募の少ない中で経路を使い分けてきた</strong><span>公的な窓口・求人媒体・紹介・地域の学校など、経路ごとの役割の決め方 ／ 本業の経路ごとの応募数や費用</span></li>
+    <li><strong>通勤や生活の事情を求人に書いてきた</strong><span>通勤の手段、勤務時間、家庭の事情に合わせた働き方を求人に書く型 ／ 本業の社員の家庭の事情や個別の働き方</span></li>
+    <li><strong>都市部から戻る人を採ってきた</strong><span>地元に戻りたい人が気にすることを、説明会や面接で伝える進め方 ／ 採用した人の前職や出身の話</span></li>
+    <li><strong>地元の学校や団体と関係を作ってきた</strong><span>地域の学校や団体と関係を作るための手順 ／ 関係のある学校名・団体名・担当者</span></li>
+  </ul>
+</figure>
+
 ## 地方の採用経験を、提案に書ける型に分ける
 
 提案に書く前に、地方での経験を「どの会社でも通じる進め方」と「本業の会社や地域に属する情報」に分けます。地方では、地域の名前や会社の規模を書くだけで、どの会社の話か分かってしまうことがあります。書ける型と書かない情報を分けておくことが、狭い地域で仕事を続けるための前提になります。

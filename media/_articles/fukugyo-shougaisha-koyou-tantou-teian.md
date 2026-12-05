@@ -20,6 +20,16 @@ related: ["fukugyo-shougaisha-koyou-tantou-fukugyo", "fukugyo-shougaisha-koyou-t
 
 「法定の水準に届いていない」「早く対応しなければ」という言葉が並んでいても、本当に止まっているのは、任せる仕事が見つからない段階であることがよくあります。提案では、表に書かれた焦りに直接答えるより、止まっている段階を言い当て、そこを動かす方法を示すほうが、依頼主の役に立ちます。焦りへの答え、つまり制度の要件や対応の期限は、公的な窓口や専門家に確認していただく前提で書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜段階ごとに、自分が整えるものを書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何から始めればよいか分からない</strong><span>取り組みの順番と、相談先の一覧 ／ 取り組む部署と担当者</span></li>
+    <li><strong>任せる仕事が見つからない</strong><span>部署ごとの業務の洗い出しと職務の案 ／ どの職務で募集するか</span></li>
+    <li><strong>採用はしたが職場になじまない</strong><span>受け入れる職場向けの説明と段取り ／ 配属先の上司の役割</span></li>
+    <li><strong>定着が続かない</strong><span>入社後の面談と声かけの計画 ／ 面談を誰がどの頻度で行うか</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとに、自分が整えるものを書く
 
 止まっている段階が読めたら、その段階を前に進めるために自分が整えるものを書きます。障害者雇用の担当の経験は、どの段階にも具体的な成果物で応えられます。

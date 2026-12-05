@@ -20,6 +20,16 @@ related: ["fukugyo-eigyo-manager-teian", "fukugyo-eigyo-manager-fukugyo", "fukug
 
 営業マネージャーは、顧客の情報、営業の数字、チームの人の評価や事情など、扱ってきた情報が多岐にわたります。副業の場で、自社の営業の手法や顧客の話、部下の評価の話を事例として出すことは、情報の持ち出しにあたるおそれがあります。経験は、進め方の型として使い、中身は出しません。守秘の考え方は[守秘義務の考え方](/media/fukugyo-himitsu-hoji/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順2：現場側の経験を、人事の工程に置き換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>チームの採用面接に出てきた</strong><span>営業職の面接で何を確かめるかの整理 ／ 営業職向けの面接の観点と質問の一覧</span></li>
+    <li><strong>新人を一人前にしてきた</strong><span>入社後の立ち上げの計画づくり ／ 入社から最初の数か月の立ち上げの計画表</span></li>
+    <li><strong>活躍する人と伸び悩む人を見てきた</strong><span>営業職の採用要件の言葉にする作業 ／ 求める人の要件の整理表</span></li>
+    <li><strong>数字で進み具合を追ってきた</strong><span>採用の進み具合を数字で追う運用 ／ 選考の段階ごとの数字を追う表の型</span></li>
+  </ul>
+</figure>
+
 ## 手順2：現場側の経験を、人事の工程に置き換える
 
 営業マネージャーの経験は、人事の言葉で書かれていないため、そのままでは人事の副業の募集と結びつきにくいものです。経験を人事の工程に置き換えると、何を請けられるかが見えてきます。

@@ -90,6 +90,16 @@ related: ["fukugyo-gouhi", "fukugyo-ihan-shinai", "fukugyo-kotowaru", "fukugyo-m
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜丸投げに見えて違う案件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「全部任せる」＝「作業は全部任せる。判断はする」</strong><span>判断する人がいて、時間もある。作業の手が足りないだけ ／ 丸投げではない。範囲を一つずつ広げる前提で受けられる</span></li>
+    <li><strong>「全部任せる」＝「やり方を決めてほしい。決めた通りに動く」</strong><span>判断はするが、何を判断すればよいか分からない ／ 組み替えられる。判断の項目を用意すれば回る</span></li>
+    <li><strong>「全部任せる」＝「結果だけ欲しい。関わりたくない」</strong><span>判断する意思が無い ／ 丸投げ。組み替えられなければ受けない</span></li>
+    <li><strong>「全部任せる」＝「人事を雇う代わりに」</strong><span>雇用の代替 ／ 範囲と時間の前提が違う。副業の枠では受けない</span></li>
+  </ul>
+</figure>
+
 ## 丸投げに見えて違う案件
 
 「全部任せる」と言われても、実は丸投げではない案件もあります。区別を整理します。

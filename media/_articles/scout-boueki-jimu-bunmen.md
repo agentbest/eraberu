@@ -28,6 +28,15 @@ related: ["scout-boueki-jimu-henshin-go", "scout-boueki-jimu-kensaku", "scout-ba
 
 避けたいのは、「英語を活かせる」「グローバル」だけで組んだ件名です。貿易事務の経験者にとって英語を使うことは日々の仕事の一部であり、件名で強調されても違いが伝わりません。また、件名が長いと一覧で途中までしか見えないため、最も伝えたい言葉を前半に置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名で「担当範囲」か「働き方」を出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当範囲を出す</strong><span>「受注から代金の回収まで、一つの取引を通して担当する貿易事務です」 ／ 書類作成など一部の工程を担ってきた人</span></li>
+    <li><strong>働き方を出す</strong><span>「書類の原本を扱う日以外は在宅勤務ができる貿易事務です」 ／ 働き方を見直したい人</span></li>
+    <li><strong>雇用形態を出す</strong><span>「派遣での輸出書類のご経験を、正社員として活かしませんか」 ／ 派遣で貿易事務を経験してきた人</span></li>
+  </ul>
+</figure>
+
 ## 本文に入れる要素と順番
 
 本文は、候補者が知りたいことの順に書きます。一つ目は、声をかけた理由です。プロフィールのどの経験に関心を持ったかを一行で書きます。「輸出の書類作成を担当してこられたご経歴を拝見しました」のように、担当した工程や輸出入の別に触れます。

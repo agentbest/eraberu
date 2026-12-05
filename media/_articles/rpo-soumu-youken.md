@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三つを合わせると、「役割を決めずに、総務の中身を全部並べ、兼務の専門領域を実務として足し、人柄の形容詞を足す」のが、膨らむ構造です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>総務で要件が膨らむ理由</strong><span>総務の要件が膨らむ理由は、三つあります。</span></li>
+    <li><strong>必須と歓迎を分ける基準</strong><span>基準は、「その要件が無いと、最初の一人に求める役割を回せないか」です。</span></li>
+    <li><strong>必須を三つに絞る手順</strong><span>一つ目：最初の一人に、最初の一年で何をしてほしいかを一文にする。</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 基準は、「その要件が無いと、最初の一人に求める役割を回せないか」です。回せないなら必須、あれば早いなら歓迎です。

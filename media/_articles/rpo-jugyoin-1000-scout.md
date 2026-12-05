@@ -22,6 +22,16 @@ related: ["rpo-jugyoin-1000-keikaku", "rpo-jugyoin-1000-rpo", "rpo-jugyoin-1000-
 
 候補者の個人情報の扱いについては、社内の規程に沿っているかを確かめ、外部に任せる場合は契約で取り扱いを定めておきます。迷う点は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕組み二：文面の型を承認してから使う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社と事業の説明</strong><span>採用チームの責任者 ／ 変えない</span></li>
+    <li><strong>職種の仕事と任せる範囲</strong><span>事業部の責任者 ／ 変えない</span></li>
+    <li><strong>働く場所・働き方・条件</strong><span>人事 ／ 変えない</span></li>
+    <li><strong>候補者の経歴に触れる部分</strong><span>指針は採用チーム、文は送る人 ／ 候補者ごとに書く</span></li>
+  </ul>
+</figure>
+
 ## 仕組み二：文面の型を承認してから使う
 
 送る人ごとに文面を一から書いていると、質がばらつくうえに、会社の説明や条件の書き方が人によって違ってしまいます。この規模では、職種ごとに文面の型をつくり、採用チームの責任者と事業部の責任者が確かめてから使う流れにします。

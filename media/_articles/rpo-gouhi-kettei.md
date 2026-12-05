@@ -57,6 +57,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「選考を任せる」を作業に分解する</strong><span>依頼先のサービス名に「書類選考」「面接代行」とあっても、その名称だけでは担当する作業や決定権は分かりません。</span></li>
+    <li><strong>評価基準は、職務との関係から作る</strong><span>厚生労働省は、公正な採用選考の基本として、応募者の適性・能力に基づいた採用基準を示しています。</span></li>
+    <li><strong>記録には、判断材料と決定を分けて残す</strong><span>依頼先の見立ては、判断材料の一つとして受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 評価基準は、職務との関係から作る
 
 厚生労働省は、公正な採用選考の基本として、応募者の適性・能力に基づいた採用基準を示しています。社内が作成した基準でも、そのまま外部に渡せばよいとは考えません。今回の職務に必要な項目か、確認方法が適切かを見直します。

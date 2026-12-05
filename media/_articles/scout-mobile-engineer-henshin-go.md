@@ -21,6 +21,15 @@ serviceProfile: "scout"
 
 三つ目は、面談の後に選考の先が見えない場面です。モバイルの選考では技術課題を出す会社もあり、課題の有無や手間が分からないと、候補者は他社の選考と並べて考えにくくなります。この三つの場面に、それぞれ手を打ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の種類ごとの最初の返し方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>前向きな返信</strong><span>話を聞きたい、日程を知りたい ／ 日程の候補と、面談に誰が出て何を話すか</span></li>
+    <li><strong>質問つきの返信</strong><span>OSや技術、チームについて聞きたい ／ 質問への答えと、詳しくは面談で話せること</span></li>
+    <li><strong>今は考えていないが、話は聞きたい</strong><span>情報収集の段階 ／ 選考ではないことと、短い時間でもよいこと</span></li>
+  </ul>
+</figure>
+
 ## 返信の種類ごとの最初の返し方
 
 モバイルの候補者からの返信は、大きく三つに分けられます。種類ごとに、最初の返しで押さえる点を表にまとめます。

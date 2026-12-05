@@ -22,6 +22,15 @@ related: ["rpo-houmu-boshuudan", "rpo-houmu-agent", "rpo-houmu-casual", "rpo-hou
 
 もう一つ、候補者が気にするのは、外部の弁護士との関わり方です。外部の弁護士に相談できる予算や体制があるかどうかで、一人で抱える判断の重さが変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜具体的に書く三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>法務の体制</strong><span>法務の専任は入社する人が初めて。これまでは管理部門の責任者が兼任していた ／ 少数精鋭の法務チーム</span></li>
+    <li><strong>扱う領域の比重</strong><span>仕事の大半は取引先との契約の審査。機関法務は管理部門の責任者と分担 ／ 法務業務全般</span></li>
+    <li><strong>相談の入り方</strong><span>営業と開発から、社内の連絡の仕組みで相談が届く。相談の窓口の整備も期待している ／ 事業部と密に連携</span></li>
+  </ul>
+</figure>
+
 ## 具体的に書く三つの情報
 
 求人票で具体的に書く三つの情報と、書き方の例を表にまとめます。右の列は、抽象的になりがちな書き方です。

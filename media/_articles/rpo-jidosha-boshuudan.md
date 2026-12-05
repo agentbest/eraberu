@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 職種別の探し方は、[機械設計の母集団形成](/media/rpo-kikai-sekkei-boshuudan/)や[電気設計の母集団形成](/media/rpo-denki-sekkei-boshuudan/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外から呼ぶ層を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>IT・ソフトウェア</strong><span>アプリやサーバーの開発、データ分析 ／ 開発の進め方が古いのでは、技術が生かせるのか</span></li>
+    <li><strong>電機・電子</strong><span>回路や組み込みの設計、電子機器の評価 ／ 安全の決まりが厳しいのでは、仕事の範囲が狭いのでは</span></li>
+    <li><strong>他の製造業</strong><span>量産の立ち上げ、品質の管理、設備の保全 ／ 業界の取引の慣習に慣れられるか</span></li>
+  </ul>
+</figure>
+
 ## 外から呼ぶ層を三つに分ける
 
 業界の外から呼ぶ人は、おおむね三つの層に分けられます。層ごとに、持っている経験も、自動車業界に対して感じる不安も違うため、声のかけ方を変えます。

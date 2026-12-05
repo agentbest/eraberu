@@ -26,6 +26,15 @@ related: ["fukugyo-anken-fuyasu", "fukugyo-1nenme", "fukugyo-anken-sagashi", "fu
 
 条件の要点は、「一件目の区切りを一度越えてから」ということです。一件目の最初の三か月は、把握と一つを直すことに集中する期間で、二件目を並行すると、どちらも中途半端になります。三か月目の区切りで型を渡し、四か月目から二件目を探す、という順番が無理がありません。[稼働開始から九十日の設計](/media/fukugyo-shoki-90nichi/)を参照してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二件目を取ってよい状態</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一件目が安定している</strong><span>型が依頼側に渡り、稼働が枠の中で回り、判断待ちが溜まっていない。区切りを一度越えている ／ 二件目に時間が取られ、一件目が崩れる</span></li>
+    <li><strong>足せる時間の枠がある</strong><span>一件目の枠とは別に、週に一〜二枠を固定できる。休息を削らない ／ 両方の枠が混ざり、どちらも遅れる</span></li>
+    <li><strong>一件目の実績が台帳にある</strong><span>一般化した型、業務の数、変化、評価が書けている ／ 二件目の面談で一件目のときと同じ説明になる</span></li>
+  </ul>
+</figure>
+
 ## 経路の選び方
 
 二件目の経路は、一件目とは重みが変わります。

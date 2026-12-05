@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **それぞれに利点と注意点があります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの選択肢</strong><span>候補者から見て、担当者が明確になります。</span></li>
+    <li><strong>個人名で送る場合</strong><span>継続的なやりとりで、関係が作りやすい</span></li>
+    <li><strong>部署名で送る場合</strong><span>面談で名前が一致しない問題が起きません</span></li>
+  </ul>
+</figure>
+
 ## 個人名で送る場合
 
 **利点**

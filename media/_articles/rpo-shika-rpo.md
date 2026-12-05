@@ -31,6 +31,16 @@ related: ["rpo-shika-boshuudan", "rpo-shika-jirei", "rpo-shika-kadai", "rpo-shik
 
 表のとおり、職種ごとに医院で決めておくことが違います。歯科衛生士の採用の進め方は[歯科衛生士採用を代行に出す判断基準](/media/rpo-shika-eiseishi-rpo/)でも扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとに異なる歯科医院の採用構造</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>歯科衛生士</strong><span>複数の医院を比べて選ぶ立場になりやすい ／ 予防への関わり方、担当制、教育、休日 ／ 任せる業務の範囲、診療の方針、教育の体制</span></li>
+    <li><strong>歯科助手</strong><span>未経験者も含めて応募が集まりやすい ／ 仕事の覚え方、勤務時間、雰囲気 ／ 業務の範囲、教える人、覚える順番</span></li>
+    <li><strong>受付</strong><span>医療事務の経験者や接客の経験者 ／ 勤務時間、患者対応の量、会計や保険の業務 ／ 担当する事務の範囲、使う仕組み</span></li>
+    <li><strong>歯科医師</strong><span>研修を終えた若手から経験者まで幅広い ／ 診療の方針、学べる治療、将来の見通し ／ 担当する治療、院長との役割の分担</span></li>
+  </ul>
+</figure>
+
 ## 歯科医院の採用でよくある詰まり方
 
 歯科医院で多い詰まり方は、院長が診療に入っている間は応募への返信ができず、診療が終わってから返信すると、すでに候補者が他の医院の見学を決めている、というものです。とくに歯科衛生士は複数の医院に同時に応募していることが多く、返信の速さが結果を左右しやすくなります。

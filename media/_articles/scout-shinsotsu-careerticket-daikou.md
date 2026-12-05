@@ -65,6 +65,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 **外注する理由は、たいてい上の二つです。**探すのに時間がかかる（61.7%）と、文面を作るのに時間がかかる（30.0%）。つまり、**外に出して効くのは抽出・選定と文面**です。返信率の低さ（55.0%）は、外注では直りません。母数の質と文面の中身を変えないと動かない数字です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運営側の支援を先に確かめる</strong><span>文面を書く支援と、運用の伴走が媒体側にあるなら、外注先に同じことを頼むと二重になります。</span></li>
+    <li><strong>外に出す範囲を決める</strong><span>作業を分解して、それぞれ外に出すか社内に残すかを決めます。</span></li>
+    <li><strong>契約の前に決めること</strong><span>外注先に候補者のプロフィールを見せる以上、扱いの取り決めが要ります。</span></li>
+  </ul>
+</figure>
+
 ## 外に出す範囲を決める
 
 作業を分解して、それぞれ外に出すか社内に残すかを決めます。

@@ -29,6 +29,15 @@ related: ["fukugyo-honngyou-ni-suru", "fukugyo-qa-2", "fukugyo-shikaku-toru", "f
 
 理由の要点は、「副業の収入は、本業に守られた状態で出た数字」だということです。並んだ収入は、本業の給与と保険があり、断る余裕があり、本業の信用がある中で出ています。独立すると、その前提が全部外れます。並んだかどうかではなく、前提が外れても回るかを見ます。年間の収入の見立て方は[年間の副業収入の見立て](/media/fukugyo-nenkan-shuunyuu/)に、目標の置き方は[副業で月いくらを目指せるか](/media/fukugyo-nenshuu-mokuhyou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの目安</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、入口が複数ある</strong><span>案件の入口が、本業のつながりに依存せず、登録先・再依頼・紹介・発信の複数から来ているか ／ 過去の案件の入口を数えると、三つ以上の種類から来ている。本業を離れても残る入口が過半 ／ 入口が一つの登録先か、本業のつながりに偏っている</span></li>
+    <li><strong>二、断っている案件がある</strong><span>範囲や稼働の都合で、条件の合う案件を断っているか ／ 月に何件か、受けられる範囲だが枠がなくて断っている ／ 来る案件を全部受けている。断る余裕がない</span></li>
+    <li><strong>三、最悪の月の蓄えがある</strong><span>案件が全部途切れた月が続いても、生活と保険と税が回る蓄えがあるか ／ 収入ゼロの月が半年続いても回る。税と保険の支払いを含めて見ている ／ 数か月で尽きる。税と保険を計算に入れていない</span></li>
+  </ul>
+</figure>
+
 ## 三つの目安
 
 独立を考える目安は、収入の額ではなく、途切れたときに回るかを見る三つです。

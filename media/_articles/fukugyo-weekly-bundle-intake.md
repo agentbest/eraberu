@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「対象はどの案件か」「誰が判断するか」「どこまで行えば完了か」を確認します。資料は「作業依頼と必要な入力資料」からそろえ、口頭の回答には確認日を添えます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼時にそろえる項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認資料</strong><span>作業依頼と必要な入力資料</span></li>
+    <li><strong>初回の作業</strong><span>週初に受付一覧を確定し、遅れて来た依頼の扱いを決める</span></li>
+    <li><strong>着手の確認</strong><span>納品予定と依頼一覧を週末に照合できる</span></li>
+  </ol>
+</figure>
+
 ## 確認票の書き方
 
 対象ID／依頼日／担当／参照資料／未決事項の5欄を用意します。初回は一件を選び、「週初に受付一覧を確定し、遅れて来た依頼の扱いを決める」までを合意します。判断者が未定なら担当者欄で代用せず、未決事項に入れます。

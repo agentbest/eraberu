@@ -46,6 +46,15 @@ related: ["scout-embedded-engineer-kensaku", "scout-backend-engineer-bunmen", "s
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名は三つの要素から二つを選ぶ</strong><span>組み込みエンジニアの件名は、「製品の種類」「担う層」「関わる工程」の三つの要素から、二つを選んで組み合わせます。</span></li>
+    <li><strong>本文の冒頭：経歴から何を読み取ったかを書く</strong><span>本文の冒頭では、経歴から何を読み取ったかを一文で書きます。</span></li>
+    <li><strong>隣の層に送るときの件名と本文</strong><span>組み込みの経験者だけでは対象が足りないとき、回路の設計、制御の仕組み、機器の評価、ソフトウェアの開発など、隣の層に送ることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 本文の冒頭：経歴から何を読み取ったかを書く
 
 本文の冒頭では、経歴から何を読み取ったかを一文で書きます。「ご経歴を拝見し、ぜひお話ししたいと思いました」だけでは、どこを見たのかが分かりません。経歴の具体的な記述に触れ、そこから何を読み取ったかを書きます。

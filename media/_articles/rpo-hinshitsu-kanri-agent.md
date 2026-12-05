@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 ずれを小さくするには、品質管理の仕事をいくつかに分け、そのどこに重心があるかを紹介会社に伝えることが近道です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事の地図で、求める位置を示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検査・測定</strong><span>受入検査、工程内検査、出荷検査、測定 ／ 入社直後の仕事。経験があれば望ましい</span></li>
+    <li><strong>不良の解析・改善</strong><span>不良対策、なぜなぜ分析、再発防止 ／ 求人の中心。この経験を最も重く見る</span></li>
+    <li><strong>顧客・仕入先対応</strong><span>クレーム対応、報告書作成、仕入先監査 ／ 一年目以降に担当。経験は歓迎</span></li>
+    <li><strong>品質の仕組み</strong><span>規格の運用、内部監査、手順書の整備 ／ 今回の求人ではほとんど関わらない</span></li>
+  </ul>
+</figure>
+
 ## 仕事の地図で、求める位置を示す
 
 品質管理の仕事は、大きく四つに分けられます。検査と測定を正確に回す仕事、不良の原因を調べて対策を進める仕事、顧客や仕入先とやり取りする仕事、品質の仕組み（規格の運用、内部監査、手順書の整備）をつくる仕事です。紹介会社には、この四つの中で、自社の求人の重心がどこにあり、どこは少し関わる程度なのかを伝えます。

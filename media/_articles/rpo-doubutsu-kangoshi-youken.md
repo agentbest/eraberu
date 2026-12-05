@@ -22,6 +22,15 @@ related: ["rpo-doubutsu-kangoshi-boshuudan", "rpo-doubutsu-kangoshi-rpo", "rpo-d
 
 中心となる業務が決まったら、入職直後から担ってもらう業務と、慣れてから担ってもらう業務を分けます。この分け方が、必須と歓迎を分ける土台になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜必須と歓迎を分ける基準</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>診察の補助と受付</strong><span>動物の保定、飼い主への応対 ／ 会計の仕組みの操作、検査の補助</span></li>
+    <li><strong>入院動物の管理</strong><span>入院動物の状態の観察と記録 ／ 点滴や投薬の補助の手順</span></li>
+    <li><strong>手術の補助</strong><span>手術の準備と補助の経験 ／ 麻酔の管理の補助、器具の管理</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 必須と歓迎を分ける基準は、「入職直後から一人で担う業務に、その経験が欠かせないか」です。欠かせないなら必須、院内で教えれば身につくなら歓迎に置きます。

@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順の決まった作業から始める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募者への連絡</strong><span>依頼先が決めた文面で、応募のお礼と次の案内を送る ／ 手順に沿えば進められる</span></li>
+    <li><strong>面接の日程調整</strong><span>面接官の空き時間と応募者の希望を合わせる ／ 丁寧さと速さが求められる</span></li>
+    <li><strong>求人の掲載の手伝い</strong><span>依頼先が決めた内容を、媒体に入力する ／ 媒体の操作を覚えれば進められる</span></li>
+    <li><strong>記録の整理</strong><span>応募者の進み具合を一覧にまとめる ／ 表計算の操作ができれば進められる</span></li>
+  </ul>
+</figure>
+
 ## 作業の時間で値付けする
 
 人事未経験の副業は、成果物ではなく、作業の時間で値付けするのが分かりやすい形です。

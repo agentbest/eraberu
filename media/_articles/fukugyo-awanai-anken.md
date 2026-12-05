@@ -31,6 +31,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 信号の要点は、「一と二が最も重い」ことです。範囲が全般で、判断する人がいない案件は、副業の枠では回りません。この二つのどちらかがある案件は、面談で解消できなければ受けません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>八つの信号</strong><span>受けると崩れる案件が出す信号を、八つに整理します。</span></li>
+    <li><strong>打診の文面で見えること</strong><span>面談の前、打診の文面や登録先の案件の説明で、信号はある程度見えます。</span></li>
+    <li><strong>面談での確かめ方</strong><span>面談で、八つの信号を確かめる順番と聞き方を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 打診の文面で見えること
 
 面談の前、打診の文面や登録先の案件の説明で、信号はある程度見えます。

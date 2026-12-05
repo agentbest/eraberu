@@ -53,6 +53,15 @@ Wantedlyは、会社の思いや働く人の様子を伝えて、共感した人
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗一：誰の名前で届くかを決めずに始める</strong><span>Wantedlyのヘルプによれば、スカウト送信時は、スカウトを送信したメンバーの個人名とアイコンが表示され、アイコンを変更して他の人から送信されたように見せることはできないとされています。</span></li>
+    <li><strong>失敗二：管理画面の人数の上限を超える</strong><span>代行の担当者に権限を付けると、この人数に数えられます。</span></li>
+    <li><strong>失敗三：送った後に募集を非公開にする</strong><span>Wantedlyでは、スカウトに募集を添付して送るため、募集の公開状態がスカウトの扱いに影響します。</span></li>
+  </ul>
+</figure>
+
 ## 失敗二：管理画面の人数の上限を超える
 
 二つ目は、管理画面の人数です。Wantedlyのヘルプによれば、管理画面にアクセスできる人数は契約プランによって異なり、ライトプランは15人、スタンダードプランは30人、プレミアムプランは無制限とされ、採用の「管理者」「担当」権限を付けたアカウントの合計で数えるとされています。

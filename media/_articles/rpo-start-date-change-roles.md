@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 受付、確認、判断、記録の順で誰が担当するかを書きます。確認役には「候補者の合意日と準備タスクの期限」を見られる担当者を置き、案件に対する最終判断者は一人に決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当と承認の分担</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>確認役が見る資料</strong><span>候補者の合意日と準備タスクの期限</span></li>
+    <li><strong>実務担当の行動</strong><span>更新先を台帳化して一件ずつ確認する</span></li>
+    <li><strong>承認後の確認</strong><span>採用・労務・現場の予定日が一致する</span></li>
+  </ul>
+</figure>
+
 ## 不在時に代理できる範囲を決める
 
 「更新先を台帳化して一件ずつ確認する」のうち準備作業と確定行為を分けます。代理者が確認まで進められる場合も、承認の代行が必要ならその人をあらかじめ指名します。兼任する場合は、どの役割として判断したかを記録します。

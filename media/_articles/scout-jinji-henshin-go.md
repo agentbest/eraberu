@@ -29,6 +29,16 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-henshin-go"
 
 返信への最初の連絡は、早いほうが望ましいものの、速さより内容を優先します。質問に答えるための確認に時間がかかる場合は、まず「確認して改めてご連絡します」と受け取ったことを伝え、そのうえで答えを返します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の内容を四つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>話を聞きたい</strong><span>興味があるので話を聞いてみたい ／ 面談の目的と出席者を伝え、日程の候補を出す</span></li>
+    <li><strong>情報を先に求めている</strong><span>業務の範囲や体制を先に知りたい ／ 質問に文章で答えたうえで、面談を案内する</span></li>
+    <li><strong>条件を確かめたい</strong><span>年収や働き方の条件を知りたい ／ 決まっている範囲で答え、決まっていない点はその理由を伝える</span></li>
+    <li><strong>今は時期ではない</strong><span>転職は考えていないが情報はほしい ／ お礼と、今後の連絡の可否を確かめる</span></li>
+  </ul>
+</figure>
+
 ## 面談に誰が出るかを決める
 
 面談に出る人は、人事の候補者が話を聞きたい相手を考えて決めます。人事の候補者が知りたいのは、人事の現状と、入社後に誰とどう働くかです。そのため、人事の責任者や、人事の業務を兼任している人、人事に関わる判断をしている経営者が出るのが基本です。

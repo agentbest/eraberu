@@ -22,6 +22,15 @@ related: ["rpo-data-scientist-agent", "rpo-data-scientist-boshuudan", "rpo-data-
 
 いずれも、選考の途中で具体的に見せたり話したりすれば、解ける可能性のある不安です。内定の後で説明しても、候補者の中ではすでに他社との比較が進んでいることが多く、選考の途中で解いておくほうが効果があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の途中で見せておくもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>データの所在と整い具合の概要</strong><span>主なデータがどこにあり、どこが整っていないか ／ 一回目か二回目の面接</span></li>
+    <li><strong>過去の分析の例（機密に配慮した形）</strong><span>分析の結果がどんな形でまとめられ、誰に渡ったか ／ 二回目の面接</span></li>
+    <li><strong>分析が意思決定に使われた流れ</strong><span>分析の結果を受けて、何が決まったか ／ 二回目か最終の面接</span></li>
+  </ul>
+</figure>
+
 ## 選考の途中で見せておくもの
 
 データの状態と分析の使われ方は、言葉で説明するより、具体的なものを見せるほうが伝わります。見せられる範囲で、次のようなものを用意します。

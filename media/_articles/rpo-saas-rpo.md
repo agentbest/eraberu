@@ -37,6 +37,15 @@ SaaS業界の会社が採用代行を検討するとき、動機は「事業が�
 
 三つのうち、代行で解決できるのは母集団形成と速さで、段階に合う要件と見極めは社内の関わりが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜SaaS業界の採用が難しい三つの理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種が横に広い</strong><span>営業（フィールド・インサイド）・CS・マーケ・エンジニア・PdM・デザイナー。同時に複数を採る ／ 職種ごとに要件と経路と文面が違う。「SaaSの採用に強い」だけでは足りない</span></li>
+    <li><strong>事業の段階で要る人が変わる</strong><span>立ち上げは「決まりの無いことを決めて進める人」、拡大は「型を回して数を出す人」、安定は「仕組みを作る人」 ／ 同じ職種名でも、段階で要件が逆になる。段階を伝えないと、前の段階の人が来る</span></li>
+    <li><strong>候補者がSaaS業界の中で比べている</strong><span>候補者はSaaSからSaaSへ動くことが多く、事業の内容・段階・裁量・条件で会社を比べる ／ 「SaaSだから」は差にならない。段階と役割の実態で差を出す</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 任せられるか | 理由 |

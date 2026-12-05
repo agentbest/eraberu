@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「総務全般」と書くときです。総務は「何でも屋」と読みます。最初の役割を一つ書き、庶務と兼務の範囲を明示します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「最初の役割」「庶務との分担」「兼務の範囲」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の役割</strong><span>「設備と契約の管理が主。オフィスの移転が最初の課題」</span></li>
+    <li><strong>庶務との分担</strong><span>「備品と来客は事務のメンバーが持つ。総務は仕組みの側」「庶務も含む。ただし外部に出せるものは出す」</span></li>
+    <li><strong>兼務の範囲</strong><span>「労務の手続きは社労士。総務は規程の整備を持つ。経理は兼務しない」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 総務が件名で見るのは、「自分の中身と規模を見ているか」「何でも屋ではないか」の二つです。

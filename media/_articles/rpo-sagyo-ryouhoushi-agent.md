@@ -27,6 +27,15 @@ serviceProfile: "team"
 
 あわせて、作業療法士が何人いて、理学療法士や言語聴覚士とどう分担しているかも伝えます。作業療法士が一人の職場なのか、部門として複数いるのかで、合う候補者は変わります。分野の整理は[作業療法士の要件定義](/media/rpo-sagyo-ryouhoushi-youken/)で決めた内容をそのまま使うと、ぶれが少なくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜求める経験を「必須」「歓迎」「不問」に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>必須</strong><span>成人の身体障害分野での臨床経験 ／ これが無い人は推薦しない</span></li>
+    <li><strong>歓迎</strong><span>訪問の経験、家屋の確認の経験 ／ あれば優先、無くても相談できる</span></li>
+    <li><strong>不問</strong><span>分野の認定資格、経験年数の長さ ／ ここで候補者を外さない</span></li>
+  </ul>
+</figure>
+
 ## 求める経験を「必須」「歓迎」「不問」に分ける
 
 経験の条件は、すべてを並べるのではなく、必須・歓迎・不問に分けて伝えます。紹介会社はこの区別をもとに、候補者の幅を広げたり絞ったりします。

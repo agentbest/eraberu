@@ -20,6 +20,16 @@ related: ["fukugyo-jinji-kikaku-fukugyo", "fukugyo-jinji-kikaku-hajimekata", "fu
 
 人事企画の経験がある人は、会社全体を見渡し、こうした段階の変化を先読みする仕事をしてきたはずです。提案の前に、依頼主の話から、会社がいまどの段階にあり、次の段階に進む前に何が足りないかを見立てます。見立てに使うのは、社員の数よりも、経営者がどこまで社員の状況を把握できているか、採用や評価の判断を誰がしているか、です。聞き取りの型は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を、提案に書ける型と書かない情報に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要員計画を立ててきた</strong><span>事業の計画を職種と時期に分け、採用の計画とつなぐ手順 ／ 本業の要員計画や人数</span></li>
+    <li><strong>人事のデータを集計してきた</strong><span>毎月見る人事の項目を決め、集計の形を作る進め方 ／ 本業のデータ、離職や評価の状況</span></li>
+    <li><strong>評価の制度を見直してきた</strong><span>今の運用の困りごとを整理し、面談の進め方をそろえる考え方 ／ 本業の制度の資料、評価の分布</span></li>
+    <li><strong>人件費の見通しを作ってきた</strong><span>採用の計画にかかる費用を、項目に分けて考える手順 ／ 本業の人件費や報酬の水準</span></li>
+  </ul>
+</figure>
+
 ## 経験を、提案に書ける型と書かない情報に分ける
 
 見立てができたら、自分の経験から使えるものを選び、提案に書ける型と、本業の会社に属する情報に分けます。

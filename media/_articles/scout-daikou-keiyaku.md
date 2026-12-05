@@ -25,6 +25,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 こうした問題は、契約書の条項を一つずつ「これが起きたらどうなるか」で読めば、事前に見つかります。以下、四つの領域に分けて確認する条項を挙げます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約書で本当にもめるところ</strong><span>代行会社の契約書は、代行会社側が用意したひな型であることがほとんどです。</span></li>
+    <li><strong>一.業務範囲の線</strong><span>「スカウト運用業務一式」のような書き方は、範囲がありません。</span></li>
+    <li><strong>二.担当者の指定と交代</strong><span>代行の成果は、会社より担当者で決まります。</span></li>
+  </ul>
+</figure>
+
 ## 一.業務範囲の線
 
 **何をやるか**を、工程で書きます。「スカウト運用業務一式」のような書き方は、範囲がありません。対象の抽出、文面の作成、送信、返信対応、日程調整、レポート、定例会。含まれるものと含まれないものを、両方書きます。

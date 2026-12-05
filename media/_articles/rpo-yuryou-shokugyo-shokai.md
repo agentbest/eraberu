@@ -32,6 +32,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 なお、採用代行に何を頼むかによって職業安定法上の扱いが変わる場面があります。線引きは[採用代行と職業安定法](/media/rpo-shokuan-hou/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を買っているかが違う</strong><span>紹介は「人」を、代行は「業務」を買っています。</span></li>
+    <li><strong>誰の側で動くかという違い</strong><span>費用の話より実務に効いてくるのが、この点です。</span></li>
+    <li><strong>併用するときの設計</strong><span>実際には、どちらか一方ではなく併用している会社が多くあります。</span></li>
+  </ul>
+</figure>
+
 ## 誰の側で動くかという違い
 
 費用の話より実務に効いてくるのが、この点です。

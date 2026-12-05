@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>多くの店舗の採用を本部から回してきた</strong><span>店舗ごとの欠員と応募を一覧で見る仕組みと、本部と店舗の役割分担 ／ 店舗が多い、地域が広い</span></li>
+    <li><strong>店長に面接を任せ、基準をそろえてきた</strong><span>店長向けの短い面接の手引きと、評価の基準 ／ 店長が多い、入れ替わりが多い</span></li>
+    <li><strong>アルバイト・パートと社員を使い分けてきた</strong><span>雇用の形ごとの求人の書き方と、採用の経路の使い分け ／ 雇用の形が多い</span></li>
+    <li><strong>応募から入店までを短い期間で回してきた</strong><span>応募への即日の連絡と、面接の枠の確保の手順 ／ 店長が忙しく、面接の枠がとれない</span></li>
+  </ul>
+</figure>
+
 ## 店舗数で作業量を見積もる
 
 小売・サービスの案件は、店舗の数で作業量が大きく変わります。単価は、店舗数を入れて組み立てます。

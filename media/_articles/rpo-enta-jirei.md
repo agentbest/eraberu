@@ -55,6 +55,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の目的と、確認する記録をそろえる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>合意した作業の実行</strong><span>対象工程、件数・時間、未実施と理由 ／ 作業量をそのまま採用成果としない</span></li>
+    <li><strong>到達と応募</strong><span>掲載、閲覧等、応募と経路 ／ 増減だけで原稿の良否を決めない</span></li>
+    <li><strong>選考の進行</strong><span>日付、追加確認、通過・辞退と理由 ／ 日数だけで原因を確定しない</span></li>
+    <li><strong>入社後の状況</strong><span>配属、教育、面談と確認できた事情 ／ 職種や憧れから離職理由を推定しない</span></li>
+  </ul>
+</figure>
+
 ## 職務と勤務条件の説明を、実態と照合する
 
 今回担当する制作分野、工程と役割、判断範囲、支援体制と必要技能を整理します。作品の名前や参加歴だけで能力を評価せず、本人が何を担当し、どの状況で判断・実行したかを追加確認できるようにします。

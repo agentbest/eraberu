@@ -91,6 +91,16 @@ related: ["fukugyo-hasshin-nglines", "fukugyo-jirei-ryuuyou", "fukugyo-benchmark
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書き方の型と例</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>状況</strong><span>粗くした業界・規模・体制と、困っていたこと ／ 「人事の専任がいない、数十名規模のサービス業の会社で、法人営業の採用が半年ほど進んでいなかった」</span></li>
+    <li><strong>決めたこと</strong><span>最初に確認したことと、決めたこと ／ 「応募が来ていないのではなく、面接の日程が組めずに辞退が出ていることを確認し、媒体を増やす前に面接官の時間を週に固定することを提案した」</span></li>
+    <li><strong>順番</strong><span>進めた順番と、途中で直したこと ／ 「面接の枠を固定し、求人票の要件を絞り、その後にスカウトの文面を型にした。途中で返信率を見て文面の冒頭を直した」</span></li>
+    <li><strong>結果</strong><span>数字を出さず、状態の変化で書く ／ 「日程の理由での辞退が減り、面接まで進む候補者が増えた。合否と条件は依頼側が決めた」</span></li>
+  </ul>
+</figure>
+
 ## 書き方の型と例
 
 事例は、状況・決めたこと・順番・結果の四つの段落で書くと、粗くしても伝わります。

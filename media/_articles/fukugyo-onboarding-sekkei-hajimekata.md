@@ -26,6 +26,15 @@ related: ["fukugyo-onboarding-sekkei-fukugyo", "fukugyo-onboarding-sekkei-shigot
 
 いちばん差がつくのは三つ目です。「オンボーディングを整備しました」ではなく、「質問の数を週ごとに記録して、急に減った週に上司に事実で渡したら、上司が声をかけ、三か月で定着した」と、記録したことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：計画・表・兆し</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>計画</strong><span>過去の退職の時期と理由をどう見て、入社前から三か月までの計画（何週目に何ができる状態か）をどう作ったか ／ 研修ではなく、立ち上がりの状態から設計できるか</span></li>
+    <li><strong>表</strong><span>上司と同僚に何を聞いて、教える内容と担当と時期の表をどう作ったか。教える人の合意をどう取ったか ／ 上司と同僚が教える形を作れるか</span></li>
+    <li><strong>兆し</strong><span>窓口と面談の記録から、質問が減る・話さなくなるの兆しをどう拾い、事実で渡し、何が変わったか。三か月の定着 ／ 辞める前に会社が動ける材料を出せるか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：計画の型・表の型・初日の一覧・面談の型・記録の型
 
 オンボーディングは、成果物が計画と表なので、見本を見せやすい仕事です。五つを、会社と新しい人が特定できない形で作ります。

@@ -49,6 +49,15 @@ serviceConfirm_bsearch: "媒体運用なしでの依頼可否、対象工程と�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>目標から段階ごとの数字を逆算する</strong><span>採用KPIの設計は、次の工程で進みます。</span></li>
+    <li><strong>過去の実績の有無で工数が変わる</strong><span>採用KPIの設計の工数は、過去の実績がどれだけあるかで変わります。</span></li>
+    <li><strong>数字を追うことで起きやすい失敗</strong><span>採用KPIは便利な物差しですが、数字を追うことで起きやすい失敗もあります。</span></li>
+  </ul>
+</figure>
+
 ## 過去の実績の有無で工数が変わる
 
 採用KPIの設計の工数は、過去の実績がどれだけあるかで変わります。

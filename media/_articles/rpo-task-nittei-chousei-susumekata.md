@@ -40,6 +40,15 @@ serviceConfirm_caster: "カレンダー・ATSへの操作対応、複数面接�
 
 手順の要点は、一が「毎週」で、しかも最初にあることです。多くの会社は、候補者が通過してから面接官の予定を聞きに行きます。それでは候補者が待ちます。枠は候補者が現れる前に空けておき、通過した人にはその枠から候補日を出します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：面接官の枠を週単位で先に空ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事</strong><span>一次 ／ 平日の午前に二枠、午後に二枠 ／ 二週間先まで</span></li>
+    <li><strong>現場の責任者</strong><span>二次 ／ 火曜と木曜の夕方に一枠ずつ ／ 二週間先まで</span></li>
+    <li><strong>経営者</strong><span>最終 ／ 水曜の午後に一枠 ／ 三週間先まで</span></li>
+  </ul>
+</figure>
+
 ## 手順一：面接官の枠を週単位で先に空ける
 
 面接官ごとに、週にどの曜日のどの時間帯を面接に使うかを決め、二週間先まで予定に入れておきます。候補者が来なければ枠は空くだけで、来たときにはすぐ当てられます。

@@ -20,6 +20,15 @@ related: ["rpo-chouzai-kyujin", "rpo-chouzai-rpo", "rpo-chouzai-shinsotsu", "rpo
 
 薬剤師以外の職員が担える仕事の範囲は、国の通知などで整理されています。今の薬剤師が、薬剤師でなくても担える仕事にどのくらい時間を使っているかを確かめ、支える人を増やすことで薬剤師の負担を減らせないかを考えます。どの仕事を誰が担えるかは、最新の内容を確かめたうえで、個別の判断は専門家や所管の窓口にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業態の違う経験を持つ薬剤師に届ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>病院の薬剤部</strong><span>処方の意図の理解、医師や看護師との連携、在宅の患者さんへの対応 ／ 保険の調剤の手続き、店舗の運営、接客</span></li>
+    <li><strong>ドラッグストア</strong><span>患者さんやお客様との会話、市販薬の知識、店舗の運営 ／ 調剤の件数の多さ、処方の幅、在宅の対応</span></li>
+    <li><strong>製薬会社など企業</strong><span>薬の知識、資料をまとめる力 ／ 調剤の実務から離れていたこと、現場の速さ</span></li>
+  </ul>
+</figure>
+
 ## 業態の違う経験を持つ薬剤師に届ける
 
 薬剤師の母集団を広げる一つ目の方向は、調剤薬局以外で働いてきた薬剤師です。病院、ドラッグストア、製薬会社などで働いてきた薬剤師の中には、調剤薬局で患者さんと向き合う仕事に関心を持つ人がいます。

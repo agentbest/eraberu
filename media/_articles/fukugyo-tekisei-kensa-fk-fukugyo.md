@@ -27,6 +27,16 @@ related: ["fukugyo-tekisei-kensa-fk-hajimekata", "fukugyo-tekisei-kensa-fk-shigo
 
 止まりやすいのは、「導入の設定」で受けたのに、設定が終わった後に「結果をどう見ればよいか」の質問が続き、範囲が広がるときです。結果の読み方まで持つかどうかを、最初に決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜導入支援の案件の四つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>目的の整理と選ぶ材料づくり</strong><span>何のために使うかを整理し、検査を比べる観点と材料を出す ／ どの検査を選ぶかの決定と契約 ／ 打ち合わせと調べものが中心。期間が短い</span></li>
+    <li><strong>導入の設定と受検の案内</strong><span>検査の管理画面の設定、受検の流れと案内の文面、問い合わせへの対応の段取り ／ 検査の提供会社との契約 ／ 立ち上げの時期に作業が集中する</span></li>
+    <li><strong>結果の読み方と面接への生かし方</strong><span>結果の見方を面接官向けにまとめ、結果から面接で確かめる問いを作る ／ 合否の判断 ／ 資料づくりと面接官への説明が中心</span></li>
+    <li><strong>運用の見直し</strong><span>結果と、選考の結果や入社後の様子を照らし、使い方を見直す ／ 見直しの判断 ／ 数か月から一年分の記録を読む作業になる</span></li>
+  </ul>
+</figure>
+
 ## 求められる経験を棚卸しする
 
 依頼側が見ているのは、特定の検査に詳しいかどうかより、検査の結果を選考の中で使える形にした経験です。社内の経験を、次の四つに分けて書き出します。

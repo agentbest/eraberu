@@ -35,6 +35,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 だから、チェックは数字とは別に、中身を見る仕組みとして持ちます。数字は結果で、チェックは原因の側を見るものです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>品質を返信率だけで測れない理由</strong><span>品質の指標として最初に見られるのは返信率です。</span></li>
+    <li><strong>送る前に止める線：最初は厚く、慣れたら薄く</strong><span>送信前のチェックは、誤りが候補者に届くのを防ぐためのものです。</span></li>
+    <li><strong>送った後に見る線：数字と中身の両方</strong><span>送信後のチェックは、送る前では分からないことを見るためのものです。</span></li>
+  </ul>
+</figure>
+
 ## 送る前に止める線：最初は厚く、慣れたら薄く
 
 送信前のチェックは、誤りが候補者に届くのを防ぐためのものです。ここで見るのは三つです。

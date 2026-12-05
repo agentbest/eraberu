@@ -22,6 +22,16 @@ related: ["fukugyo-shosha-jinji-fukugyo", "fukugyo-shosha-jinji-teian", "fukugyo
 
 副業で使ってよいのは、「事業ごとに人材の像を言葉にする」「赴任の前後で何を準備するか」といった、会社の情報を含まない進め方だけです。相手の会社が取引先や出資先にあたらないかは、受ける前に確かめます。判断に迷う場合は、所属先の担当部署に相談し、個別の判断は専門家にご確認ください。利益相反の見方は[本業と利益相反になる案件](/media/fukugyo-riekisouhan/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜総合職採用と海外赴任の経験を、小さな会社向けに縮める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業ごとに異なる人材像を定めてきた</strong><span>事業や職種が増えた会社で、職種ごとの求める人の像を言葉にする ／ 職種ごとの人材像の一覧</span></li>
+    <li><strong>海外赴任者の送り出しを担ってきた</strong><span>初めて社員を海外に出す会社の、準備の段取りを整理する ／ 赴任前後の準備の一覧表</span></li>
+    <li><strong>グループ会社の人事を支えてきた</strong><span>子会社や新しい拠点を作った会社の、採用の分担を決める ／ 本社と拠点の役割分担の一枚</span></li>
+    <li><strong>総合職の採用を年間の計画で回してきた</strong><span>新卒を初めて採る会社の、一年の段取りを作る ／ 一年分の採用の段取り表</span></li>
+  </ul>
+</figure>
+
 ## 総合職採用と海外赴任の経験を、小さな会社向けに縮める
 
 商社の人事の経験は、そのまま語ると規模が大きすぎて、依頼側には「うちには関係ない」と受け取られがちです。最初の1件では、経験を依頼側の規模に合わせて縮めて見せます。

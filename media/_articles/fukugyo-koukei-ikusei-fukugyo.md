@@ -26,6 +26,15 @@ related: ["fukugyo-koukei-ikusei-hajimekata", "fukugyo-koukei-ikusei-shigoto", "
 
 経営者自身の後継を頼まれたら、「次の経営者に要る経験の定義と、育成計画の型」までを自分の範囲とし、承継の計画は専門家と組む形を会社に勧めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：役割の後継と、経営者自身の後継は別</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>部長、管理職、専門職の次の人を、経験を積ませて育てる仕組み</strong><span>経営者の交代の時期、株式、税務、法務、金融機関との関係</span></li>
+    <li><strong>役割ごとに要る経験の定義、育成計画の型、進捗の記録、見直しの場</strong><span>承継の計画そのもの。専門家が中心で、副業の人は「次の経営者に要る経験」の定義と育成計画の型で支える範囲まで</span></li>
+    <li><strong>決めるのは会社（誰を候補に、いつ登用するか）</strong><span>決めるのは経営者と株主。個別の判断は専門家にご確認ください</span></li>
+  </ul>
+</figure>
+
 ## 後継者育成・タレントマネジメントの案件の四つの型
 
 募集文は「後継者育成計画の策定」「サクセッションプラン」「タレントマネジメントの導入」と書かれていることが多いですが、任される範囲は四つに分かれます。受ける前に、どの型かを確かめます。

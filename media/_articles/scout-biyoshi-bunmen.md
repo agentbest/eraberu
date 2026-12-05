@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「歩合あり」と書いて率と指名の扱いを書かないときです。美容師は「率が低いか、指名がサロンのものか」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「スタイルとポジション」「歩合と指名と固定給と練習」「オーナーの言葉と離職」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スタイルとポジション</strong><span>「〇〇（スタイル）が中心。客層は〇〇、単価は〇〇程度。スタイリストとして」</span></li>
+    <li><strong>歩合と指名と固定給と練習</strong><span>「固定給〇〇に、指名の売上の〇割を歩合で。指名は本人のもの。営業後の練習は無し（あるなら時間として扱う）」</span></li>
+    <li><strong>休みと教育と雇用の形</strong><span>「週〇日休み、連休は交代で。アシスタントはデビューまで〇年の目安で、教える人は〇〇。雇用は〇〇」</span></li>
+    <li><strong>オーナーと離職</strong><span>「オーナーは『〇〇』と話す人で、〇〇を大切にしている。昨年の離職は〇名で、〇〇の対策をした」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 美容師が件名で見るのは、「自分の作品を見ているか」「サロンのスタイルが自分と合うか」の二つです。

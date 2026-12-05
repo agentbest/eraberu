@@ -27,6 +27,16 @@ related: ["fukugyo-jinji-data-fukugyo", "fukugyo-jinji-data-shigoto", "fukugyo-j
 
 表の右の列は、受ける側が決めることではありません。どう数えるかは会社の目的によって変わるため、決めるのは人事責任者や経営です。受ける側ができるのは、揺れている言葉を洗い出し、選択肢と、それぞれを選んだときに何が変わるかを示して、決めてもらうことです。この定義の一覧は、整備の成果物の中で最も長く使われるものになります。数字の扱い方の基本は[データ分析の実務スキル](/media/fukugyo-skill-data-bunseki/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜整備の前に、定義でつまずく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>在籍している人の数</strong><span>役員、休職者、出向者、短時間の雇用の扱い ／ 何を数えるか、いつ時点で数えるか</span></li>
+    <li><strong>離職</strong><span>退職の理由の区分、異動との違い ／ どの退職を数え、どの期間で見るか</span></li>
+    <li><strong>所属</strong><span>兼務、組織変更の前後 ／ 主な所属をどう決めるか、変更の記録の仕方</span></li>
+    <li><strong>評価</strong><span>制度の変更の前後、部署による運用の差 ／ どの時点の評価を比べてよいか</span></li>
+  </ul>
+</figure>
+
 ## 手作業の打ち込み直しを抱えてしまう
 
 定義が決まった後に待っているのが、元の記録を揃える作業です。紙の台帳、部署ごとの表、古いシステムから出した一覧などを一つの形式にまとめ直す必要があり、量が多いと手作業の時間が膨らみます。

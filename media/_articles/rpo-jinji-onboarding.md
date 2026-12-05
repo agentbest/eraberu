@@ -22,6 +22,16 @@ related: ["rpo-jinji-agent", "rpo-jinji-casual", "rpo-jinji-hiyou", "rpo-jinji-k
 
 三つ目は、人事が社内のほぼ全員と関わる仕事であることです。社員の顔と名前、部署ごとの事情を知らないと、採用でも制度でも、話を進めることが難しくなります。顔合わせの機会を意図して作らないと、入社した人が自分で社内を回ることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時期ごとの準備</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定の承諾から入社まで</strong><span>情報を見る権限の範囲を決める。引き継ぎの資料を集める ／ 経営者と、人事の業務を兼任している人</span></li>
+    <li><strong>入社の初日から最初の週</strong><span>権限を付与する。会社の方針と人事の現状を説明する ／ 経営者と情報システムの担当</span></li>
+    <li><strong>最初の数週間</strong><span>部署ごとの顔合わせ。業務ごとの引き継ぎ ／ 各部署の責任者と、兼任していた人</span></li>
+    <li><strong>最初の一か月を過ぎたころ</strong><span>最初の仕事の進み具合と、困っていることを話す ／ 経営者</span></li>
+  </ul>
+</figure>
+
 ## 時期ごとの準備
 
 受け入れの準備を、時期ごとに表にまとめます。表は、準備の担当を明記しているところが大事です。担当が決まっていない準備は、入社日が近づいても進みません。

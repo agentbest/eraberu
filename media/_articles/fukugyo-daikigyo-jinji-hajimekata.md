@@ -47,6 +47,15 @@ related: ["fukugyo-daikigyo-jinji-fukugyo", "fukugyo-daikigyo-jinji-teian", "fuk
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴の見せ方：社名を外しても伝わる書き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒採用の責任者として大規模な採用を担当</strong><span>応募が増えて回らなくなった会社に、選考の段階と連絡の流れを設計できる</span></li>
+    <li><strong>面接官の評価のばらつきを改善</strong><span>面接官ごとの見る点をそろえる評価表と説明の進め方を作れる</span></li>
+    <li><strong>採用の外注先の管理</strong><span>媒体や紹介会社の提案を比べ、続けるかを判断できる表を作れる</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：社名を外しても伝わる書き方
 
 プロフィールや自己紹介では、社名や規模を先に書かず、工程と成果物を先に書きます。大手の社名は、依頼側によっては「高そう」「重そう」と受け取られ、頼みにくさにつながることがあるからです。社名を書くかどうかは本業の規程にもよるので、規程で認められている範囲で判断します。

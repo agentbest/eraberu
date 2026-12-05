@@ -35,6 +35,15 @@ related: ["rpo-backend-engineer-boshuudan", "rpo-backend-engineer-mensetsu", "rp
 
 直した書き方は、どれも長くなりますが、候補者が判断に使える情報が入っています。**一行でも具体的な書き方に直すと、求人票全体の印象が変わります。**表の右の列のように書くには、開発の責任者から話を聞く必要があります。聞き取りの時間を取ることが、求人票を直す最初の一歩です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>バックエンドの求人票が似通ってしまう理由</strong><span>バックエンドの求人票が似通う理由の一つは、仕事の中身を言葉にするのが難しいことです。</span></li>
+    <li><strong>仕組みの利用のされ方を言葉で書く</strong><span>バックエンドエンジニアは、扱う仕組みがどれくらい使われているかを気にします。</span></li>
+    <li><strong>運用と障害対応の分担を書く</strong><span>バックエンドエンジニアが求人票で確かめたい点の一つが、運用と障害対応の分担です。</span></li>
+  </ul>
+</figure>
+
 ## 仕組みの利用のされ方を言葉で書く
 
 バックエンドエンジニアは、扱う仕組みがどれくらい使われているかを気にします。利用の多い仕組みは性能や安定性の工夫が求められ、利用の少ない仕組みは機能を早く足していくことが求められます。どちらが自分に合うかを、候補者は求人票から読み取ろうとします。

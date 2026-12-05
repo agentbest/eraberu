@@ -32,6 +32,16 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 四番も見落とされます。自社の名前で候補者に連絡してもらう運用では、メールの署名や媒体アカウントを共有することがあります。誰がその権限を持つのか、退任時にどう戻すのかを決めておく項目です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜渡している情報を洗い出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者の情報</strong><span>応募書類、職務経歴、連絡先、選考の評価、辞退の理由</span></li>
+    <li><strong>自社の採用に関する情報</strong><span>採用計画、募集人数、想定年収、選考基準、落とした理由</span></li>
+    <li><strong>自社の内部情報</strong><span>組織図、部署の課題、離職の状況、給与テーブル、事業の計画</span></li>
+    <li><strong>運用上の情報</strong><span>媒体のアカウント、採用管理システムの権限、メールの署名</span></li>
+  </ul>
+</figure>
+
 ## 秘密保持の取り決めで見るところ
 
 **秘密情報の定義**。書面に「秘密」と表示したものだけを対象とする定義だと、口頭で伝えた組織の課題は入りません。採用の実務では口頭のやりとりが多いので、口頭で開示したものも含める形にしておくと実態に合います。

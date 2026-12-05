@@ -29,6 +29,15 @@ related: ["fukugyo-linkedin", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken
 
 欄の要点は、「依頼側は、上から順に読んで、どこかで止まる」ことです。肩書で何の人か分からなければ、範囲を読みません。範囲が合わなければ、経験を読みません。六つの欄が全部そろっていて、上から順に判断できる形になっていると、最後まで読まれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>六つの欄と、それぞれで判断されること</strong><span>プロフィールを六つの欄に分けると、依頼側がどの欄で何を判断しているかが見えます。</span></li>
+    <li><strong>書く前に決めること</strong><span>六つの欄を書く前に、材料をそろえます。</span></li>
+    <li><strong>六つの欄を書く手順</strong><span>材料がそろったら、六つの欄を順に書きます。</span></li>
+  </ul>
+</figure>
+
 ## 書く前に決めること
 
 六つの欄を書く前に、材料をそろえます。材料が無いまま書くと、経歴の要約に戻ります。

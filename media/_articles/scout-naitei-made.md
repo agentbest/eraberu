@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「面談以降を数えていない」ことです。面談以降は社内で起きるので、社内が数えないと、歩留まりは返信率で止まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>歩留まりが見えない構造</strong><span>スカウト経由の歩留まりが見えないのは、次の構造で起きます。</span></li>
+    <li><strong>七つの段と落ち方</strong><span>スカウト経由の候補者が通る七つの段と、段ごとの落ち方です。</span></li>
+    <li><strong>スカウト経由に特有の落ち方</strong><span>自分から応募した候補者と比べて、スカウト経由の候補者に特有の落ち方です。</span></li>
+  </ul>
+</figure>
+
 ## 七つの段と落ち方
 
 スカウト経由の候補者が通る七つの段と、段ごとの落ち方です。

@@ -47,6 +47,15 @@ related: ["rpo-doubutsu-kangoshi-boshuudan", "rpo-doubutsu-kangoshi-rpo", "rpo-d
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験の段階ごとに訴求を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験が浅い</strong><span>教わりながら担える業務を広げること ／ 誰が教えるか、どの業務から任せるか</span></li>
+    <li><strong>一通りの業務を経験</strong><span>専門性を深めること、働き方の改善 ／ 担える業務の広がり、勤務の形</span></li>
+    <li><strong>まとめ役を経験</strong><span>後輩の育成や院内の仕組みづくり ／ 教える側の役割、院内の改善への関わり方</span></li>
+  </ul>
+</figure>
+
 ## 経験の段階ごとに訴求を変える
 
 動物看護師の経験者といっても、経験の段階によって次に求めるものが違います。同じ募集でも、段階ごとに訴求の軸を変えると、文面の具体性が上がります。

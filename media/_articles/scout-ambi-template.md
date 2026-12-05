@@ -60,6 +60,16 @@ AMBIで用意する文面は、スカウトとして送る文面と、合格可�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜プラチナスカウトの文面例｜注目点は機能に任せ、本文は役割を書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>どこに注目したか</strong><span>機能が伝えるので短く触れる程度 ／ 本文で1〜2文書く</span></li>
+    <li><strong>そのスキルを使う役割</strong><span>中心に書く ／ 書く</span></li>
+    <li><strong>事業のいまの状況</strong><span>書く ／ 書く</span></li>
+    <li><strong>会う形式と所要時間</strong><span>書く ／ 書く</span></li>
+  </ul>
+</figure>
+
 ## 通常スカウトの文面例｜匿名の経歴に宛てて書く
 
 次に、通常のスカウトの例です。

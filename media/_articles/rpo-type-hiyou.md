@@ -47,6 +47,15 @@ typeの法人向け公式ページによれば、掲載プランはtype-Aからt
 
 同じページのよくある質問では、掲載料金は4週間2原稿で35万円からとされ、3職種の掲載も可能とされています。取材と原稿作成は、掲載の流れの中で媒体側が行うとされているので、原稿づくりの費用を代行会社の見積もりに重ねる必要があるかは、契約の前に確かめてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用は三つに分けて見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>掲載料金</strong><span>type ／ 4週間の掲載と、プランに含まれるスカウトメール・いいね</span></li>
+    <li><strong>代行費</strong><span>代行会社 ／ 抽出、送信、再送、応募後の連絡などの作業</span></li>
+    <li><strong>社内の時間</strong><span>自社 ／ 送るかどうかの判断、面接、合否</span></li>
+  </ul>
+</figure>
+
 ## 費用は三つに分けて見る
 
 typeの運用代行にかかる費用は、次の三つに分けると見通しが立ちます。

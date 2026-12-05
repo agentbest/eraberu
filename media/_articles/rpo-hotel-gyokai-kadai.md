@@ -22,6 +22,15 @@ related: ["rpo-hotel-gyokai-jirei", "rpo-hotel-gyokai-rpo", "rpo-hotel-gyokai-bo
 
 もう一つ確かめたいのは、欠員が埋まらない理由が採用なのか、辞める人の多さなのかです。採用の数は足りているのに、辞める人がそれを上回っていて人が増えない施設もあります。この場合は、応募を増やすより先に離職の理由を見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状を確かめる：どこで人が減っているか</strong><span>最初に、直近の採用で候補者がどこで減っているかを確かめます。</span></li>
+    <li><strong>原因を切り分ける順番</strong><span>原因は、次の表の順番で確かめると切り分けやすくなります。</span></li>
+    <li><strong>離職と受け入れ：繁忙期に教える人がいない</strong><span>宿泊業では、繁忙期の前に人を採り、繁忙期のさなかに教える、という流れになりやすく、教える側に余裕がありません。</span></li>
+  </ul>
+</figure>
+
 ## 原因を切り分ける順番
 
 原因は、次の表の順番で確かめると切り分けやすくなります。上の段の問題が残っていると、下の段に手を打っても効果が打ち消されるためです。

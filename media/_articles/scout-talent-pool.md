@@ -42,6 +42,16 @@ serviceConfirm_hrmos: "対象の採用区分と提供プラン、過去データ
 
 構造の大半は、「入れた後の動き」が設計されていないことです。動きを設計すれば、プールは候補者の一覧として使えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入れる人の四つの区分</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>時期が合わなかった人</strong><span>返信や面談で「今は動けない」「〇月以降なら」と言った人 ／ 合っている ／ 相手が言った時期の少し前</span></li>
+    <li><strong>役割が合わなかった人</strong><span>面談まで進んだが、その役割には合わず、別の役割なら合う人 ／ 別の役割で合う ／ 合う役割が空いたとき</span></li>
+    <li><strong>辞退した人</strong><span>内定を辞退した人、選考の途中で辞退した人。理由が「他社に決まった」「時期」など、関係が保てる人 ／ 合っている ／ 半年〜一年後。理由による</span></li>
+    <li><strong>見送ったが関係を保ちたい人</strong><span>選考で見送ったが、経験が伸びれば合う人 ／ 将来合う ／ 一年後、経歴の更新があったとき。不採用にした人にもう一度声をかけたい</span></li>
+  </ul>
+</figure>
+
 ## 入れる人の四つの区分
 
 プールに入れる人を、四つの区分で決めます。区分ごとに、送るものと動かすタイミングが違います。

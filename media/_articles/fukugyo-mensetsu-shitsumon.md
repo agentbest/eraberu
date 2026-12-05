@@ -30,6 +30,15 @@ related: ["fukugyo-mensetsu", "fukugyo-kadou-jikan", "fukugyo-riekisouhan", "fuk
 
 聞けば、面談の段階で分かります。分かれば、受けるか、条件を変えて受けるか、断るかを選べます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>聞かないと何が起きるか</strong><span> 面談枠が確保されず、返信対応の窓口が無く、候補者が進んでも止まる。</span></li>
+    <li><strong>聞くべき五つの領域</strong><span>「いつから」「何を試したか」「なぜ副業に頼むのか」。</span></li>
+    <li><strong>質問の例と、答えから読み取ること</strong><span>領域ごとに、質問の例と、答えから読み取ることです。</span></li>
+  </ul>
+</figure>
+
 ## 聞くべき五つの領域
 
 こちらから聞くのは、次の五つの領域です。

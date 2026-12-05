@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、四つ全部を一人に求めて「カスタマーサクセス全般」と書くときです。主の型を一つ書き、他は「必要に応じて」にとどめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「自社の型と分担」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>導入支援</strong><span>契約後に使い始めるまでを支える ／ 導入の流れ、期間、詰まりやすい点</span></li>
+    <li><strong>利用の定着</strong><span>使い続けてもらう。利用の状態を見て働きかける ／ 利用の状態をどう見るか、働きかけの型</span></li>
+    <li><strong>更新と追加の提案</strong><span>契約の更新と、追加の提案 ／ 更新率、提案の裁量、営業との分担</span></li>
+    <li><strong>問い合わせ対応が主</strong><span>顧客からの問い合わせに答える ／ サポートに近いことを正直に</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 カスタマーサクセスが件名で見るのは、「自分の顧客と取り組みを見ているか」「この会社の型は何か」の二つです。

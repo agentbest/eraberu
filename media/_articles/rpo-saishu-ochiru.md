@@ -22,6 +22,15 @@ related: ["rpo-fusaiyou-riyuu", "rpo-keieisha-hyouka-gyakuten", "rpo-shorui-kiju
 
 最終面接で見送る割合そのものを比べる一般的な目安はありません。自社の中で、以前と比べて増えているか、職種によって偏りがあるかを見るほうが、手がかりになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：見送りの理由を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>前の面接で確かめられたはずの理由</strong><span>経験の深さが足りない、仕事の進め方が合わない ／ 前の面接の基準が最終面接の基準とずれている</span></li>
+    <li><strong>前の面接では確かめていない理由</strong><span>会社の方向性への考え、将来の役割への期待 ／ 最終面接の役割が前の面接と共有されていない</span></li>
+    <li><strong>言葉にしにくい理由</strong><span>印象が合わない、物足りない ／ 最終面接の判断の物差しが言葉になっていない</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：見送りの理由を分ける
 
 集めた理由を、次の三つに分けます。どこに当てはまるかで、打ち手が違います。

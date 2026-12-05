@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 三つ目は、人事の仕事の成果が見えにくいことです。採用の数のように数字で示せるものもありますが、制度づくりや組織づくりの成果は、時間がかかり、他の人の働きとも重なるため、本人の貢献を切り分けにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当領域と担った位置を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用</strong><span>採用の計画を誰が立て、ご自身はどこから関わりましたか ／ 計画から担ったか、運用が中心か</span></li>
+    <li><strong>労務</strong><span>手続きの中で判断に迷った場面と、誰に相談したかを教えてください ／ 判断の経験と、専門家との関わり方</span></li>
+    <li><strong>制度づくり</strong><span>制度を変えたとき、案を作ったのは誰で、ご自身は何をしましたか ／ 設計の経験の深さ</span></li>
+    <li><strong>育成</strong><span>研修の中身を決めたのは誰で、効果をどう確かめましたか ／ 企画から担ったか、実施が中心か</span></li>
+  </ul>
+</figure>
+
 ## 担当領域と担った位置を確かめる
 
 人事の候補者の経験を確かめるには、領域ごとに、本人がどの位置にいたかを聞きます。位置とは、方針を決めたのか、方針に沿って設計したのか、決まったものを運用したのか、という違いです。

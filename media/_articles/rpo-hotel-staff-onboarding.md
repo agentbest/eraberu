@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 採用の段階で入社の時期を候補者と話すときも、この逆算をもとにします。候補者が早く入社したいと言っても、繁忙期の真ん中に入社すると教える時間がないことを伝え、その前か後に入社する選択肢を示します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社の時期を、繁忙期から逆算する</strong><span>ホテルの仕事は、時期によって忙しさが大きく変わります。</span></li>
+    <li><strong>時期ごとの受け入れの準備</strong><span>入社してから現場で一人で動けるようになるまでを、時期ごとに分けて準備します。</span></li>
+    <li><strong>システムを練習できる場を用意する</strong><span>ホテルの仕事では、予約の管理や会計のシステムを使います。</span></li>
+  </ul>
+</figure>
+
 ## 時期ごとの受け入れの準備
 
 入社してから現場で一人で動けるようになるまでを、時期ごとに分けて準備します。下の表は、フロントの部門を例にした一つの形です。部門と自社の事情に合わせて書き換えて使ってください。

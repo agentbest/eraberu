@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 この順番を踏まえると、求人票の冒頭に業態と料理、店の場所を置き、続けて厨房の体制と時間、その後に任される範囲と条件を書く並びが読みやすくなります。会社の理念や沿革は、冒頭に置くと読み飛ばされやすいため、必要なら後半に短く添えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業態と料理、厨房の体制を具体的に書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>料理</strong><span>和食全般 ／ 季節のコースと一品料理。魚は丸で仕入れて店でおろす</span></li>
+    <li><strong>体制</strong><span>少人数のアットホームな厨房 ／ 料理長と調理担当の少人数。焼き場・煮方・八寸を交代で持つ</span></li>
+    <li><strong>時間</strong><span>シフト制 ／ 仕込みは昼前から。昼営業の後に中休みがあり、夜営業の後に片付け</span></li>
+    <li><strong>任される範囲</strong><span>経験に応じてお任せ ／ 最初は仕込みと盛り付け。慣れたら持ち場を一つ任せる</span></li>
+  </ul>
+</figure>
+
 ## 業態と料理、厨房の体制を具体的に書く
 
 厨房の体制は、調理師が「自分が入ったらどう動くか」を想像するための情報です。料理長を含めて何人いるのか、持ち場は分かれているのか、全員で全部を回すのか。洗い場や盛り付けの担当がいるかどうかも、入社後の負担に関わります。

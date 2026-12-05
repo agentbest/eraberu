@@ -28,6 +28,16 @@ serviceProfile: "process"
 
 過去の辞退を、この四つの時点に当てはめて振り返ると、自社で芽が出やすい時点が分かります。すべての時点に同じ力をかけるより、芽が出やすい時点を重点的に見直すほうが、手間に見合った効果が出やすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜辞退は、選考の流れのどこで芽が出るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募の直後</strong><span>転職の理由がはっきりしない、ほかの選考が先に進んでいる ／ 転職を考えた理由、ほかの選考の時期</span></li>
+    <li><strong>面接と実技の後</strong><span>作業環境や仕事の中身への不安が残る ／ 見学と実技で気になった点</span></li>
+    <li><strong>内定を出すとき</strong><span>評価の理由が伝わらない、条件が面接の話と違う ／ 内定の理由、条件の食い違い</span></li>
+    <li><strong>入社までの間</strong><span>家族の心配、今の職場の引き止め、初日の不安 ／ 家族の受け止め、入社日の調整、初日の準備</span></li>
+  </ul>
+</figure>
+
 ## 応募の直後：転職の理由とほかの選考を聞く
 
 応募の直後、最初の連絡か面接の冒頭で、転職を考えた理由と、ほかの選考の状況を聞いておきます。

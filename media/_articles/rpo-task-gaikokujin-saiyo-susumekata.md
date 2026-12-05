@@ -60,6 +60,16 @@ serviceConfirm_worlding: "役割と採用ルート、専門家への確認、通
 
 止まりやすいのは、「知り合いの会社がこうやっていた」で進めるときです。役割と候補者の状況で変わるので、自社の役割で専門家に確認します。法令は変わるので、募集のたびに確認します。個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順三：言語の要件を場面で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客との商談</strong><span>日本語 ／ 話す・聞く ／ 要件</span></li>
+    <li><strong>社内の口頭のやり取り</strong><span>日本語 ／ 話す・聞く ／ 要件</span></li>
+    <li><strong>社内の文書</strong><span>日本語 ／ 読む・書く（簡単なもの） ／ 要件（入社後に伸ばす前提）</span></li>
+    <li><strong>技術文書</strong><span>英語 ／ 読む・書く ／ 要件にしない</span></li>
+  </ul>
+</figure>
+
 ## 手順三：言語の要件を場面で書く
 
 現場に、「誰と、どの言語で、読む・書く・話す・聞くのどれを、どの場面で」を聞き、要件を場面で書きます。「日本語ができる人」ではなく、「顧客との商談は日本語で話す。社内のやり取りは日本語の口頭と簡単な文書。技術文書は英語でよい」のように。入社後に伸ばせる部分は要件から外します。

@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、分担と指標を決めずに「インサイドセールス経験者」で探すときです。一覧が混ざります。決め方は[インサイドセールスの採用要件の作り方](/media/rpo-inside-sales-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「分担」と「指標」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>発掘から商談の設定まで</strong><span>課題を聞き出して商談を設定し、フィールドに渡した経験</span></li>
+    <li><strong>初回の商談まで</strong><span>初回の商談で確かめることを聞き出し、次につなげた経験</span></li>
+    <li><strong>受注まで（オンラインで完結）</strong><span>電話やオンラインで受注まで回した経験。営業の型に近い</span></li>
+  </ul>
+</figure>
+
 ## 肩書や架電の数ではなく経験で組む
 
 条件に入れるのは、肩書や架電の数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（インサイドセールス、営業、カスタマーサポート、営業事務、テレフォンアポインター）を入れるか、入れずにプロフィールの言葉で読みます。

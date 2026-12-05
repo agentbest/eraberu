@@ -20,6 +20,16 @@ related: ["rpo-it-boshuudan", "rpo-it-jirei", "rpo-it-kadai", "rpo-it-kyujin"]
 
 伝え方の基本は、学生が知っているサービスの体験から始めることです。たとえば、学生がよく使う予約サービスを例に、「この画面を誰が考え、誰がつくり、誰が飲食店に導入を勧め、困ったときに誰が答えているか」を順に説明します。自社のサービスが学生の生活から遠い場合（企業向けのサービスなど）は、学生がアルバイト先で使ったことのある業務の道具などを例にすると、つながりを感じてもらいやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜伝える順番：サービスの流れ→職種→一日→成長</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1 サービスの流れ</strong><span>一つのサービスが企画から利用者に届くまで ／ 業界にはエンジニア以外の仕事も多くある</span></li>
+    <li><strong>2 職種</strong><span>流れの中で各職種が担う部分 ／ 自分の興味がどこに近いか</span></li>
+    <li><strong>3 一日</strong><span>若手社員の一日の具体的な動き ／ 入社後の毎日の想像</span></li>
+    <li><strong>4 成長</strong><span>数年後に任される範囲と、身につく力 ／ この会社で働く先の見通し</span></li>
+  </ul>
+</figure>
+
 ## 伝える順番：サービスの流れ→職種→一日→成長
 
 説明会や採用サイトで伝える内容は、次の順番で組み立てます。順番を変えて、いきなり職種の一覧から始めると、学生は違いが分からないまま、名前の分かりやすい職種に集まります。

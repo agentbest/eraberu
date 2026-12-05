@@ -29,6 +29,16 @@ related: ["rpo-gakko-houjin-keikaku", "rpo-gakko-houjin-rpo", "rpo-gakko-houjin-
 
 表から読み取ってほしいのは、教員の採用だけを見てスカウトの導入を判断しないことです。職員の採用でスカウトの運用を先に固め、手順が回るようになってから、教員の一部に広げるほうが無理がありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜スカウトが向く採用と向かない採用を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>法人本部の管理部門・情報システム・広報</strong><span>一般の転職媒体 ／ 主な手段として使える</span></li>
+    <li><strong>学校事務・入試や渉外の担当</strong><span>一般の転職媒体、教育業界の経験者 ／ 応募が足りないときの補助</span></li>
+    <li><strong>教員（常勤）</strong><span>教員向けの経路が中心 ／ 特定の教科や経験者を探すときに補う</span></li>
+    <li><strong>非常勤講師</strong><span>人のつながり、登録の仕組み ／ スカウトより登録の一覧を整えるほうが効く</span></li>
+  </ul>
+</figure>
+
 ## 送信の山を繁忙期より前に置く
 
 スカウトの運用で最も大切なのは、学校の繁忙期に送信と返信の対応が重ならないようにすることです。学校には、入試、定期考査、学校行事、年度末と年度初めの事務など、教職員が忙しくなる時期がはっきりあります。返信が来ても面談の時間が取れない時期に送っても、候補者を待たせるだけになります。

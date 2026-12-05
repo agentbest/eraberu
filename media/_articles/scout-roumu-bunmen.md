@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「人事労務」と書くときです。労務の経験者は人事の募集と読みます。労務なら労務と書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「労務であること」「分担」「重心」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>給与計算は社労士、手続きと勤怠と規程は社内</strong><span>「給与計算は社労士に。社内では勤怠の管理、入退社の手続き、規程の整備を持つ」</span></li>
+    <li><strong>全部社内</strong><span>「給与計算から手続きまで社内で。顧問社労士に相談できる」</span></li>
+    <li><strong>手続きは社労士、規程と相談は社内</strong><span>「手続きは社労士。社内では規程の見直しと社員からの相談を持つ」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 労務が件名で見るのは、「労務か人事か」「自分の範囲と規模を見ているか」「分担が分かるか」の三つです。

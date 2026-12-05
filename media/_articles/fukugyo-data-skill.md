@@ -57,6 +57,16 @@ related: ["fukugyo-ats-skill", "fukugyo-kouzou-ka", "fukugyo-suuji", "fukugyo-fa
 
 見ていて差がつくのは、「毎月、同じ項目を取っているか」です。同じ項目を毎月取っていれば、数か月で比較ができ、変化が見え、止まっている場所が分かります。取る項目が月ごとに違ったり、取ったり取らなかったりする人は、データがあっても比べられず、「数字はあるが何も分からない」状態になります。データの力は、手法ではなく、同じものを毎月見る習慣です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの手順</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、取る</strong><span>依頼側の記録から、工程ごとの出口の数を、同じ項目で取る。表計算に、行が月、列が項目の形で並べる ／ ATSと媒体の集計の機能。表計算への転記</span></li>
+    <li><strong>二、比べる</strong><span>先月、先々月、入る前（起点）と比べる。増えたか、減ったか、変わらないか ／ 表計算の並び。差の列</span></li>
+    <li><strong>三、見つける</strong><span>工程の間の落ち幅（前の工程の出口から次の工程の出口への減り方）を見て、最も大きい工程を見つける ／ 表計算の割り算。一つの列を足す</span></li>
+    <li><strong>四、語る</strong><span>落ち幅が大きい工程と、そこで起きていることを、一つの数字を比較と工程と範囲で、一文にする ／ 文章。数字で語る</span></li>
+  </ul>
+</figure>
+
 ## 四つの手順
 
 データを扱う一連を、四つの手順にします。月に一度、稼働報告と同じ日に回します。

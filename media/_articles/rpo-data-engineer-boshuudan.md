@@ -28,6 +28,16 @@ related: ["rpo-data-engineer-kyujin", "rpo-data-engineer-agent", "rpo-data-engin
 
 自社の仕事が、候補者が「データエンジニア」と聞いて想像する仕事とずれていると、合う人は自分の仕事ではないと思って応募せず、合わない人が応募してきます。仕事の中身を書き出し、それが候補者からどう見えるかを、社内のデータ基盤の担当者に確かめてもらいます。中身に合わせて、職種名の後ろに役割を補う言葉を付ける方法もあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二番目：求人票に「依頼の受け方」と「決める権限」が書かれているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>データ基盤の構築・運用</strong><span>作る段階か守る段階か、その割合</span></li>
+    <li><strong>使用技術の一覧</strong><span>その道具を選んだ理由と、変える余地があるか</span></li>
+    <li><strong>社内の各部署と連携</strong><span>依頼の窓口、優先順位を誰が決めるか</span></li>
+    <li><strong>データ活用の推進</strong><span>データを使う人が誰で、何に使っているか</span></li>
+  </ul>
+</figure>
+
 ## 二番目：求人票に「依頼の受け方」と「決める権限」が書かれているか
 
 次に見直すのは、求人票の中身です。データエンジニアが求人票で特に確かめるのは、日々の依頼をどう受け、どう優先順位を決めるかと、使う道具や設計を自分で決められるかです。この二つが書かれていないと、候補者は、依頼に追われるだけの仕事ではないか、決まった構成を保つだけの仕事ではないか、と不安を持ちます。

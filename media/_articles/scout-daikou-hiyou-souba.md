@@ -45,6 +45,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 これらの前提が揃っていない数字を並べても、比べたことになりません。「相場」は、前提を揃えて初めて意味を持ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「相場」が一つの数字にならない理由</strong><span>スカウト代行の費用が記事ごとに違うのは、次の理由です。</span></li>
+    <li><strong>費用は二層でできている</strong><span>費用を理解するには、まず二層に分けます。</span></li>
+    <li><strong>代行費を決める四つの要素</strong><span> 担当者が週に何時間、この案件に入るか。</span></li>
+  </ul>
+</figure>
+
 ## 費用は二層でできている
 
 費用を理解するには、まず二層に分けます。

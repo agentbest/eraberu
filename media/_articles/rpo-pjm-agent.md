@@ -24,6 +24,15 @@ related: ["rpo-pjm-casual", "rpo-pjm-hiyou", "rpo-pjm-kyujin", "rpo-pjm-mensetsu
 
 三つ目は、管理を支える役割と、推進する役割の取り違えです。プロジェクトの進捗の集計や会議の運営など、管理を支える役割を担ってきた人と、計画を立てて関係者を動かし、判断を下してきた人がいます。どちらも経歴書では似た言葉で書かれるため、推薦の段階で見分けるには、何を確かめればよいかを紹介会社に伝える必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社の推薦で起きやすい三つの取り違え</strong><span>プロジェクトマネージャーの推薦で起きやすい取り違えは、主に三つあります。</span></li>
+    <li><strong>紹介会社に渡す一枚を作る</strong><span>三つの取り違えを減らすために、紹介会社に渡す一枚の資料を作ります。</span></li>
+    <li><strong>対象を広げるときの伝え方</strong><span>プロジェクトマネージャーの経験者だけを対象にすると、推薦が少なくなることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に渡す一枚を作る
 
 三つの取り違えを減らすために、紹介会社に渡す一枚の資料を作ります。求人票とは別に、紹介会社の担当者が推薦の判断に使うための資料です。

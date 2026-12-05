@@ -22,6 +22,15 @@ related: ["rpo-roumu-casual", "rpo-roumu-hiyou", "rpo-roumu-kyujin", "rpo-roumu-
 
 もう一つの理由は、入社の時期です。労務の候補者は、いまの職場の締めや年に一度の手続きの時期を気にして、入社の時期に制約を持つことがあります。会社が急いでいる場合、時期が合わない候補者が推薦されても、選考の後半で話が止まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>労務の推薦がずれやすい理由</strong><span>労務の推薦がずれやすいのは、業務の名前が同じでも、その中身が会社によって大きく違うからです。</span></li>
+    <li><strong>紹介会社に渡す情報</strong><span>推薦のずれを減らすために、求人票に加えて、紹介会社に渡す情報を整理します。</span></li>
+    <li><strong>入社の時期の事情を伝える</strong><span>入社の時期は、会社の希望だけでなく、その理由と幅を伝えます。</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に渡す情報
 
 推薦のずれを減らすために、求人票に加えて、紹介会社に渡す情報を整理します。次の表は、渡す情報の項目と、伝え方の例です。

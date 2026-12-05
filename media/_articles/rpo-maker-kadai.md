@@ -60,6 +60,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経路の課題：職種の型と経路がずれている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術職（設計・生産技術・品質・研究開発）</strong><span>スカウト型の媒体、紹介会社、学校（新卒） ／ 地域の掲載型だけ</span></li>
+    <li><strong>現場職（製造・保全・検査）</strong><span>地域の掲載型、ハローワーク、学校、地域の紹介、リファラル ／ スカウト型の媒体だけ</span></li>
+    <li><strong>事務職</strong><span>掲載型、地域の経路 ／ スカウト型</span></li>
+  </ul>
+</figure>
+
 ## 経路の課題：職種の型と経路がずれている
 
 | 職種の型 | 合う経路 | 合わない経路 |

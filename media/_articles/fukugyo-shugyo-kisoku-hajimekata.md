@@ -87,6 +87,15 @@ related: ["fukugyo-shugyo-kisoku-fukugyo", "fukugyo-shugyo-kisoku-shigoto", "fuk
 
 最も通るのは、いちばん上の入口です。労務の一覧を作った会社は、規則と運用のずれにすでに気づいていて、「条文は専門家、実態はこの人」の線を受け入れやすい。案件の探し方は[案件の探し方](/media/fukugyo-anken-sagashi/)に、紹介の頼み方は[紹介を頼む](/media/fukugyo-shoukai-tanomu/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜小さく受ける：ずれの一覧だけ・周知の支援だけ・確認の仕組みだけ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ずれの一覧だけ</strong><span>項目ごとに、書いてあることとやっていることと書かれていないことと社員の声を一覧にし、判断を書かずに会社と専門家に渡す ／ 一覧（判断なし）。専門家の往復の減り方 ／ 「変えたい点の整理と材料も整えます」→材料へ</span></li>
+    <li><strong>周知の支援だけ</strong><span>すでに決まった（または専門家が直した）規則を、社員の目線の一枚にし、質問の受け皿と周知の記録を作る ／ 周知の記録と、質問の一覧 ／ 「運用の確認の仕組みを作ります」→確認へ</span></li>
+    <li><strong>運用の確認の仕組みだけ</strong><span>規則と運用がずれないよう、確認の項目と頻度と記録の形を作り、担当者が回せるようにする ／ ずれの検出の記録（判断なし） ／ 「ずれを一覧にして専門家に渡す形を整えます」→一覧へ</span></li>
+  </ul>
+</figure>
+
 ## 小さく受ける：ずれの一覧だけ・周知の支援だけ・確認の仕組みだけ
 
 最初の1件は、一式ではなく、条文にも判断にも触れない範囲で受けます。

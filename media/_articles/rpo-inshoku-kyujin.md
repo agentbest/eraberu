@@ -21,6 +21,15 @@ serviceProfile: "team"
 
 店の様子を書くときは、良く見せようとしすぎないことが大切です。昼の時間帯が非常に忙しい店なら、そのことも書きます。忙しさを知ったうえで応募してくる人は、入社後のずれが小さく、続きやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ホールとキッチンを分けて書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ホール</strong><span>案内・注文・配膳・会計のどこまでを担うか、注文の取り方（端末か紙か）、お酒の提供の有無</span></li>
+    <li><strong>キッチン</strong><span>調理の範囲（盛り付け中心か、加熱調理まで担うか）、仕込みの有無、洗い場の担当</span></li>
+    <li><strong>両方</strong><span>最初はどちらから始めるか、持ち場の希望を出せるか</span></li>
+  </ul>
+</figure>
+
 ## ホールとキッチンを分けて書く
 
 ホールとキッチンの両方を募集している場合は、それぞれの仕事を分けて書きます。まとめて「ホール・キッチンスタッフ」と書くと、候補者は自分がどちらで働くのか分からず、応募をためらうことがあります。

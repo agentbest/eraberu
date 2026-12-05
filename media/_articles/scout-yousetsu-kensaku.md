@@ -22,6 +22,15 @@ related: ["scout-yousetsu-bunmen", "scout-yousetsu-henshin-go", "scout-backend-e
 
 つまり、「溶接」だけの検索は、混ざりと取りこぼしの両方を生みます。検索の言葉を、候補者が経歴に書く言葉に合わせて組み直す必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「溶接」だけで検索すると何が起きるか</strong><span>「溶接」という言葉は、溶接をする人だけでなく、溶接に関わる人の経歴にも出てきます。</span></li>
+    <li><strong>言葉を候補者の書き方に置き換える</strong><span>一つ目は方法の言葉、二つ目は製品や工程の言葉、三つ目は職場の言葉です。</span></li>
+    <li><strong>出てきた人を方法と製品で読み分ける</strong><span>検索で出てきた人は、方法と製品の二つの軸で読み分けます。</span></li>
+  </ul>
+</figure>
+
 ## 言葉を候補者の書き方に置き換える
 
 検索の言葉は、三つの層で組みます。一つ目は方法の言葉、二つ目は製品や工程の言葉、三つ目は職場の言葉です。

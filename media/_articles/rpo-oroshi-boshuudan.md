@@ -21,6 +21,16 @@ serviceProfile: "attraction"
 
 もう一つの事情は、採用担当の人数です。三つの職種の採用を一人か二人で回していると、応募が少ない職種ほど手が回らず、前の求人をそのまま出し直すことが続きます。母集団を広げるには、どの職種のどの軸から手をつけるかを決め、作業を絞ることが必要です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜母集団を広げる四つの軸</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種の言い換え</strong><span>卸売の仕事を、他業界にもある仕事の言葉で書き直す ／ 営業、事務</span></li>
+    <li><strong>通える範囲</strong><span>募集をかける地域や、通勤の手段の前提を見直す ／ 物流の現場</span></li>
+    <li><strong>働き方の幅</strong><span>勤務の時間帯や日数、雇用の形の選択肢を増やす ／ 物流の現場、事務</span></li>
+    <li><strong>つながりの経路</strong><span>社員の紹介、退職した人、取引先のつながりから探す ／ 営業、物流の現場</span></li>
+  </ul>
+</figure>
+
 ## 母集団を広げる四つの軸
 
 母集団を広げる方法は、大きく四つの軸に分けられます。どの軸を先に動かすかは職種によって違うため、軸ごとの考え方と、向いている職種を整理します。

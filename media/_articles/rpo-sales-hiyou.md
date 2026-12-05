@@ -49,6 +49,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜営業1人の価値を、立ち上がりの期間で考える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上がりまでの期間</strong><span>入社から、一人で目標の水準に届くまでの平均的な期間 ／ この期間の人件費と育成の手間は、採用の投資に含まれる</span></li>
+    <li><strong>立ち上がり後の粗利</strong><span>一人前になった営業1人が、1年間に生む粗利の目安 ／ 採用にかけられる額の上限を考える土台になる</span></li>
+    <li><strong>早期離職の割合</strong><span>立ち上がる前に辞めた人の割合 ／ 辞めた人の分の採用費と育成費は回収できない</span></li>
+  </ul>
+</figure>
+
 ## 商材と顧客で、探す人が変わる
 
 営業という職種名の中にも、仕事の中身の違いがあります。候補者を探す前に、自社の営業がどれに当たるかを決めてください。

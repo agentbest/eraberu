@@ -27,6 +27,15 @@ serviceProfile: "scout"
 
 件名には、施設名や「急募」「好待遇」を入れないほうが読まれやすい傾向があります。施設名は本文で十分に伝えられ、「急募」は候補者に「人が足りず忙しい職場」と受け取られることがあるためです。件名の失敗の型は[件名でやりがちな失敗](/media/scout-kenmei-ng/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名は三つの型から選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験＋専門性</strong><span>病棟での栄養管理をご経験の方へ｜当院では栄養指導と計画づくりが中心です ／ 臨床経験を生かしたい人</span></li>
+    <li><strong>経験＋業務の割合</strong><span>給食管理のご経験を拝見しました｜献立と発注が中心、調理は応援程度です ／ 調理の比率を下げたい人</span></li>
+    <li><strong>希望＋働き方</strong><span>日中の勤務を希望される方へ｜介護施設の栄養ケア、早番・遅番なし ／ 勤務時間に制約がある人</span></li>
+  </ul>
+</figure>
+
 ## 本文の実例：病院の臨床経験者に送る場合
 
 ここでは、介護老人保健施設が、病院で臨床経験を積んだ管理栄養士に送る場面を例に、本文を組み立てます。文面は一例で、施設の実態に合わせて中身を差し替えてください。

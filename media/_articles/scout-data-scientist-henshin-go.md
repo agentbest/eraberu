@@ -22,6 +22,15 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-bunmen", "s
 
 読み取った関心は、最初の返し方と、面談で何を中心に話すかを決める手がかりになります。返信を受けた担当者が、関心を一言でメモし、面談に出る人に渡す流れにしておくと、面談の中身が候補者に合いやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜関心に合わせた最初の返し方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談を希望する</strong><span>日程の候補を出し、面談で話す内容と同席者を伝える ／ 読み取った関心に沿って、面談で中心に話す内容</span></li>
+    <li><strong>データや分析について質問がある</strong><span>先に質問に文章で答え、そのうえで面談を提案する ／ 答えきれない部分は面談で分析の担当者から話すと添える</span></li>
+    <li><strong>今すぐではないが興味がある</strong><span>面談を急がず、会社と仕事の情報を送る ／ 話したくなったときの連絡先と、気軽に話せる場であること</span></li>
+  </ul>
+</figure>
+
 ## 関心に合わせた最初の返し方
 
 最初の返し方は、返信の中身によって変えます。

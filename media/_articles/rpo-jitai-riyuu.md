@@ -37,6 +37,15 @@ serviceConfirm_neo: "辞退者への追加連絡の可否、質問の承認、�
 
 三つを変えれば、集まる理由の質が変わります。候補者が言いたくないのではなく、言える形になっていないだけです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>理由が集まらない三つの原因</strong><span>辞退の理由が「一身上の都合」で止まるのは、次の三つが原因です。</span></li>
+    <li><strong>聞く人を変える</strong><span>本音が出やすい聞く人は、次のとおりです。</span></li>
+    <li><strong>聞き方を変える</strong><span>自由回答ではなく、選択肢と一言で聞きます。</span></li>
+  </ul>
+</figure>
+
 ## 聞く人を変える
 
 本音が出やすい聞く人は、次のとおりです。

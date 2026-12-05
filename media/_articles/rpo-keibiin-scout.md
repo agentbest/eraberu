@@ -41,6 +41,16 @@ related: ["rpo-keibiin-boshuudan", "rpo-keibiin-rpo", "rpo-keibiin-youken", "rpo
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴ごとに訴求を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検定の資格を持つ人</strong><span>資格を活かす配置と、資格の扱われ方 ／ 「未経験歓迎」「研修が充実」だけの説明</span></li>
+    <li><strong>隊長・責任者の経験者</strong><span>まとめる現場の規模と任せる範囲、本社の支え方 ／ 一般の警備員と同じ前提の業務説明</span></li>
+    <li><strong>施設警備の経験者</strong><span>配置の安定、施設の種類、勤務の組み方 ／ 現場が日ごとに変わることを伏せた案内</span></li>
+    <li><strong>交通誘導の経験者</strong><span>現場の決まり方、移動の考え方、勤務の組み方 ／ 施設警備と同じ前提の説明</span></li>
+  </ul>
+</figure>
+
 ## 経歴ごとに訴求を選ぶ
 
 訴求は、相手の経歴ごとに選びます。下の表は、経歴ごとに響きやすい訴求と外れやすい訴求を並べたものです。

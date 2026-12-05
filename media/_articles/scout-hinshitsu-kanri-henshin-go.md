@@ -23,6 +23,15 @@ serviceProfile: "scout"
 
 当日に返事を送るためには、誰が返信を見て、誰が返事を書くかを決めておく必要があります。返信を見る人が出張や休みのときの代わりも決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜日程を出す：勤務の形に合わせる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日勤のみ</strong><span>平日の夕方以降と休日を中心に候補を出す ／ 定時後すぐの時間は残業で遅れることがある</span></li>
+    <li><strong>交替勤務</strong><span>都合の良い時間帯を先に聞く ／ 夜勤明けの直後は避けるよう配慮する</span></li>
+    <li><strong>勤務の形が分からない</strong><span>幅を持たせた候補と、都合を聞く一文を両方入れる ／ やり取りの回数が増えないよう候補は多めに出す</span></li>
+  </ul>
+</figure>
+
 ## 日程を出す：勤務の形に合わせる
 
 品質管理の候補者は、工場の稼働に合わせて働いていることが多く、勤務の形がさまざまです。日勤だけの人もいれば、交替勤務で夜勤がある人もいます。顧客からの苦情があれば、予定外の対応に追われることもあります。

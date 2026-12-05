@@ -22,6 +22,16 @@ related: ["fukugyo-soumu-kenmu-jinji-fukugyo", "fukugyo-soumu-kenmu-jinji-hajime
 
 提案の主語は、自分の経歴ではなく、依頼主の担当者の一日に置きます。「採用が決まった日から初日までに、担当者がしなければならないことが頭の中にしかない」「社員から同じ質問が何度も来る」のように、担当者が感じている困りごとを依頼主の言葉で書くことから始めます。困りごとの聞き取り方は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜兼務の経験を「つなぎ目の段取り」として書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定から入社の準備へ</strong><span>現場への連絡、席や道具の準備、初日の予定の共有 ／ 内定から初日までの段取り表</span></li>
+    <li><strong>入社から日常の業務へ</strong><span>社内の決まりの説明、相談先の案内 ／ 新しく入った人向けの社内の案内の下書き</span></li>
+    <li><strong>社員からの問い合わせ</strong><span>同じ質問への回答が人によって違う ／ よくある問い合わせと回答の一覧の型</span></li>
+    <li><strong>退職の決定から最終日へ</strong><span>引き継ぎの段取り、返してもらう物の確認 ／ 退職までの段取り表</span></li>
+  </ul>
+</figure>
+
 ## 兼務の経験を「つなぎ目の段取り」として書く
 
 総務と兼務の人事の経験で、提案に一番生きるのは、仕事と仕事のあいだのつなぎ目を知っていることです。採用が決まったあと入社の準備に移るとき、入社したあと社内の決まりを伝えるとき、退職が決まったあと引き継ぎと手続きに移るとき、こうした境目で抜けが起きやすいことを、兼務の人は経験から知っています。

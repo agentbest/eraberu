@@ -28,6 +28,15 @@ related: ["fukugyo-roumu-jitsumu-fukugyo", "fukugyo-roumu-jitsumu-shigoto", "fuk
 
 この五つを、プロフィールと提案の最初に書きます。線の考え方は[副業で法令違反をしないために](/media/fukugyo-ihan-shinai/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：一覧・仕組み・線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一覧</strong><span>入社から退職までの流れを、いつ・誰が・何を・どの書面で、の一覧にしたか。それで防いだ抜け ／ 流れを一覧で回せるか</span></li>
+    <li><strong>仕組み</strong><span>期日を落とさない仕組み（表、通知、確認の順）をどう作り、担当者が変わっても回ったか ／ 担当者が変わっても回る形を作れるか</span></li>
+    <li><strong>線</strong><span>判断が要る点を、自分で答えずに専門家につないだ場面。社員の相談を事実の整理で担当者に渡した場面 ／ 線を守れるか</span></li>
+  </ul>
+</figure>
+
 ## 経験を棚卸しする：一覧・仕組み・線
 
 依頼側が読むのは、「労務の知識」ではなく、「自社の担当者が、抜けなく期日どおりに回せる形を作れるか」です。社内の経験を三つに分けて書き出します。

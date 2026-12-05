@@ -60,6 +60,15 @@ related: ["rpo-roumu-agent", "rpo-roumu-hiyou", "rpo-roumu-kyujin", "rpo-roumu-m
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜在職中の労務担当者に合わせた次の連絡</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考に進みたい</strong><span>選考の流れと日程の候補を出す ／ 候補者の忙しい時期を避けて日程を出す</span></li>
+    <li><strong>関心はあるが迷っている</strong><span>面談で出た疑問への答えと、実務の担当者と話す場を案内する ／ 迷っている理由に合わせた情報を送る</span></li>
+    <li><strong>今は時期ではない</strong><span>お礼と、今後の連絡の可否を確かめる ／ 忙しい時期が過ぎたころの連絡を提案する</span></li>
+  </ul>
+</figure>
+
 ## 在職中の労務担当者に合わせた次の連絡
 
 面談の後の連絡は、在職中の労務担当者の忙しい時期を意識して行います。労務の担当者は、月末や月初、年に一度の手続きの時期に忙しくなることが多く、その時期に面談や選考の日程を求めても、返事が遅れたり、断られたりします。

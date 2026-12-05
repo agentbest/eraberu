@@ -29,6 +29,15 @@ related: ["fukugyo-shippai-3", "fukugyo-heijitsu-taiou", "fukugyo-okure-renraku"
 
 正体の要点は、「待たされること」と「止まること」が、遅さの正体だということです。夜に返っても、依頼側が「夜に返る」と分かっていて、返信に判断が入っていて、翌日に動ける材料があれば、依頼側は待たされず、止まりません。逆に、日中に「確認します」とだけ返しても、依頼側は待たされ、止まります。速さは、反応の時間ではなく、依頼側が待たず止まらないことです。判断の入れ方は[分からないことの聞き方](/media/fukugyo-shitsumon-shikata/)に、報告の型は[稼働報告の書き方](/media/fukugyo-kadou-houkoku/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼側が速いと感じる三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、返る時刻が決まっていて、その通りに返る</strong><span>「連絡は毎日二十一時までに返します」と決め、毎日その時刻までに返す ／ 「夜には返る」と分かり、待たされない</span></li>
+    <li><strong>二、返信に判断か次の動きが入っている</strong><span>「確認します」ではなく、「〇〇で進めます」「AかBか、〇日までにご判断ください」 ／ 一往復で進み、また待つことがない</span></li>
+    <li><strong>三、翌日に依頼側が動ける材料が先に渡されている</strong><span>「明日、候補者から返信があれば、△△と返してください」と、翌日の日中の動きを夜のうちに渡す ／ 日中に担当者がいなくても、依頼側が止まらない</span></li>
+  </ul>
+</figure>
+
 ## 依頼側が速いと感じる三つの条件
 
 日中に返せない担当者が、依頼側に「速い」と感じてもらう条件は三つです。

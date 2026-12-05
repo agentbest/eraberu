@@ -43,6 +43,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **逆に、これらを満たさない業務は継続の契約に向きます**。要件の整理や運用の改善は、時間をかけて進むものだからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>成立の条件は立ち上げの軽さ</strong><span>どんな業務でも、依頼するには前提の共有が要ります。</span></li>
+    <li><strong>頼みやすい業務</strong><span>求人原稿の作成・改稿（成果物が明確で、期間も区切れる）</span></li>
+    <li><strong>頼みにくい業務</strong><span>スカウトの運用全体（送って、返信を見て、条件を直す。</span></li>
+  </ul>
+</figure>
+
 ## 頼みやすい業務
 
 - **求人原稿の作成・改稿**（成果物が明確で、期間も区切れる）

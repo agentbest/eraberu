@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>規程と手順に沿って、記録を残しながら採用を回してきた</strong><span>応募から内定までの手順書と、記録の書式づくり ／ 今のやり方が人によってばらばら</span></li>
+    <li><strong>新卒の大量の応募を、段階ごとに回してきた</strong><span>応募が多いときの段階ごとの基準と、連絡の漏れをなくす運用 ／ 応募の経路が多い</span></li>
+    <li><strong>専門性の高い中途を採ってきた</strong><span>専門職の要件の整理と、現場の専門家が見る点の手引き ／ 職種が多い</span></li>
+    <li><strong>複数の面接官と段階で、基準をそろえてきた</strong><span>面接官の評価の基準をそろえる手引きと記録の型 ／ 面接官が多い</span></li>
+  </ul>
+</figure>
+
 ## 成果物ごとに単価を組み立てる
 
 単価は、成果物ごとに時間を見積もって組み立てます。

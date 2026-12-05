@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **一番目、二番目、四番目は判断が要ります**。**分けると、情報が落ちやすい**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程で分ける場合の切り方</strong><span>要件を条件に翻訳し、送る相手を選ぶ。</span></li>
+    <li><strong>一人で回す場合</strong><span>返信の内容から、条件や文面を直す判断が速い</span></li>
+    <li><strong>複数名で回す場合</strong><span>判断が要る工程（条件、文面、返信）を一人が持つ</span></li>
+  </ul>
+</figure>
+
 ## 一人で回す場合
 
 **利点**

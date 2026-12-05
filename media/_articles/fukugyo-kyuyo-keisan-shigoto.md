@@ -41,6 +41,16 @@ related: ["fukugyo-kyuyo-keisan-hajimekata", "fukugyo-kyuyo-keisan-fukugyo", "fu
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜照合の型をつくる：誤りに気づく仕組み</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人数</strong><span>前月と比べた人数の増減と、入社や退職の数が合っているか ／ 入社した人の計算漏れ、退職した人への支払い</span></li>
+    <li><strong>総額</strong><span>前月と比べた総額の増減と、その理由が説明できるか ／ 大きな入力の誤り</span></li>
+    <li><strong>変更があった人</strong><span>変更の届けがあった人の結果が、変更どおりになっているか ／ 変更の反映漏れ</span></li>
+    <li><strong>例外の扱い</strong><span>休職、時短、途中入社など、例外の人の結果 ／ 例外の扱いの誤り</span></li>
+  </ul>
+</figure>
+
 ## 照合の型をつくる：誤りに気づく仕組み
 
 手順書と並んで大事なのが、照合の型です。照合の型は、計算の結果を担当者が自分で確かめるための確認の項目と順序で、計算の誤りが支払いに回る前に気づくための仕組みです。

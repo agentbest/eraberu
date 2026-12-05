@@ -21,6 +21,16 @@ serviceProfile: "process"
 
 もう一つの事情は、一般事務の求人は条件が近いものが多いことです。勤務地や給与、勤務時間が近い求人の中から選ぶとき、候補者は細かな違いで決めます。その違いが、求人票や面接で十分に伝わっていないと、候補者は判断の材料が多い会社を選びます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が内定を比べる四つの物差し</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の中身</strong><span>自分の得意な作業か、思っていた事務の仕事か ／ 業務のおおよその割合と、時期による波</span></li>
+    <li><strong>一緒に働く人</strong><span>誰から頼まれ、誰に聞けばよいか、職場の雰囲気 ／ 配属先の人数と、教える人、上司の人柄</span></li>
+    <li><strong>働き方</strong><span>残業の実態、休みの取りやすさ、在宅の有無 ／ 残業の多い時期と少ない時期、休みの取り方の実例</span></li>
+    <li><strong>続けた後</strong><span>長く働けるか、仕事の幅が広がるか ／ 長く働いている人の例と、任される仕事の変化</span></li>
+  </ul>
+</figure>
+
 ## 候補者が内定を比べる四つの物差し
 
 一般事務の候補者が内定を比べるとき、おおむね四つの物差しを使っています。下の表は、物差しごとに、候補者が確かめたいことと、会社が伝えたいことを並べたものです。

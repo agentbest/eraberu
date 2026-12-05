@@ -42,6 +42,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜段階に分けて値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見立て</strong><span>サーベイの結果や聞き取りから、組織の状態と課題を整理する ／ 部署が多い、材料が少ない</span></li>
+    <li><strong>対話の場づくり</strong><span>部署の中や部署の間で話し合う場を設計し、進める ／ 参加者が多い、関係がこじれている</span></li>
+    <li><strong>変化の確認</strong><span>一定の期間の後に、変化が起きているかを確かめる ／ 確かめる方法を新しくつくる</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとに単価を組み立て、成果は約束しない
 
 単価は、段階ごとに時間を見積もって組み立てます。時間単価の考え方は[本業の年収と副業単価の関係](/media/fukugyo-honnngyou-hikaku/)で書いています。

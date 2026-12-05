@@ -26,6 +26,16 @@ related: ["rpo-yousetsu-kyujin", "rpo-yousetsu-agent", "rpo-yousetsu-casual", "r
 
 あわせて、働き方の材料も書きます。休日と残業の実態、夏場の工場の暑さへの対策、保護具や作業着を会社が用意するか、資格の取得の支え方などです。暑さや残業など良くない面も含めて書いておくと、面接で知って辞退されるより、全体の手間は少なくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す順番の二番目：隣の技能からの入口を開けているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>板金や鉄工の仕事</strong><span>金属の加工、図面を見て形にする経験 ／ 溶接の方法を誰がどう教えるか、資格の道筋</span></li>
+    <li><strong>組立や仕上げの仕事</strong><span>工具の扱い、寸法や仕上がりへの意識 ／ 最初に担う作業、溶接を覚えるまでの段取り</span></li>
+    <li><strong>設備保全や配管の仕事</strong><span>現場での段取り、簡単な溶接の経験 ／ 生かせる溶接の経験と、本格的に覚える方法や姿勢</span></li>
+    <li><strong>量産ラインのロボット溶接</strong><span>溶接の基本、品質の見方 ／ 手で溶接する仕事への移り方、教える人</span></li>
+  </ul>
+</figure>
+
 ## 見直す順番の二番目：隣の技能からの入口を開けているか
 
 経験者だけを狙うと、周りの工場との取り合いになります。母集団を広げるなら、溶接に近い技能を持つ人に目を向けます。表は、主な転向元ごとに、生かせる経験と、求人や文面で伝えることを比べたものです。

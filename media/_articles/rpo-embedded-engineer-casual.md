@@ -22,6 +22,16 @@ related: ["rpo-embedded-engineer-kyujin", "rpo-embedded-engineer-mensetsu", "rpo
 
 一方で、候補者は面談で自分が評価されることを警戒しています。カジュアル面談と言われて来たのに、志望の動機や経歴の細部を問われると、選考に呼ばれたと感じて身構えます。面談の冒頭で、今日は会社のことを知ってもらう場であり、合否はないことを伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の背景で、話す中心を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ分野・同じ層の経験者</strong><span>今の職場と何が違うのか ／ 製品の分野の違い、開発の進め方、任される範囲の広さ</span></li>
+    <li><strong>隣の領域（電気設計・制御など）から</strong><span>ソフトの経験の浅さが通用するか ／ 入社後に学べる範囲と、隣の領域の経験が生きる場面</span></li>
+    <li><strong>ウェブ・アプリの開発から</strong><span>ハードに近い仕事に入っていけるか ／ 学び方の道筋と、最初に任せる仕事の例</span></li>
+    <li><strong>管理や取りまとめの立場へ移りたい人</strong><span>手を動かす時間がどれくらい残るか ／ チームの体制と、役割の分け方</span></li>
+  </ul>
+</figure>
+
 ## 候補者の背景で、話す中心を変える
 
 カジュアル面談に来る組み込みエンジニアの背景はさまざまです。同じ分野で同じ層を担ってきた人もいれば、電気設計や制御から隣の領域に移りたい人、ウェブやアプリの開発から組み込みに関心を持った人もいます。背景によって気にしていることが違うため、話す中心を変えます。

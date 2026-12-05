@@ -22,6 +22,15 @@ related: ["rpo-pdm-agent", "rpo-pdm-boshuudan", "rpo-pdm-casual", "rpo-pdm-hiyou
 
 求人票の最初に、自社のプロダクトマネージャーがどんな立場なのかを一文で示します。たとえば「すでに多くの利用者がいる業務向けのプロダクトで、機能の優先順位を決め、開発チームと一緒に改善を進める立場です。事業の方針は事業責任者と一緒に決めます」のように書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が比べる三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プロダクトの段階</strong><span>利用者は増え続けているが、機能が増えすぎて使いにくさの声も出ている段階 ／ 成長中のプロダクト</span></li>
+    <li><strong>決められる範囲</strong><span>機能の優先順位と仕様はプロダクトマネージャーが決める。大きな方向転換は事業責任者と合意する ／ 裁量の大きい環境</span></li>
+    <li><strong>一緒に働く人</strong><span>開発チームとデザイナーが専任でつく。事業の担当者とは週に一度の定例で話す ／ 多様なメンバーと協働</span></li>
+  </ul>
+</figure>
+
 ## 候補者が比べる三つの情報
 
 プロダクトマネージャーの候補者が求人票を比べるとき、特に見ているのは次の三つの情報です。

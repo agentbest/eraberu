@@ -22,6 +22,15 @@ IRの候補者がスカウトを読んで返信を決めるとき、手がかり
 
 この三つは、候補者が「入社後の自分」を想像するための材料です。スカウトでこれが分かると、候補者は面談に進むかどうかを短い時間で決められます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>IRの候補者は何をもとに返信を決めるか</strong><span>IRの候補者がスカウトを読んで返信を決めるとき、手がかりにするのは主に三つです。</span></li>
+    <li><strong>訴求の素材を先に集める</strong><span>文面を書く前に、訴求の素材を社内で集めます。</span></li>
+    <li><strong>刺さる訴求と外す訴求</strong><span>集めた素材をもとに、刺さる訴求と外す訴求を並べます。</span></li>
+  </ul>
+</figure>
+
 ## 訴求の素材を先に集める
 
 文面を書く前に、訴求の素材を社内で集めます。次の問いに、IRに関わる人（経営者、財務の責任者、開示の担当者）が答えておくと、文面を書く人が迷わずに済みます。

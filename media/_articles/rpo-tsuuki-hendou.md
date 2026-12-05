@@ -41,6 +41,15 @@ serviceConfirm_caster: "繁忙月の担当体制、受付と日程の範囲、�
 
 繁忙期は、毎年来ます。来ることが分かっているものに、準備しないことが、問題です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>繁忙期に止まる構造</strong><span>繁忙期に採用が止まるのは、次の構造で起きます。</span></li>
+    <li><strong>止まらない工程と止めてよい工程</strong><span>工程を、繁忙期でも止めてはいけないものと、止めてよいものに分けます。</span></li>
+    <li><strong>繁忙期の前にやること</strong><span>繁忙期の時期を、カレンダーに入れる。</span></li>
+  </ul>
+</figure>
+
 ## 止まらない工程と止めてよい工程
 
 工程を、繁忙期でも止めてはいけないものと、止めてよいものに分けます。

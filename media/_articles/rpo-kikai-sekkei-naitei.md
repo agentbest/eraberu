@@ -28,6 +28,16 @@ related: ["rpo-kikai-sekkei-agent", "rpo-kikai-sekkei-casual", "rpo-kikai-sekkei
 
 聞いた答えは、選考の記録に残し、次の面接官に引き継ぎます。たとえば「構想から関わりたい」と話していた候補者には、二次面接で設計部門の責任者が、構想の段階をどう任せていくかを具体的に話します。候補者が大事にしていることに、選考の中で会社が答えていく流れをつくります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜迷いの種類ごとの手当て</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>任される段階が分からない</strong><span>二次面接 ／ 入社後の担当の流れと、構想を任せる時期の目安を話す</span></li>
+    <li><strong>設計の進め方が合うか不安</strong><span>二次面接の後 ／ 一緒に働く設計者と話す場、設計の職場を見てもらう場を設ける</span></li>
+    <li><strong>製品の先行きが分からない</strong><span>最終面接 ／ 役員や責任者が、製品の計画を話せる範囲で伝える</span></li>
+    <li><strong>条件が他社と比べて見劣りする</strong><span>条件の提示 ／ 条件の根拠と、評価で上がっていく道筋を説明する</span></li>
+  </ul>
+</figure>
+
 ## 迷いの種類ごとの手当て
 
 候補者の迷いは、種類によって手当ての仕方が違います。下の表は、機械設計の候補者によく見られる迷いと、選考のどこで、何をするかをまとめたものです。迷いが分かった時点で、対応する手当てを次の選考の回に入れます。

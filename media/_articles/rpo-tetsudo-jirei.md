@@ -45,6 +45,16 @@ related: ["rpo-tetsudo-rpo", "rpo-tetsudo-shinsotsu", "rpo-tetsudo-boshuudan", "
 
 一つ目の想定例では、人事の中に確認の窓口を一人置き、確認の期限を委託先と合意していました。二つ目の想定例では、確認の窓口が決まっておらず、技術的な質問は現場の技術者に、条件の質問は管理部門に、と問い合わせのたびに回し先を探していました。開始直後の進め方は[委託開始からの進め方](/media/rpo-shoki-90nichi/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の山場：面接官と会場の枠が先に押さえられているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接官の枠</strong><span>山場の前に月単位で枠を確保し、委託先に渡している ／ 応募が来てから面接官の都合を聞いている</span></li>
+    <li><strong>会場や配信の準備</strong><span>委託先が予約と準備を担い、社内は承認だけをする ／ 社内と委託先のどちらが準備するかが曖昧</span></li>
+    <li><strong>評価の記録</strong><span>評価の様式が決まり、委託先が集約している ／ 面接官ごとに記録の形が違い、比べられない</span></li>
+    <li><strong>候補者への連絡</strong><span>結果の連絡の期限が決まっている ／ 結果が出るまで候補者を待たせている</span></li>
+  </ul>
+</figure>
+
 ## 選考の山場：面接官と会場の枠が先に押さえられているか
 
 鉄道業界の選考では、交代勤務の現場から面接官を出すことが多く、面接の枠が限られます。新卒の選考が集中する時期や、関連会社で応募が重なった時期に枠が足りないと、応募者を待たせ、辞退につながりやすくなります。

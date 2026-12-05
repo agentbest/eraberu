@@ -47,6 +47,16 @@ UXリサーチャー向けのスカウトで差がつくのは、文章の上手
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外す訴求：理念の言葉・手法の羅列・「自由に」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ユーザーファースト、顧客中心</strong><span>どの会社も書くため違いが伝わらない ／ 利用者の声で判断が変わった例を書く</span></li>
+    <li><strong>定性も定量も幅広く経験できます</strong><span>手法の羅列は、何を任せたいかが分からない ／ 最初に解きたい問いを一つ書く</span></li>
+    <li><strong>一人目なので自由に調査できます</strong><span>誰も支えない、結果を受け取る人がいないと読まれる ／ 組む相手と、結果を受け取る場を書く</span></li>
+    <li><strong>年収や働き方の条件だけを並べる</strong><span>仕事の中身に関心がないと受け止められる ／ 条件は幅で書き、仕事の話を先に置く</span></li>
+  </ul>
+</figure>
+
 ## 外す訴求：理念の言葉・手法の羅列・「自由に」
 
 読まれずに閉じられやすい訴求も整理しておきます。どれも悪意があって書かれるものではなく、伝えたい気持ちが抽象的な言葉になってしまったものです。表の右の列に、同じ気持ちを具体的に書き直す方向を並べました。

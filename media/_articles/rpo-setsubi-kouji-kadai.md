@@ -22,6 +22,15 @@ related: ["rpo-setsubi-kouji-boshuudan", "rpo-setsubi-kouji-jirei", "rpo-setsubi
 
 三つのうちどれに当たるかで、打ち手はまったく変わります。応募が少ないのに選考を早めても効果は薄く、早期離職が多いのに募集を増やすと、辞める人も増えるだけになります。記録がほとんど無い場合は、次の募集から段階ごとの人数だけでも残すようにすると、次の判断がしやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：どの段階で人が減っているか</strong><span>最初に、直近の募集で、応募が何件あり、そのうち何人と連絡が取れ、何人が面接に来て、何人に内定を出し、何人が入社し、何人が残っているかを書き出します。</span></li>
+    <li><strong>原因の切り分け：確かめる順番</strong><span>原因は、入社後から逆の順番で確かめると、見落としが少なくなります。</span></li>
+    <li><strong>原因ごとの打ち手</strong><span>早期離職が多い場合は、入社前の説明と入社後の教え方を見直します。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：確かめる順番
 
 原因は、入社後から逆の順番で確かめると、見落としが少なくなります。入社後に辞める理由が分からないまま入口を広げると、同じ理由で辞める人を増やすことになるからです。

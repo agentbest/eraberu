@@ -22,6 +22,15 @@ related: ["rpo-keibiin-rpo", "rpo-keibiin-scout", "rpo-keibiin-youken", "rpo-kei
 
 一方で、求人が見られている数そのものが少なければ、媒体の選び方や原稿の書き方を見直す必要があります。見られているのに応募が少なければ、原稿の中身や条件に原因があることが多くなります。業務の種類（施設、交通誘導、雑踏など）ごとに分けて数えると、どの業務で何が起きているかがよりはっきりします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業務の種類ごとに原稿を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>働く場所</strong><span>どのような施設か、屋内か屋外か ／ 工事や催しの現場、現場の決まり方</span></li>
+    <li><strong>勤務の時間帯</strong><span>日勤・夜勤の組み方、仮眠の有無 ／ 日中が中心か、夜間の現場もあるか</span></li>
+    <li><strong>一日の流れ</strong><span>巡回、出入りの管理、受付の対応 ／ 集合、現場での誘導、休憩、解散</span></li>
+  </ul>
+</figure>
+
 ## 業務の種類ごとに原稿を分ける
 
 警備員の求人で応募が伸びない理由の一つに、業務の種類の違いが原稿から分からないことがあります。施設の警備と交通誘導では、働く場所、勤務の時間帯、屋内か屋外か、現場が変わるかどうかがまったく違います。それを「警備スタッフ募集」とまとめて書くと、応募する人は自分に合う仕事かどうかを判断できません。

@@ -45,6 +45,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 理由が最後のものなら、縮めるか止めるかの判断です。それ以外なら、まず数字を揃えて、説明できる状態にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>予算が続かなくなる理由</strong><span>予算が続かなくなるのは、費用が高いからではなく、費用と結果の関係が社内で説明できないからです。</span></li>
+    <li><strong>効いている部分と効いていない部分を見分ける</strong><span>予算を縮めるなら、何を残し、何を削るかを決めます。</span></li>
+    <li><strong>縮めて続ける四つの形</strong><span>全部を切る前に、縮める形を検討します。</span></li>
+  </ul>
+</figure>
+
 ## 効いている部分と効いていない部分を見分ける
 
 予算を縮めるなら、何を残し、何を削るかを決めます。そのために、効いている部分を見分けます。

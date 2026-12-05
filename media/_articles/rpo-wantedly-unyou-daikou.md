@@ -57,6 +57,15 @@ Wantedlyのヘルプ「ダイレクトスカウトの返信率を上げたい」
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜Wantedlyの運用は三つの作業に分かれる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>募集・ストーリー</strong><span>募集ページの作成と更新、ストーリーの企画と投稿 ／ 形を整える作業は出せるが、中身は社内の言葉が要る</span></li>
+    <li><strong>スカウト</strong><span>候補者の検索、スカウトの文面と送信、追いかけ ／ 送る相手の基準を社内で決めれば出しやすい</span></li>
+    <li><strong>候補者対応</strong><span>応募やスカウトへの返信への連絡、面談の日程調整 ／ 手順が決まれば出しやすい</span></li>
+  </ul>
+</figure>
+
 ## スカウトは「誰の名前で届くか」から決める
 
 Wantedlyのスカウトを代行に任せるときに、最初に決めるべきことがあります。誰の名前で候補者に届くかです。Wantedlyのヘルプによれば、誰から送られたメッセージかを大事にしているため、スカウト送信時は、スカウトを送信したメンバーの個人名とアイコンが表示され、アイコンを変更して他の人から送信されたように見せることはできないとされています。スカウトではなくメッセージの送信時は、送信元に個人名または会社名を選べるとされています。

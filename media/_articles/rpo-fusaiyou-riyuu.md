@@ -22,6 +22,16 @@ related: ["rpo-saishu-ochiru", "rpo-shorui-kijun-bara", "rpo-annai-mail", "rpo-b
 
 直近の見送りについて、理由が記録に残っているかを確かめてみます。残っていない、あるいは「総合的に判断」「合わない」のような言葉しか残っていないなら、記録の段階に原因があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：理由が言葉にならない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>理由を記録していない</strong><span>面接官の頭の中にしか理由がなく、時間がたつと忘れる ／ 見送りの時点で理由を書く欄を設ける</span></li>
+    <li><strong>理由が要件に結びついていない</strong><span>「印象」「雰囲気」など、何の基準に照らしたかが分からない ／ 要件の項目ごとに判断を記録する</span></li>
+    <li><strong>要件そのものが曖昧</strong><span>照らし合わせる基準が無く、理由を言葉にしようがない ／ 要件を言葉にするところから始める</span></li>
+    <li><strong>判断した人が分からない</strong><span>複数の人が関わり、誰がどの理由で見送ったかが曖昧 ／ 見送りを決めた人と理由を記録する</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：理由が言葉にならない理由
 
 見送りの理由が説明できない原因は、次のどこかにあることが多くなります。

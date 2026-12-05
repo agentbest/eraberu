@@ -22,6 +22,16 @@ related: ["rpo-kobai-casual", "rpo-kobai-agent", "rpo-kobai-boshuudan", "rpo-kob
 
 三番目にやり取りする相手、最後に勤務地や働き方の条件を見ます。求人票をこの順番に沿って組み立てると、候補者が知りたいことに順に答える形になり、読み進めてもらいやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜買うものを具体的に書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>品目</strong><span>樹脂の成形部品と板金部品 ／ 自分の経験が生かせるか</span></li>
+    <li><strong>取引の形</strong><span>量産品の定期発注が中心、試作品の手配もあり ／ 仕事の段取りが近いか</span></li>
+    <li><strong>取引先の性質</strong><span>国内の中小の加工会社が中心、一部海外 ／ 関係の作り方、語学の要否</span></li>
+    <li><strong>最初の担当</strong><span>入社後はまず電子部品を担当 ／ 経験のない部分をどこで学べるか</span></li>
+  </ul>
+</figure>
+
 ## 買うものを具体的に書く
 
 仕事内容の最初に、担当してもらう品目を書きます。「部品の購買」ではなく、「樹脂の成形部品と板金部品」「電子部品のうち汎用品」「生産設備と工場の工事」のように、候補者が自分の経験と照らし合わせられる粒度で書きます。

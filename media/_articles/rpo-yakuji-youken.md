@@ -20,6 +20,15 @@ related: ["rpo-yakuji-boshuudan", "rpo-yakuji-kyujin", "rpo-yakuji-rpo", "rpo-ya
 
 資格も同じです。薬剤師の資格は成分や用法の知識の裏付けになりますが、薬事の仕事の経験を示すものではありません。法令で資格が求められる役割を担う場合を除けば、資格の有無より、どんな手続きをどう担ってきたかのほうが、自社の仕事との合い方を判断する材料になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>薬事の要件が年数と資格に寄る理由</strong><span>薬事の要件が年数と資格に寄るのは、それが書類で確かめやすい項目だからです。</span></li>
+    <li><strong>担当範囲を、経験の深さで書く</strong><span>要件を作るときは、入社後に担う範囲を書き出し、それぞれについて、どの深さの経験を求めるかを決めます。</span></li>
+    <li><strong>資格は担う役割から決める</strong><span>資格を必須にするかどうかは、採る人に担ってもらう役割から決めます。</span></li>
+  </ul>
+</figure>
+
 ## 担当範囲を、経験の深さで書く
 
 要件を作るときは、入社後に担う範囲を書き出し、それぞれについて、どの深さの経験を求めるかを決めます。経験の深さは、「補助として担った」「自分で担った」「判断して社内を動かした」の三つに分けると整理しやすくなります。

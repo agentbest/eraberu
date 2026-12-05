@@ -95,6 +95,16 @@ serviceConfirm_caster: "候補者選定・文面・配信の分担、現場へ�
 
 止まりやすいのは、長くなりすぎるときです。五段で、スマートフォンの画面で一度スクロールする程度に収めます。長いと読まれません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順六：層ごとに重心と外す言葉を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ職種の経験者</strong><span>四段目（いまより良くなる一点） ／ 「未経験歓迎」「研修が充実」</span></li>
+    <li><strong>隣の職種からの転向を考えている人</strong><span>三段目（中身の割合と上司の言葉） ／ 「即戦力」「経験者優遇」</span></li>
+    <li><strong>転職を急いでいない人</strong><span>一段目（一点）と五段目（手間を下げる一文） ／ 「急募」「すぐに」</span></li>
+    <li><strong>大手から小さな会社へ考えている人</strong><span>三段目と四段目（実態と決裁の速さ） ／ 「裁量が大きい」だけで実態を隠す</span></li>
+  </ul>
+</figure>
+
 ## 手順六：層ごとに重心と外す言葉を変える
 
 送る相手の層によって、五段の重心と外す言葉を変えます。

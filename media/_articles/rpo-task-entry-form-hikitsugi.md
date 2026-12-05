@@ -22,6 +22,15 @@ related: ["rpo-task-entry-form-daikou", "rpo-task-entry-form-shippai", "rpo-task
 
 どちらの事故も、引き継ぎの資料が画面の見た目に偏っていることから起きます。引き継ぐべきなのは、画面の裏にある設定と判断の記録です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募フォームの引き継ぎで起きる事故</strong><span>応募フォームの引き継ぎで起きる事故は、目に見えにくいのが特徴です。</span></li>
+    <li><strong>代行へ渡すときに用意する資料</strong><span>社内から代行へ渡すときは、代行が「何を変えてよく、何を変えてはいけないか」を判断できる材料を揃えます。</span></li>
+    <li><strong>代行から戻すときに受け取る資料</strong><span>契約の終了や内製化で社内に戻すときは、代行が契約期間中に変えたことを、理由とあわせて受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 代行へ渡すときに用意する資料
 
 社内から代行へ渡すときは、代行が「何を変えてよく、何を変えてはいけないか」を判断できる材料を揃えます。次の表は、渡す資料と、その資料がないと代行が判断できないことを並べたものです。

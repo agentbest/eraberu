@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この五つのうち、四番目がスカウト特有の材料です**。応募を待つ採用と違い、スカウトは**こちらから声をかけて興味を持ってもらう**必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>用意する五つ</strong><span>必須と歓迎を分け、落とす理由を三つ書いたもの。</span></li>
+    <li><strong>スカウトで特に効く情報</strong><span>どういう環境から来る人が多いか、何に不満を持っていそうか。</span></li>
+    <li><strong>渡す順番</strong><span>現場責任者との面談を設定できるなら、そのほうが伝わります。</span></li>
+  </ul>
+</figure>
+
 ## スカウトで特に効く情報
 
 **候補者の現職での状況**。どういう環境から来る人が多いか、何に不満を持っていそうか。**文面の切り口になります**。

@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この四つから、文面の型が決まります。水準と規模を示す、引き継ぎの状態を書く、繁忙期と働き方を書く、「安定」を使わない。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経理がスカウトを読まない理由</strong><span>他の職種と共通する理由（定型文は読まれない）に加えて、経理に特有の理由があります。</span></li>
+    <li><strong>先に決めるのは対象：水準と規模で絞る</strong><span>経理では、「水準」と「規模」の決定が対象の絞り込みの中心です。</span></li>
+    <li><strong>文面の型：一行目は候補者の水準と規模、二行目は自社の実態</strong><span>型の要点は、「四の引き継ぎの状態と五の働き方を、会社の紹介より前に書く」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 先に決めるのは対象：水準と規模で絞る
 
 文面の前に、誰に送るかを決めます。経理では、「水準」と「規模」の決定が対象の絞り込みの中心です。

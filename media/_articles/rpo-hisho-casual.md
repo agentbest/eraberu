@@ -20,6 +20,15 @@ related: ["rpo-hisho-agent", "rpo-hisho-boshuudan", "rpo-hisho-kyujin", "rpo-his
 
 これらは、求人票では書ける範囲に限りがあり、面談で話してこそ伝わる情報です。会社の側がこれらを先に話さないと、候補者は自分から聞くことになりますが、役員のことを初対面で聞くのはためらわれるため、聞けないまま帰ってしまうことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>秘書の候補者が面談で知りたいこと</strong><span>秘書の候補者が面談で確かめたいことは、大きく三つあります。</span></li>
+    <li><strong>面談の前に決めておくこと</strong><span>カジュアル面談を選考にしないためには、面談の前にいくつかのことを決めておきます。</span></li>
+    <li><strong>話の順番</strong><span>面談の時間の使い方は、会社の側が先に話し、候補者の質問の時間を長く取る順番にします。</span></li>
+  </ul>
+</figure>
+
 ## 面談の前に決めておくこと
 
 カジュアル面談を選考にしないためには、面談の前にいくつかのことを決めておきます。まず、誰が出るかです。人事だけでなく、今いる秘書か、秘書をまとめる立場の人が出ると、仕事の様子を具体的に話せます。役員本人が出ると、候補者は面接だと受け止めやすいので、カジュアル面談の段階では出ないほうがよいと考えます。

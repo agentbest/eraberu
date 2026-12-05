@@ -47,6 +47,15 @@ serviceConfirm_leggenda: "クロージング設計と実務の分担、面談資
 
 八つのうち、三の決定、六の提示、七の判断は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決めて提示する」と「段取りして追う」を分ける</strong><span>条件提示とオファー面談を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「額と条件の決定」の行で、代行が「候補者の希望と他社状況の整理」を出せることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、提示の場で初めて候補者の希望額を知り、折り合わないことが続いているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

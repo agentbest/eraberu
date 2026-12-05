@@ -73,6 +73,14 @@ Greenのスカウト文面には、書く前から決まっている部分があ
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜冒頭と二段目は、名前の代わりに経歴で呼びかける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウト送信時</strong><span>使用できない（求職者側の名前が非公開） ／ 求職者コードで呼びかけ、経歴への言及から入る</span></li>
+    <li><strong>応募を受けた後</strong><span>使用できる（変換後は求職者のフルネーム+様） ／ 応募後の連絡用テンプレートで使う</span></li>
+  </ul>
+</figure>
+
 ## 冒頭と二段目は、名前の代わりに経歴で呼びかける
 
 冒頭に配慮の一文を置くのは、ヘルプが④の配慮を序文で伝えるよう示しているからです。その背景として、ヘルプにはIT/Web業界は売り手市場と言われ、人気求職者は月間50通以上のスカウトを受け取っていると書かれています。受け取る側が多くの文面に目を通している前提なので、完成形では「要点だけ」と断り、読む時間の目安まで添えています。

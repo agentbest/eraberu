@@ -44,6 +44,15 @@ serviceProfile: "scout"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜関心に合わせて面談の相手を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術と仕事の中身</strong><span>セキュリティの担当者、情報システム部門の責任者 ／ 守る対象の種類、外部との分担、取り組みの段階、最初に任せたい仕事</span></li>
+    <li><strong>立場と組織</strong><span>セキュリティを所管する役員、経営者 ／ 報告先と会議、予算の考え方、問題が起きたときの経営の動き方</span></li>
+    <li><strong>両方、またはまだ分からない</strong><span>人事と技術の担当者の二人 ／ 前半で全体像、後半で候補者の質問に答える</span></li>
+  </ul>
+</figure>
+
 ## 関心に合わせて面談の相手を選ぶ
 
 セキュリティエンジニアの候補者の関心は、大きく二つに分かれます。一つは技術と仕事の中身への関心で、どんな環境で何を担うのかを知りたい人です。もう一つは立場と組織への関心で、経営がセキュリティをどう考え、自分にどこまで任されるのかを知りたい人です。関心に合わせて面談の相手を変えると、候補者が知りたいことに答えやすくなります。

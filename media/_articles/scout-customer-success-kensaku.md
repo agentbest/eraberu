@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、型を決めずに「カスタマーサクセス経験者」で探すときです。一覧が混ざります。決め方は[カスタマーサクセスの採用要件の作り方](/media/rpo-customer-success-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「自社の型」と「分担」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>導入支援</strong><span>契約後の導入を支え、使い始めまでを回した ／ 「導入」「オンボーディング」「立ち上げ支援」</span></li>
+    <li><strong>利用の定着</strong><span>利用の状態を見て働きかけ、継続率を動かした ／ 「定着」「継続率」「利用状況」「働きかけ」</span></li>
+    <li><strong>更新と追加の提案</strong><span>契約の更新と追加の提案で売上を伸ばした ／ 「更新」「アップセル」「追加提案」「既存」</span></li>
+    <li><strong>問い合わせ対応が主</strong><span>問い合わせを解決し、満足度を上げた ／ 「問い合わせ」「サポート」「満足度」</span></li>
+  </ul>
+</figure>
+
 ## 肩書ではなく経験で組む
 
 条件に入れるのは、肩書ではなく、要件の必須に当たる経験です。肩書は「または」で複数（カスタマーサクセス、既存営業、アカウントマネージャー、導入支援、カスタマーサポート、コンサルタント）を入れるか、入れずにプロフィールの言葉で読みます。

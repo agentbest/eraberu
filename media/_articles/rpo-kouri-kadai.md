@@ -60,6 +60,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜速さの課題：当日中に返事が返らない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募への返事</strong><span>店長以外の窓口（本部か外）が当日中に返す</span></li>
+    <li><strong>面接の日程</strong><span>店長の枠（開店前、閉店後、接客の少ない時間帯）を週に決まった数預かり、候補を出して即日で確定</span></li>
+    <li><strong>面接の結果</strong><span>面接の当日か翌日に。「後日」にしない</span></li>
+    <li><strong>入店の日</strong><span>面接で決める。空けない</span></li>
+  </ul>
+</figure>
+
 ## 速さの課題：当日中に返事が返らない
 
 | 遅れる場所 | 直し方 |

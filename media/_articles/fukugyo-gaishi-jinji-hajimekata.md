@@ -47,6 +47,15 @@ related: ["fukugyo-gaishi-jinji-fukugyo", "fukugyo-gaishi-jinji-teian", "fukugyo
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼側を三つの種類に分けて探す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日本に拠点を置いて間もない外資系の会社</strong><span>本社の方針を日本の採用に合わせる運用、英語と日本語の両方での調整 ／ 外資系の人事どうしのつながり、英語の副業の募集</span></li>
+    <li><strong>外国籍の人を採用し始めた日本の会社</strong><span>英語での求人と面接、前提の違う人に伝わる条件の説明 ／ 副業の人材サービス、知人の紹介</span></li>
+    <li><strong>仕事の中身を言葉にしたい日本の会社</strong><span>求人に仕事の中身と求める成果を書く型、面接で見る点の整理 ／ 副業の人材サービス、知人の経営者</span></li>
+  </ul>
+</figure>
+
 ## 依頼側を三つの種類に分けて探す
 
 外資系の人事の経験が生きる依頼側は、大きく三つの種類に分かれます。種類によって、求められるものも、探す経路も違います。

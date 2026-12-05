@@ -41,6 +41,16 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 五つ目は、「いまより何が良くなるか」です。決裁の範囲が広い、経営者直下でITの話が通る、整えた後に仕組み作りを任せる、二人目以降で分担がある。一点でよいので、経験者の「いまの不満」に答える一行があるかどうかで返信が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜刺さる訴求と外す訴求</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「上司は経営者です。月に一度、ITの投資を相談する場があります」</strong><span>「風通しの良い社風」「経営陣との距離が近い」 ／ 誰の下で、どう評価されるかが見える</span></li>
+    <li><strong>「基幹システムは〇〇、クラウドは〇〇、ベンダーは三社」</strong><span>「最新技術に触れられる」「モダンな環境」 ／ 経験者は具体で自分の経験が活きるかを推す</span></li>
+    <li><strong>「最初の一年でITを整え、整えた後に業務の仕組み作りをお願いしたい」</strong><span>「DXを推進していただきます」 ／ 順番と実態が見える。整えた後の話が「次に整えるもの」になる</span></li>
+    <li><strong>「上流工程」を書かない</strong><span>「上流工程に関われる」 ／ SIer向けの言葉で、社内SEの経験者には響かず、SIerからの転向者を「開発の会社か」と誤解させる</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と外す訴求
 
 | 刺さる訴求 | 外す訴求 | 理由 |

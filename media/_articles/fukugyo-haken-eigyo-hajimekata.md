@@ -39,6 +39,16 @@ related: ["fukugyo-haken-eigyo-teian", "fukugyo-haken-eigyo-fukugyo", "fukugyo-a
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴の見せ方：「派遣を売った」ではなく「現場の困りごとを形にしてきた」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場責任者から業務内容を聞き取ってきた</strong><span>現場の仕事を、応募者に伝わる言葉に切り出す ／ 職種ごとの業務内容と一日の流れの下書き</span></li>
+    <li><strong>条件の折り合いを調整してきた</strong><span>求める条件のうち、外せないものと緩められるものを分ける ／ 必須条件と歓迎条件の整理表</span></li>
+    <li><strong>職場見学や初日の段取りを組んできた</strong><span>入社初日までに現場がやることを決める ／ 受け入れ準備のチェックリスト</span></li>
+    <li><strong>派遣と直接雇用の使い分けを相談されてきた</strong><span>雇用の形ごとの、募集から受け入れまでの手間を並べる ／ 雇用形態ごとの採用の流れの比較メモ</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：「派遣を売った」ではなく「現場の困りごとを形にしてきた」
 
 派遣営業の強みは、現場の責任者から仕事の中身を聞き出し、誰にどんな条件なら来てもらえるかを短い時間で形にしてきたことです。人事の担当がいない会社では、この「仕事を切り出して言葉にする」工程が抜けていることが多くあります。プロフィールでは、営業成績ではなく、次のような成果物を先に書きます。

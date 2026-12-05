@@ -37,6 +37,15 @@ serviceConfirm_caster: "対象媒体と機能、担当者の運用経験、ATS�
 
 **この四つのうち、一番目と三番目が成果に直結します**。管理画面の操作は慣れれば済みますが、候補者の層と効く文面は経験が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体ごとに何が違うか</strong><span>媒体によって、登録している人の職種や経験の傾向が違います。</span></li>
+    <li><strong>確認する質問</strong><span>どのくらいの期間、どんな職種で使われましたか</span></li>
+    <li><strong>未経験の媒体を頼む場合</strong><span>経験のない媒体を頼むこともあります。</span></li>
+  </ul>
+</figure>
+
 ## 確認する質問
 
 **その媒体の運用経験はありますか**

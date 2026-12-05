@@ -57,6 +57,15 @@ AMBIのスカウト代行を検討するとき、論点になるのは送信作�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条項を書く前に｜判定のどこまでを渡すかを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>△（小）</strong><span>要件との重なりが薄いという事実の判定 ／ 任せやすい ／ 基準文書に沿って受託者が返す</span></li>
+    <li><strong>◯（中）</strong><span>情報が足りないという事実の判定 ／ 任せやすい ／ 受託者が返し、書き足してほしい項目を指定する</span></li>
+    <li><strong>◎（大）</strong><span>会うという意思の表明 ／ 社内に残す ／ 受託者は候補を社内に上げ、委託者が返す</span></li>
+  </ul>
+</figure>
+
 ## 委託範囲の条項｜◎を出さない取り決めと、基準文書
 
 委託範囲の条項は、例えば次のような形になります。

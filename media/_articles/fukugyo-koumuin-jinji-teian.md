@@ -22,6 +22,15 @@ related: ["fukugyo-koumuin-jinji-fukugyo", "fukugyo-koumuin-jinji-hajimekata", "
 
 三つ目は、守秘の範囲です。公務員には職務上知りえた秘密を守る義務があり、その義務は退職後も続くとされています。提案書には、在職中に扱った採用試験の内容、職員の情報、内部の検討の経緯は書きません。経験は「どう進めてきたか」だけを書きます。守秘の範囲の考え方は[守秘義務の範囲](/media/fukugyo-himitsu-hoji/)も参考になりますが、公務員の場合は法律に基づく義務があることを前提に読んでください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>提案を書く前に確かめる三つのこと</strong><span>提案書を書き始める前に、三つのことを確かめます。</span></li>
+    <li><strong>公務の言葉を、依頼主の困りごとの言葉に書き換える</strong><span>公務の人事の経験を、民間の依頼主に伝わる言葉に書き換える例を並べます。</span></li>
+    <li><strong>提案書の組み立て方：手続きを重くしない</strong><span>公務の人事の経験がある人の提案は、手順や記録が丁寧な分、依頼主にとって重く感じられることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 公務の言葉を、依頼主の困りごとの言葉に書き換える
 
 公務の人事の経験を、民間の依頼主に伝わる言葉に書き換える例を並べます。左が公務でよく使う書き方、右が提案に書く書き方です。右の列は、依頼主の困っている状態から書き始め、整えるものと変わる状態を続けています。

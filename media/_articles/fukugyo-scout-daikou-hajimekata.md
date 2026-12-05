@@ -27,6 +27,16 @@ related: ["fukugyo-scout-daikou-fukugyo", "fukugyo-scout-daikou-shigoto", "fukug
 
 四つのうち、いちばん差がつくのは「直した経験」です。「返信率が上がりました」ではなく、「件名を相手の経歴の一点に変えたら、開封が増えた」「送る相手を転向元に広げたら、返信が増えた」と、変えたことと変わったことの組で書きます。社内の数字を出すときは、会社の許可の範囲にとどめます。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：職種・媒体・直した経験・聞き取り</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種</strong><span>送った相手の職種（エンジニア、営業、経理など）。経歴を読める職種 ／ 自社の職種の経歴を読めるか</span></li>
+    <li><strong>媒体</strong><span>使った媒体の名前。検索の癖、送信の仕組みを知っているか ／ 自社の媒体をすぐ使えるか。違っても構造が分かるか</span></li>
+    <li><strong>直した経験</strong><span>返信率を見て、何を変えて、何が変わったか（件名、一行目、送る相手、条件） ／ 送って終わりではなく、直せるか</span></li>
+    <li><strong>聞き取り</strong><span>現場や経営者から要件を聞いて、検索条件に落とした経験 ／ 「良い人」を条件に変えられるか</span></li>
+  </ul>
+</figure>
+
 ## プロフィールに書くこと
 
 プラットフォームや窓口のプロフィールは、四つの棚卸しをそのまま並べる形にします。

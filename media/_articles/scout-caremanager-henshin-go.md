@@ -56,6 +56,16 @@ serviceProfile: "scout"
 
 面談の中で、候補者が担当している利用者の具体的な話に踏み込まないよう気をつけます。困りごとは「どんな場面で負担を感じるか」という形で聞きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の状況に合わせて、選考への進め方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>在職中で、担当の引き継ぎがある</strong><span>入職の時期が先になり、引き継ぎへのためらいがある ／ 待てる入職時期の幅を早めに伝え、選考の日程を急がない</span></li>
+    <li><strong>離職中、または退職が決まっている</strong><span>他の事業所の選考も並行して進めている ／ 選考の流れと結果の時期を最初に示し、間を空けない</span></li>
+    <li><strong>資格を取ったばかりで、実務の経験が浅い</strong><span>担当を一人で持つことに不安がある ／ 入職後の支え方を面談で具体的に示してから選考に進む</span></li>
+    <li><strong>施設から居宅へ移りたい</strong><span>訪問や外部との調整の経験が無い ／ 居宅の仕事の流れを説明し、違いの受け止めを確かめる</span></li>
+  </ul>
+</figure>
+
 ## 候補者の状況に合わせて、選考への進め方を変える
 
 スカウトに返信してくるケアマネジャーの状況はさまざまです。状況によって、選考への進め方を変えます。

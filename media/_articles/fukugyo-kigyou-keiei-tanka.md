@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の計画から必要な人を決めてきた</strong><span>経営者と一緒に、事業の計画から次に採る人を決める ／ 事業の計画が固まっていない</span></li>
+    <li><strong>幹部を自ら口説いてきた</strong><span>経営者が候補者と会うときの伝え方の準備と、面談への同席 ／ 幹部の採用が多い</span></li>
+    <li><strong>採用の失敗も含めて判断してきた</strong><span>採るかどうか迷う場面での判断の相談 ／ 判断の数が多い</span></li>
+    <li><strong>組織の形を決めてきた</strong><span>人が増えたときの役割の分け方と、管理職の置き方の整理 ／ 急に人が増える</span></li>
+  </ul>
+</figure>
+
 ## 相談役として月の伴走で組み立てる
 
 経営者・役員の人事の副業は、相談役として月の伴走で受ける形が合います。

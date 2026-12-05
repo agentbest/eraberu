@@ -88,6 +88,16 @@ serviceCheckedAt: "2026-11-09"
 
 要件が決まらないときは、業務の未確定、教育や予算の制約、社内の承認権限、資料不足等を分けて確認します。パートナーが関与していないことだけを原因とせず、人事と職務を理解する人、権限を持つ人で論点・根拠と期限を共有します。[現場との協力](/media/rpo-genba-kyouryoku/)も参照できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部へ頼む範囲と社内承認を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務・要件整理</strong><span>取材、案の作成と文書化 ／ 業務実態、必要な理由と条件の承認</span></li>
+    <li><strong>評価方法</strong><span>記録形式・質問票、専門設計の支援 ／ 今回の経験と可否、方法と採否の承認</span></li>
+    <li><strong>原稿・スカウト</strong><span>要件の表現や検索条件の案 ／ 事実確認、媒体機能と公開・送信承認</span></li>
+    <li><strong>運用</strong><span>案内日程、記録入力と集計 ／ 権限と例外回答、正確さ・共有先</span></li>
+  </ul>
+</figure>
+
 ## 外部へ頼む範囲と社内承認を決める
 
 | 工程 | 相談する支援の例 | 社内で確認すること |

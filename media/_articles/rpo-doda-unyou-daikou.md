@@ -56,6 +56,16 @@ doda ダイレクトの法人向けページによれば、データベースか
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜doda ダイレクトの運用は四つの作業に分かれる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検索</strong><span>職種、スキル、居住地、年収などの条件で転職希望者を探す ／ 自社が決めた条件に沿えば出しやすい</span></li>
+    <li><strong>文面づくり</strong><span>一人ひとりに合わせてスカウトメールを書く ／ 期待する役割と伝える魅力を自社が決めれば出せる</span></li>
+    <li><strong>配信と管理</strong><span>配信の予約、配信通数の配分、反応の管理 ／ 手順が決まれば出しやすい</span></li>
+    <li><strong>応募後の連絡</strong><span>応募への返事、面接の日程設定 ／ 出しやすい</span></li>
+  </ul>
+</figure>
+
 ## 職種を跨いだ配信と、配信通数の配分
 
 doda ダイレクトには、ほかのスカウトとは違う仕組みがあります。doda ダイレクトの法人向けページによれば、求人サイトのオプションとして提供されているスカウト機能は配信できる対象が掲載職種のみなど限定的であるのに対し、doda ダイレクトは職種を跨いだスカウトメール配信が可能とされています。営業職で求人を掲載した場合でも、経理職の転職希望者をスカウトできるとされています。

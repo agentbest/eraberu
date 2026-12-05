@@ -39,6 +39,16 @@ M&A後の人事統合支援は、買収や合併のあとに、二つの会社�
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜制度のつまずき：労働条件の統一で法的な判断を求められる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>制度の違い</strong><span>二社の制度を項目ごとに並べた比較表の作成 ／ どちらに合わせるかの決定</span></li>
+    <li><strong>労働条件の変更</strong><span>変更案ごとに影響を受ける社員の範囲の整理 ／ 変更が許されるか、手続きをどう進めるかの判断</span></li>
+    <li><strong>就業規則</strong><span>現行の規則の論点の洗い出し ／ 規則の作成・変更と届出の手続き</span></li>
+    <li><strong>給与・社会保険</strong><span>統合後の運用の段取り表の作成 ／ 給与計算や社会保険の手続きそのもの</span></li>
+  </ul>
+</figure>
+
 ## 制度のつまずき：労働条件の統一で法的な判断を求められる
 
 統合の中心になるのは、二つの会社の労働条件や人事制度をどうそろえるかです。給与の体系、労働時間や休暇、退職金、評価の仕組みなどを比べると、一方に合わせれば他方の社員の条件が下がる項目が出てきます。依頼者から「この項目はこちらに合わせて問題ないか」と聞かれ、経験から答えてしまうのが、もっとも危ういつまずきです。

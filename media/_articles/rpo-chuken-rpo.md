@@ -22,6 +22,15 @@ related: ["rpo-chuken-shippai", "rpo-chuken-taisei", "rpo-chuken-keikaku", "rpo-
 
 外注を検討する前に、まず採用の種類ごとに、一年のうちどの時期に何の作業が集中しているかを書き出します。採用の種類と時期を並べてみると、重なっている時期と、その時期に足りなくなっている作業が見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に外に出す業務の候補</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒採用</strong><span>説明会の運営の補助、エントリー者への連絡、面接の日程調整 ／ 学生への連絡の調子を会社の方針とそろえる</span></li>
+    <li><strong>中途採用</strong><span>応募への一次連絡、日程調整、媒体の求人の更新、スカウトの送信 ／ スカウトの対象と文面の基準は社内で決める</span></li>
+    <li><strong>拠点の採用</strong><span>求人の掲載、応募受付、拠点の面接官との日程調整 ／ 拠点ごとの条件の違いを外部に正しく渡す</span></li>
+  </ul>
+</figure>
+
 ## 最初に外に出す業務の候補
 
 最初に外部へ出す業務は、重なっている時期に足りなくなる作業の中から選びます。候補になるのは次のような業務です。

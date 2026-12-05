@@ -22,6 +22,15 @@ CADオペレーターをスカウト媒体で探すとき、職種に「CADオ�
 
 反対に、経歴に「CAD」と書かずに「製図」「図面の修正」とだけ書いている人もいます。こうした人は、「CAD」での検索には出てきません。職種名とキーワード一つでの検索は、取りこぼしと混ざりの両方を生みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種名だけで検索すると何が起きるか</strong><span>スカウト媒体の職種の分類では、CADオペレーターが設計職の中に入っていたり、事務職の中に入っていたりと、媒体によって扱いが違います。</span></li>
+    <li><strong>言葉を三つの層で組む</strong><span>一つ目は職種の言葉、二つ目は作業の言葉、三つ目はソフトの言葉です。</span></li>
+    <li><strong>出てきた人をソフトと分野で読み分ける</strong><span>検索で出てきた人は、ソフトと分野の二つで読み分けます。</span></li>
+  </ul>
+</figure>
+
 ## 言葉を三つの層で組む
 
 検索の言葉は、三つの層で組みます。一つ目は職種の言葉、二つ目は作業の言葉、三つ目はソフトの言葉です。

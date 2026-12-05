@@ -107,6 +107,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>中身、最初の役割、兼務の範囲と分担、いまの状態、庶務との分担、体制を経営者が出す ／ 聞き取って候補者に伝わる言葉にする。「全般」を消す。総務の経験者の目で確認</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断。副業・業務委託で先に回すかの判断 ／ 中身に合わせた経路の提案、運用、数の整理</span></li>
+    <li><strong>スカウト</strong><span>中身と役割の確定 ／ 中身と転向元で分けた検索、一行目の個別化、送信、一次対応</span></li>
+    <li><strong>面接</strong><span>段取り・調整・仕組み化の評価（経営者）、専門領域の評価（その領域の分かる人）、合否 ／ 日程調整、転向元と中身の分類、過去の場面を聞く質問の用意（担当者が総務経験者なら）、内定後の連絡</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

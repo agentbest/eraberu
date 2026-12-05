@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "対象作業と実務担当の所属、再委託の有�
 
 **契約前に確認できるのは一番目と二番目、契約後に確認できるのが三番目から五番目**です。両方の段階で見る形にしておくと、変化にも気づけます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>確認できる場所は五つ</strong><span>再委託の可否、承諾の要否、義務の及び方。</span></li>
+    <li><strong>商談での聞き方</strong><span>実務を他社や個人に再委託することはありますか</span></li>
+    <li><strong>契約書で見る条項</strong><span>再委託の可否（禁止か、事前承諾が要るか、包括的に認めるか）</span></li>
+  </ul>
+</figure>
+
 ## 商談での聞き方
 
 **実務を他社や個人に再委託することはありますか**

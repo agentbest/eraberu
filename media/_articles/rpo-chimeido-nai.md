@@ -41,6 +41,15 @@ serviceConfirm_caster: "任せる経路、取材と制作の範囲、社内承�
 
 知名度が無いことは、変えにくい事実です。事実を変えようとするより、事実の上で応募が来る設計をします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知名度が無い会社で起きていること</strong><span>知名度が無い会社の採用では、次のことが起きています。</span></li>
+    <li><strong>知名度の代わりになるもの</strong><span>候補者が「知っている会社」に応募するのは、知っていることで安心できるからです。</span></li>
+    <li><strong>求人票で「知らない会社」を乗り越える</strong><span>求人票の書き方で、「知らない会社」の壁を下げます。</span></li>
+  </ul>
+</figure>
+
 ## 知名度の代わりになるもの
 
 候補者が「知っている会社」に応募するのは、知っていることで安心できるからです。安心の材料は、知名度以外にもあります。

@@ -35,6 +35,16 @@ related: ["scout-shika-eiseishi-bunmen", "scout-shika-eiseishi-henshin-go", "sco
 
 この中で注意したいのは、雇用形態の絞り込みです。医院が常勤を希望していても、パートを希望している経験者の中には、条件が合えば常勤も考える人がいます。最初から常勤だけに絞るかどうかは、院長と相談して決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜探す人の像を働き方で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>常勤で働きたい現職の人</strong><span>通える範囲、常勤希望、経験あり ／ 業務の範囲と患者さんにかける時間</span></li>
+    <li><strong>時間帯に制約のある人</strong><span>通える範囲、パート希望、時間帯の希望 ／ 働き方の相談の幅と、急な休みへの対応</span></li>
+    <li><strong>ブランクのある人</strong><span>通える範囲、資格あり、最近の勤務が無い ／ 復帰の段取りと、先輩に相談できること</span></li>
+    <li><strong>分野に関心のある人</strong><span>通える範囲、キーワード（予防・訪問など） ／ 医院の方針と、その分野での仕事</span></li>
+  </ul>
+</figure>
+
 ## 探す人の像を働き方で分ける
 
 検索の前に、探す人の像を働き方で分けておきます。像ごとに検索条件と文面の重心が変わるので、セットで用意しておくと運用しやすくなります。

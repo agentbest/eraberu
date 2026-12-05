@@ -40,6 +40,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業の時間から単価を組み立てる</strong><span>求人原稿のライティングの作業は、次のように分けられます。</span></li>
+    <li><strong>1本の単価に何を含めるか</strong><span>求人原稿のライティングで単価を決めるときは、1本の単価に含める範囲を、最初に依頼先と決めてください。</span></li>
+    <li><strong>求人の条件の正確さで気をつけること</strong><span>求人原稿には、仕事の内容や賃金、労働時間などの条件が含まれます。</span></li>
+  </ul>
+</figure>
+
 ## 1本の単価に何を含めるか
 
 求人原稿のライティングで単価を決めるときは、1本の単価に含める範囲を、最初に依頼先と決めてください。

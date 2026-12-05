@@ -30,6 +30,15 @@ related: ["fukugyo-hikitsugi", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anke
 
 種類の要点は、「自分の側に要因が無い理由が多い」ことです。採用の一段落、予算、内製化は、むしろ成果の結果です。切られたことを自分の失敗と決めつける前に、理由の種類を見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>切られる理由の種類</strong><span>依頼側が終了を告げる理由を、種類ごとに整理します。</span></li>
+    <li><strong>五つの動き方</strong><span>告げられてから、最後の稼働までの動きを、五つに分けて番号付きで整理します。</span></li>
+    <li><strong>感情的にならないための型</strong><span>告げられた瞬間に、感情的な返しをしないための型を整理します。</span></li>
+  </ul>
+</figure>
+
 ## 五つの動き方
 
 告げられてから、最後の稼働までの動きを、五つに分けて番号付きで整理します。

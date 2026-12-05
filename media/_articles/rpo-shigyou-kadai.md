@@ -24,6 +24,15 @@ related: ["rpo-shigyou-rpo", "rpo-shigyou-boshuudan", "rpo-shigyou-jirei", "rpo-
 
 三つ目は、その背景にある事務所の事情は何かという問いです。所長が忙しくて連絡が遅れている、繁忙期と採用の時期が重なっている、任せる業務の範囲が決まっていない、といった事情を書き出します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：区分と段階を掛け合わせて見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格を持つ人</strong><span>事務所の強みの分野や担当の持ち方が伝わっていない ／ 報酬や将来の役割の説明があいまい ／ 任される範囲が入所前の説明と違う</span></li>
+    <li><strong>資格の取得を目指す人</strong><span>勉強の時間の確保について書かれていない ／ 試験の前の休みの扱いが最後まで分からない ／ 試験に受かった後の役割が見えず、他へ移る</span></li>
+    <li><strong>事務の職員</strong><span>繁忙期の働き方や専門の知識の要否が分からない ／ 所長が忙しく、面接の日程が決まらない ／ 繁忙期に教える人がおらず、一人で抱え込む</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：区分と段階を掛け合わせて見る
 
 三つの問いの答えをもとに、区分と段階を掛け合わせて原因を探します。士業事務所で起きやすい原因を、区分と段階ごとに並べます。

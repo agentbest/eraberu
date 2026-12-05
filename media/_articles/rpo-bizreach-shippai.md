@@ -86,6 +86,15 @@ serviceConfirm_agentbest: "対象プランと作業、アクセス・承認、�
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行に出す前に潰しておく手順</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>導入前</strong><span>媒体の料金表、IDの持ち方、媒体側RPOとの分担 ／ 契約書の業務範囲とアカウント条項</span></li>
+    <li><strong>最初の1か月</strong><span>文面に足す社内の事情、確約の通数の上限 ／ ポジションごとの材料シートと通数の上限</span></li>
+    <li><strong>3か月目以降</strong><span>検索条件を広げる方向、記録の突き合わせ方 ／ 月次の見直しの項目と記録の引き渡し形式</span></li>
+  </ul>
+</figure>
+
 ## 代行に出す前に潰しておく手順
 
 ここまでの七つの失敗は、代行に出す前に社内で決めておけば、多くが防げます。下の表は、時期ごとに社内で決めておくことと、代行会社に渡す形を並べたものです。

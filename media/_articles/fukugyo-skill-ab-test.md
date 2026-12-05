@@ -26,6 +26,15 @@ related: ["fukugyo-skill-scout-bunmen", "fukugyo-skill-1on1", "fukugyo-skill-age
 
 検証は、比べたい一つ以外をそろえることです。そろっていない比較は、結果がどうであれ読めません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜検証の三条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一箇所だけ変える</strong><span>件名なら件名だけ。一段落目なら一段落目だけ ／ 変えない箇所は、文字どおり同じにする</span></li>
+    <li><strong>同じ層に送る</strong><span>同じ検索条件、同じ優先度の相手 ／ 一つの候補者リストを二つに分けて、交互に割り当てる</span></li>
+    <li><strong>同じ時期に送る</strong><span>同じ週、できれば同じ日と時間帯 ／ 二つの文面を、同じ送信の回で半分ずつ送る</span></li>
+  </ul>
+</figure>
+
 ## 検証の三条件
 
 | 条件 | 中身 | そろえ方 |

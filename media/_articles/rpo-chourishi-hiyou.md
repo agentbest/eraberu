@@ -48,6 +48,15 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜厨房のどの役割を採るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>飲食店の料理長・責任者</strong><span>メニューの考案、原価管理、厨房の人の指導 ／ 扱ってきた料理のジャンル、原価や人の管理の経験</span></li>
+    <li><strong>飲食店の調理スタッフ</strong><span>決められたメニューの調理、仕込み ／ 扱ってきた料理のジャンルと、調理の手際</span></li>
+    <li><strong>給食の調理</strong><span>決まった時間に大量の食事をつくる、衛生管理 ／ 給食の現場の経験、大量調理と衛生管理の経験</span></li>
+  </ul>
+</figure>
+
 ## 厨房のどの役割を採るか
 
 調理師の仕事は、現場と役割によって大きく分かれます。

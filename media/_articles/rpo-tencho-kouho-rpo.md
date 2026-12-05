@@ -20,6 +20,15 @@ related: ["rpo-tencho-kouho-casual", "rpo-tencho-kouho-kyujin", "rpo-tencho-kouh
 
 直近の採用で、応募から最初の連絡、面接日程の確定、面接から評価の連絡、見学の実施までの間隔を振り返ります。どの間隔が長かったかを見れば、三か所のどこで止まっているかが分かります。記録が無い場合は、辞退した候補者がどの段階で辞退したかを見るだけでも手がかりになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店長候補の採用が止まる三か所</strong><span>店長候補の採用で、工程が止まりやすい場所は三つあります。</span></li>
+    <li><strong>外部を加えた四者の分担</strong><span>止まっている場所が分かったら、外部を加えた四者で工程を分担します。</span></li>
+    <li><strong>店舗見学と職場の体験は、段取りだけを外に出す</strong><span>店長候補の候補者は、入社する前に店舗の様子を見たいと考えることが多くあります。</span></li>
+  </ul>
+</figure>
+
 ## 外部を加えた四者の分担
 
 止まっている場所が分かったら、外部を加えた四者で工程を分担します。次の表は、分担の例です。自社の体制に合わせて置き換えてください。表で見てほしいのは、外部が担うのは手順の決まった工程で、判断の工程は社内に残っていることです。

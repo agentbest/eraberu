@@ -48,6 +48,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>他社の数字をそのまま比べられない理由</strong><span>返信率の数字を見るときは、その数字が何を数えているのかを確かめてください。</span></li>
+    <li><strong>自社の基準を作る手順</strong><span>他社の数字の代わりに、自社の基準を作ります。</span></li>
+    <li><strong>返信率だけを追わない</strong><span>返信率は、スカウト運用の途中の数字です。</span></li>
+  </ul>
+</figure>
+
 ## 自社の基準を作る手順
 
 他社の数字の代わりに、自社の基準を作ります。手順は次のとおりです。

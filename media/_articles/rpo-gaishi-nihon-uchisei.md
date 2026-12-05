@@ -22,6 +22,15 @@ related: ["rpo-gaishi-nihon-keikaku", "rpo-gaishi-nihon-scout", "rpo-gaishi-niho
 
 本社から早く内製化するよう求められている場合は、立ち上げの採用の山がいつ越えられるかの見込みを示し、内製化を始める時期を本社と合意しておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本社の仕組みと日本の運用をつなぐ担当を置く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日本法人で人事の担当を採る</strong><span>採用の量がある程度続く ／ 採るまでに時間がかかり、その間は外部が必要</span></li>
+    <li><strong>地域の拠点の人事が担う</strong><span>日本の採用の量が少ない ／ 日本の採用の事情が伝わりにくい</span></li>
+    <li><strong>日本法人の管理の担当が兼ねる</strong><span>社員が少なく、採用がたまにしか無い ／ 兼務の時間が足りなくなりやすい</span></li>
+  </ul>
+</figure>
+
 ## 本社の仕組みと日本の運用をつなぐ担当を置く
 
 外資系企業の多くは、本社が世界共通の採用の仕組み（応募者の管理の仕組み、承認の流れ、評価の基準など）を持っています。代行に任せていた間は、代行先が日本の運用と本社の仕組みの間に入っていたかもしれません。内製化すると、そのつなぎの役割を社内の誰かが担う必要があります。

@@ -48,6 +48,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 決め方の要点は、「会社の単位で、経営が決め、人事が一覧にし、担当者が照合する」という役割の分担です。担当者が「この会社は取引がありそう」と気づいたときは、送らずに人事に聞き、人事が営業や経営に確認します。担当者に判断させません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜取引先の三つの区分</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送らない</strong><span>取引の重さが大きい、関係が親密、契約や慣行に定めがある ／ 会社の単位で一覧に入れ、在籍者には送らない</span></li>
+    <li><strong>送る前に一言</strong><span>取引はあるが重さは中程度。営業の担当者が関係を見ている ／ 送る前に、営業の担当者に「この会社の在籍者に送ってよいか」を一言。営業が「今は避けて」と言えば送らない</span></li>
+    <li><strong>通常どおり</strong><span>取引が小さい、一度きり、関係が薄い ／ 通常のスカウトとして送る。ただし文面には配慮</span></li>
+  </ul>
+</figure>
+
 ## 取引先の三つの区分
 
 取引先を一律に扱わず、三つに分けます。

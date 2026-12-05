@@ -58,6 +58,15 @@ sources:
 
 **「うちのエンジニア」は入りません。**アプリケーションの設計・開発やデータベースの構築は、解説が明確に除いています。ここを誤ったまま運用している会社は少なくありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>専門業務型の20業務</strong><span>厚生労働省の「専門業務型裁量労働制の解説」は、対象業務を次のとおり整理しています（施行規則第24条の2の2第2項および厚生労働大臣の指定する業務）。</span></li>
+    <li><strong>協定で定める10項目と、2024年4月からの追加</strong><span>二 対象業務に従事する労働者の労働時間として算定される時間（みなし労働時間）</span></li>
+    <li><strong>企画業務型と、会社に渡すもの</strong><span>専門業務型と違い、労使委員会の決議が前提です。</span></li>
+  </ul>
+</figure>
+
 ## 協定で定める10項目と、2024年4月からの追加
 
 **条文の枠（第38条の3第1項）。**労使協定で次を定めます。

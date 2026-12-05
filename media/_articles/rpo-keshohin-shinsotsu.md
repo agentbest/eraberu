@@ -50,6 +50,15 @@ serviceProfile: "newgrad"
 
 面接では、最初の配属の仕事について、学生がどう受け止めているかを聞きます。説明会で聞いた最初の配属の話を、学生が自分の言葉で語れるかどうかは、入社後のずれを見る材料になります。選考の段階ごとの組み立ては[新卒採用のスケジュール](/media/rpo-shinsotsu-schedule/)も参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜理系の学生には、研究以外の技術職も見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究・処方開発</strong><span>品質管理、生産技術、製造 ／ 試作から量産までの間で、どんな技術の判断があるか</span></li>
+    <li><strong>商品企画</strong><span>営業、店頭の販売 ／ 客や小売の声が商品企画の材料になること</span></li>
+    <li><strong>マーケティング</strong><span>営業、販売の企画 ／ 売場や販売の数字を読む経験がマーケティングに生きること</span></li>
+  </ul>
+</figure>
+
 ## 理系の学生には、研究以外の技術職も見せる
 
 化粧品の会社に関心を持つ理系の学生は、研究職を志望することが多くあります。研究職の枠は限られていることが多いため、研究以外の技術職の姿も見せておくことが大切です。

@@ -74,6 +74,15 @@ serviceConfirm_agentbest: "配信・改善の報告内容、候補者条件と�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜順番を守る理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手前が原因なら、後ろを直しても変わらない</strong><span>届いていないのに文面を直しても、ゼロのまま。対象がずれているのに一段落目を直しても、読む人が違う</span></li>
+    <li><strong>手前ほど確認が簡単で、確実</strong><span>「届いているか」は媒体の画面で分かる。「対象が合っているか」は十人並べれば分かる。文面の良し悪しは、判断に幅がある</span></li>
+    <li><strong>一つずつ潰さないと、何が効いたか分からない</strong><span>文面と対象と時間帯を同時に変えて返信が来ても、次の役割で再現できない</span></li>
+  </ul>
+</figure>
+
 ## 順番を守る理由
 
 手前から順に見る理由は、三つあります。

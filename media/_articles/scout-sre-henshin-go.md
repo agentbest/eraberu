@@ -49,6 +49,16 @@ SREにスカウトを送って返信が来たとき、そこからの流れが�
 
 面談の中で、候補者の経験を詳しく聞く必要はありません。聞く場合も、合う仕事を一緒に考えるための質問として聞きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の後の一週間にすること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信を受けた当日</strong><span>質問への回答、日程の候補と面談の案内 ／ 代行または人事</span></li>
+    <li><strong>面談の前日まで</strong><span>同席者への候補者情報の共有、分担の決定、前日の案内 ／ 人事（共有）、代行（案内）</span></li>
+    <li><strong>面談の当日</strong><span>目的の説明、仕事の中身の説明、次の一歩の決定 ／ 人事と現場のSRE</span></li>
+    <li><strong>面談の後の一週間</strong><span>お礼と要点の送付、選考の案内、決めた時期の連絡 ／ 代行または人事</span></li>
+  </ul>
+</figure>
+
 ## 面談の後の一週間にすること
 
 面談の後の一週間は、候補者の関心を保つ時期です。面談の当日のうちに、お礼と、面談で話した内容の要点、候補者が選んだ次の一歩を送ります。面談で答えきれなかった質問があれば、答えを添えます。

@@ -41,6 +41,14 @@ serviceConfirm_marugoto: "対象職種・求人数、担当体制と稼働配分
 
 決められない構造の大半は、「並べる軸が無い」ことです。軸があれば、根拠を持って並べられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜並べる二つの軸</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>影響が大きい</strong><span>最優先。今日から動かす ／ 次に。影響が大きいが、始めれば早く採れる</span></li>
+    <li><strong>影響が小さい</strong><span>三番目。期間が長いので、後回しにすると来期に響く ／ 最後。始めれば早く採れ、止まっても事業は止まらない</span></li>
+  </ul>
+</figure>
+
 ## 並べる二つの軸
 
 優先順位は、二つの軸で並べます。

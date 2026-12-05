@@ -39,6 +39,15 @@ serviceConfirm_caster: "工程別の経験と実務例、担当と管理者、�
 
 そして、**現在の同時担当社数は別に聞いてください**。経歴に書かれるのは過去の実績で、いま何社持っているかは書かれていません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社数と期間の関係を見る</strong><span>経歴には、担当した社数と期間が書かれていることがあります。</span></li>
+    <li><strong>業務範囲の表現を読む</strong><span>経歴に書かれる業務範囲は、表現に幅があります。</span></li>
+    <li><strong>職種の書かれ方を見る</strong><span>自社が採りたい職種の経験があるかを確認します。</span></li>
+  </ul>
+</figure>
+
 ## 業務範囲の表現を読む
 
 経歴に書かれる業務範囲は、表現に幅があります。

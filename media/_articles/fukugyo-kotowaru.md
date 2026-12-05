@@ -35,6 +35,14 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 理由の要点は、「範囲か時間の違いは、誰も悪くない」ことです。相手も自分も悪くない理由で断れば、相手は次の機会にまた声をかけられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜断る理由は二つだけにする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>範囲の違い</strong><span>「お任せいただきたい範囲と、私がお受けできる範囲が違うので」 ／ 自分たちが悪いのではなく、合わなかっただけ</span></li>
+    <li><strong>時間の違い</strong><span>「いま固定している稼働の枠と、ご希望の稼働が合わないので」 ／ 同上</span></li>
+  </ul>
+</figure>
+
 ## 場面ごとの断り方
 
 四つの場面で、断り方の型を示します。

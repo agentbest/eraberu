@@ -34,6 +34,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用設計の成果物にして値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企業から求人の要件を引き出してきた</strong><span>経営者や現場から要件を聞き出し、必須と歓迎に分けて整理する ／ 関係者の考えがそろっていない</span></li>
+    <li><strong>市場の状況を伝えて条件を調整してきた</strong><span>求める人と条件の組み合わせの見直しの提案 ／ 職種が多い</span></li>
+    <li><strong>選考の進め方を提案してきた</strong><span>面接の回数、判断する人、日数の管理の設計 ／ 選考の段階が多い</span></li>
+    <li><strong>紹介会社の使われ方を内側から見てきた</strong><span>紹介会社の選び方と、紹介会社への依頼の仕方の整理 ／ 使っている紹介会社が多い</span></li>
+  </ul>
+</figure>
+
 ## 採用設計の成果物にして値付けする
 
 リクルーティングアドバイザーの経験は、次のような採用設計の作業に置き換えると、値付けしやすくなります。

@@ -55,6 +55,16 @@ related: ["fukugyo-agent-control-fukugyo", "fukugyo-agent-control-hajimekata", "
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜第2週以降：一次確認・返事・日程・結果・営業の対応・記録・報告</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日程（面接官の枠から候補日を出し、紹介会社を通して候補者と合わせる）</strong><span>進めると決めた当日 ／ 候補者に直接連絡する（紹介会社を通す）</span></li>
+    <li><strong>結果の連絡（面接の結果を、決めた期限で紹介会社に。見送りの理由は決まりで）</strong><span>結果が出た当日 ／ 結果が遅れ、候補者が他社に決める</span></li>
+    <li><strong>新規の紹介会社の受付（含む場合。契約の有無を確かめ、判断者に渡す）</strong><span>来たときに ／ 契約前に推薦を受ける</span></li>
+    <li><strong>記録（紹介会社ごとに、推薦、一次確認、返事日、面接、結果、辞退、返事までの日数）</strong><span>起きるたび ／ 後でまとめて書く</span></li>
+  </ul>
+</figure>
+
 ## 第2週以降：一次確認・返事・日程・結果・営業の対応・記録・報告
 
 第2週から推薦を受けます。ここからは、確認する、返す、つなぐ、伝える、断る、記録する、の繰り返しです。

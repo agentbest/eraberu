@@ -41,6 +41,16 @@ related: ["fukugyo-exit-interview-fukugyo", "fukugyo-exit-interview-hajimekata",
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の後：発言が特定の人の評価に使われる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>発言をそのまま個人名つきで返す</strong><span>退職者が特定され、残った社員の信頼も失う ／ 個人が特定できない形でまとめること</span></li>
+    <li><strong>特定の上司の言動だけを詳しく返す</strong><span>評価や処分の材料に使われる ／ 傾向として返し、個別の事案は会社の窓口で扱うこと</span></li>
+    <li><strong>一人の話を全体の傾向として書く</strong><span>少数の意見で施策が決まる ／ 件数が少ないうちは傾向と書かないこと</span></li>
+    <li><strong>退職者の感情的な表現を強調する</strong><span>会社が報告そのものを受け入れなくなる ／ 事実と受け止めを分けて書くこと</span></li>
+  </ul>
+</figure>
+
 ## 面談の後：発言が特定の人の評価に使われる
 
 退職理由として上司の言動が挙がることは少なくありません。そのまま報告すると、会社がその上司の評価や処分の材料に使うことがあります。退職者が想定していなかった使われ方であり、残った社員から見ても、退職面談が告げ口の場に見えてしまいます。

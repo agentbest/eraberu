@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「薬剤師」で業態と勤務地を決めないときです。一覧が混ざり、通えない人に送ることになります。決め方は[薬剤師の採用要件の作り方](/media/rpo-yakuzaishi-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「業態」「店舗の場所と診療科」「業務」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業態</strong><span>調剤薬局と病院とドラッグストアは、業務の中身と働き方が違う。業態は絞る</span></li>
+    <li><strong>店舗の場所と診療科</strong><span>通える範囲の人。門前の診療科が近い人は処方の傾向を知っている</span></li>
+    <li><strong>業務</strong><span>在宅を任せるなら在宅の経験者。管理なら管理の経験者。かかりつけならその取り組みの経験者</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組む
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。資格は前提なので条件に入れますが、それ以上の資格（認定薬剤師など）は歓迎にします。

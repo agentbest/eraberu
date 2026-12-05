@@ -55,6 +55,16 @@ serviceCheckedAt: "2026-11-15"
 
 未決事項は、決める人、確認する情報、決定予定と一緒に記録します。外部へ現状の整理や案の作成を相談することもできますが、営業運用の設計まで扱う契約かを確かめます。検討中の業務を確定事項として求人へ書かないようにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜不足する採用工程を記録から確認する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>募集内容が書けない</strong><span>未決の業務・条件、情報の確認先 ／ 要件・原稿の整理、確認の進行管理</span></li>
+    <li><strong>求人やスカウトの反応が少ない</strong><span>閲覧・送信・応募・返信の定義と件数 ／ 原稿、経路、検索条件や文面の見直し</span></li>
+    <li><strong>応募が選考へ進まない</strong><span>書類の確認、質問への回答、日程の履歴 ／ 応募窓口、記録管理、日程調整</span></li>
+    <li><strong>評価や採否が決まらない</strong><span>基準、評価記録、承認待ちの内容 ／ 基準・質問票の整理、記録回収、確認依頼</span></li>
+  </ul>
+</figure>
+
 ## 不足する採用工程を記録から確認する
 
 原稿作成が進まない場合と、応募後の回答や承認が止まる場合では、補う仕事が違います。同じ職務・媒体・期間で、件数と経過を並べます。

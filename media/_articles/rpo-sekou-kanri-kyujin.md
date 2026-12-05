@@ -22,6 +22,16 @@ related: ["rpo-sekou-kanri-boshuudan", "rpo-sekou-kanri-hiyou", "rpo-sekou-kanri
 
 この四つが書かれていない求人票は、候補者から見ると比べる材料が無く、面接で聞くしかありません。面接まで進む前に、他社の求人に決めてしまう候補者もいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの情報の書き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工事の種類と規模</strong><span>建築工事全般 ／ 中規模のマンションと商業施設の新築が中心で、改修工事も一部担当する</span></li>
+    <li><strong>現場の場所</strong><span>首都圏の各現場 ／ 本社から通える範囲の現場が中心。遠方の現場は希望者のみで、出張の扱いを書く</span></li>
+    <li><strong>休日と残業</strong><span>週休二日（会社カレンダーによる） ／ 現場の休みの決め方と、工期の終盤に休日出勤が増える場合の扱いを書く</span></li>
+    <li><strong>体制</strong><span>チームで担当 ／ 一つの現場に所長を含めて複数名が基本。小さな現場は一人で担当することがある</span></li>
+  </ul>
+</figure>
+
 ## 四つの情報の書き方
 
 それぞれの情報を、比べやすく書く方法を表にまとめます。

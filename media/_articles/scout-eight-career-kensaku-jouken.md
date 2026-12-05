@@ -56,6 +56,15 @@ Eight Career Designで検索条件を組むときは、母集団の成り立ち�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜分岐1｜会社名と役職で広く取り、タレントプールに入れる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条件の入り口</strong><span>経験職種・年収・年齢 ／ 会社名・部署名・役職</span></li>
+    <li><strong>送る根拠</strong><span>職務経歴書の記述 ／ 名刺とキャリアサマリ</span></li>
+    <li><strong>転職意向の読み方</strong><span>登録した事実から読む ／ 行動データから推定される</span></li>
+  </ul>
+</figure>
+
 ## 分岐1｜会社名と役職で広く取り、タレントプールに入れる
 
 向いている職種なら、次は何を軸に探すかです。よくある質問では、候補者の選定に使える情報として「ユーザーが設定しているキャリアサマリ、年齢、転職意向度、名刺記載情報など」が挙げられています。このうち他の媒体にないのが名刺記載情報で、会社名、部署名、役職が載っています。どの会社のどの部署の誰か、という単位で探せることが、条件設計の出発点を変えます。

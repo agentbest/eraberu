@@ -35,6 +35,15 @@ serviceConfirm_caster: "対象工程の報告、実務担当と窓口の参加�
 
 **参加者が多いほど、時間は延びます**。決めることが少ない会に多くの人が出ると、稼働の無駄になります。**必要な人だけが出る形にしてください**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>誰が出るか</strong><span>窓口だけが出席する形だと、実務の状況が伝わりにくく、担当者の交代にも気づけません。</span></li>
+    <li><strong>頻度と長さ</strong><span>要件の擦り合わせや成果物の確認が続くため、短い間隔のほうが手戻りが減ります。</span></li>
+    <li><strong>準備の分担</strong><span>稼働報告（工程ごとの内訳、成果物の量、判断の理由）</span></li>
+  </ul>
+</figure>
+
 ## 頻度と長さ
 
 **立ち上げ期は頻度を上げる**。要件の擦り合わせや成果物の確認が続くため、短い間隔のほうが手戻りが減ります。

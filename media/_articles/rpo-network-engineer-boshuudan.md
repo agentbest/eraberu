@@ -45,6 +45,16 @@ related: ["rpo-network-engineer-kyujin", "rpo-network-engineer-agent", "rpo-netw
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三番目：経験者以外の入口を加える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運用・監視の担当者</strong><span>機器の状態を見る、障害の一次対応 ／ 構築の手順、設定の考え方</span></li>
+    <li><strong>サーバーの担当者</strong><span>通信の基本、障害の切り分け ／ 機器の設定、構成の考え方</span></li>
+    <li><strong>社内の情報システムの担当者</strong><span>拠点の通信の管理、業者とのやりとり ／ 大きな構成の設計と構築</span></li>
+    <li><strong>機器の販売や保守の担当者</strong><span>機器の知識、客先とのやりとり ／ 構築の実務、運用の体制</span></li>
+  </ul>
+</figure>
+
 ## 三番目：経験者以外の入口を加える
 
 段階と条件を見直しても母集団が足りない場合は、ネットワークエンジニアの経験者以外の入口を加えます。ネットワークの仕事に近い経験を持つ人は、いくつかの職種にいます。下の表は、入口ごとに、どんな経験が生きるか、入社後に補うことを並べたものです。

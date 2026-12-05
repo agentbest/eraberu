@@ -24,6 +24,15 @@ related: ["rpo-designer-casual", "rpo-designer-agent", "rpo-designer-boshuudan",
 
 三つ目は、評価のされ方への迷いです。デザイナーの成果は数字で表しにくいため、どう評価されるのか、評価の基準は誰が決めるのかが分からないと、入社後に正当に評価されるかが不安になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜迷いの種類と、選考中に出るサイン</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断の扱い</strong><span>「デザインの最終判断は誰がしますか」「案が変えられることはありますか」という質問 ／ 判断の流れ、過去に案が変わった場面と、その時の説明の仕方</span></li>
+    <li><strong>一緒に働く人</strong><span>「他のデザイナーとはどう関わりますか」「デザインの相談は誰にできますか」という質問 ／ 一緒に働く人と話す場、デザインの確認の場の見学</span></li>
+    <li><strong>評価のされ方</strong><span>「デザイナーはどう評価されますか」「成果は何で見ますか」という質問 ／ 評価の基準と、評価する人、デザイナーの成果をどう見ているか</span></li>
+  </ul>
+</figure>
+
 ## 迷いの種類と、選考中に出るサイン
 
 三つの迷いは、選考の途中で何らかのサインとして表れることが多くあります。サインに気づけば、内定を出す前に迷いに答える情報を渡せます。

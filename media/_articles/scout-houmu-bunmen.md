@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「法務全般」と書くときです。一人目でも、主の中身と最初の課題は絞れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「中身を一つ」「委ねる範囲」「資格の要否」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約</strong><span>「契約の審査と作成が主。標準的な契約は法務が判断し、複雑なものは顧問弁護士と」</span></li>
+    <li><strong>コンプライアンス</strong><span>「社内の規程と研修の体制を作る。事業部門との調整が主」</span></li>
+    <li><strong>知財</strong><span>「出願と管理を弁理士と。社内の知財の方針を作る」</span></li>
+    <li><strong>ガバナンス</strong><span>「株主総会と取締役会の運営。開示の整備」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 法務が件名で見るのは、「自分の中身と規模を見ているか」「中身が決まっている会社か」の二つです。

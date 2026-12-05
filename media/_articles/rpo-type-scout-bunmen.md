@@ -51,6 +51,15 @@ typeの求職者向けのスカウトの説明によれば、スカウトを利�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書く前に押さえる前提</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手は匿名</strong><span>氏名などは非公開で、経験職種やスキルなどが公開される ／ 名前ではなく、経歴の中身に触れて呼びかける</span></li>
+    <li><strong>送れる人数が決まっている</strong><span>プランごとにスカウトメールの人数が決まっている ／ 一斉配信に見える文面で持ち玉を使わない</span></li>
+    <li><strong>再送できる</strong><span>スカウトメールは再送できるとされている ／ 1通目で全部を書かず、2通目以降に訴求を分けられる</span></li>
+  </ul>
+</figure>
+
 ## 件名は、受信一覧での見え方から作る
 
 運営の手引きは、件名をスカウトメールの開封率を左右する重要な点とし、次の工夫を挙げています。

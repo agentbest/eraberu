@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 もう一つ変わるのは、説明の求められ方です。上場会社として、採用にかかる費用や人員の増え方について、社内外に説明を求められる場面が増えます。採用の判断と記録を、後から確かめられる形で残しておく必要が出てきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内に置く三つの役割</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用計画を持つ</strong><span>事業計画と結びついた採用人数と時期、予算の管理 ／ 人事の責任者と経営陣</span></li>
+    <li><strong>部門ごとの窓口</strong><span>部門で採りたい人の定義、面接の見極め、受け入れ ／ 各部門の責任者または指名した担当</span></li>
+    <li><strong>承認と記録の流れ</strong><span>求人を出す承認、内定の承認、選考の記録の保管 ／ 人事と管理部門</span></li>
+  </ul>
+</figure>
+
 ## 社内に置く三つの役割
 
 上場直後の採用体制で、社内に置く役割を三つに絞ります。外部の依頼先に実務を任せる場合でも、この三つは社内に残します。

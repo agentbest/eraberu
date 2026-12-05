@@ -42,6 +42,15 @@ serviceConfirm_neo: "地域・職種での支援経験と体制、媒体の対�
 
 構造の大半は、「職種と利用者の層で判断していない」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地域媒体を迷う構造</strong><span>地域の求人媒体を使うかどうかで迷うのは、次の構造で起きます。</span></li>
+    <li><strong>地域媒体の位置づけ</strong><span>地域の求人媒体を、採用の経路の中でどう位置づけるかです。</span></li>
+    <li><strong>使う判断と使わない判断</strong><span>地域媒体を使う判断と、使わない判断の材料です。</span></li>
+  </ul>
+</figure>
+
 ## 地域媒体の位置づけ
 
 地域の求人媒体を、採用の経路の中でどう位置づけるかです。一般的な傾向であり、個々の媒体の実態は公式の案内と担当者に確認します。

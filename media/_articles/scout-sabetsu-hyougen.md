@@ -33,6 +33,16 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 構造の大半は、「線を確認していない」ことと「送る前に見る手順が無い」ことです。線は専門家に、手順は社内で作ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜問題になる四つの形</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>指定</strong><span>属性を対象として名指しする ／ 「〇〇歳以下の方」「女性の方」「日本国籍の方」</span></li>
+    <li><strong>限定</strong><span>属性を条件として絞る ／ 「〇〇歳までの方に限ります」「男性のみ」</span></li>
+    <li><strong>優遇</strong><span>属性を持つ人を好む・歓迎すると書く ／ 「若い方を歓迎」「女性が活躍中なので女性を優先」</span></li>
+    <li><strong>排除</strong><span>属性を持つ人を対象から外す ／ 「〇〇歳以上の方はご遠慮ください」「外国籍の方は不可」</span></li>
+  </ul>
+</figure>
+
 ## 問題になる四つの形
 
 属性（年齢、性別、国籍、出身、家族の状況、身体の状況、信条など）に関して、問題になりやすい表現の形は四つです。どの属性が、どの形で制限されるかは法令によるので、個別の判断は専門家に確認してください。ここでは「形」を示します。

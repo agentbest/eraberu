@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 口コミの影響は、返信率だけでなく、選考の全段階に及びます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>口コミが与える影響</strong><span>口コミサイトは、候補者にとって「会社が言わないこと」を知る場です。</span></li>
+    <li><strong>消せない前提で向き合う</strong><span>口コミは、事実と違う記述であっても、簡単には消せません。</span></li>
+    <li><strong>文面で先に触れる</strong><span>低い評価が目立つ点があるなら、文面で先に触れることを検討します。</span></li>
+  </ul>
+</figure>
+
 ## 消せない前提で向き合う
 
 口コミは、事実と違う記述であっても、簡単には消せません。削除の請求には条件があり、時間もかかります。法的な対応は専門家に確認する事項で、この記事では扱いません。

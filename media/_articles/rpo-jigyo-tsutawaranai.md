@@ -22,6 +22,16 @@ related: ["rpo-koukai-dekinai", "rpo-kyuyo-koukai", "rpo-onaji-oubosha", "rpo-sh
 
 社内の何人かに「うちの事業を、業界を知らない友人に説明するとしたら」と聞いてみるのも、確かめ方の一つです。説明が人によって違ったり、専門用語ばかりになったりするなら、候補者に伝わらないのも自然です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：伝わらない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内の言葉で説明している</strong><span>業界の用語や社内の略語で、候補者には意味が分からない ／ 候補者が知っている言葉に置き換える</span></li>
+    <li><strong>何をしているかから説明している</strong><span>仕組みや製品の機能から話し、誰の役に立っているかが見えない ／ 誰の何を解決しているかから話す</span></li>
+    <li><strong>全体像が無い</strong><span>業界の流れの中で、会社がどこを担っているかが分からない ／ 業界の流れの中の位置を示す</span></li>
+    <li><strong>事業と仕事がつながっていない</strong><span>事業は分かっても、自分の仕事がどう関わるかが見えない ／ 事業と担当する仕事をつなげて話す</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：伝わらない理由
 
 事業が伝わらない理由は、次のようなものが多くあります。

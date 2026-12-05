@@ -54,6 +54,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役職名より先に、今回の採用業務を並べる</strong><span>最初に、採用する職務、人数、必要な時期、配属先、任せる仕事、必要な技能、入社後の教育担当を確認します。</span></li>
+    <li><strong>意見を集める人と、決める人を区別する</strong><span>現場を知る社員には、業務の難しさ、必要な技能、教育に使える時間を確認します。</span></li>
+    <li><strong>社長が不在でも、必要な確認を飛ばさない</strong><span>社長の直接面接を全案件で前提にする必要はありません。</span></li>
+  </ul>
+</figure>
+
 ## 意見を集める人と、決める人を区別する
 
 現場を知る社員には、業務の難しさ、必要な技能、教育に使える時間を確認します。その情報提供と、採否の決定権は別です。面接担当には、担当する評価項目と判断材料の残し方を伝えます。印象だけで賛否を集めず、どの仕事に関するどの事実を確認したかを記録します。

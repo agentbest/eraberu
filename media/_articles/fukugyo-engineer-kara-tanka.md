@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術の言葉を読み解いてきた</strong><span>現場の要件を、候補者の経歴の言葉に言い換える ／ 職種が多い、技術の領域が広い</span></li>
+    <li><strong>コードや設計を評価してきた</strong><span>技術面接の進め方と、課題の評価の基準 ／ 面接に出るエンジニアが多い</span></li>
+    <li><strong>エンジニアとして転職先を選んできた</strong><span>エンジニアに響く求人とスカウトの文面 ／ 文面の種類が多い</span></li>
+    <li><strong>開発の現場の働き方を知っている</strong><span>開発の体制や働き方の伝え方の整理 ／ 体制が複雑</span></li>
+  </ul>
+</figure>
+
 ## 人事の経験が浅い部分は範囲を絞る
 
 エンジニアからの転身では、人事の経験が浅いことを正直に扱うことが大切です。最初は、技術を読み解く力がそのまま生きる作業に範囲を絞って受けてください。

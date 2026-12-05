@@ -98,6 +98,16 @@ serviceConfirm_myrefer: "対象社員と採用区分、紹介と進捗共有の�
 
 止まりやすいのは、責任者が「案内は出したから」で個別に頼まないときです。頼む時間は一人数分です。責任者の予定に「今週三人に頼む」を入れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順五：受付と最初の連絡と面談の型を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社員から名前と連絡先を受け取る</strong><span>人事 ／ ―</span></li>
+    <li><strong>紹介された人への最初の連絡</strong><span>人事 ／ 当日中</span></li>
+    <li><strong>カジュアル面談の設定</strong><span>人事 ／ 連絡から数日以内</span></li>
+    <li><strong>面談</strong><span>社員か会社の人 ／ ―</span></li>
+  </ul>
+</figure>
+
 ## 手順五：受付と最初の連絡と面談の型を作る
 
 社員から名前と連絡先を受け取ったら、人事がその日のうちに紹介された人に連絡し、カジュアル面談を入口にします。社員に「声をかけておいて」と頼まない。紹介された人への最初の連絡は、「〇〇さんからご紹介いただき」と紹介者の名前を出してよいか社員に確認してから送ります。

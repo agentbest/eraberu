@@ -37,6 +37,16 @@ Webディレクターの原稿で効果が出やすいのは、ディレクタ�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す二番目：近い職種からの転向を対象に入れているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>デザイナー・コーダー</strong><span>制作の工程と品質の理解 ／ 顧客や関係部署との調整、スケジュールの管理</span></li>
+    <li><strong>Webマーケティング担当</strong><span>数字を見て改善を考える経験 ／ 制作の工程の理解、制作者への指示の出し方</span></li>
+    <li><strong>制作会社の営業・顧客担当</strong><span>顧客の要望を聞き取る経験 ／ 制作の工程の理解、品質の判断</span></li>
+    <li><strong>編集者・コンテンツ制作</strong><span>構成を考え、関係者をまとめる経験 ／ サイトの仕組みや制作の工程の理解</span></li>
+  </ul>
+</figure>
+
 ## 見直す二番目：近い職種からの転向を対象に入れているか
 
 経験者に絞って応募が少ない場合は、近い職種からの転向を対象に入れるかを検討します。Webディレクターは、他の職種から移ってくる人が多い職種です。デザイナーやコーダーから進行や企画に移る人、Webマーケティングの担当から制作の側に移る人、制作会社の営業から進行に移る人などがいます。

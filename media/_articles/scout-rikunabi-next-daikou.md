@@ -87,6 +87,16 @@ serviceConfirm_caster: "現行ATS・機能対応と広告運用の範囲、代�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜第2条 原稿の事実確認と公開前の承認は、社内の工程として書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事実確認の担当</strong><span>原稿の事実確認を行う社内の担当者名 ／ 審査と措置の対象は求人企業</span></li>
+    <li><strong>公開前の承認</strong><span>社内承認を経ずに公開しないこと ／ 代行が書いた内容をそのまま出さない</span></li>
+    <li><strong>数値や制度の裏づけ</strong><span>定着率や中途入社比率などは社内資料を根拠にすること ／ こだわり条件の定義は候補者も読める</span></li>
+    <li><strong>修正依頼への対応</strong><span>運営から修正を求められたときの対応期限と担当 ／ 掲載停止を避ける</span></li>
+  </ul>
+</figure>
+
 ## 第2条 原稿の事実確認と公開前の承認は、社内の工程として書く
 
 二つ目の条項は、原稿の品質の責任です。ヘルプの「違法・有害と疑われる求人にご注意ください」には、リクナビNEXTに掲載している求人は当社基準に沿って全求人を審査し、最大限の品質担保に努めていると記載されています。さらに、審査基準に基づいて求人企業に対して事実確認や掲載停止等の措置を取るとも書かれ、候補者向けに通報機能が案内されています。審査と措置の対象は求人企業であって、代行会社ではありません。

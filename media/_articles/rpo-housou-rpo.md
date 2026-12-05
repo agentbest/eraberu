@@ -28,6 +28,15 @@ related: ["rpo-housou-jirei", "rpo-housou-kadai", "rpo-housou-shinsotsu", "rpo-h
 
 型によって外に出す工程がまったく違うため、代行に頼むときは、まず自局の採用がどの型に当たるかを確かめるのが出発点です。複数の型が同時に動いている局では、型ごとに分けて依頼を考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜放送業界の採用構造：三つの型で事情が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒の一括採用</strong><span>選考の運営事務が膨らむ ／ 説明会の運営、書類の受付と整理、日程調整 ／ 面接での見極め、合否</span></li>
+    <li><strong>技術・デジタルの中途</strong><span>候補者が見つからない ／ 候補者の探索、スカウト、紹介会社との連絡 ／ 技術の見極め、条件</span></li>
+    <li><strong>地方局の少人数採用</strong><span>毎回一から準備する ／ 募集の立ち上げ、求人文面、資料の整備 ／ 要件、配属、合否</span></li>
+  </ul>
+</figure>
+
 ## よくある詰まり方：仕事の中身が業界の外に伝わらない
 
 三つの型に共通する詰まりは、放送局の仕事の中身が、業界の外の人に伝わっていないことです。新卒の学生は番組の制作やアナウンサーには関心を持っても、放送の技術や営業、事業の仕事を具体的に想像できないことがよくあります。その結果、応募が特定の職種に偏り、技術や営業の採用で苦労します。

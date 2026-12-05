@@ -47,6 +47,15 @@ serviceConfirm_marugoto: "要件整理の有無、設計と実務の範囲、担
 
 **この八つを揃えて渡すと、返ってくる見積もりが横に並ぶ形になります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼文に書くこと</strong><span>決まっていない部分は「未定」と書きます。</span></li>
+    <li><strong>一緒に伝えるとよいこと</strong><span>依頼文に加えて、次を伝えると提案の精度が上がります。</span></li>
+    <li><strong>社数と期限</strong><span>四社を超えると、比較の作業だけで時間が消えます。</span></li>
+  </ul>
+</figure>
+
 ## 一緒に伝えるとよいこと
 
 依頼文に加えて、次を伝えると提案の精度が上がります。

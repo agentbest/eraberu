@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「品質第一」「品質管理業務全般」と書くときです。品質管理は「実態が無い」と読みます。権限と止めた例を事実で書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「製品と顧客と業界」「任せる工程」「権限と止めた例」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品と顧客と業界</strong><span>「〇〇（製品）を〇〇（業界）の顧客に納めている。顧客の要求は〇〇」</span></li>
+    <li><strong>任せる工程</strong><span>「工程の管理と顧客対応が主。検査は検査のメンバーが。監査の対応も」</span></li>
+    <li><strong>権限と止めた例</strong><span>「出荷の判断は品質保証が持つ。昨年、〇〇の不良で出荷を止め、経営者が製造に説明した」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 品質管理が件名で見るのは、「自分の製品と顧客対応を見ているか」「権限のある会社か」の二つです。

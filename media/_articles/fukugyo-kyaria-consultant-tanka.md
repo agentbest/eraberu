@@ -36,6 +36,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談と仕組みづくりを分けて値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>キャリア面談</strong><span>社員一人ひとりとの面談 ／ 一回あたりの時間（準備と記録を含む）× 回数</span></li>
+    <li><strong>面談の仕組みづくり</strong><span>面談の対象・時期・伝える範囲の設計 ／ 成果物として一括で見積もる</span></li>
+    <li><strong>全体の傾向の報告</strong><span>個人が分からない形での、社員全体の傾向のまとめ ／ 成果物として見積もる</span></li>
+    <li><strong>上司向けの支援</strong><span>部下とのキャリアの話し方の手引きや研修 ／ 成果物や回数で見積もる</span></li>
+  </ul>
+</figure>
+
 ## 面談と仕組みづくりを分けて値付けする
 
 キャリアコンサルタントの人事の副業は、社員との面談と、面談を生かす仕組みづくりに分けて値付けします。

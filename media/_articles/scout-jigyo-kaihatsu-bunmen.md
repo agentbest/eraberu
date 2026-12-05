@@ -42,6 +42,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、経営者に聞かずに人事が「新規事業」「裁量」で書くときです。予算と撤退の基準を経営者が決めていない会社は、文面の三段目が書けません。書けないなら、先に決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の一点＋中身</strong><span>「〇〇（相手が作った事業）を見て｜〇〇（既存の顧客）に〇〇（新しい商品）を作る事業開発」</span></li>
+    <li><strong>相手の一点＋テーマの段階</strong><span>「〇〇（相手の事業）の立ち上げについて｜テーマは決まっていて、予算と権限を持って動く一人目」</span></li>
+    <li><strong>相手の転向元＋中身</strong><span>「〇〇（営業・ファーム）で〇〇をされてきた方へ｜〇〇の開拓が中心の事業開発」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 件名は「相手の事業の一点＋自社の中身とテーマの有無」です。「新規事業」「ゼロイチ」「立ち上げメンバー」は、事業開発の受信箱では埋もれます。

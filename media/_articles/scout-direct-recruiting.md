@@ -47,6 +47,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 探す採用は、社内の稼働が多く、効くまでに時間がかかります。その代わり、待っていては来ない層に届き、対象を自社で選べます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「待つ採用」と「探す採用」</strong><span>採用の手法は、大きく二つに分かれます。</span></li>
+    <li><strong>向く採用と向かない採用</strong><span>ダイレクトリクルーティングが向くのは、次の採用です。</span></li>
+    <li><strong>運用の全工程</strong><span>ダイレクトリクルーティングは、次の工程を順に回します。</span></li>
+  </ul>
+</figure>
+
 ## 向く採用と向かない採用
 
 ダイレクトリクルーティングが向くのは、次の採用です。

@@ -46,6 +46,15 @@ Forkwell Jobsで返信を増やしたいとき、送信数を増やす打ち手�
 
 三つ目がこの媒体に固有の材料です。スカウトメールのフィードバック送信という仕組みがあるので、相手からの反応が数字以外の形でも届きます。読んで文面に反映する担当を決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「業界最高水準」は自社の見込みではない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信率</strong><span>返信数÷その月に送った通数 ／ 一通の密度</span></li>
+    <li><strong>技術領域別の返信率</strong><span>開発言語やレベルごとの返信率 ／ 送る相手の選び方</span></li>
+    <li><strong>フィードバックの内容</strong><span>スカウトメールのフィードバックで届いた指摘 ／ 文面の直す場所</span></li>
+  </ul>
+</figure>
+
 ## 見直す1点目：同じ日に届く中で選ばれる書き方
 
 通知が1日1回にまとまるということは、相手が複数社のスカウトを並べて読むということです。公式も、文面が似通ってくると読まれなくなりスパムメールと変わらない扱いになると説明しています。

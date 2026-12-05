@@ -22,6 +22,15 @@ related: ["rpo-frontend-engineer-boshuudan", "rpo-frontend-engineer-casual", "rp
 
 この四つが求人票から読み取れると、候補者は自分に合うかを判断できます。読み取れないと、技術の名前と給与だけで比べることになり、条件の良い他社に流れやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フロントエンドエンジニアが求人票を比べるときの見方</strong><span>フロントエンドエンジニアは、複数の求人を見比べて応募先を選びます。</span></li>
+    <li><strong>欄ごとに書く中身を決める</strong><span>求人票には、仕事内容、開発環境、応募条件、選考の流れなどの欄があります。</span></li>
+    <li><strong>作る画面と利用者を書く</strong><span>仕事内容の欄では、まず作る画面の種類と、それを使う人を書きます。</span></li>
+  </ul>
+</figure>
+
 ## 欄ごとに書く中身を決める
 
 求人票には、仕事内容、開発環境、応募条件、選考の流れなどの欄があります。欄ごとに、候補者が何を読み取ろうとしているかを決めてから書くと、情報の抜けや重なりが減ります。下の表は、主な欄と、候補者が読み取ろうとしていること、書く中身の例を並べたものです。

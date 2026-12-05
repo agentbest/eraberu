@@ -27,6 +27,15 @@ serviceProfile: "operations"
 
 四つ目は、前職の知識の扱いです。前の会社の守秘に触れる知識を使ってよいのか、本人も周りも判断に迷う場面があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初のテーマと最初の実験を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>過去の実験の再現</strong><span>研究所の設備と手順に慣れてほしいとき ／ 再現の目的を伝え、作業だけにしない</span></li>
+    <li><strong>本人の経験に近い手法の実験</strong><span>早く成果を出して自信をつけてほしいとき ／ 前職の守秘に触れない範囲で選ぶ</span></li>
+    <li><strong>研究グループの課題の一部</strong><span>グループの研究にすぐ加わってほしいとき ／ 先輩と組む形にし、任せる範囲を明確にする</span></li>
+  </ul>
+</figure>
+
 ## 最初のテーマと最初の実験を決める
 
 立ち上がりを早くするには、採用の段階で、最初の研究テーマと、その中で最初に行う実験を決めておきます。最初の実験は、大きな成果を求めるものではなく、研究所の設備や手順に慣れながら、本人の経験を生かせるものを選びます。

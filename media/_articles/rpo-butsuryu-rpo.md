@@ -75,6 +75,16 @@ serviceCheckedAt: "2026-11-09"
 
 「労働時間の実態」は、法令上の整理があると一般に整理されているため、求人票に書く前に専門家の確認を経ておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種の型ごとに代行の型が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ドライバー</strong><span>原稿・媒体・連絡・日程と記録 ／ 資格・運転と安全、配置・受け入れ。ドライバーの採用要件</span></li>
+    <li><strong>倉庫</strong><span>業務・勤務条件に合う経路と連絡等 ／ 現場業務・資格安全面と受け入れ。倉庫スタッフの採用要件</span></li>
+    <li><strong>運行管理・配車等</strong><span>対象職務の原稿・経路と選考事務 ／ 必要な知識・資格と実績、配置責任</span></li>
+    <li><strong>事務</strong><span>原稿と応募・連絡・日程等 ／ 担当業務・条件と評価・採否</span></li>
+  </ul>
+</figure>
+
 ## 職種の型ごとに代行の型が違う
 
 | 職種 | 相談する実務の例 | 社内の確認 |

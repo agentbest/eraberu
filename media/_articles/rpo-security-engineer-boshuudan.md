@@ -97,6 +97,16 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の役割の書き方</strong><span>役割の類型と公開してよい情報の判断 ／ 聞き取り、原稿の作成と書き分け</span></li>
+    <li><strong>出し先と探し方</strong><span>対象とする類型の決定 ／ 経路の選定案、検索、スカウトの送信</span></li>
+    <li><strong>転向層の扱い</strong><span>対象に入れるかと、入社後の育成の判断 ／ 転向層向けの文面と検索条件の作成</span></li>
+    <li><strong>書類選考の入口</strong><span>基準の決定、技術の妥当性の判断 ／ 基準に沿った一次分類、面談の日程調整</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 四つの見直しのうち、どこを社内で持ち、どこを外に出せるかを整理します。判断が要る部分は社内、作業と運用の部分は外、という線は他の職種と同じです。

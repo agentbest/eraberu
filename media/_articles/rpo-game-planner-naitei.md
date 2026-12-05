@@ -48,6 +48,15 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次面接で確かめること：担当の希望と動ける時期</strong><span>一次面接では、候補者が次の職場で何を担当したいかを聞きます。</span></li>
+    <li><strong>選考の途中で確かめること：他社の状況と進み方</strong><span>選考の途中では、他社の選考の状況を確かめます。</span></li>
+    <li><strong>最終面接の前に確かめること：迷っている点</strong><span>最終面接の前に、候補者が迷っている点を聞く場を設けます。</span></li>
+  </ul>
+</figure>
+
 ## 選考の途中で確かめること：他社の状況と進み方
 
 選考の途中では、他社の選考の状況を確かめます。どの段階まで進んでいるか、いつごろ結果が出そうかを聞いておくと、自社の選考の早さを調整できます。

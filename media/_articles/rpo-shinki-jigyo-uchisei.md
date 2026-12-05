@@ -28,6 +28,16 @@ related: ["rpo-shinki-jigyo-keikaku", "rpo-shinki-jigyo-scout", "rpo-shinki-jigy
 
 合図としてよく使われるのは、同じ役割を続けて採用する計画が立ったとき、事業の組織に管理職が置かれたとき、事業の予算が単年ではなく続けて付くことになったとき、などです。こうした合図を事業の責任者と人事の間で事前に合意しておくと、内製化を始める時期で迷いません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜立ち上げ期に育った採用の知識を、言葉にして残す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業に合う人の特徴</strong><span>採用した人と辞退した人の比較のメモ ／ 事業の責任者と外部の担当者</span></li>
+    <li><strong>事業の伝え方</strong><span>返信が多かった文面と、面談で使った説明の流れ ／ 外部の担当者</span></li>
+    <li><strong>見極めの観点</strong><span>面談や面接で確かめていた項目と、その理由 ／ 事業の責任者</span></li>
+    <li><strong>候補者の記録</strong><span>接点のあった候補者の一覧と、その後の状況 ／ 外部の担当者</span></li>
+  </ul>
+</figure>
+
 ## 立ち上げ期に育った採用の知識を、言葉にして残す
 
 立ち上げ期の採用では、外部の担当者と事業の責任者が一緒に、どんな人を探すか、どう伝えるか、どう見極めるかを試行錯誤してきたはずです。その知識は、外部の担当者の頭の中や、やり取りの記録の中に散らばっています。内製化の前に、これを言葉にして残します。

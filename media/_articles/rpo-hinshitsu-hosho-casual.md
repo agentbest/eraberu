@@ -27,6 +27,15 @@ serviceProfile: "process"
 
 これらの多くは、候補者が前の職場で苦労した点と重なります。候補者は、同じ苦労を繰り返さずに済むかを知りたいのです。面談では、会社の事業の説明は短めにし、これらの点に時間を使います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜品質の課題について、話せる範囲を決めておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客との関係</strong><span>業界、やり取りの形、監査の有無 ／ 顧客の名前、取引の条件</span></li>
+    <li><strong>品質の状況</strong><span>取り組んでいることの方向 ／ 個別の不具合の中身、顧客の評価</span></li>
+    <li><strong>社内の体制</strong><span>部署の人数、製造との分担 ／ 特定の個人の評価</span></li>
+  </ul>
+</figure>
+
 ## 品質の課題について、話せる範囲を決めておく
 
 品質保証の面談で難しいのは、今の品質の状況をどこまで話すかです。候補者が知りたいことの一つですが、具体的な不具合の内容や顧客の名前は、取引先との関係で社外に話せないことが多くあります。面談の場で話してよいか迷いながら話すと、候補者には何かを隠しているように見えます。

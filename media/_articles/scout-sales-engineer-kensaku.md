@@ -20,6 +20,15 @@ related: ["scout-sales-engineer-bunmen", "scout-sales-engineer-henshin-go", "sco
 
 それでも、職種名で探せるのは、すでにセールスエンジニアの仕事をしている人だけです。セールスエンジニアの採用では、技術者や営業経験者で、セールスエンジニアの仕事に移りたい人も重要な対象になります。そうした人を探すには、職種名ではなく、経験の中身で条件を作る必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つの入口で条件を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術側</strong><span>要件定義、顧客折衝、構成設計、技術サポート、導入支援 ／ 顧客と直接話して要件を聞いた経験があるか</span></li>
+    <li><strong>営業側</strong><span>IT営業、法人営業、ソリューション営業、提案営業 ／ 技術的な内容を含む提案をした経験があるか</span></li>
+    <li><strong>経験者</strong><span>プリセールス、セールスエンジニア、技術営業 ／ 担った場面と扱った製品の分野</span></li>
+  </ul>
+</figure>
+
 ## 二つの入口で条件を作る
 
 検索の条件は、技術側の入口と営業側の入口の二つに分けて作ります。一つの条件に両方を入れると、技術も営業も経験している人しか残らず、対象が狭まります。二つの条件を別々に保存し、それぞれの結果を読む方法が使いやすいです。

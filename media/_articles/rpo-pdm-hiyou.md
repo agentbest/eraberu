@@ -49,6 +49,15 @@ PdMの候補者が面談で最も知りたがるのは、**自分が何を決め
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「決める権限」が採用の難しさを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何をつくるかの優先順位を決められる</strong><span>経験のあるPdMほど関心を持ちやすい ／ 経営者との役割分担を説明できるかが問われる</span></li>
+    <li><strong>経営者が決めたことを形にする</strong><span>調整役としての仕事と受け止められる ／ 経験者には物足りなく見え、辞退が増えることがある</span></li>
+    <li><strong>権限の範囲が決まっていない</strong><span>入社後に揉めることを心配される ／ 面談で具体的に答えられず、選考が進みにくい</span></li>
+  </ul>
+</figure>
+
 ## 兼務している人の時間から逆算する
 
 PdMを採りたい会社では、多くの場合、その役割を経営者や事業責任者、開発の責任者が兼務しています。払える額の手がかりは、その兼務にかかっている時間と、それによる遅れです。

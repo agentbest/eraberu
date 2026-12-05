@@ -43,6 +43,15 @@ related: ["rpo-kobai-boshuudan", "rpo-kobai-rpo", "rpo-kobai-youken", "rpo-biyos
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>購買の候補者がスカウトで見るもの</strong><span>購買の候補者がスカウトを読んで返信を決めるとき、見ているのは主に四つです。</span></li>
+    <li><strong>刺さる訴求：仕事の前後が見えるもの</strong><span>購買の候補者に刺さりやすいのは、交渉や発注の前後の仕事が見える訴求です。</span></li>
+    <li><strong>外す訴求：結果だけを語る言葉</strong><span>一方で、購買の候補者に響きにくい訴求もあります。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求：仕事の前後が見えるもの
 
 購買の候補者に刺さりやすいのは、交渉や発注の前後の仕事が見える訴求です。たとえば次のようなものがあります。

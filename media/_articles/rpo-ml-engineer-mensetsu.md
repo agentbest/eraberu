@@ -27,6 +27,15 @@ serviceProfile: "engineer"
 
 一人に複数の型を求める場合もありますが、入社直後に最も時間を使う型を一つ決めておくと、面接の質問を絞れます。型が決まっていないと、面接官ごとに見る点がばらばらになり、評価がそろいません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接の前に、求める役割の型を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究に近い型</strong><span>新しい手法を試し、精度を上げる ／ 課題の立て方と、試したことの筋道</span></li>
+    <li><strong>モデル開発の型</strong><span>事業の課題に合わせてモデルを作り、評価する ／ データの整え方と、評価の決め方</span></li>
+    <li><strong>本番運用の型</strong><span>モデルを本番で動かし、監視し、更新する ／ 仕組みの作り方と、劣化への対応</span></li>
+  </ul>
+</figure>
+
 ## 一つの案件を最初から最後までたどる
 
 経歴書には多くの案件が並んでいることがありますが、面接では一つの案件を選び、最初から最後までたどる質問をします。たくさんの案件を浅く聞くより、一つを深く聞くほうが、候補者が実際に何を担ってきたかが見えます。

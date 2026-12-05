@@ -22,6 +22,15 @@ related: ["scout-tencho-kouho-bunmen", "scout-tencho-kouho-henshin-go", "scout-b
 
 あわせて、勤務地の範囲を決めます。店長候補は配属や異動の考え方が応募の判断に大きく関わるため、どの地域の店舗に配属する可能性があるのかを先に決めておかないと、検索の段階で絞ることができません。どの段階の人を探すのかの考え方は、[店長候補の採用要件の作り方](/media/rpo-tencho-kouho-youken/)とあわせて決めると、要件と検索条件がずれにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜役職名ではなく、担った業務で条件を組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スタッフを動かす力</strong><span>シフト作成、新人教育、育成、面接 ／ 役職名が付かないまま教育を任されてきた人</span></li>
+    <li><strong>数字を見て動く力</strong><span>売上管理、予算、人件費、在庫管理 ／ 数字の担当だが役職が低い人</span></li>
+    <li><strong>店舗を回す力</strong><span>発注、開店準備、閉店業務、店舗運営 ／ 社員ではなくアルバイトとして長く担ってきた人</span></li>
+  </ul>
+</figure>
+
 ## 役職名ではなく、担った業務で条件を組む
 
 店長候補に向く人は、役職名だけでは見つけにくいことがあります。会社によって、同じ業務を担っていても「リーダー」「主任」「副店長」「店長代理」と呼び名が違うからです。そこで、役職名ではなく、担ってきた業務を表す言葉で検索します。

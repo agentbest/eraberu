@@ -72,6 +72,16 @@ related: ["fukugyo-skill-engagement", "fukugyo-skill-exit-interview", "fukugyo-s
 
 評価と分ける線は、[評価制度を設計する](/media/fukugyo-skill-hyouka/)の「面談は事実を確認する場」とは別の場であることを、上司と部下の両方に最初に伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜上司の練習は最初の数回の振り返り</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1on1の研修を一時間</strong><span>型の一枚を五分で読み合わせ、始める</span></li>
+    <li><strong>模擬の1on1</strong><span>実際の1on1の後に、上司が自分で「自分が話した時間」「問いの数」「本人が決めたか」を振り返る一枚</span></li>
+    <li><strong>全上司を集める</strong><span>上司ごとに、最初の三回の振り返りを担当者と短く</span></li>
+    <li><strong>上手い上司を手本にする</strong><span>上司ごとの違いは残してよい。揃えるのは五つの設計だけ</span></li>
+  </ul>
+</figure>
+
 ## 上司の練習は最初の数回の振り返り
 
 | やりがちなこと | 代わりに |

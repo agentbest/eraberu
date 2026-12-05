@@ -22,6 +22,16 @@ related: ["scout-cra-bunmen", "scout-cra-henshin-go", "scout-backend-engineer-ke
 
 二つ目は、勤務地と出張の許容です。担当施設の地域が決まっているなら、その地域に住む人や移動しやすい人を優先するのか、全国から対象にするのか。在宅での勤務を認めるなら、居住地の条件を外せることもあります。勤務地の条件は、対象の数を大きく左右するため、部門と人事で先に合意しておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの対象と、それぞれの検索の言葉</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>モニター経験者</strong><span>臨床開発モニター、CRA、モニタリング、治験、領域の名前 ／ 担当した領域と試験の段階、施設の立ち上げの経験</span></li>
+    <li><strong>治験コーディネーター経験者</strong><span>治験コーディネーター、CRC、治験施設支援、SMO ／ 担当した試験の領域、医療機関での役割の範囲</span></li>
+    <li><strong>医療職</strong><span>看護師、薬剤師、臨床検査技師、病棟、調剤 ／ 記録や連携の経験、職場の種類</span></li>
+    <li><strong>理系の大学院出身</strong><span>薬学、生命科学、医学系の研究科、修士 ／ 研究の分野、就業の経験の有無</span></li>
+  </ul>
+</figure>
+
 ## 四つの対象と、それぞれの検索の言葉
 
 対象ごとに、検索に使う言葉と、送る前に経歴で確かめることを並べると、次のようになります。

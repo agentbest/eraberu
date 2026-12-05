@@ -28,6 +28,16 @@ related: ["rpo-doboku-sekou-mensetsu", "rpo-doboku-sekou-naitei", "rpo-doboku-se
 
 現場の範囲は、どの地域の現場が多いかを書きます。会社から車で通える範囲の現場が中心なのか、県をまたいだ現場もあるのかは、通勤や生活に直結する情報です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書類の仕事の割合と支える仕組み</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書類の仕事の割合</strong><span>施工管理業務全般 ／ 一日のうち現場が中心で、書類は夕方にまとめる。工期の終わりには書類の仕事が増える</span></li>
+    <li><strong>書類を支える人</strong><span>事務スタッフあり ／ 写真の整理と書類の清書は、本社の工事事務の担当者が手伝う</span></li>
+    <li><strong>使っている仕組み</strong><span>ICT活用 ／ 写真の管理は専用の仕組みを使い、現場で撮った写真がそのまま整理される</span></li>
+    <li><strong>測量や出来形の管理</strong><span>最新機器を導入 ／ 一部の現場で機器を使った測量を取り入れ、出来形の確認の手間を減らしている</span></li>
+  </ul>
+</figure>
+
 ## 書類の仕事の割合と支える仕組み
 
 土木施工管理の経験者が転職で最も気にしていることの一つが、書類の仕事の重さです。現場の仕事が終わった後に事務所に戻り、夜遅くまで書類をまとめる働き方に疲れて、転職を考える人は少なくありません。そのため、書類の仕事の割合と、それを支える仕組みを書くと、他社との違いが伝わります。

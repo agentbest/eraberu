@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「生産技術経験者」で加工を決めないときです。一覧が混ざり、文面も混ざります。決め方は[生産技術の採用要件の作り方](/media/rpo-seisan-gijutsu-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「製品と加工」「任せる工程」「勤務地」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品と加工</strong><span>加工が違えば、設備も工程の考え方も違う。近い加工（切削と研削、など）は文面で触れれば対象</span></li>
+    <li><strong>任せる工程</strong><span>立ち上げを任せるなら立ち上げの経験者。改善が主なら改善の実績がある人</span></li>
+    <li><strong>勤務地</strong><span>転勤できる人か、その地域に縁がある人か。地域に戻りたい人は有力な対象</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組む
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（生産技術、製造技術、工程設計、設備技術、生産管理の一部）を入れるか、入れずにプロフィールの言葉で読みます。

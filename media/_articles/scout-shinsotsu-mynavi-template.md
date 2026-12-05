@@ -51,6 +51,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 一斉配信は案内状として正直に書き、個別送信は理由から書く。この二つを混ぜないことが、マイナビの文面の出発点です。同じ学生に両方が届くこともあるので、個別送信の相手には同じ週に一斉配信を重ねないよう、送り先の記録も文面と一緒に管理します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二種類の文面は、届き方と役割が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名</strong><span>何の案内かを言い切る ／ その人に向けた一言</span></li>
+    <li><strong>一行目</strong><span>誰に向けた案内か ／ プロフィールのどこを読んだか</span></li>
+    <li><strong>中心に置くもの</strong><span>日程と内容 ／ 相手の専門性・資格と自社の仕事の接点</span></li>
+    <li><strong>締め</strong><span>予約の導線を一つ ／ 個別の面談の提案</span></li>
+  </ul>
+</figure>
+
 ## ハイブリッドDMの例：お知らせ箱で開かれる件名から書く
 
 同じ案内は、ハイブリッドDMで配信したメッセージは学生のマイページにある「お知らせ箱」に届くとしています。他社のメッセージと並んで入るので、開かれるかどうかは件名でほぼ決まります。**本文より先に件名を書く**順番にすると、本文の焦点もぶれません。件名の例と、本文の例を示します。

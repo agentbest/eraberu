@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「財務経理」と書くときです。財務の経験者はこれを「経理の募集」と読みます。財務なら財務と書き、経理が主なら経理と書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「財務かどうか」「委ねる範囲」「状況」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>調達</strong><span>金融機関や投資家との交渉の準備と実行 ／ 調達の経験者、銀行や投資の会社からの転向</span></li>
+    <li><strong>投資・配分</strong><span>投資の評価と資金の配分の案 ／ 事業会社の財務、コンサルティングからの転向</span></li>
+    <li><strong>立て直し</strong><span>資金繰りの設計と金融機関との調整 ／ 立て直しの経験者、銀行からの転向</span></li>
+    <li><strong>上場の準備</strong><span>開示と内部の仕組みの整備 ／ 監査法人や上場準備の経験者</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 財務が件名で見るのは、「財務か経理か」「自社の状況の経験を見ているか」「何を委ねるか」の三つです。

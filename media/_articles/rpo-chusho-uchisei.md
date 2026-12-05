@@ -30,6 +30,15 @@ related: ["rpo-chusho-taisei", "rpo-chusho-hiyou", "rpo-chusho-keikaku", "rpo-ch
 
 収まらない場合は、採る職種を絞る、作業を型にして時間を減らす、一部の作業を外部に残す、のいずれかで調整します。この調整が、内製化の範囲を決める作業そのものです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜求人票・面接・連絡の三つの型を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の型</strong><span>職種ごとの仕事内容、一日の流れ、求める経験、条件 ／ 現場の責任者に仕事の中身を聞く ／ 募集のたびに書き直す手間</span></li>
+    <li><strong>面接の型</strong><span>確かめる項目、質問の例、評価の書き方 ／ 社長や現場の面接官とすり合わせる ／ 面接官ごとに見るところが違うことによる手戻り</span></li>
+    <li><strong>連絡の型</strong><span>応募への返事、日程の案内、合否の連絡の文例 ／ 社長に言葉づかいを確かめてもらう ／ 連絡のたびに文面を考える手間</span></li>
+  </ul>
+</figure>
+
 ## 求人票・面接・連絡の三つの型を作る
 
 兼任の担当者が少ない時間で採用を回すには、毎回ゼロから考えずに済む型が欠かせません。中小企業で作っておきたい型は、求人票、面接、連絡の三つです。

@@ -40,6 +40,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業の時間から単価を組み立てる</strong><span>オンボーディング設計の作業は、次のように分けられます。</span></li>
+    <li><strong>入社前から関わるかどうか</strong><span>オンボーディングは、入社してから始まるものと思われがちですが、内定から入社までの期間の連絡や案内も、新しい人の不安を減らすうえで大切です。</span></li>
+    <li><strong>入社の手続きと教育で確かめておくこと</strong><span>オンボーディングの流れには、法律で決まっていることも含まれます。</span></li>
+  </ul>
+</figure>
+
 ## 入社前から関わるかどうか
 
 オンボーディングは、入社してから始まるものと思われがちですが、内定から入社までの期間の連絡や案内も、新しい人の不安を減らすうえで大切です。受ける前に、どこから関わるかを依頼先と決めてください。

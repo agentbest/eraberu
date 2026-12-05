@@ -53,6 +53,16 @@ serviceProfile: "scout"
 
 候補者に読んでもらう材料は、整った資料である必要はありません。記事のリンクと、それぞれの記事を選んだ理由を一行ずつ添えるだけでも、候補者は会社が何を大切にしているかを読み取れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜記事の提出を求めるのは、選考に進むとき</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の返事</strong><span>面談の日程の候補を選ぶこと ／ 面談で話す内容、出る人、準備が不要なこと</span></li>
+    <li><strong>面談の前</strong><span>特になし（読むかどうかは任意） ／ 代表的な記事、読者と目的の説明</span></li>
+    <li><strong>面談</strong><span>話せる範囲で、関心と考えを話すこと ／ 記事の作り方、確認の体制、選考の全体</span></li>
+    <li><strong>選考に進むとき</strong><span>代表的な記事の提出、書き試しがあればその制作 ／ 提出の形式、公開できない仕事の扱い、課題の条件</span></li>
+  </ul>
+</figure>
+
 ## 記事の提出を求めるのは、選考に進むとき
 
 返信の段階や面談の前に、「これまでの記事をまとめて送ってください」と求めると、候補者は選考が始まったと受け止めます。面談の前の段階では、公開されている記事を会社の側が読めば足りることが多いはずです。

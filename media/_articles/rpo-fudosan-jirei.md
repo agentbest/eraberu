@@ -58,6 +58,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>点検する対象と期間を決める</strong><span>売買仲介、賃貸仲介、管理、開発等の分類に加え、今回採用する仕事と店舗・地域、人数、必要な時期を確認します。</span></li>
+    <li><strong>求人の条件と、実際に伝えた内容を照合する</strong><span>給与と歩合の計算、勤務時間、休日、試用期間、勤務地や担当業務などを、求人原稿、連絡文、面接での説明、提示条件で照合します。</span></li>
+    <li><strong>資格と、担当できる業務・配置を確認する</strong><span>資格が必要かどうかは、営む事業、担当業務、対象となる事務所等の要件から整理します。</span></li>
+  </ul>
+</figure>
+
 ## 求人の条件と、実際に伝えた内容を照合する
 
 給与と歩合の計算、勤務時間、休日、試用期間、勤務地や担当業務などを、求人原稿、連絡文、面接での説明、提示条件で照合します。募集時に必要な労働条件の明示は、効果が見込める場合だけ行うものではありません。厚生労働省の案内に沿って必要な事項を確認します。

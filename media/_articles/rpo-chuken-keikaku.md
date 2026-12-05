@@ -28,6 +28,16 @@ related: ["rpo-chuken-rpo", "rpo-chuken-scout", "rpo-chuken-shippai", "rpo-chuke
 
 最後の項目が大切です。採用の要望の中には、社内の異動や業務の見直しで対応できるものが含まれていることがあります。それを部門自身に考えてもらってから要望を出してもらうと、計画に載る数が現実的になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜事業計画と照らして優先順位をつける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>既存事業の欠員補充</strong><span>現状の維持に必要 ／ 業務が回らなくなる ／ 高い。早めに動く</span></li>
+    <li><strong>事業計画に書かれた拡大</strong><span>計画の達成に直結 ／ 計画の達成が遅れる ／ 高い。計画の時期に合わせる</span></li>
+    <li><strong>新しい役割・新規事業</strong><span>将来の成長に関わる ／ すぐには表れにくい ／ 中程度。事業の判断と合わせる</span></li>
+    <li><strong>業務の負担を減らすための増員</strong><span>間接的 ／ 現場の負担が続く ／ 業務の見直しと合わせて検討する</span></li>
+  </ul>
+</figure>
+
 ## 事業計画と照らして優先順位をつける
 
 要望が集まったら、事業計画と照らして優先順位をつけます。人事だけで決めるのではなく、経営と各部門の責任者が同じ場で話し合うことが大切です。人事が一人で優先順位を決めると、後回しにされた部門の不満が人事に向かいます。

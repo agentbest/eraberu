@@ -29,6 +29,16 @@ related: ["fukugyo-burnout", "fukugyo-chiimu", "fukugyo-choki", "fukugyo-fukusuu
 
 「名刺が無いと失礼になる」と考えて本業の名刺を出すくらいなら、名刺を持たずに「副業で受けており、名刺は用意していません」と言うほうが、相手の受け取り方は良い傾向があります。副業で受けていることは相手も知っているので、名刺が無いこと自体は問題になりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本業の名刺を使ってはいけない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本業の会社名が副業の相手に伝わる</strong><span>副業の相手が本業の会社に連絡を取れる。本業に副業が知られる経路になる</span></li>
+    <li><strong>本業の会社の名前で副業をしているように見える</strong><span>相手は「その会社の人が来た」と受け取る。会社の信用を副業に使う形になり、本業の規定に触れることがある</span></li>
+    <li><strong>本業の連絡先に副業の連絡が届く</strong><span>本業のメールや電話に副業の案件の話が入り、本業の情報と混ざる</span></li>
+    <li><strong>本業の会社と副業の相手が同業だった場合</strong><span>利益相反の問題が表に出る。本業と利益相反になる案件</span></li>
+  </ul>
+</figure>
+
 ## 名刺が要る場面と要らない場面
 
 副業の案件で名刺が要る場面は、思っているより少ないです。作る前に、自分の案件で対面がどのくらい発生するかを見ます。

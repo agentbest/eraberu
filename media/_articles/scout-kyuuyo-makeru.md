@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 給与で負ける会社が給与で戦うと、負けるか、社内が崩れるかです。戦う場所を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>給与で負けることで起きること</strong><span>提示できる年収が他社より低いと、スカウトで次のことが起きます。</span></li>
+    <li><strong>条件以外で決める候補者はいる</strong><span>年収を最優先にする候補者は多くいますが、全員ではありません。</span></li>
+    <li><strong>訴求の五つの軸</strong><span>給与以外で判断してもらうために、文面で具体的に書く軸が五つあります。</span></li>
+  </ul>
+</figure>
+
 ## 条件以外で決める候補者はいる
 
 年収を最優先にする候補者は多くいますが、全員ではありません。次のような候補者は、条件以外で決めます。

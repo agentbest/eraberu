@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 また、研修の内容は、自社の評価の基準と結びついています。基準をどう決め、なぜその項目を見るのかを次の講師が理解していないと、参加者の質問に答えられません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研修の資料だけでは足りない理由</strong><span>面接官トレーニングの引き継ぎで渡されるのは、研修の説明資料、練習用の事例、評価のシートなどです。</span></li>
+    <li><strong>引き継ぎ資料に書く項目</strong><span>表の右の列は、その項目が誰の手元にあることが多いかです。</span></li>
+    <li><strong>外部へ渡すときの進め方</strong><span>社内から外部の研修会社へ渡すときは、評価の基準と面接の実際を外部に見せることから始めます。</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぎ資料に書く項目
 
 引き継ぎ資料の項目を並べます。表の右の列は、その項目が誰の手元にあることが多いかです。手元にある人に書いてもらうよう依頼すると、資料が早く揃います。

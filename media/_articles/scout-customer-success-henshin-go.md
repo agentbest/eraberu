@@ -23,6 +23,16 @@ serviceProfile: "scout"
 
 この三つは、いずれも会社の進め方で変えられます。カスタマーサクセス向けのスカウト文面については[カスタマーサクセス向けスカウト文面](/media/scout-customer-success-bunmen/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の文面から関心を読む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「顧客との関わり方を知りたい」</strong><span>担当の持ち方、顧客との接し方 ／ 現場のカスタマーサクセスの担当者</span></li>
+    <li><strong>「立ち上げに関心がある」</strong><span>仕組みづくりへの関わり、組織の今後 ／ カスタマーサクセスの責任者</span></li>
+    <li><strong>「商材に興味を持った」</strong><span>商材の価値、顧客が得る成果 ／ 現場の担当者か、商材に詳しい人</span></li>
+    <li><strong>「サポート（営業）から移りたい」</strong><span>未経験から移れるか、教え方 ／ 同じ道で移った人か、責任者</span></li>
+  </ul>
+</figure>
+
 ## 返信の文面から関心を読む
 
 カスタマーサクセスの候補者の返信には、関心の手がかりが含まれていることが多くあります。返信の文面から関心を読み、それに合わせて面談に出る人と話す内容を決めます。

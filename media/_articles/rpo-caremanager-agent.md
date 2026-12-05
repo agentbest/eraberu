@@ -62,6 +62,16 @@ serviceProfile: "team"
 
 転職の理由が事業所で解消されない場合は、面接に進める前に紹介会社と話し合います。解消されない部分があっても、他の点で補えるなら面接に進め、面接の中でそのことを正直に伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜推薦への返し方：早く、理由をつけて</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験の種類</strong><span>経験が合わない ／ 施設の経験が中心で、居宅での外部との調整の経験が見えないため</span></li>
+    <li><strong>働き方</strong><span>条件が合わない ／ 希望する担当の数が、入職直後から求める数と大きく離れているため</span></li>
+    <li><strong>移動</strong><span>通勤が難しい ／ 担当地域の訪問に車が要るが、運転を希望されていないため</span></li>
+    <li><strong>考え方</strong><span>方針が合わない ／ 面接で伺ったケアプランの考え方が、事業所の重視する点と違ったため</span></li>
+  </ul>
+</figure>
+
 ## 推薦への返し方：早く、理由をつけて
 
 推薦を受けたら、書類の判断を早く返します。ケアマネジャーは複数の事業所に推薦されていることが多く、返事が遅いと他の事業所の選考が先に進みます。事業所の中で書類を見る人と期限を決め、紹介会社にも伝えておきます。

@@ -40,6 +40,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四つは求人票には書けませんが、要件シートには書けます**。そして、**これらが検索条件を組むときの材料になります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票との違い</strong><span>この四つは求人票には書けませんが、要件シートには書けます。</span></li>
+    <li><strong>含める項目</strong><span>実際に担当する業務（求人票より具体的に）</span></li>
+    <li><strong>書き方の具体例</strong><span>「少人数の環境で、仕組みがない状態から作った経験がある方」</span></li>
+  </ul>
+</figure>
+
 ## 含める項目
 
 **一.職種と役割**

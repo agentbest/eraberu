@@ -66,6 +66,15 @@ serviceProfile: "general"
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜引き継ぎで抜けやすいもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>再入社の相談が進んでいる人</strong><span>相談が途中で止まり、本人が他社に決める</span></li>
+    <li><strong>連絡を控えるよう頼まれた人</strong><span>頼まれたのに連絡を送り、関係を損ねる</span></li>
+    <li><strong>元の同僚が個別に連絡を取っている人</strong><span>会社と同僚から別々の案内が届き、本人が混乱する</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぎで抜けやすいもの
 
 引き継ぎで抜けやすいのは、名簿や文面のような形のあるものではなく、進行中の個別の事情です。表は、抜けやすいものと、抜けたときに起きることを並べたものです。

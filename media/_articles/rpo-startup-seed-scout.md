@@ -22,6 +22,15 @@ related: ["rpo-startup-seed-hiyou", "rpo-startup-seed-keikaku", "rpo-startup-see
 
 送り手が創業者であっても、候補者の検索や一覧づくり、日程の調整まで創業者が担う必要はありません。創業者が担うのは「この人に送るかどうかの判断」と「一通ごとの理由を書くこと」の二つに絞ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送る前：誰が送り手になるかを決める</strong><span>シード期のスカウトで最初に決めるのは、誰の名前で送るかです。</span></li>
+    <li><strong>送る前：送る相手を「少なく、深く」絞る</strong><span>シード期は、候補者の層を広く取るより、狭く絞って一人ずつの経歴を読み込むほうが返信につながりやすい段階です。</span></li>
+    <li><strong>送るとき：文面は「なぜあなたか」と「何を一緒にやるか」に絞る</strong><span>文面は、会社の紹介を長く書くより、候補者ごとの理由と、入社後に一緒にやることを短く書くほうが読まれやすくなります。</span></li>
+  </ul>
+</figure>
+
 ## 送る前：送る相手を「少なく、深く」絞る
 
 シード期は、候補者の層を広く取るより、狭く絞って一人ずつの経歴を読み込むほうが返信につながりやすい段階です。広く送ると、一通ごとに書ける理由が薄くなり、定型文に近い文面になってしまいます。

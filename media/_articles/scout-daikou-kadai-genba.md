@@ -41,6 +41,15 @@ serviceConfirm_caster: "利用媒体と管理環境、準備・調整する範�
 
 どれに当たるかで、対処が変わります。現場の責任者に、率直に聞いてください。「面談に出にくい理由は、時間か、意味が見えないか、優先順位か」。責めずに聞けば、答えは返ってきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>出てくれない理由を切り分ける</strong><span>「忙しいから」で片付けると、直りません。</span></li>
+    <li><strong>負担を減らす四つの工夫</strong><span>理由が「負担」なら、負担を減らします。</span></li>
+    <li><strong>面談の意味を見せる</strong><span>理由が「意味が見えない」なら、面談が採用にどうつながるかを見せます。</span></li>
+  </ul>
+</figure>
+
 ## 負担を減らす四つの工夫
 
 理由が「負担」なら、負担を減らします。減らし方は四つあります。

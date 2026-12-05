@@ -60,6 +60,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用活動・入職後・継続支援の費用を確認する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用活動</strong><span>支援費、媒体等の実費、店長や本部の確認・面接時間 ／ 原稿・連絡・面接等の工程と数量をそろえる</span></li>
+    <li><strong>入職時の受入</strong><span>教育担当の時間、手順整備、必要物品等 ／ 初日だけでなく習得確認までの作業を見る</span></li>
+    <li><strong>入職後の勤務</strong><span>賃金・手当等、継続する外部支援 ／ 採用後に消える費用を推測しない</span></li>
+    <li><strong>契約延長・終了</strong><span>追加対応、解約・精算、引渡作業 ／ 未採用でも発生する支払いを確認する</span></li>
+  </ul>
+</figure>
+
 ## 採用活動・入職後・継続支援の費用を確認する
 
 費用は次のように分け、支援会社の請求に含むものと店舗側で支払うものを確認します。項目の有無や金額は、実際の契約と体制によって異なります。

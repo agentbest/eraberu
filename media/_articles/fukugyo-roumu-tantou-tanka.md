@@ -42,6 +42,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜受けられる作業と受けられない作業の線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格が要る作業</strong><span>届出の書類の作成、提出の代行、行政への代理 ／ 社会保険労務士に頼むよう依頼先に案内する</span></li>
+    <li><strong>仕組みの整備</strong><span>入退社の手続きの流れの整理、社内の手順書、確認の一覧 ／ 副業として受けられることが多い</span></li>
+    <li><strong>相談の受け止め方の整備</strong><span>社員からの相談の窓口と、受け止めた後の流れ ／ 副業として受けられることが多い</span></li>
+  </ul>
+</figure>
+
 ## 仕組みの整備を成果物にして値付けする
 
 受けられる範囲の作業を、成果物にして値付けします。

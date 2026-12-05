@@ -26,6 +26,16 @@ related: ["fukugyo-consultant-jinji-fukugyo", "fukugyo-consultant-jinji-tanka", 
 
 副業で使えるのは、自分の頭の中にある考え方の筋道です。それも、本業の会社の手法そのものと区別できる形で、自分の言葉で組み立て直します。どこまでが会社の資産にあたるかは、本業の規定や契約で確かめてください。分け方は[案件ごとの情報の分け方](/media/fukugyo-jouhou-bunri/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つ目の壁：大きな案件の経験を小さく見せ直す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>評価制度を設計してきた</strong><span>評価の項目を絞り、面談で使える形にする ／ 項目を絞った評価シートの案</span></li>
+    <li><strong>報酬の考え方を整理してきた</strong><span>昇給や役割の考え方を、社員に説明できる形にまとめる ／ 報酬の考え方の説明資料の骨子</span></li>
+    <li><strong>組織の診断をしてきた</strong><span>社員の声を短い質問で集め、課題を整理する ／ 簡易な聞き取りの項目と整理の型</span></li>
+    <li><strong>研修を企画してきた</strong><span>管理職が一回で学べる内容に絞る ／ 短い研修の構成案</span></li>
+  </ul>
+</figure>
+
 ## 二つ目の壁：大きな案件の経験を小さく見せ直す
 
 人事コンサルタントの経歴は、そのまま書くと「大企業向けのプロジェクトを、チームで数か月かけて進める人」に見えます。副業の依頼側の多くは、人事の担当が一人か不在の会社で、求めているのはすぐに使える小さな仕組みです。経験を、その大きさに見せ直します。

@@ -43,6 +43,14 @@ LinkedInで運用代行を考えるとき、まず入口を決めます。製品
 
 求人掲載の機能としては、LinkedIn求人検索結果の先頭に配置、求職者へのリマインドメール内での告知、関連性のある求職者へのインスタントアラート、求人の基準に基づいたおすすめの候補者などが挙げられています。応募を待つ形なので、代行に出すのは応募者への対応が中心になります。Recruiterを使う場合は、送る作業が毎日発生するので代行の対象が増えます。契約の条項として範囲を書く形は[スカウト代行として任せられる範囲](/media/scout-linkedin-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つの入口のどちらを使うかで運用が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人掲載</strong><span>求人の作成と応募者への対応 ／ 小さい（応募対応の実務のみ）</span></li>
+    <li><strong>Recruiterと求人枠</strong><span>検索、保存済み検索の更新、InMailの作成と送信、返信対応 ／ 大きい</span></li>
+  </ul>
+</figure>
+
 ## Recruiterの機能を誰が使うか
 
 Recruiterの機能として挙げられているものを並べ、担当を割り当てます。

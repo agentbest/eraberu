@@ -29,6 +29,16 @@ related: ["fukugyo-kyujin-media-unei-hajimekata", "fukugyo-kyujin-media-unei-tei
 
 表の右の列は、どれも特定の求人メディアに限らず使えるものです。運営していたメディアの非公開の仕様やデータを使うのではなく、求人が読まれる仕組みについての理解を、依頼側の求人の改善に生かします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運営の内側にいた人だけが知っていること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検索され方と一覧の見られ方を見てきた</strong><span>求人の題名と一覧で見える情報の見直し ／ 題名と冒頭の構成の型</span></li>
+    <li><strong>詳細の画面で離れる箇所を見てきた</strong><span>求人の本文の順番と情報の過不足の見直し ／ 本文の構成の型と、足りない情報の一覧</span></li>
+    <li><strong>掲載の審査をしてきた</strong><span>トラブルになりやすい書き方の確認 ／ 確認の観点の一覧（法令の判断は専門家に）</span></li>
+    <li><strong>閲覧と応募のデータを分析してきた</strong><span>依頼側の求人ごとの数字の読み方 ／ 数字の見方の手引きと、改善の順番</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 求人メディアの運営経験者の経歴で売りにくいのは、「メディアの中の人」として見られ、特定のメディアを勧める立場ではないかと疑われることです。また、運営の仕事は採用の現場から一歩離れているため、選考や面接の経験を問われると答えにくいこともあります。

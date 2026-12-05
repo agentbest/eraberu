@@ -42,6 +42,16 @@ serviceProfile: "none"
 
 **このうち、四番目が実務では抜けやすい**。自社のシステムからは消したが、媒体の管理画面には残っている。代行会社に渡した一覧が手元に残っている。環境ごとに確認します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行会社と共有する範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>不採用になった事実</strong><span>重複の判定、再アプローチの回避 ／ 共有しないと同じ人に再送信する</span></li>
+    <li><strong>不採用の理由（要件との照合）</strong><span>一次仕分けの精度が上がる ／ 構造化して渡す</span></li>
+    <li><strong>面接の評価コメント</strong><span>判断の基準が伝わる ／ 機微な内容が含まれる</span></li>
+    <li><strong>候補者の連絡先</strong><span>業務に必要な範囲 ／ 業務が終われば不要になる</span></li>
+  </ul>
+</figure>
+
 ## 代行会社と共有する範囲
 
 不採用者の情報を、代行会社とどこまで共有するか。

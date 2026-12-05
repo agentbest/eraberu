@@ -53,6 +53,15 @@ Geeklyでスカウトの返信が少ないとき、代行会社から最初に�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜切り分けの前に、返信率の分母と期間をそろえる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信がほとんど来ない</strong><span>送る相手の選び方（抽出） ／ 送った相手のレジュメを数人分読み直す</span></li>
+    <li><strong>返信はあるが断りが多い</strong><span>文面の技術の言葉 ／ 文面を現場の技術者に読んでもらう</span></li>
+    <li><strong>面接後に辞退が続く</strong><span>文面と面接の中身のずれ ／ 面接後のスコアと、文面で伝えた内容を並べる</span></li>
+  </ul>
+</figure>
+
 ## 切り分け一：送る相手を、レジュメを読んで選んでいるか
 
 最初に確かめるのは、送る相手の選び方です。公式には「レジュメの確認が可能」と書かれており、検索で一覧を出したあと、一人ずつ経歴を読んでから送る相手を決められます。登録者数は約56万名以上（2026年7月時点）とされ、条件に当たる人数は多くなりがちです。当たった全員に同じ文面を送る運用だと、相手の経歴と文面が噛み合わず、返信が来ないのは自然な結果です。

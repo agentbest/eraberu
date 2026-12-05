@@ -22,6 +22,15 @@ related: ["rpo-frontend-engineer-casual", "rpo-frontend-engineer-kyujin", "rpo-f
 
 逆に言えば、選考の中で候補者が知りたいことに答え、入社後の姿を具体的に見せられた会社は、条件に多少の差があっても選ばれることがあります。辞退を減らすには、内定を出したあとの働きかけより、選考の中で何を見せるかを考えるほうが効果が出やすいです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フロントエンドエンジニアは、複数の内定を並べて比べている</strong><span>フロントエンドエンジニアの転職では、複数の会社の選考を並行して受けることがよくあります。</span></li>
+    <li><strong>比べられる点を、選考の中で先に見せる</strong><span>候補者が内定を比べるときに見る点は、ある程度決まっています。</span></li>
+    <li><strong>課題の負担と選考の速さで差がつく</strong><span>フロントエンドの選考では、コーディング課題を出す会社があります。</span></li>
+  </ul>
+</figure>
+
 ## 比べられる点を、選考の中で先に見せる
 
 候補者が内定を比べるときに見る点は、ある程度決まっています。それぞれを選考のどこで見せるかを決めておくと、見せ忘れを防げます。下の表は、フロントエンドエンジニアが比べやすい点と、選考の中で見せる場面、見せ方の例を並べたものです。

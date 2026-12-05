@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三つを合わせると、「テーマと中身を決めずに、理想の経験と博士と自社の装置と実績の形を並べ、英語と形容詞を足す」のが、膨らむ構造です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究開発で要件が膨らむ理由</strong><span>研究開発の要件が膨らむ理由は、三つあります。</span></li>
+    <li><strong>必須と歓迎を分ける基準</strong><span>基準は、「その要件が無いと、任せるテーマと中身を回せないか」です。</span></li>
+    <li><strong>必須を三つに絞る手順</strong><span>一つ目：採る人に任せるテーマと中身と自由度を決める。</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 基準は、「その要件が無いと、任せるテーマと中身を回せないか」です。回せないなら必須、あれば早いなら歓迎です。

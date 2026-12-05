@@ -44,6 +44,15 @@ paiza転職の費用は、ほかの媒体より分かりやすい形で公開さ
 
 料金や採用事例についての詳細は、資料のダウンロードで案内されています。掲載までの期間は最短5営業日、採用成功までは最短2ヶ月という記載があります。採用が決まらない期間の媒体費はゼロなので、毎月出ていくのは代行費か社内の工数だけになります。費用の分け方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用は成果報酬だけ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>初期費用・掲載費用</strong><span>0円</span></li>
+    <li><strong>成果報酬</strong><span>30%</span></li>
+    <li><strong>注記</strong><span>完全成果報酬型なので採用まで費用は一切かからない</span></li>
+  </ul>
+</figure>
+
 ## 30%の算定基礎を確かめる
 
 成果報酬が年収に連動する形なので、算定の基礎が支払額を決めます。公式ページには定義の記載がないため、商談で確認する項目になります。聞くのは五つです。

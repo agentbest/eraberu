@@ -39,6 +39,15 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 書いてはいけない件名は、「【会社名】エンジニア募集」「急募」「高年収」「あなたにぴったり」のように、誰にでも送れるものです。件名でやりがちな失敗は[件名でやりがちな失敗](/media/scout-kenmei-ng/)に書いています。件名は長すぎると切れるので、相手の一点と自社の役割の二つに絞ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の技術＋自社の役割</strong><span>〇〇（言語や基盤）での開発経験を拝見｜〇〇の設計を任せたい ／ 自分の技術が書かれている。役割が具体</span></li>
+    <li><strong>相手の経歴の一点＋自社の役割</strong><span>〇〇（プロダクトの種類）を〇年運用されたご経歴へ｜〇〇の立ち上げ ／ 経歴を読んでいると分かる</span></li>
+    <li><strong>相手の関心＋自社の環境</strong><span>〇〇（技術の関心事）を書かれていたので｜当社の〇〇の環境について ／ 公開プロフィールの一点に触れている</span></li>
+  </ul>
+</figure>
+
 ## 本文の型
 
 本文の順番は、エンジニアが知りたい順に並べます。会社が書きたい順（会社の紹介→事業→募集）ではありません。

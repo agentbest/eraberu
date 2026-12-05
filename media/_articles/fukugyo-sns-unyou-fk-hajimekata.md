@@ -26,6 +26,15 @@ related: ["fukugyo-sns-unyou-fk-fukugyo", "fukugyo-sns-unyou-fk-shigoto", "fukug
 
 いちばん差がつくのは三つ目です。「SNSを運用していました」ではなく、「週に二本を十か月、聞き出しの日を予定表に先に入れて途切れず続け、面接で『見た』と言われた投稿は『一日の流れ』の型だったので、その型を増やした」と、続けたことと寄せたことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：予定表・社員の言葉・続けた記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>予定表</strong><span>何を基準に月の予定表を作ったか（候補者が知りたい五つ、面接で聞かれること）。告知の割合をどう抑えたか ／ 思いつきではなく、型で回せるか</span></li>
+    <li><strong>社員の言葉</strong><span>社員からどう聞き出したか（頻度、時間、問い）。投稿のうち社員の言葉が入っている割合 ／ 会社の説明ではなく場面を出せるか</span></li>
+    <li><strong>続けた記録</strong><span>何か月、週に何本、途切れずに続けたか。途切れなかった仕組み。面接で「見た」と言われた投稿をどう記録し、型をどう寄せたか ／ 続くか。出して終わりにしないか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：予定表・質問・投稿の型と例・記録の表
 
 採用SNSは、公開された投稿を見せやすい一方で、会社の名前と社員の顔が付いています。見本は、会社と社員が特定できない形で、四つを作ります。

@@ -26,6 +26,15 @@ related: ["fukugyo-seika-teigi", "fukugyo-shippai-1", "fukugyo-account-kanri", "
 
 構造の要点は、「依頼側の担当者の不安は、上長への説明にある」ことです。担当者は、外部に頼んだことを社内で説明する立場で、数週間で何も見せられないと、担当者自身の立場が危うくなります。自分が中長期を見ていても、担当者が短期で説明できるものを渡さないと、担当者は自分を守れず、契約を続ける理由を失います。依頼側の社内の構造は[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜短期と中長期がぶつかる構造</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側の担当者</strong><span>今月から数か月 ／ 応募が増える、面接が入る、内定が出る ／ 外部に頼んだのに何も変わらない、と上長に言われる</span></li>
+    <li><strong>依頼側の上長</strong><span>四半期から半年 ／ 採用の数字。予算に見合う成果 ／ 外部の費用が無駄になっている</span></li>
+    <li><strong>外部の担当者（自分）</strong><span>半年から一年 ／ 求人票、選考の流れ、媒体の運用の型が整い、自走できる状態 ／ 型を整える前に、応募だけ増やしても決まらず、評価が下がる</span></li>
+  </ul>
+</figure>
+
 ## 順番を決める理由
 
 短期を先にするのは、依頼側に合わせるためだけではなく、中長期の施策を通すためでもあります。

@@ -29,6 +29,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **この四つのうち、二番目が最も影響します**。個別アカウントが発行できるかどうかで、その後の管理のしやすさが決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>渡す前に確認する</strong><span>一.媒体の規約でアカウントの取り扱いがどうなっているか。</span></li>
+    <li><strong>スカウト特有の権限</strong><span>この権限を渡すかどうかが最大の判断です。</span></li>
+    <li><strong>送信権限をどう扱うか</strong><span>承認のフローを別に設計する必要がある</span></li>
+  </ul>
+</figure>
+
 ## スカウト特有の権限
 
 **送信の権限**。実際にスカウトを送れるか。**この権限を渡すかどうかが最大の判断です**。

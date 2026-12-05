@@ -20,6 +20,16 @@ related: ["fukugyo-kyujin-media-unei-fukugyo", "fukugyo-kyujin-media-unei-hajime
 
 求人メディアの運営経験者は、媒体の側の知識が豊富なぶん、提案の前半が解説で埋まりがちです。提案の主語を依頼主の求人に置き、知識は「なぜそう直すのか」の理由として後ろに添えます。困りごとを依頼主の言葉で書き直すことから始めると、解説に流れにくくなります。提案の全体の型は[提案のまとめ方](/media/fukugyo-teian/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運営で得た知識を、書けるものと書かないものに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原稿の審査で見てきたこと</strong><span>応募者が判断に使う項目と、書かれていないと迷う点 ／ 審査の内部基準や社内の運用ルール</span></li>
+    <li><strong>応募の動きの分析</strong><span>閲覧から応募、応募から面接への段階で数字を見る考え方 ／ 掲載企業ごとの数字や、職種別の内部の集計</span></li>
+    <li><strong>検索や表示の仕組み</strong><span>公開されている範囲で、原稿の見出しや項目を整える考え方 ／ 表示順位の仕組みのうち公開されていない部分</span></li>
+    <li><strong>商品や料金の説明</strong><span>依頼主が媒体を比べるときの観点 ／ 価格の内訳や値引きの条件、商品の今後の計画</span></li>
+  </ul>
+</figure>
+
 ## 運営で得た知識を、書けるものと書かないものに分ける
 
 提案を書く前に、運営で得た知識を分けておきます。どの媒体にも通じる見方は提案に書けますが、本業の会社に属する情報は書きません。境目があいまいなものほど、提案の中で例として使いたくなるので、先に線を引いておきます。

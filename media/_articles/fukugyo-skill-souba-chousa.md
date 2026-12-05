@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜この仕事の成果物は「相場メモ」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>幅</strong><span>下限と上限、その中で多いあたり ／ 1点の数字だと、少し外れただけで「相場と違う」になる</span></li>
+    <li><strong>根拠</strong><span>どの統計・どの求人を見たか、件数 ／ 依頼先が社内で説明できない</span></li>
+    <li><strong>前提</strong><span>職種の範囲、経験年数、地域、月給か年収か ／ 比べる相手がずれていても気づけない</span></li>
+    <li><strong>示唆</strong><span>依頼先の今の条件がどこにいるか、変えるならどこか ／ 調べただけで判断につながらない</span></li>
+  </ul>
+</figure>
+
 ## 手順1：公的統計で「全体の位置」をつかむ
 
 最初に見るのは、厚生労働省の賃金構造基本統計調査です。調査の概要によれば、この調査は統計法に基づく基幹統計で、主要産業に雇用される労働者の賃金の実態を、雇用形態・就業形態・職種・性・年齢・学歴・勤続年数・経験年数別などに明らかにするものです。調査年の6月分の賃金について7月に調査が行われ、賞与などの特別給与は調査前年1年間の額が調べられます。

@@ -22,6 +22,16 @@ related: ["rpo-chihou-kigyo-keikaku", "rpo-chihou-kigyo-rpo", "rpo-chihou-kigyo-
 
 三つ目は、外部に任せている工程のうち、地域の外に向けた採用がどれだけあるかです。地域の外から人を呼ぶ採用は、全国向けの媒体やスカウトの運用が中心になり、社内で担うには慣れが要ります。この割合が大きいほど、すべてを内製化するのは難しくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で強くなる工程と、外部のほうが強い工程を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地元の学校・団体との関係づくり</strong><span>顔の見える関係を長く続けられる ／ 関係を続ける役には向きにくい</span></li>
+    <li><strong>社員の紹介</strong><span>社員が知り合いに直接声をかけられる ／ 仕組みの設計や記録は手伝える</span></li>
+    <li><strong>来社の対応と職場見学</strong><span>地域や職場の様子を自分の言葉で話せる ／ 日程調整などの準備は担える</span></li>
+    <li><strong>全国向けの媒体・スカウト</strong><span>慣れるまでに時間がかかる ／ 多くの媒体の運用に慣れている</span></li>
+  </ul>
+</figure>
+
 ## 社内で強くなる工程と、外部のほうが強い工程を分ける
 
 次に、採用の工程を、社内で担ったほうが強くなるものと、外部のほうが強いものに分けます。地方企業では、地域とのつながりが採用の大きな力になるため、社内で担うことで強くなる工程がはっきりしています。

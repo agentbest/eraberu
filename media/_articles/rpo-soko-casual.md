@@ -31,6 +31,14 @@ serviceProfile: "process"
 
 倉庫の場所が分かりにくい場合は、地図や入口の写真、駐車場の位置も添えます。初めて行く物流センターは入口を見つけにくいことが多く、着く前に迷うと、それだけで印象が下がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の場所と、誰が出るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場のリーダー</strong><span>作業の流れ、一日の過ごし方、大変なところ、職場の雰囲気 ／ 体力や経験を試すような質問</span></li>
+    <li><strong>人事</strong><span>時間帯と日数の選び方、待遇の考え方、応募から初日までの流れ ／ その場で勤務開始日やシフトを決めること</span></li>
+  </ul>
+</figure>
+
 ## 面談の場所と、誰が出るか
 
 面談は、会議室よりも倉庫の現場で行うほうが効果があります。倉庫の仕事に迷っている人の多くは、実際の作業や雰囲気を見たいと思っています。現場を一回りしながら話し、その後に休憩室などで座って話す、という流れにすると、話題も自然に出てきます。

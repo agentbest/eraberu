@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **送信した全員を記録するか、返信があった候補者だけを記録するか**。ここが最初の判断になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募とスカウトの違い</strong><span>応募の場合、候補者が応募した時点で情報が発生します。</span></li>
+    <li><strong>何を記録するか</strong><span>重複の判定ができる（同じ候補者に再度送らない）</span></li>
+    <li><strong>連携できる範囲</strong><span>媒体とシステムの組み合わせによります。</span></li>
+  </ul>
+</figure>
+
 ## 何を記録するか
 
 **送信した全員を記録する場合**

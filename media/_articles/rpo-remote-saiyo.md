@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象媒体と管理環境、働き方の案内、面�
 
 応募が多いことと、採用がうまくいくことは別です。多い応募を絞り、見極め、受け入れる型が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フルリモート採用で起きていること</strong><span>フルリモート前提の採用では、次のことが起きています。</span></li>
+    <li><strong>働き方の実態を正確に書く</strong><span>最初に直すのは、求人票と実態のずれです。</span></li>
+    <li><strong>リモートで働ける人の見極めの観点</strong><span>面接で、リモートで働けるかを見極める観点です。</span></li>
+  </ul>
+</figure>
+
 ## 働き方の実態を正確に書く
 
 最初に直すのは、求人票と実態のずれです。

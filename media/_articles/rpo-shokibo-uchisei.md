@@ -68,6 +68,15 @@ related: ["rpo-shokibo-taisei", "rpo-shokibo-hiyou", "rpo-shokibo-keikaku", "rpo
 
 そこで、年に一度か、繁忙期の前など、決まった時期に「次に人が要りそうなのはいつか」を確かめる時間を取ります。辞める予定を聞いている人、体力的に続けるのが難しくなりそうな人、仕事が増えそうな時期を並べ、募集を出す時期の見当をつけておきます。型があれば、時期が来たときに原稿を少し直すだけで募集を始められます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一部だけ外に残す選び方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原稿の作成・媒体の運用</strong><span>媒体の操作に時間を取られている ／ 仕事内容の説明、条件の決定</span></li>
+    <li><strong>応募の一次対応</strong><span>応募が集中する時期がある ／ 会うかどうかの判断、面接</span></li>
+    <li><strong>募集のたびの単発依頼</strong><span>採用が年に数回しかない ／ 型の管理、採否</span></li>
+  </ul>
+</figure>
+
 ## 一部だけ外に残す選び方
 
 内製化は、全部を一度に戻す必要はありません。事業主の時間が特に足りない工程だけを外に残し、ほかを戻すやり方もあります。外に残しやすいのは、原稿の作成と媒体の運用、応募の多い時期の一次対応などです。

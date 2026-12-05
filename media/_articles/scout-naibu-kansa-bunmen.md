@@ -20,6 +20,16 @@ related: ["scout-naibu-kansa-kensaku", "scout-naibu-kansa-henshin-go", "scout-ba
 
 両方を入れると長くなり、一覧で途中が切れることがあります。一つに絞るなら、候補者の経歴に近いほうを選びます。子会社の監査を担ってきた人には対象を、事業会社で独立性に悩んだ経験がありそうな人には報告先を入れる、という選び方です。会社名や「急募」「重要ポジション」は、内部監査の人の判断材料になりにくいため、件名の前半には置きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の例と、直したほうがよい例</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>管理部門スタッフ募集のご案内</strong><span>社長直下の内部監査室で、拠点監査をお任せしたい ／ 職種と報告先が一覧で分かる</span></li>
+    <li><strong>上場準備企業の重要ポジション</strong><span>上場準備中の内部統制評価を、計画から一緒に組みませんか ／ 何を担うかが分かり、抽象語が消える</span></li>
+    <li><strong>内部監査経験者の方へ特別なご案内</strong><span>海外子会社の監査を立ち上げる担当を探しています ／ 対象と段階が分かる</span></li>
+    <li><strong>【急募】内部監査担当</strong><span>二人体制の監査室で、業務監査の担い手を探しています ／ 体制の規模が分かり、急かす印象が消える</span></li>
+  </ul>
+</figure>
+
 ## 件名の例と、直したほうがよい例
 
 よく見かける件名と、直した例を並べます。直した例はあくまで型なので、自社の状況に合わせて言葉を入れ替えてください。

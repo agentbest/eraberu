@@ -66,6 +66,16 @@ serviceProfile: "attraction"
 
 一番目と二番目を飛ばして求人票だけを書き換えると、応募は来ても、入社後に受け入れる準備が整っていないことがあります。業界の外の人は、経験者に比べて最初の数か月の不安が大きいため、覚える順番が決まっているかどうかが定着を左右します。求人票の書き方は[飲食業界の求人票で伝えること](/media/rpo-inshokugyo-kyujin/)で詳しく扱います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の使いどころ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>対象の決定</strong><span>経歴ごとの候補者の多さの調べ ／ 迎える役割と最初の仕事</span></li>
+    <li><strong>原稿</strong><span>業界の外の人向けの書き直し ／ 勤務の実際、育成の順番</span></li>
+    <li><strong>経路</strong><span>総合型媒体やスカウトの運用 ／ 予算の上限</span></li>
+    <li><strong>応募後</strong><span>連絡、見学と面接の日程調整 ／ 面接の基準、合否</span></li>
+  </ul>
+</figure>
+
 ## 外注の使いどころ
 
 業界の外から人を呼ぶとき、外部に任せやすいのは、募集の経路の選定と運用、求人原稿の作成、スカウトの送信、応募者への連絡と面接日程の調整です。業界の外の候補者は、飲食の求人媒体ではなく、総合型の媒体や異業種からの転職を扱う経路にいることが多いため、普段使っていない経路の運用を外部に任せる効果は大きくなります。

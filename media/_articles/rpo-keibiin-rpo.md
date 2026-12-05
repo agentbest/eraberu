@@ -24,6 +24,15 @@ related: ["rpo-keibiin-agent", "rpo-keibiin-boshuudan", "rpo-keibiin-casual", "r
 
 この三つがあるため、警備員の採用では「どこまでを外に出せば、応募から現場に出るまでが早くなるか」を考えることが大切になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>警備員の採用が他の職種と違う点</strong><span>警備員の採用を代行に出すかを考える前に、警備員の採用ならではの点を確かめておきます。</span></li>
+    <li><strong>代行に出すかを判断する問い</strong><span>一つ目は、応募から最初の連絡までに時間がかかっていないかです。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>採用の工程ごとに、外に出せるものと社内に残すものを分けます。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出すかを判断する問い
 
 次の問いに答えていくと、代行に出す効果が出やすいかどうかが見えてきます。

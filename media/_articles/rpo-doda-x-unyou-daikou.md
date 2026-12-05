@@ -58,6 +58,14 @@ doda Xのヘルプによれば、doda Xでは「ヘッドハンティングサ�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜doda Xには二つの経路がある</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企業スカウトサービス</strong><span>企業の採用担当者 ／ 企業が直接スカウトを送り、応募後も直接やり取りする</span></li>
+    <li><strong>ヘッドハンティングサービス</strong><span>ヘッドハンター ／ ヘッドハンターが企業から求人を預かり、応募や面接日程の調整を支える</span></li>
+  </ul>
+</figure>
+
 ## 企業から見える情報と、見えない情報
 
 doda Xの会員の情報は、企業に見える範囲が限られています。doda Xの「企業スカウトサービスの仕組み」によれば、企業スカウトサービスに登録すると、企業の採用担当者に職務経歴書（Web履歴書）が公開されますが、氏名、生年月日（年齢は公開）、郵便番号・番地・建物（都道府県・市区町村は公開）、電話番号、メールアドレスは、スカウト求人に応募するまで公開されないとされています。また、doda Xのヘルプによれば、会員は在籍企業名を企業側に非公開にでき、特定の企業に職務経歴書を公開しない「企業ブロック」も設定できるとされています。

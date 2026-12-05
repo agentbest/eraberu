@@ -26,6 +26,15 @@ related: ["fukugyo-ai-bunmen", "fukugyo-ats-skill", "fukugyo-data-skill", "fukug
 
 三つの要点は、「相手が次にすることが違うので、同じ書き方では通じない」ことです。スカウトは、読む気の無い相手に数秒で関係を伝える文章で、報告は、忙しい担当者が上長に使える文章です。スカウトの書き方で報告を書けば長く、報告の書き方でスカウトを書けば冷たくなります。場面ごとに型を分けます。スカウトの文面の構造は[事例を流用しない](/media/fukugyo-jirei-ryuuyou/)の「構造だけを持ち込む」に、報告の型は[稼働報告のフォーマット](/media/fukugyo-kadou-houkoku/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜副業で文章が要る三つの場面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトの文面</strong><span>候補者（初めて接する人） ／ 返信するか、無視するか ／ 「自分に関係がある」と数秒で分かり、返信の負担が小さいこと</span></li>
+    <li><strong>候補者への返信・連絡</strong><span>候補者（やり取りが始まった人） ／ 日程を答える、質問に答える、次の選考に進む ／ 何を答えればよいかが一目で分かり、待たせないこと</span></li>
+    <li><strong>依頼側への報告・連絡</strong><span>依頼側の担当者 ／ 社内に伝える、判断する、返事をする ／ 担当者が上長に一言で言え、判断が要ることが分かること</span></li>
+  </ul>
+</figure>
+
 ## 上手な文章が要らない理由
 
 文章力と聞くと、表現の豊かさや読みやすい文体を思い浮かべますが、副業ではそれは要りません。

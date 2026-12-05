@@ -42,6 +42,15 @@ serviceProfile: "scout"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の相手を誰にするか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事・採用担当</strong><span>選考の流れ、条件、働き方の制度 ／ システムの現状、技術の判断の進め方</span></li>
+    <li><strong>現場の社内SE</strong><span>日々の仕事、問い合わせの中身、使っている仕組み ／ 評価の仕組み、将来の部門の方針</span></li>
+    <li><strong>部門の責任者</strong><span>部門の方針、任せたい役割、裁量の範囲 ／ 日々の細かな運用の様子</span></li>
+  </ul>
+</figure>
+
 ## 面談の相手を誰にするか
 
 社内SEとの面談では、誰が出るかによって候補者が得られる情報が変わります。人事や採用担当だけが出ると、体制や仕事の比率は説明できても、システムの現状や業務部門との関わり方を具体的に話すのは難しくなります。下の表は、面談に出る人ごとに、話しやすいことと話しにくいことを並べたものです。

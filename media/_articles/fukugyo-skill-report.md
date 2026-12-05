@@ -59,6 +59,15 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜同じ一枚を、読む人と頻度で切り分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決める人（経営者、採用の責任者）</strong><span>数字、詰まり、自分が決めること ／ 一枚をそのまま。先頭から</span></li>
+    <li><strong>依頼側の人事の担当者</strong><span>次にやること、止まっていること ／ 一枚の後半を中心に</span></li>
+    <li><strong>現場の面接官</strong><span>自分の段の候補者の動き ／ 段ごとの一行を別に</span></li>
+  </ul>
+</figure>
+
 ## 同じ一枚を、読む人と頻度で切り分ける
 
 見本は決める人（経営者や採用の責任者）に向けて書いています。依頼側の人事の担当者や現場の面接官にも同じ一枚を送ると、誰にとっても半分は関係の無い内容になり、読まれなくなります。一枚の元は一つにしたまま、読む人に合わせて切り出す範囲を変えるほうが、作る手間も増えません。

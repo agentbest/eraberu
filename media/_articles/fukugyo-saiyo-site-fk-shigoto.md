@@ -28,6 +28,15 @@ related: ["fukugyo-saiyo-site-fk-fukugyo", "fukugyo-saiyo-site-fk-hajimekata", "
 
 確認する人の順番は、話を聞いた本人→担当部署→人事→承認者、のように決め、前の段階の確認が終わってから次に回します。全員に同時に回すと、意見がぶつかり、まとめる手間が増えます。条件の詰め方は[条件のすり合わせ](/media/fukugyo-jouken-suriawase/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：範囲と確認の段取りを決める</strong><span>採用サイトの原稿は、関わる人が多い仕事です。</span></li>
+    <li><strong>第一週：候補者の疑問を集め、載せる事実の一覧を作る</strong><span>人事に、面接や面談で候補者によく聞かれる質問、選考の途中で辞退した人の理由、入社した人が最初に戸惑ったことを聞きます。</span></li>
+    <li><strong>第二〜三週：現場に聞く</strong><span>一覧に沿って、現場の責任者と社員に話を聞きます。</span></li>
+  </ul>
+</figure>
+
 ## 第一週：候補者の疑問を集め、載せる事実の一覧を作る
 
 最初の週は、原稿を書きません。人事に、面接や面談で候補者によく聞かれる質問、選考の途中で辞退した人の理由、入社した人が最初に戸惑ったことを聞きます。今の求人票や会社案内、既存のサイトも読み、書かれていることと書かれていないことを分けます。

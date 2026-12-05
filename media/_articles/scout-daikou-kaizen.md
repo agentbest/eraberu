@@ -52,6 +52,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **そして、一番目の範囲を広げるほど、運用は速くなります**。「この条件の範囲内なら自由に調整してよい」と決めておけば、確認の往復が減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>提案の領域を分ける</strong><span>検索条件の細かい調整（決められた範囲内で）</span></li>
+    <li><strong>提案を求める領域</strong><span>そして、この三つのうち、条件と文面の提案が最も価値があります。</span></li>
+    <li><strong>提案が出る条件</strong><span>事業の背景、要件の理由、判断の基準。</span></li>
+  </ul>
+</figure>
+
 ## 提案を求める領域
 
 **条件について**

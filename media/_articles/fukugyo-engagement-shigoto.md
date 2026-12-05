@@ -69,6 +69,14 @@ related: ["fukugyo-engagement-fukugyo", "fukugyo-engagement-hajimekata", "fukugy
 
 止まりやすいのは、型を「意識してください」で終えることです。行動は、型と頻度と記録が無いと続きません。面談の型の作り方は[1on1・メンタリングの副業の実務](/media/fukugyo-one-on-one-shigoto/)の管理職の1on1の型と共通です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜実行の進行：管理職への説明、最初の一か月の確認、つまずきの整理、記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>記録（実施率、型の使われ方、つまずき。部下の個人の反応は書かない）</strong><span>週次か月次 ／ 部下の反応を個人で記録する</span></li>
+    <li><strong>週次か月次の報告（実施率、つまずきと直したこと、次に直すこと一つ）</strong><span>決めた頻度 ／ 効果を急いで報告する</span></li>
+  </ul>
+</figure>
+
 ## 実行の進行：管理職への説明、最初の一か月の確認、つまずきの整理、記録
 
 実行は会社と管理職が行い、自分は進行の支援と記録です。

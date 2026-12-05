@@ -30,6 +30,15 @@ related: ["fukugyo-kakutei-shinkoku", "fukugyo-20man", "fukugyo-aoiro", "fukugyo
 
 この記事は、「何が経費か」を示すものではなく、「専門家に判断してもらえる準備」を整理するものです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経費の考え方の一般的な整理</strong><span>副業の経費については、一般に、「その収入を得るために直接要した支出」が経費として扱われる、と整理されています。</span></li>
+    <li><strong>副業で出やすい支出の種類</strong><span>人事の副業で出やすい支出を、種類で挙げます。</span></li>
+    <li><strong>本業と副業で兼ねる支出の扱い</strong><span>パソコン、通信費、作業場所など、本業や私用と副業で兼ねて使う支出があります。</span></li>
+  </ul>
+</figure>
+
 ## 副業で出やすい支出の種類
 
 人事の副業で出やすい支出を、種類で挙げます。経費になるかどうかは、種類ではなく、個別の状況で専門家が判断します。

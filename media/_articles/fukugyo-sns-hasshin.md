@@ -28,6 +28,15 @@ related: ["fukugyo-x-unyou", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-
 
 構造の要点は、「頼めると分かる」段階を作っていない発信が多いことです。良い内容を書いていても、副業で受けていることも範囲も書いていなければ、読んだ人は「参考になった」で終わります。発信を案件につなげるには、読まれる中身と、頼める案内の両方が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>発信が案件になる構造</strong><span>発信から案件が来るのは、偶然ではなく、次の流れが成り立ったときです。</span></li>
+    <li><strong>始める前に決めること</strong><span>発信を始める前に、受けたい案件と発信の中身をそろえます。</span></li>
+    <li><strong>発信から案件までの手順</strong><span>決めることが決まったら、手順に沿って始めます。</span></li>
+  </ul>
+</figure>
+
 ## 始める前に決めること
 
 発信を始める前に、受けたい案件と発信の中身をそろえます。ここが決まっていないと、発信が散らばり、誰にも刺さりません。

@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 推薦を合う方向に寄せるには、部署の名前ではなく、仕事の中身で候補者を確かめてもらう必要があります。そのために、会社の側から、求める仕事の中身を具体的に伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜向き合う相手と業界で、求める位置を示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客</strong><span>不具合の報告と説明、顧客の監査への対応 ／ 部品を納める製造業であれば業界を問わない ／ 最優先</span></li>
+    <li><strong>審査</strong><span>規格に沿った仕組みの運用、審査への対応 ／ 問わない ／ 入社直後から担ってほしい</span></li>
+    <li><strong>社内</strong><span>変更の管理、出荷の判断 ／ 同じ業界だと立ち上がりが早い ／ 入社後に覚えてもらってもよい</span></li>
+  </ul>
+</figure>
+
 ## 向き合う相手と業界で、求める位置を示す
 
 紹介会社に渡す情報の中心は、向き合う相手と業界の組み合わせです。品質保証の仕事を、顧客・審査・社内のどれと向き合う仕事かで分け、それぞれにどの業界の経験を求めるかを示します。

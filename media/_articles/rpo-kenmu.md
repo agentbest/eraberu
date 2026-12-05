@@ -40,6 +40,15 @@ serviceConfirm_helpyou: "依頼する作業と手順、月の時間、連絡承�
 
 兼務者を責めても、兼務者が頑張っても、構造は変わりません。時間と工程の置き方を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>兼務で採用が進まない構造</strong><span>兼務で採用が進まないのは、次の構造で起きます。</span></li>
+    <li><strong>採用に固定する時間を決める</strong><span>最初に変えるのは、「空いた時間でやる」をやめることです。</span></li>
+    <li><strong>兼務者が触らなくてよい工程</strong><span>固定した時間に収めるために、兼務者が触らなくてよい工程を外に出します。</span></li>
+  </ul>
+</figure>
+
 ## 採用に固定する時間を決める
 
 最初に変えるのは、「空いた時間でやる」をやめることです。

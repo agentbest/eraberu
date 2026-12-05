@@ -22,6 +22,15 @@ related: ["rpo-shokibo-keikaku", "rpo-shokibo-hiyou", "rpo-shokibo-rpo", "rpo-sh
 
 向きにくいのは、経験を問わず、近くに住む人に短い時間働いてほしいときです。こうした募集は、地域で働く人が見る求人の経路（ハローワーク、地域の求人媒体、店頭の掲示、今いる人からの紹介など）のほうが、手間に対して効果が出やすいことがあります。スカウトの媒体には、地域で短い時間働きたい人が多く登録しているとは限らないためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜始める前に決める三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>使う職種</strong><span>職種名と、最初に任せたい仕事、持っていてほしい資格や経験を一行ずつ ／ 候補者の範囲が広がり、探す手間が増える</span></li>
+    <li><strong>使える時間</strong><span>月に何回、どの日の何時からか ／ 忙しい月から止まる</span></li>
+    <li><strong>返事の担い手</strong><span>事業主と、もう一人（家族・今いる人・外部） ／ 返事が遅れ、候補者を逃す</span></li>
+  </ul>
+</figure>
+
 ## 始める前に決める三つのこと
 
 スカウトを使うと決めたら、始める前に三つのことを決めます。一つ目は、どの職種でスカウトを使うかです。一つの職種に絞り、その職種で「最初に任せたい仕事」と「持っていてほしい資格や経験」を一行ずつ書きます。

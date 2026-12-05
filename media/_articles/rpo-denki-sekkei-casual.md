@@ -20,6 +20,15 @@ related: ["rpo-denki-sekkei-kyujin", "rpo-denki-sekkei-agent", "rpo-denki-sekkei
 
 どんな装置や製品を設計しているのか、顧客はどんな業界か。設計のどの段階から関われるのか、仕様の検討に入れるのか。機械設計や制御ソフトの担当とどう分担しているのか、一人で全体を担うのか。立ち上げや試運転のための出張はどのくらいあるのか。使っている道具は今の経験が生かせるか。これらに具体的に答えられるかどうかで、候補者が応募に進むかどうかが変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>電気設計がカジュアル面談で確かめたいこと</strong><span>電気設計の候補者がカジュアル面談に来るのは、応募するかどうかを決める材料がほしいからです。</span></li>
+    <li><strong>面談の前に決める：話せる範囲と出る人</strong><span>面談の前に、社内で二つのことを決めておきます。</span></li>
+    <li><strong>当日の話の順番：一件の案件の流れから話す</strong><span>当日は、会社の説明から始めるより、設計の中身から話し始めるほうが、候補者の関心に沿います。</span></li>
+  </ul>
+</figure>
+
 ## 面談の前に決める：話せる範囲と出る人
 
 面談の前に、社内で二つのことを決めておきます。

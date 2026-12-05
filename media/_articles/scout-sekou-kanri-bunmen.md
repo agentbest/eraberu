@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、条件を「働きやすい」「福利厚生が充実」の形容詞で書くときです。施工管理は「実態が悪いから隠している」と読みます。悪い項目も事実で書き、会社の工夫を添えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「工事の種類と規模」「条件の実態」「所長」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工事の種類と規模</strong><span>「〇〇（建築・改修）で〇〇規模。次の現場は〇〇（場所）で〇〇（期間）」</span></li>
+    <li><strong>条件の実態</strong><span>「現場は週〇日閉所。残業は月〇〇時間程度の幅。転勤は無し、現場は〇〇圏内」</span></li>
+    <li><strong>所長</strong><span>「所長は〇〇年の経験で、若手に段取りを任せる進め方」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 施工管理が件名で見るのは、「自分の工事を見ているか」「条件が自分のいまより良いか」の二つです。

@@ -26,6 +26,15 @@ related: ["fukugyo-saiyo-koho-fk-fukugyo", "fukugyo-saiyo-koho-fk-shigoto", "fuk
 
 いちばん差がつくのは三つ目です。「記事を〇本書きました」ではなく、「面接で『読んだ記事』を聞いてもらって記録したら、閲覧は少ないが応募に効く型が見つかり、次の企画をそこに寄せた」と、記録したことと変えたことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：企画・場面・記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企画</strong><span>何を基準に企画したか（候補者が面接で聞くこと、辞退の理由、応募者の疑問）。「会社の紹介」以外の企画をどう立てたか ／ 読まれる企画を立てられるか</span></li>
+    <li><strong>場面</strong><span>どういう問いで、社員からどんな場面を引き出したか。社員の言葉をどこまで残したか ／ 会社の説明ではなく場面を書けるか</span></li>
+    <li><strong>記録</strong><span>閲覧、採用サイトへの流入、応募時に読まれた記事を記録したか。それで次の企画をどう変えたか ／ 出して終わりにしないか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：企画の型・質問表・原稿の見本
 
 採用広報の案件は、「見本」を求められます。三つを、会社と社員が特定できない形で作ります。

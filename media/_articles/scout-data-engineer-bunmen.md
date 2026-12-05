@@ -20,6 +20,15 @@ related: ["scout-data-engineer-kensaku", "scout-data-engineer-henshin-go", "scou
 
 次に知りたいのは、何のためのデータかです。分析のため、機械学習のため、事業の画面に出す数字のためなど、データの使い道によって、仕事の進め方が変わります。件名でこの二つが分かれば、候補者は自分に関係があるかをすぐに判断できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名に入れる要素と避ける言葉</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>段階</strong><span>分析基盤の作り直し／取り込みの仕組みを一から ／ データ基盤の重要ポジション</span></li>
+    <li><strong>使い道</strong><span>需要予測のモデル向けのデータ整備／経営の数字の自動化 ／ データ活用の推進</span></li>
+    <li><strong>接点</strong><span>取り込みの仕組みを設計されたご経験を拝見して ／ 優秀なエンジニアの方へ</span></li>
+  </ul>
+</figure>
+
 ## 件名に入れる要素と避ける言葉
 
 件名には、段階、使い道、候補者との接点の三つの要素から、二つか三つを選んで入れます。媒体の受信一覧では件名の途中で表示が切れることがあるため、段階か使い道を前に置きます。下の表は、要素ごとの架空の例です。

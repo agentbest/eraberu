@@ -47,6 +47,16 @@ serviceCheckedAt: "2026-11-15"
 
 職務には担任、補助、主任等の名称だけでなく、実際に担当する作業と判断・承認の範囲を書きます。採用時に必要な技能と教育で補う範囲を確認し、教育担当と時間も見積もります。[保育士の採用要件](/media/rpo-hoikushi-youken/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜欠員の影響と採用費の支出を区別する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現在の状態</strong><span>人数・勤務時間と分担、確認できた支出や未対応</span></li>
+    <li><strong>改善の仮定</strong><span>採用人数と時期、教育、変わる作業と費用の見込み</span></li>
+    <li><strong>外部支出</strong><span>委託料、準備追加費用、媒体等の実費、変更終了精算</span></li>
+    <li><strong>社内時間</strong><span>準備、確認承認、面接と受入教育等の時間</span></li>
+  </ul>
+</figure>
+
 ## 欠員の影響と採用費の支出を区別する
 
 受入体制や勤務の組み方への影響、残業、派遣等の利用がある場合は、確認できた実績を整理します。採用できた後に何が変わるかは、本人の勤務条件、教育や配置、他の職員の状況等にも関わるため、現状の費用がすべて減ると見込まないようにします。

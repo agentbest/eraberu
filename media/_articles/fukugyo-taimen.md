@@ -30,6 +30,15 @@ related: ["fukugyo-remote", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-f
 
 場面の要点は、「対面でないと成り立たないのは、説明会と学校訪問くらい」ということです。それ以外は、オンラインで置き換えられるか、依頼側の担当が間に入れば不要になります。依頼側が対面を求めるのは、慣行と安心感の問題であることが多く、置き換えを提案すれば受け入れられることが多い。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの扱いに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>オンラインで置き換える</strong><span>初回の顔合わせ、オンライン面接の同席、社内の関係者との調整、契約の締結（電子） ／ 「原則オンラインで行う」</span></li>
+    <li><strong>範囲外にする</strong><span>会社説明会、学校訪問、対面面接の同席、紙の書類の受け渡し ／ 「含みません。依頼側が担う」</span></li>
+    <li><strong>条件付きで応じる</strong><span>依頼側がどうしても対面を希望する初回の顔合わせ、トラブル時 ／ 「事前に合意した場合に限り、交通費実費と移動時間を稼働として計上する」</span></li>
+  </ul>
+</figure>
+
 ## 三つの扱いに分ける
 
 七つの場面を、三つの扱いに分けます。分けたうえで、開始前に書面に書きます。

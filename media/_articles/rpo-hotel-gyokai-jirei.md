@@ -22,6 +22,15 @@ related: ["rpo-hotel-gyokai-kadai", "rpo-hotel-gyokai-rpo", "rpo-hotel-gyokai-bo
 
 この例から読み取りたいのは、**外に出す工程の前後にある施設側の工程が整っているか**で、代行の効き方が変わることです。受け付けを外に出すなら、受け付けの後の面接の枠を施設側が先に用意しておく必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>想定例一：多拠点の宿泊特化型ホテルで受け付けを外に出す</strong><span>一つ目の想定例として、都市部に複数の宿泊特化型ホテルを持つ運営会社を置きます。</span></li>
+    <li><strong>想定例二：地方の旅館で原稿と経路の運用を外に出す</strong><span>二つ目の想定例として、地方の温泉地にある家族経営の旅館を置きます。</span></li>
+    <li><strong>機能する条件・機能しない条件を並べる</strong><span>二つの想定例と、宿泊業でよく見られる進め方から、採用代行が機能しやすい条件と、機能しにくい条件を並べます。</span></li>
+  </ul>
+</figure>
+
 ## 想定例二：地方の旅館で原稿と経路の運用を外に出す
 
 二つ目の想定例として、地方の温泉地にある家族経営の旅館を置きます。経営者が接客と採用を兼ね、客室係と調理補助の欠員が続いています。求人の原稿は何年も前に作ったものを使い続け、応募が少ない状態を想定します。

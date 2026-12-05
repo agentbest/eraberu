@@ -29,6 +29,16 @@ related: ["fukugyo-koumuin-jinji-hajimekata", "fukugyo-koumuin-jinji-teian", "fu
 
 表の内容は一般的な整理であり、実際の扱いは所属先の規程と個別の判断によります。自分で「この程度なら大丈夫」と判断せず、所属先に確認してください。副業の許可の考え方は[副業の許可を取る](/media/fukugyo-kyoka-toru/)にもまとめていますが、公務員の場合は法律に基づく別の枠組みがあることを前提に読んでください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に確かめること：兼業の制限と許可の仕組み</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>兼業の許可の要否と手続き</strong><span>所属先の人事担当部署、兼業に関する規程 ／ 報酬を得る仕事は許可が要るのが原則。無報酬の活動も規程で扱いが決まっている場合がある</span></li>
+    <li><strong>許可の判断の基準</strong><span>所属先の規程や運用の基準 ／ 職務との利害関係、本務への影響、勤務時間外かどうかなどが見られる</span></li>
+    <li><strong>任用の形による違い</strong><span>所属先の人事担当部署 ／ 任用の形によって制限の扱いが異なる場合があるため、自分の場合を確認する</span></li>
+    <li><strong>守秘の範囲</strong><span>法令と所属先の規程 ／ 職務上知りえた情報は在職中も退職後も外に出さない</span></li>
+  </ul>
+</figure>
+
 ## 在職中にできる準備：経験の棚卸し
 
 許可の見込みが立たない間も、自分の経験を整理しておくことは、退職後や将来の働き方を考えるうえで役に立ちます。棚卸しでは、職務上知りえた情報や個別の事例を含めず、自分が身につけた進め方だけを書き出します。

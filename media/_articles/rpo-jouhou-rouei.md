@@ -40,6 +40,15 @@ serviceCheckedAt: "2026-11-16"
 
 [個人情報保護委員会の通則編ガイドライン](https://www.ppc.go.jp/files/pdf/260614_guidelines01.pdf)は、安全管理や委託先の監督を扱っています。契約だけでなく、今回の情報と業務に合う管理が実施されているかを確認する資料として参照してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>情報の置き場所だけでなく、取扱いの経路を確認する</strong><span>候補者の情報には、応募書類、連絡先、選考記録、日程、面接資料などがあります。</span></li>
+    <li><strong>必要な権限と、共有・送信の方法を選ぶ</strong><span>権限は、担当する業務に必要な候補者と機能へ限定します。</span></li>
+    <li><strong>端末・作業場所・再委託も含めて管理する</strong><span>会社支給か私物かという区分だけで、安全性は確定できません。</span></li>
+  </ul>
+</figure>
+
 ## 必要な権限と、共有・送信の方法を選ぶ
 
 権限は、担当する業務に必要な候補者と機能へ限定します。閲覧できる人、編集できる人、出力・外部共有できる人、設定を管理する人を分けて確認します。個別アカウントを使うか、認証や操作記録をどう管理するかも、利用する環境に合わせて決めます。

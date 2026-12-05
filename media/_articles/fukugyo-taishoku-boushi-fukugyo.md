@@ -28,6 +28,16 @@ related: ["fukugyo-taishoku-boushi-hajimekata", "fukugyo-taishoku-boushi-shigoto
 
 「受けられない範囲」は、会社と専門家（社会保険労務士、弁護士など）が持ちます。契約前に書面に残し、個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：施策の設計と、個々の退職への関与は別</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>過去の離職の記録（個人が特定されない形）を、時期と理由で分ける</strong><span>辞めそうな特定の人を止める（慰留）</span></li>
+    <li><strong>施策の選択肢と、管理職と採用の側が動く設計</strong><span>退職の手続き、条件の話、解雇に関わる判断（法令の判断を含む）</span></li>
+    <li><strong>退職の理由を聞く型（会社の人が行う）と、集計の仕組み</strong><span>退職者に自分が理由を聞く</span></li>
+    <li><strong>離職の記録で効果を見る仕組み</strong><span>個人の退職の理由を会社に「この人はこうだった」と伝える</span></li>
+  </ul>
+</figure>
+
 ## 離職防止の施策設計の案件の四つの型
 
 募集文は「離職防止」「定着率の改善」「リテンション施策」と書かれていることが多いですが、任される範囲は四つに分かれます。受ける前に、どの型かを確かめます。

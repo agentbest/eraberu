@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 求人票を直すときは、工程の用語を消すのではなく、用語の前に「何を作っているか」を、用語の後に「どんな作業をするか」を書き足していきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>印刷の求人票は「工程の用語」で書かれている</strong><span>印刷の仕事は、データの作成、版の作成、印刷、加工、検品、出荷と、多くの工程に分かれています。</span></li>
+    <li><strong>成果物から書き起こす</strong><span>印刷の会社が作っているものは、実は多くの人が日々目にしているものです。</span></li>
+    <li><strong>工程の用語を「作業の動き」に言い換える</strong><span>成果物を示したら、次は仕事の中身です。</span></li>
+  </ul>
+</figure>
+
 ## 成果物から書き起こす
 
 印刷の会社が作っているものは、実は多くの人が日々目にしているものです。スーパーのチラシ、お菓子の箱、飲み物のラベル、雑誌、カタログ、店舗のポスターなどです。求人票の冒頭では、自社がどんな物を作っているかを、候補者が見たことのある物の例で書きます。

@@ -53,6 +53,15 @@ related: ["rpo-seisan-kanri-agent", "rpo-seisan-kanri-casual", "rpo-seisan-kanri
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜計画の周期に合わせて任せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見る</strong><span>週次の計画を組むところを見て、質問する ／ 判断の理由を口に出しながら組む</span></li>
+    <li><strong>一緒に組む</strong><span>計画の案を作る ／ 案を確かめ、直した理由を伝える</span></li>
+    <li><strong>一人で組む</strong><span>計画を組み、関係者に伝える ／ 結果を確かめ、困ったときに相談に乗る</span></li>
+  </ul>
+</figure>
+
 ## 計画の周期に合わせて任せる
 
 入社後の任せ方は、計画の周期に合わせて考えます。生産管理の計画には、月次、週次、日次といった周期があります。周期ごとに「見る」「一緒に組む」「一人で組む」の三段階を進めると、新しい担当者は同じ流れを繰り返し経験しながら、自分で組めるようになります。

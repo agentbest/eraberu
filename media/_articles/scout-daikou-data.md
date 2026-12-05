@@ -55,6 +55,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四つのうち、一番目が最も重要です**。**引き継がれないと、重複が起きます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受け取る項目</strong><span>この四つのうち、一番目が最も重要です。</span></li>
+    <li><strong>形式を指定する</strong><span>件数が多いと、再入力の作業が発生します。</span></li>
+    <li><strong>媒体に残るデータ</strong><span>契約の名義（自社名義なら、アカウントを維持すれば残ります）</span></li>
+  </ul>
+</figure>
+
 ## 形式を指定する
 
 **表計算またはCSVで受け取る**。次の環境に取り込める形式。

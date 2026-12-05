@@ -49,6 +49,16 @@ related: ["rpo-shika-eiseishi-agent", "rpo-shika-eiseishi-boshuudan", "rpo-shika
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜医院の状況で変わる任せ方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>院長が一人で採用を抱えている</strong><span>返事の遅れ、求人の古さ ／ 求人の更新と応募者への連絡まで</span></li>
+    <li><strong>事務長や受付の責任者がいる</strong><span>媒体の運用の手間 ／ 媒体の運用とスカウトの送信</span></li>
+    <li><strong>複数の医院を運営している</strong><span>医院ごとの求人の作り分けと管理 ／ 求人の作り分け、記録の一元管理、連絡</span></li>
+    <li><strong>開業を控えている</strong><span>一度に複数の職種を集める ／ 求人の作成から日程の調整まで広く</span></li>
+  </ul>
+</figure>
+
 ## 医院の状況で変わる任せ方
 
 医院の状況によって、どこまで外に出すかは変わります。下の表は、よくある状況ごとの任せ方の例です。

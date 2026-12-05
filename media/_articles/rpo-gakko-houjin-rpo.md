@@ -20,6 +20,15 @@ related: ["rpo-gakko-houjin-shippai", "rpo-gakko-houjin-taisei", "rpo-gakko-houj
 
 一方で、教員の採用は次年度の体制が決まる時期に合わせて動くことが多く、採用の事務が忙しい時期と、学校の行事や成績処理などが重なりがちです。この重なりが、応募への返信の遅れや、面接日程の調整の行き詰まりにつながります。外注を検討する出発点は、自法人で採用の事務がどの時期に集中し、そのとき誰の時間が足りなくなっているかを確かめることです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に外に出す業務の候補</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>教員</strong><span>応募受付、書類の整理、日程調整、定型の連絡 ／ 教科・校種の要件、模擬授業の評価、採否、免許の確認</span></li>
+    <li><strong>事務職員</strong><span>求人の掲載、応募受付、書類の一次整理、面接の案内 ／ 求める役割の決定、採否、配属先、条件</span></li>
+    <li><strong>非常勤講師</strong><span>応募受付、日程調整、勤務条件の案内の送付 ／ 担当科目と時間数の決定、採否</span></li>
+  </ul>
+</figure>
+
 ## 最初に外に出す業務の候補
 
 学校法人が最初に外部へ出しやすいのは、判断を伴わず、量が多く、時期が集中する業務です。具体的には次のようなものがあります。

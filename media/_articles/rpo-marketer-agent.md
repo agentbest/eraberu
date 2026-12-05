@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 さらに、事業の段階による違いがあります。仕組みが何もない状態から組み立てる仕事と、整った仕組みの中で数字を伸ばす仕事では、向いている人が異なります。紹介会社にこの違いが伝わっていないと、大企業で整った環境にいた人が、立ち上げ期の会社に推薦されることがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の打ち合わせで渡す三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域</strong><span>担当する施策の範囲と、扱う顧客（企業向けか個人向けか） ／ 別の領域の経験者が推薦される</span></li>
+    <li><strong>関わり方</strong><span>自分で実行するのか、外部を管理するのか、戦略を決めるのか ／ 経験の深さが合わない人が推薦される</span></li>
+    <li><strong>事業の段階</strong><span>今ある仕組みと無い仕組み、最初に任せる課題 ／ 環境の違いで面接後に辞退される</span></li>
+  </ul>
+</figure>
+
 ## 最初の打ち合わせで渡す三つの情報
 
 紹介会社との最初の打ち合わせでは、求人票を渡すだけでなく、次の三つを口頭と資料の両方で伝えます。

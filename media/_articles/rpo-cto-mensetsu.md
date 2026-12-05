@@ -23,6 +23,15 @@ CTOに求められることは、会社の段階によって変わりますが�
 
 面接で確かめる点は、要件の段階で決めておきます。最初の一年の課題から必須の要件を逆算する考え方は[CTOの採用要件](/media/rpo-cto-youken/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの面と、それぞれを確かめる人</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術の判断</strong><span>技術を選んだ理由、トレードオフの考え方、品質と速さの釣り合い ／ 現場のエンジニア、社外の技術顧問</span></li>
+    <li><strong>組織づくり</strong><span>エンジニアの採用と育成、チームの分け方、評価の考え方 ／ 経営者、人事、現場のリーダー</span></li>
+    <li><strong>経営との橋渡し</strong><span>技術を経営の言葉で説明する力、投資の判断への関わり方 ／ 経営者、ほかの役員</span></li>
+  </ul>
+</figure>
+
 ## 三つの面と、それぞれを確かめる人
 
 三つの面を、誰がどの面接で確かめるかを決めておきます。次の表は、役割の分け方の例です。

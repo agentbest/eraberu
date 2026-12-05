@@ -72,6 +72,16 @@ related: ["fukugyo-shugyo-kisoku-fukugyo", "fukugyo-shugyo-kisoku-hajimekata", "
 
 止まりやすいのは、「専門家が忙しいので、こちらで案を作ってから見てもらう」と条文の案を書くことです。案を書いた時点で、作成に踏み込みます。材料までにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜専門家の作成と確認と会社の決定：自分は関わらない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>専門家が、材料を元に作成と変更の案を作り、法令の確認と、不利益になる変更の扱いを整理する ／ 事実の質問に答える。判断や意見を言わない</span></li>
+    <li><strong>二</strong><span>会社が、専門家の案と説明を受けて決める ／ 決定の理由を書面に残す支援</span></li>
+    <li><strong>三</strong><span>会社が、必要な手続き（専門家の指示に沿って）を行う ／ 関わらない</span></li>
+    <li><strong>四</strong><span>決まった規則が会社の文書として確定する ／ 周知の準備に入る</span></li>
+  </ul>
+</figure>
+
 ## 専門家の作成と確認と会社の決定：自分は関わらない
 
 この段階は、専門家と会社の仕事です。自分は、専門家の質問に事実で答える（判断はしない）、会社の決定を書面に残す支援をする、までです。

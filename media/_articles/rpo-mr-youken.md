@@ -39,6 +39,15 @@ MRの要件が膨らむ理由は、三つあります。
 
 三つを合わせると、「領域と製品と施設を決めずに、理想の経験と同じ領域と自社の製品と同じ経験を並べ、認定と形容詞を足す」のが、膨らむ構造です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>MRで要件が膨らむ理由</strong><span>MRの要件が膨らむ理由は、三つあります。</span></li>
+    <li><strong>必須と歓迎を分ける基準</strong><span>基準は、「その要件が無いと、任せる領域と製品と施設とエリアを回せないか」です。</span></li>
+    <li><strong>必須を三つに絞る手順</strong><span>一つ目：採る人に任せる領域と製品と施設とエリアを決める。</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 基準は、「その要件が無いと、任せる領域と製品と施設とエリアを回せないか」です。回せないなら必須、あれば早いなら歓迎です。

@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この四つから、文面の型が決まります。型を示す、条件を隠さない、形容詞を使わない、段階を明示する。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業がスカウトを読まない理由</strong><span>営業の候補者は、スカウトを受け取り慣れています。</span></li>
+    <li><strong>先に決めるのは対象：営業の型で絞る</strong><span>営業では、「相手・売り方・単価と期間・任せる段階」の四つが対象の絞り込みです。</span></li>
+    <li><strong>文面の型：一行目は候補者の型、次に自社の型と条件</strong><span>型の要点は、「三と四を、商材と会社の紹介より前に書く」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 先に決めるのは対象：営業の型で絞る
 
 文面の前に、誰に送るかを決めます。営業では、「相手・売り方・単価と期間・任せる段階」の四つが対象の絞り込みです。

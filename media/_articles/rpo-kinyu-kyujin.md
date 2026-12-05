@@ -50,6 +50,16 @@ serviceProfile: "attraction"
 
 あわせて、裁量がどこにあるかも書きます。手順が決まっている部分と、担当者が工夫できる部分を分けて書くと、規制の多い仕事に慎重な候補者にも、主体的に動きたい候補者にも、判断の材料になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜応募条件・資格・評価の欄で書くこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募条件</strong><span>金融の経験が無くても対象になるか ／ 必須と歓迎を分け、業界経験を歓迎側に置くなら明記する</span></li>
+    <li><strong>資格</strong><span>入社前に資格が要るか、取れなかったらどうなるか ／ 入社後に取る資格、取るまでの支援、取るまでの業務の範囲を書く</span></li>
+    <li><strong>研修</strong><span>業界知識をどこで学ぶか ／ 研修の進め方と、独り立ちまでの段階を書く</span></li>
+    <li><strong>評価</strong><span>数字の目標がどう評価に入るか ／ 目標の種類と、目標以外に評価する項目を書く</span></li>
+  </ul>
+</figure>
+
 ## 応募条件・資格・評価の欄で書くこと
 
 応募条件、資格、評価の三つの欄は、業界の外の候補者が特に注意して読む部分です。ここが曖昧だと、応募をためらう理由になります。次の表は、欄ごとに候補者が気にしていることと、書き方の方向を整理したものです。

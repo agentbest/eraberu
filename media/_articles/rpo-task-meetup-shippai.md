@@ -29,6 +29,16 @@ related: ["rpo-task-meetup-daikou", "rpo-task-meetup-hikitsugi", "rpo-task-meetu
 
 この表で気づいてほしいのは、外部に任せたときの失敗の多くが、契約の範囲と目標の置き方から来ていることです。外部の目標を参加者の人数だけにすると、対象を広げて集めることが合理的になり、終わった後の連絡が契約に含まれていなければ、そこで関わりが切れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜集まった後に起きる失敗を見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>来た人がずれる</strong><span>告知の文面があいまいで、幅広い人が集まる ／ 外部が人数の目標を優先し、対象を広げて集める</span></li>
+    <li><strong>当日が説明だけで終わる</strong><span>登壇の準備に手が回らず、会社紹介を流用する ／ 進行の型が整いすぎて、社員と話す時間が削られる</span></li>
+    <li><strong>申込情報の扱いを誤る</strong><span>申込の一覧を選考の資料に流用する ／ 外部の手元に参加者の情報が残る</span></li>
+    <li><strong>終わった後が途切れる</strong><span>当日の後片付けで連絡が遅れる ／ 外部の契約が当日で終わり、連絡の担当がいない</span></li>
+  </ul>
+</figure>
+
 ## 来た人がずれる失敗
 
 一つ目の失敗は、来てほしい人と来た人がずれることです。告知の文面が「どなたでも歓迎」「気軽に参加」といったあいまいなものだと、関心の幅が広い人が集まり、採用の対象の人の割合が下がります。人数は集まっても、採用につながる人は少ないままです。

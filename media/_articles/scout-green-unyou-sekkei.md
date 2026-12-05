@@ -70,6 +70,16 @@ Greenの運用設計は、送信数の計画から始めると足りません。
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜始める前の一週間で、二週間以内に返せる体制を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>機能の制限</strong><span>アプローチ機能の閲覧が制限され、該当の応募者のみ表示 ／ 返信を毎日確認する担当者を決める</span></li>
+    <li><strong>検索順位</strong><span>表示されている期間中は求人検索の順位が下がり、対応完了の翌日から戻る ／ 面接官の結果連絡の期限を社内で決める</span></li>
+    <li><strong>掲載</strong><span>未対応が続く場合、一時的に掲載を停止する場合がある ／ 担当者が不在のときの代わりを決める</span></li>
+    <li><strong>求人</strong><span>対応しない場合、求人を自動的にクローズする場合があり、クローズするとスカウトを送れない ／ 長く選考が止まる求人の扱いを決める</span></li>
+  </ul>
+</figure>
+
 ## 一か月目は「気になる」だけを毎日回す
 
 体制ができたら、一か月目は無料の手段だけで母集団に触れます。三つのアプローチは、送れる相手も通数も再送の間隔も違います。ヘルプの説明を並べると、次のようになります。

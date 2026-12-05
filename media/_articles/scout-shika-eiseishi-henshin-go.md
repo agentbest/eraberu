@@ -30,6 +30,16 @@ serviceProfile: "scout"
 
 関心に答えずに日程だけを送ると、候補者は「質問を読んでもらえていない」と感じます。答えにくい質問でも、確かめて返す期限を書いて先に一通送ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の中身を読む：何を確かめたくて返信したのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当制・予防</strong><span>資格を生かした仕事ができるか ／ 担当の持ち方と、予防の処置に取る時間</span></li>
+    <li><strong>ブランク・未経験の分野</strong><span>受け入れてもらえるか、ついていけるか ／ 最初の時期に誰が付くか、どこから始めるか</span></li>
+    <li><strong>勤務の曜日・時間</strong><span>今の生活と両立できるか ／ 勤務の組み方の例と、相談できる範囲</span></li>
+    <li><strong>特に質問なし</strong><span>まず話を聞きたい ／ 面談と見学の選択肢と日程の候補</span></li>
+  </ul>
+</figure>
+
 ## 最初の返信は、医院の誰の名前で送るか
 
 スカウトの返信への最初の連絡を、誰の名前で送るかも大切です。院長の名前で送ると、医院として本気で迎えたいという姿勢が伝わります。仕事の中身についての質問なら、衛生士のリーダーの名前で答えると、現場の目から見た具体的な答えとして受け取ってもらえます。

@@ -37,6 +37,15 @@ serviceConfirm_caster: "職種と媒体への対応、対象条件と文面の�
 
 三つは、打ち手が違います。一なら件名と一段落目、二なら文面の中身、三なら対象の選び方。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの原因</strong><span>返信が来ない原因は、三つのどれかです。</span></li>
+    <li><strong>一時間で切り分ける手順</strong><span> 媒体の管理画面で、送った文面が開かれた割合を見る（開封が取れる媒体の場合）。</span></li>
+    <li><strong>原因一「読まれていない」の打ち手</strong><span>読まれていないなら、開く前と、開いた直後を直します。</span></li>
+  </ul>
+</figure>
+
 ## 一時間で切り分ける手順
 
 次の順で、一時間で確認します。

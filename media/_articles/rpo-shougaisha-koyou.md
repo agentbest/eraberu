@@ -42,6 +42,15 @@ serviceConfirm_persoldiverse: "対象業務と要件、代行と選考助言の�
 
 構造の大半は、「数から入って、役割と受け入れを作っていない」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>達成できない構造</strong><span>法定雇用率が達成できないのは、次の構造で起きます。</span></li>
+    <li><strong>最初に整理すること</strong><span>障害者雇用を進めるとき、最初に整理することです。</span></li>
+    <li><strong>役割の作り方</strong><span>「何をしてもらえばよいか分からない」を、役割を作ることで解決します。</span></li>
+  </ul>
+</figure>
+
 ## 最初に整理すること
 
 障害者雇用を進めるとき、最初に整理することです。

@@ -37,6 +37,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作業の時間から1本の単価を組み立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企画</strong><span>誰に向けて、何を伝える記事かを決め、取材の質問を準備する ／ 記事の種類で変わる</span></li>
+    <li><strong>取材</strong><span>社員に話を聞く。写真を撮る場合もある ／ 取材の人数と時間で変わる</span></li>
+    <li><strong>執筆</strong><span>取材の内容を記事にまとめる ／ 文字数と構成で変わる</span></li>
+    <li><strong>確認と修正</strong><span>取材した社員と依頼先の確認を受けて直す ／ 確認する人の数と修正の回数で変わる</span></li>
+  </ul>
+</figure>
+
 ## 文字単価で受けるときの落とし穴
 
 採用広報の記事を文字単価で受けると、次のような落とし穴があります。

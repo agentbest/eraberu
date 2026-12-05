@@ -28,6 +28,16 @@ serviceProfile: "scout"
 
 件名に入れる言葉は、多くても二つまでにします。窓口の種類と時間帯、または窓口の種類と勤務の区切りの組み合わせが基本です。かける電話の仕事は、営業の電話と受け取られて敬遠されることがあるため、「契約中のお客様へのご案内」のように、相手と目的を件名で明らかにすると開封されやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名は窓口の種類で書き分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受ける電話（問い合わせ）</strong><span>扱う内容と時間帯 ／ 「家電の使い方のお問い合わせ窓口、平日日中のご相談」</span></li>
+    <li><strong>受ける電話（注文・予約）</strong><span>扱う商品と勤務の区切り ／ 「通信販売の注文受付、午前のみのお仕事のご案内」</span></li>
+    <li><strong>かける電話（案内）</strong><span>何を案内するかと相手 ／ 「契約中のお客様へのご案内のお電話、夕方からのお仕事」</span></li>
+    <li><strong>メール・チャット</strong><span>対応の手段 ／ 「電話ではなく文字で対応する窓口のご相談」</span></li>
+  </ul>
+</figure>
+
 ## 本文は五つの段落で並べる
 
 本文は、次の順番で五つの段落に分けます。段落ごとの役割を決めておくと、窓口ごとに文面を作り分けるときも、型を崩さずに済みます。

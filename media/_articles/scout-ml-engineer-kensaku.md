@@ -22,6 +22,15 @@ related: ["scout-ml-engineer-bunmen", "scout-ml-engineer-henshin-go", "scout-bac
 
 まず、自社が探しているのがどの層かを決めます。迷う場合は、入社後に最初に任せる仕事を思い浮かべ、その仕事で一番時間を使う工程がどこかを考えます。検証が中心なら研究寄り、本番への組み込みと運用が中心なら実装・運用寄りが、探す対象の中心になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜任せる仕事から検索条件を逆算する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究寄り</strong><span>手法の検証、モデルの設計、論文、精度の改善 ／ 学業の研究だけで、事業の課題に触れていない人</span></li>
+    <li><strong>実装・運用寄り</strong><span>推論、本番環境、再学習、モデルの監視、運用基盤 ／ 一般的なサーバー運用が中心で、モデルに触れていない人</span></li>
+    <li><strong>分析寄り</strong><span>予測モデル、分析、特徴量、効果検証 ／ 集計や可視化が中心で、モデルを作っていない人</span></li>
+  </ul>
+</figure>
+
 ## 任せる仕事から検索条件を逆算する
 
 層が決まったら、その層の人がプロフィールに書きやすい言葉で検索条件を組みます。職種名ではなく、経験の言葉で拾うのがポイントです。下の表は、層ごとに、検索に使いやすい言葉と、混ざりやすい相手の例を並べたものです。

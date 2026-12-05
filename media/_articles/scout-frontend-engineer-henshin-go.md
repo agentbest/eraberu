@@ -59,6 +59,16 @@ related: ["scout-frontend-engineer-bunmen", "scout-frontend-engineer-kensaku", "
 
 選考の負担が事前に分かると、候補者は他社の選考と並べて予定を立てられます。負担を伝えずに選考に進め、課題の段階で驚かせると、そこで辞退されることがあります。選考に進むかどうかは、その場で決めてもらう必要はありません。次に連絡する時期を伝え、候補者に考える時間を渡します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信から選考までの数字を、段階ごとに見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信から面談の日程決定まで</strong><span>返信のうち、日程が決まった割合 ／ 最初の返事の早さと中身、日程の候補の数</span></li>
+    <li><strong>日程決定から面談の実施まで</strong><span>日程が決まったうち、実施できた割合 ／ 面談までの間の連絡、直前の案内</span></li>
+    <li><strong>面談から選考まで</strong><span>面談のうち、選考に進んだ割合 ／ 見せた画面、出た人、課題の負担の伝え方</span></li>
+    <li><strong>選考の途中</strong><span>課題の段階での辞退 ／ 課題の中身と取り組み時間</span></li>
+  </ul>
+</figure>
+
 ## 返信から選考までの数字を、段階ごとに見る
 
 返信から選考までの流れが機能しているかは、段階ごとの数字で確かめます。下の表は、段階ごとに見る数字と、数字が低いときに見直すことを並べたものです。どの段階で候補者が離れているかが分かれば、手を打つ場所が分かります。

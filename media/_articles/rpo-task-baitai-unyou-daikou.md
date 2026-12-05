@@ -47,6 +47,15 @@ serviceConfirm_caster: "媒体への操作対応、原稿と広告変更の承�
 
 八つのうち、一の最終判断と費用、四の実態の確認、五と六の費用と契約、八は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「判断」と「運用」を分ける</strong><span>求人媒体の運用を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「日々の応募確認と連絡」が最も効く工程で、外に出せることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、応募の確認と連絡が当日中にできていないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

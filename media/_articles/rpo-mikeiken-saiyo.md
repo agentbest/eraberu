@@ -41,6 +41,15 @@ serviceConfirm_marugoto: "求人と媒体、採用時の確認事項、原稿と
 
 迷う理由の大半は、「育てる型が無い」ことに集約されます。型があれば、負担も時間も見極めも、見えるものになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>未経験採用に迷う理由</strong><span>未経験採用に迷う理由は、いくつかに分かれます。</span></li>
+    <li><strong>踏み切る前に確認すること</strong><span>未経験採用に踏み切る前に、五つを確認します。</span></li>
+    <li><strong>未経験でも採れる役割と、採れない役割</strong><span>役割によって、未経験から育てられるかどうかが違います。</span></li>
+  </ul>
+</figure>
+
 ## 踏み切る前に確認すること
 
 未経験採用に踏み切る前に、五つを確認します。

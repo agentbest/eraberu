@@ -20,6 +20,15 @@ related: ["rpo-naibu-kansa-casual", "rpo-naibu-kansa-mensetsu", "rpo-naibu-kansa
 
 「業務全般」と書くと、書き手は広く任せたいという意味を込めているつもりでも、読み手には「何をするかが決まっていない」と映ることがあります。経験者ほど、決まっていない求人には慎重になります。仕組みを作る経験を積みたい人も、決まった手順で深く監査したい人も、自分に合うかを判断できないからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が比べている三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報告先</strong><span>誰に報告し、誰から独立した立場か ／ 社長に直接報告し、監査役とも定期的に情報を共有する</span></li>
+    <li><strong>監査の範囲</strong><span>どの業務・拠点・領域を見るか ／ 本社の管理部門と国内の営業拠点の業務監査が中心。子会社は今後対象に加える予定</span></li>
+    <li><strong>会社の局面</strong><span>立ち上げか、補充か、拡大か ／ 監査の担当は現在一名。二人目として計画づくりから一緒に担う</span></li>
+  </ul>
+</figure>
+
 ## 候補者が比べている三つの情報
 
 内部監査の候補者が求人を比べるときに重く見る情報は、次の三つに集約できます。

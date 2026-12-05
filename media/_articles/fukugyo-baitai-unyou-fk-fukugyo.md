@@ -27,6 +27,16 @@ related: ["fukugyo-baitai-unyou-fk-hajimekata", "fukugyo-baitai-unyou-fk-shigoto
 
 止まりやすいのは、「原稿の作成と更新」で受けたのに、応募が来たあとの連絡も頼まれるようになり、稼働が読めなくなるときです。応募の受け付けは毎日の対応になるので、範囲に含めるかどうかを最初に決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運用代行の案件の四つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原稿の作成と更新</strong><span>現場の話を聞いて原稿を書き、反応を見て書き直す ／ 労働条件の確定と掲載の承認 ／ 聞き取りと書き直しに時間を使う</span></li>
+    <li><strong>応募の受け付けと一次対応</strong><span>応募の確認、お礼と日程の連絡、書類の取りまとめ ／ 合否の判断 ／ 平日の日中に短い対応が繰り返し要る</span></li>
+    <li><strong>効果の集計と見直し</strong><span>閲覧・応募・面接・採用の数を媒体と職種で集め、直す点を提案する ／ 費用の配分の決定 ／ 月に一度程度のまとまった作業になる</span></li>
+    <li><strong>媒体の選び直しと立ち上げ</strong><span>採用したい人に合う媒体を比べ、新しい媒体で掲載を始める ／ 媒体との契約と費用の決定 ／ 期間が区切られている。比べる材料づくりが中心</span></li>
+  </ul>
+</figure>
+
 ## 求められる経験を棚卸しする
 
 依頼側が見ているのは、「どの媒体を使ったことがあるか」だけではありません。媒体の画面の操作は慣れれば誰でもできるため、それより、掲載の結果を見て直した経験が問われます。社内の経験を次の四つに分けて書き出します。

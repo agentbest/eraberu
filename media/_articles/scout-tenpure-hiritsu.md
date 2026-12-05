@@ -85,6 +85,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 型の作り方の要点は、「役割ごとに一つ、事実から作り、日付を入れる」ことです。型は「使い回すもの」ですが、「古くなるもの」でもあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜個別にする段の深さ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>段階一</strong><span>経歴の一つに触れ、役割との対応を一文 ／ 二割ほど</span></li>
+    <li><strong>段階二</strong><span>経歴の中身に触れる ／ 二〜三割</span></li>
+    <li><strong>段階三</strong><span>経歴と自社の課題の対応を具体的に ／ 三割ほど</span></li>
+    <li><strong>段階四</strong><span>相手の発信や実績に触れ、経営者の言葉で ／ 三〜四割（二〜三段落目も一部書き換えることがある）</span></li>
+  </ul>
+</figure>
+
 ## 個別にする段の深さ
 
 一段落目（と件名の経歴の部分）の「個別」には、深さがあります。深さの段階は[パーソナライズはどこまでやるべきか](/media/scout-personalize/)に書いた四段階です。

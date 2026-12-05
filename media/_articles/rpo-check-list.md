@@ -45,6 +45,15 @@ serviceCheckedAt: "2026-11-09"
 
 自社と委託先それぞれの回答・判断の目安、不在時と期限超過時の連絡を決めます。進まない原因を自社だけに決めず、どの工程で何の確認を待つか記録します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>第一段階：自社の準備</strong><span>見積もりを取る前に決めておくことです。</span></li>
+    <li><strong>第二段階：見積もり</strong><span>各社に同じ依頼文を渡したか（工程・稼働量・社内に残す業務・期間）</span></li>
+    <li><strong>第三段階：商談</strong><span>立ち上げの一か月で何をどこまで進めるか</span></li>
+  </ul>
+</figure>
+
 ## 第二段階：見積もり
 
 - 各社に**同じ依頼文**を渡したか（工程・稼働量・社内に残す業務・期間）

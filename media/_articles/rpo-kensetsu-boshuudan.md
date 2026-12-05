@@ -30,6 +30,16 @@ serviceProfile: "attraction"
 
 職種ごとの細かい探し方は、[施工管理の母集団形成](/media/rpo-sekou-kanri-boshuudan/)や[土木施工の母集団形成](/media/rpo-doboku-sekou-boshuudan/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者を四つの層に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一つ目</strong><span>あり ／ あり ／ 建設に強い紹介会社、資格で絞ったスカウト</span></li>
+    <li><strong>二つ目</strong><span>なし ／ あり ／ 現場の補助や技能職からの転身、資格取得の支援を打ち出す</span></li>
+    <li><strong>三つ目</strong><span>なし ／ 近い経験あり ／ 設備の保守、工場の工程管理、不動産の管理などからの転身</span></li>
+    <li><strong>四つ目</strong><span>なし ／ なし ／ 第二新卒、異業種の若手、未経験可の求人</span></li>
+  </ul>
+</figure>
+
 ## 層を広げる順番を決める分岐
 
 どの層まで広げるかは、募集している仕事の中身と、社内で教えられる体制によって決まります。次のような順番で確かめていくと、判断しやすくなります。

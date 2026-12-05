@@ -46,6 +46,15 @@ ATSにかかる費用は、次の二つに分けて考えてください。
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>利用料と運用の手間を分ける</strong><span>ATSにかかる費用は、次の二つに分けて考えてください。</span></li>
+    <li><strong>運用を工程に分ける</strong><span>ATSの運用は、次の工程に分けられます。</span></li>
+    <li><strong>個人情報の安全管理と委託先の監督</strong><span>ATSには、候補者の氏名や連絡先、経歴、選考の評価など、多くの個人情報がまとまって入っています。</span></li>
+  </ul>
+</figure>
+
 ## 運用を工程に分ける
 
 ATSの運用は、次の工程に分けられます。

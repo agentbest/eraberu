@@ -22,6 +22,15 @@ related: ["rpo-shanai-se-agent", "rpo-shanai-se-casual", "rpo-shanai-se-hiyou", 
 
 二つ目は、運用のルールが文書になっていない場面です。アカウントの作り方、端末の配り方、例外を認める基準などが前任者や上司の記憶に頼っていると、新しい人は一つずつ聞いて回ることになります。三つ目は、業務部門の誰が何を知っているかが分からない場面です。社内SEは業務部門の相談を受ける立場ですが、入社直後はどの部署の誰に聞けば業務の事情が分かるのかを知りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内SEの立ち上がりで止まりやすいところ</strong><span>社内SEの仕事は、会社ごとの事情に強く結びついています。</span></li>
+    <li><strong>採用の段階で決めておく三つのこと</strong><span>受け入れの準備は、内定を出してから考え始めると間に合わないことがあります。</span></li>
+    <li><strong>入社前に用意しておくもの</strong><span>採用の段階で決めた三つをもとに、入社前に用意するものを整えます。</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 受け入れの準備は、内定を出してから考え始めると間に合わないことがあります。採用要件を決める段階で、次の三つを決めておきます。

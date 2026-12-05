@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 この違いは良し悪しではなく、自社の工場で入社後に担う仕事と、どれだけ重なるかの問題です。面接の目的は、候補者の経験と自社の仕事の重なりと、重ならない部分をどう補えるかを確かめることにあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの観点に絞って質問を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業の範囲</strong><span>どの作業を一人で最後まで任されていたか ／ 直近の車検の整備で、受け付けから引き渡しまでのどこを担当していましたか</span></li>
+    <li><strong>故障の探し方</strong><span>原因の当たりのつけ方と、確かめる順番 ／ 最近、原因が分かりにくかった故障を一つ挙げて、どう探したかを教えてください</span></li>
+    <li><strong>仕事の進め方</strong><span>段取り、記録、周りとのやりとり ／ 一日に何台かの車を抱えているとき、どういう順番で手をつけますか</span></li>
+  </ul>
+</figure>
+
 ## 三つの観点に絞って質問を作る
 
 面接で確かめたいことを並べ始めると、項目はいくらでも増えます。限られた時間で確かめるために、観点を三つに絞ります。

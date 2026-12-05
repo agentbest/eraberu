@@ -29,6 +29,16 @@ related: ["rpo-kouhou-pr-casual", "rpo-kouhou-pr-agent", "rpo-kouhou-pr-boshuuda
 
 四つ目の期待の大きさは、見落とされやすい迷いです。経営者の期待が大きいことは悪いことではありませんが、期待が抽象的なまま大きいと、候補者は「何をもって成果とされるのか」が分からず、入社後に責められることを心配します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜広報の候補者が内定の段階で迷うこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者との距離</strong><span>経営者と話すのが最終面接の短い時間だけ ／ 選考の早い段階で経営者と話す場を設ける</span></li>
+    <li><strong>一人で抱える不安</strong><span>支える仕組みの話が出ない ／ 社内の協力の窓口と、外部の支えを示す</span></li>
+    <li><strong>発信の自由度</strong><span>「お任せします」とだけ言われる ／ 発信の内容を誰と、どう決めるかを伝える</span></li>
+    <li><strong>期待の大きさ</strong><span>「会社を有名にしてほしい」と言われる ／ 最初の一年の重心と、成果の見方を話す</span></li>
+  </ul>
+</figure>
+
 ## 選考の早い段階で、経営者と話す場を設ける
 
 広報の選考では、経営者が最終面接で初めて候補者と会う流れになりがちです。しかし広報の候補者にとっては、経営者との相性が入社を決める大きな要因です。選考の早い段階、たとえば一次面接の後に、経営者と候補者が話す場を設けます。

@@ -42,6 +42,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 送り分けの基本は、「候補者が誰から声をかけられたいか」で決めることです。幹部候補は経営者から、専門職は現場の責任者から、条件を先に知りたい層は採用担当から。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜名義ごとの効く相手</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者</strong><span>幹部候補、経営に近い役割、小さな会社を考えている人 ／ 実務職、経営者との距離を求めない人</span></li>
+    <li><strong>現場の責任者</strong><span>一緒に働く人を見て決める層、専門職、管理職 ／ 会社の全体像を先に知りたい人</span></li>
+    <li><strong>採用担当</strong><span>選考の流れや条件を先に知りたい層、幅広い職種 ／ 「誰と働くか」で決める層</span></li>
+    <li><strong>代行の担当者</strong><span>会社の外の視点で役割を説明されることに抵抗が無い層 ／ 「会社の人から直接」を求める層</span></li>
+  </ul>
+</figure>
+
 ## 送り分けの設計
 
 名義を送り分けるなら、次を決めます。

@@ -61,6 +61,16 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜1.01倍という「均衡」の中身は、二つの逆向きの市場</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新規求人数</strong><span>8,716人 ／ 336人減（3.7％減） ／ 2か月振りに減</span></li>
+    <li><strong>月間有効求人数</strong><span>23,389人 ／ 1,153人減（4.7％減） ／ 33か月連続で減</span></li>
+    <li><strong>新規求職者数</strong><span>5,319人 ／ 389人増（7.9％増） ／ 2か月連続で増加</span></li>
+    <li><strong>月間有効求職者数</strong><span>23,539人 ／ 1,133人増（5.1％増） ／ 8か月連続で増加</span></li>
+  </ul>
+</figure>
+
 ## パートは求人が減り、求職者が増えている――頼むのは条件と選考
 
 パートの市場は、需給が緩む方向にはっきり動いています。新規求人は10.6％減、月間有効求人は33か月連続で減り、新規求職者は6.0％増えました。求人が減って求職者が増えているので、パート採用を検討している企業にとっては、募集が集まりやすい局面と読めます。

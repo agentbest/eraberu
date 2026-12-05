@@ -20,6 +20,16 @@ related: ["fukugyo-kigyou-keiei-fukugyo", "fukugyo-kigyou-keiei-hajimekata", "fu
 
 経営者や役員の経験がある人は、この状態を自分の経験として知っています。提案の最初に、依頼主が抱えていそうな判断を一文で言い当てると、依頼主は「この人は自分と同じ立場で迷ったことがある」と受け取ります。肩書きを書かなくても、経営の経験はここで伝わります。言い当てる内容は、依頼主の内情を知らない段階なので、「〜という判断で迷われているとお見受けしました」のように仮説として書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜判断ごとに、そろえる材料を示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>幹部を外から採るか、社内で育てるか</strong><span>必要な役割の整理と、社内で担えそうな範囲の見立て ／ どちらで進めるか</span></li>
+    <li><strong>幹部にどこまでの条件を出すか</strong><span>役割に対して期待することと、譲れる条件の整理 ／ 提示する条件</span></li>
+    <li><strong>誰に何を任せるか</strong><span>事業の段階に合わせた役割と決める範囲の案 ／ 任せる人と範囲</span></li>
+    <li><strong>最終面接で何を見ればよいか</strong><span>役割に照らして確かめる項目の一覧 ／ 採るかどうか</span></li>
+  </ul>
+</figure>
+
 ## 判断ごとに、そろえる材料を示す
 
 判断を言い当てたら、その判断に必要な材料を、自分がそろえると書きます。経営の経験がある人の強みは、判断に何が要るかを知っていることです。提案では、判断を代わりに下すのではなく、材料をそろえる役であることをはっきりさせます。

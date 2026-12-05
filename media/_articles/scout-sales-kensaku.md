@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「営業経験があれば」で型を決めないときです。新規の法人営業と既存の個人営業は、別の職種と考えます。決め方は[営業の採用要件の作り方](/media/rpo-sales-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「自社の営業の型」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手</strong><span>経営者に売ってきた人と、担当部門に売ってきた人は、商談の進め方が違う</span></li>
+    <li><strong>売り方</strong><span>新規の開拓と既存の深耕は、必要な力が違う。訪問と電話も違う</span></li>
+    <li><strong>単価と期間</strong><span>大きく長い商談を回した人と、小さく速い商談を数でこなした人は、動き方が違う</span></li>
+    <li><strong>段階</strong><span>型を作った人と、型の中で数を伸ばした人は、向く場面が違う</span></li>
+  </ul>
+</figure>
+
 ## 業界や年数ではなく型で組む
 
 条件に入れるのは、業界や年数ではなく、要件の必須に当たる型です。業界は「または」で隣の業界まで含めるか、入れずにプロフィールの言葉で読みます。

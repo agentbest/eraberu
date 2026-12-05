@@ -40,6 +40,16 @@ serviceConfirm_caster: "対象工程の記録、数値の集計元、報告と�
 
 **現実的な形は、実務用の詳しいレポートを一つ作ってもらい、他は自社で要約すること**です。経営向けの資料に必要なのは、採用人数の進捗、費用の累計、残りの見込み。**これらは実務用のレポートから抜き出せます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜誰が何を判断するかから決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運用の担当者</strong><span>次の一手（条件、文面、配分） ／ 工程ごとの数字 ／ 月次</span></li>
+    <li><strong>部門長</strong><span>採用の進捗、体制の是非 ／ 職種ごとの進捗と費用 ／ 月次または四半期</span></li>
+    <li><strong>経営</strong><span>予算の消化、計画との差 ／ 総額と人数 ／ 四半期</span></li>
+    <li><strong>経理</strong><span>請求の確認 ／ 稼働の内訳と実費 ／ 月次</span></li>
+  </ul>
+</figure>
+
 ## 頻度の決め方
 
 **月次を基本にする**。稼働の内訳と成果物の量は、月ごとに出してもらいます。**請求の確認にも使うため、月次が自然です**。

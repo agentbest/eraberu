@@ -29,6 +29,16 @@ serviceProfile: "process"
 
 在職中の候補者が多いため、平日の夜や昼休みの時間帯、オンラインでの面談も選べるようにします。面談の案内では、選考ではないこと、準備が不要であること、当日に出る人とその役割を伝えます。候補者から事前に質問を受け付けると、聞きにくい質問も文面なら送りやすいと感じる人がいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の題材は一か月の業務の流れ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>月初</strong><span>締めの作業の流れ、各部署からの資料の集まり方 ／ 締めの段取りと他部署との関わり</span></li>
+    <li><strong>月の中旬</strong><span>日々の処理、改善に取り組んでいる業務 ／ 落ち着いた時期の働き方、改善の余地</span></li>
+    <li><strong>月末</strong><span>支払いの準備、締めに向けた確認 ／ 忙しさの波と、その時期の働き方</span></li>
+    <li><strong>決算期</strong><span>会計事務所や監査とのやり取り、年次の作業 ／ 一年の中での負荷の大きい時期</span></li>
+  </ul>
+</figure>
+
 ## 面談の題材は一か月の業務の流れ
 
 経理の候補者に会社を具体的に知ってもらうには、一か月の業務の流れを題材にするのが効果的です。月初から月末まで、経理の担当者が何をしているかを、締めの日程に沿って話します。

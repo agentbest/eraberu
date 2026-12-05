@@ -30,6 +30,15 @@ related: ["fukugyo-burnout", "fukugyo-choki", "fukugyo-ryouritsu", "fukugyo-tsuk
 
 理由の要点は、「案件が途切れたときが休み」という考え方が、休みを消していることです。案件が途切れたときは、次を探す時期で、不安もあり、休めません。休みは、案件があるときに、案件と別に取るものです。案件と休みを分けて置くには、休みを先に決めるしかありません。稼働の上限は[週何時間から受けられるか](/media/fukugyo-kadou-jikan/)に、途切れたときの動き方は[次の案件につなげる](/media/fukugyo-tsugi-e/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの休み</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、週の休み</strong><span>週に一日は、副業に触れない日。端末も開かない ／ 曜日で固定する。本業の休みと重ねてもよいが、その日は副業もしない ／ 週に一度も頭が切り替わらず、疲れが溜まる</span></li>
+    <li><strong>二、年の休み</strong><span>年に数回、数週間、副業を止める。家族の長期休暇、自分の休養 ／ 年の初めに、時期を決めてカレンダーに入れる。案件の区切りをその前に置く ／ 年に一度も止まらず、燃え尽きる</span></li>
+    <li><strong>三、案件の間の休み</strong><span>一件が終わって次が始まるまでの、数日から一週間 ／ 終わった直後に次を始めない。振り返りと休みを置く ／ 案件が連続し、振り返りもなく、同じ失敗を繰り返す</span></li>
+  </ul>
+</figure>
+
 ## 三つの休み
 
 副業の休みは、三つに分けて設計します。

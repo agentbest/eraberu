@@ -41,6 +41,15 @@ serviceConfirm_caster: "案内資料と回答方針、社内確認が必要な�
 
 口コミの評価は、候補者の判断の材料の一つです。材料を消すことはできませんが、材料の読み方を変えることはできます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>口コミの評価が低い会社で起きていること</strong><span>口コミの評価が低い会社では、次のことが起きています。</span></li>
+    <li><strong>書き込みの中身を分ける</strong><span>最初に、自社の口コミを全部読み、中身を分けます。</span></li>
+    <li><strong>直せるものを直す</strong><span>「事実で、いまも続いていて、直せるもの」は、直します。</span></li>
+  </ul>
+</figure>
+
 ## 書き込みの中身を分ける
 
 最初に、自社の口コミを全部読み、中身を分けます。

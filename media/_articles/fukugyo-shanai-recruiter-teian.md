@@ -20,6 +20,16 @@ related: ["fukugyo-shanai-recruiter-fukugyo", "fukugyo-shanai-recruiter-hajimeka
 
 たとえば案件の説明に「応募はあるが、面接まで進む人が少ない」と書かれていれば、「書類選考の結果の連絡から、面接の日程が決まるまでの間で候補者が離れている可能性があると考えました」と書き出します。断定ではなく、確かめたい仮説として書くのがよいでしょう。依頼主の言葉を言い換え、具体的な工程の名前を付けるだけで、「この人は社内で採用を回してきた人だ」と伝わります。経歴は、そのあとに一、二行で添えれば十分です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見立ての根拠を、工程の言葉で示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募が少ない</strong><span>求人の見え方、掲載している場所 ／ 求人票と掲載先の一覧</span></li>
+    <li><strong>面接に進む人が少ない</strong><span>書類の結果連絡から日程確定まで ／ 連絡の文面と、日程が決まるまでの日数の目安</span></li>
+    <li><strong>面接で落ちる人が多い</strong><span>要件と面接の評価基準のずれ ／ 要件の書面と面接の評価表</span></li>
+    <li><strong>内定を辞退される</strong><span>内定通知から承諾までの連絡 ／ 内定後に送っている連絡と、その間隔</span></li>
+  </ul>
+</figure>
+
 ## 見立ての根拠を、工程の言葉で示す
 
 書き出しで示した仮説に、なぜそう考えたかの根拠を添えます。社内リクルーターの強みは、工程ごとに何を見れば詰まりが分かるかを知っていることです。提案の中で、自分が確かめたい項目を工程の言葉で並べると、依頼主は進め方を想像しやすくなります。

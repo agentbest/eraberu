@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **この四つのうち、実務に効くのは立ち上げの重複と担当者の安定性**です。単価の差より、こちらのほうが結果に響くことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>下がるもの</strong><span>稼働枠を長く押さえられるぶん、代行側は原価を平準化できます。</span></li>
+    <li><strong>手放すもの</strong><span>採用が止まっても、募集職種がなくなっても、契約は残ります。</span></li>
+    <li><strong>見直し条項とセットにする</strong><span>年間契約を受け入れる代わりに、期間の途中に見直しの区切りを置く形が実務的です。</span></li>
+  </ul>
+</figure>
+
 ## 手放すもの
 
 **止めるタイミングの自由度**。採用が止まっても、募集職種がなくなっても、契約は残ります。期間の途中で解約するなら、残存期間の扱いを確認する必要があります。

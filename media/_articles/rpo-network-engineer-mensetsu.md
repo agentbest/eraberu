@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 面接では、言葉の範囲を問い直すのではなく、具体的な一つの案件について、本人が何を決め、何を任され、何を誰に相談したかを聞きます。そうすると、段階と立場が自然に見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一つの案件を、前・中・後に分けて聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業の前</strong><span>構成や機器はどう決まったか。自分が意見を出した点はあるか ／ 設計への関わりの深さ</span></li>
+    <li><strong>作業中</strong><span>予定どおりに進まなかったことは何か。そのときどうしたか ／ 判断を任されていた範囲</span></li>
+    <li><strong>作業の後</strong><span>引き渡しや運用への移し方で工夫したことは何か ／ 運用を考えた作り方をしているか</span></li>
+  </ul>
+</figure>
+
 ## 一つの案件を、前・中・後に分けて聞く
 
 面接の中心の質問として、候補者に印象に残っている案件を一つ選んでもらいます。そのうえで、作業の前、作業中、作業の後に分けて聞きます。それぞれの時期で聞く質問と、答えから見ることを整理すると次のとおりです。

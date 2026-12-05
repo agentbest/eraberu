@@ -29,6 +29,16 @@ related: ["rpo-kenchiku-sekkei-agent", "rpo-kenchiku-sekkei-casual", "rpo-kenchi
 
 二つ目の今の案件は、設計者の責任感から生じる迷いです。担当している建物の設計や監理を途中で離れることに後ろめたさを感じ、今の事務所からも同じ点で引き止められます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜設計者が内定の後に迷う理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当の見通し</strong><span>どんな用途の、どの段階の案件に入るのか分からない ／ 入社後に担当しそうな案件と段階を具体的に伝える</span></li>
+    <li><strong>今の案件</strong><span>担当している案件を途中で離れたくない ／ 案件の区切りを聞き、入社の時期を相談する</span></li>
+    <li><strong>他社との比較</strong><span>他社のほうが関われる段階が広い、条件が良い ／ 重視する点を早めに聞き、自社の情報を補う</span></li>
+    <li><strong>働き方</strong><span>提出前の忙しさや在宅勤務の扱いが分からない ／ 実態を内定の前に伝える</span></li>
+  </ul>
+</figure>
+
 ## 選考の回ごとに確かめておくこと
 
 辞退を減らすには、内定を出す前の選考の中で、候補者が迷いそうな点を聞き出して答えておくことが大切です。

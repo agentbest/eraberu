@@ -29,6 +29,15 @@ related: ["fukugyo-daimei", "fukugyo-kouhosha-taiou", "fukugyo-1nenme", "fukugyo
 
 構造の要点は、「副業の人の推測や印象が、会社の事実として残る」ことです。副業の人は社内の実態を限られた範囲でしか知らず、推測で答えることになります。推測が候補者には事実になり、事実と違えば会社の責任になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>言葉が約束になる構造</strong><span>副業の人の一言が、会社の約束になる構造を整理します。</span></li>
+    <li><strong>会社の代表として話す場面</strong><span>副業の人が会社の代表として話すことになる場面を整理します。</span></li>
+    <li><strong>話してよいこと一覧の作り方</strong><span>依頼側と作る「話してよいこと一覧」の型を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 会社の代表として話す場面
 
 副業の人が会社の代表として話すことになる場面を整理します。

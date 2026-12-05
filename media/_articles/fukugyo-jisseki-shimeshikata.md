@@ -30,6 +30,15 @@ related: ["fukugyo-shokumu-keirekisho", "fukugyo-portfolio", "fukugyo-agent-keik
 
 伝わる実績は、「依頼側の課題に似た課題を、こう解いて、こう変わった」の形です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>実績が伝わらない理由</strong><span>実績を伝えても響かないのは、次の理由です。</span></li>
+    <li><strong>示し方の型：課題・打ち手・変化</strong><span>「返信率が低く、面談が組めなかった」「面接の評価が面談者ごとに割れて、決まらなかった」「入社後の早期離職が続いていた」。</span></li>
+    <li><strong>数字の扱い</strong><span>実績の数字は、扱い方で伝わり方が変わります。</span></li>
+  </ul>
+</figure>
+
 ## 示し方の型：課題・打ち手・変化
 
 実績は、次の三つの要素で示します。

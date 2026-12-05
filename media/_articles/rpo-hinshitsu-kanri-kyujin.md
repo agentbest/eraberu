@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 三つ目は、働き方です。工場が交替勤務で動いている場合、品質管理の担当者も夜勤や休日の対応があるのか。顧客からの苦情があったとき、顧客先へ出向くことがあるのか。こうした点は、生活に直結するため、応募の判断に大きく影響します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事の中身は「一日の流れ」と「扱うもの」で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の中心</strong><span>品質管理業務全般 ／ 工程内不良の原因調査と再発防止が中心</span></li>
+    <li><strong>扱う製品</strong><span>当社製品 ／ 自動車向けの樹脂成形部品</span></li>
+    <li><strong>使う道具</strong><span>各種測定機器 ／ 寸法測定と外観検査が中心</span></li>
+    <li><strong>関わる相手</strong><span>社内外の関係者 ／ 製造現場、生産技術、顧客の品質担当</span></li>
+  </ul>
+</figure>
+
 ## 仕事の中身は「一日の流れ」と「扱うもの」で書く
 
 仕事の中身は、業務の名前を並べるだけでなく、一日や一週間の流れで書くと伝わりやすくなります。たとえば「朝は前日の検査結果を確認し、工程内で異常があれば製造の担当者と原因を調べます。午後は顧客への報告書の作成や、仕入先から届いた部品の受入判定を行います」のように書きます。

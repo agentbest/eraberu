@@ -30,6 +30,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 七つの要点は、「不安の元の多くは、本業の仕組みに頼っていた部分」ということです。本業では、権限も関係も情報の管理も、会社の仕組みがあった。副業では、その部分を自分の型で作ります。型ができれば、経験は通用します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>七つの不安と、その正体</strong><span>初案件で出る不安を七つに分け、それぞれ何が不安の元になっているかを整理します。</span></li>
+    <li><strong>それぞれの備え方</strong><span>七つの不安に対する備えを、型として整理します。</span></li>
+    <li><strong>不安が出る時期</strong><span>時期ごとに、どの不安が出やすいかと、そのときの備えを整理します。</span></li>
+  </ul>
+</figure>
+
 ## それぞれの備え方
 
 七つの不安に対する備えを、型として整理します。

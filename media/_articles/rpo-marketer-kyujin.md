@@ -31,6 +31,16 @@ serviceProfile: "operations"
 
 決められる範囲を書くときは、上司や経営との関係も書きます。施策の判断を本人に任せるのか、案をつくって上司が決めるのか。どちらが良いということではなく、実態に合わせて書くことが、入社後のすれ違いを防ぎます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜今のマーケティングの状況を書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>体制</strong><span>社内のマーケティングの担当者の役割の分け方、代理店や制作会社の使い方 ／ 人数より、誰が何を担っているかを書く</span></li>
+    <li><strong>取り組んでいる施策</strong><span>今力を入れている施策と、これから始めたい施策 ／ 理想の姿ではなく、今の状況を書く</span></li>
+    <li><strong>営業との関係</strong><span>見込み客の渡し方、営業と話し合う場の有無 ／ 連携がまだ弱いなら、それも書く</span></li>
+    <li><strong>事業の段階</strong><span>立ち上げの段階か、既にある仕組みを伸ばす段階か ／ 段階によって求める人が変わることを意識する</span></li>
+  </ul>
+</figure>
+
 ## 今のマーケティングの状況を書く
 
 マーケターの候補者にとって、今のマーケティングの状況は、入社後に何ができるかを判断する大きな材料です。状況を正直に書くと、その状況に合う候補者が応募しやすくなります。

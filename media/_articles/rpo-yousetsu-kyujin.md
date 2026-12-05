@@ -21,6 +21,16 @@ serviceProfile: "attraction"
 
 たとえば「建築鉄骨の溶接（半自動）」「ステンレス製の食品機械の溶接（TIG）」「産業機械のフレームの製缶溶接」のように、製品と方法を入れると、経験者は自分の経験と重なるかが一目で分かります。媒体によって職種名に使える文字数が違うため、入りきらない場合は、製品か方法のどちらか一つを優先します。どちらを優先するかは、自社の溶接で候補者が特に気にする点はどちらかで決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事内容は、製品・方法・材質・姿勢で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作る製品</strong><span>金属製品の製造 ／ 工場の設備の架台や搬送装置のフレーム</span></li>
+    <li><strong>溶接の方法</strong><span>溶接作業 ／ 半自動が中心、一部の製品でTIG</span></li>
+    <li><strong>材質と厚さ</strong><span>鉄など ／ 鉄が中心、厚めの板が多い、ステンレスは一部</span></li>
+    <li><strong>姿勢と段取り</strong><span>図面に基づく作業 ／ 下向きが中心、図面を見て仮付けから自分で行う</span></li>
+  </ul>
+</figure>
+
 ## 仕事内容は、製品・方法・材質・姿勢で書く
 
 仕事内容の欄には、溶接の中身を四つの要素で書きます。経験者は、この四つを見て、自分の腕が生きるかどうかを判断します。

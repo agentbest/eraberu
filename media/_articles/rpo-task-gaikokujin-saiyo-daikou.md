@@ -47,6 +47,15 @@ serviceConfirm_worlding: "対象職種と採用ルート、専門家の担当と
 
 八つのうち、一の決定、二と五の専門家への確認、三と六の決定、五の判定、六の部署の指名は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決める・確認する」と「型を作り回す」を分ける</strong><span>外国人採用の実務を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「在留資格の確認」が専門家の側にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、採る決定はしたが、在留資格の確認をどこに頼めばよいか分からず止まっているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

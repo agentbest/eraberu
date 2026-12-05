@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「再送」という言葉で考えていることです。新しい一通として考えると、書けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>空けた後の再送が書けない構造</strong><span>時間を空けた再送が書けない、または書いても返信が来ないのは、次の構造で起きます。</span></li>
+    <li><strong>再送してよい相手の条件</strong><span>時間を空けた再送は、誰にでも送るものではありません。</span></li>
+    <li><strong>新しい理由の作り方</strong><span>時間を空けた再送の先頭に置く、「新しい理由」です。</span></li>
+  </ul>
+</figure>
+
 ## 再送してよい相手の条件
 
 時間を空けた再送は、誰にでも送るものではありません。条件で分けます。

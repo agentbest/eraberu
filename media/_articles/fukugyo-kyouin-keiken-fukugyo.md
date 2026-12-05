@@ -27,6 +27,16 @@ related: ["fukugyo-kyouin-keiken-hajimekata", "fukugyo-kyouin-keiken-teian", "fu
 
 表から読み取ってほしいのは、教員の経験が最も生きるのは、採用の入口より、入社後に人を育てる工程だという点です。企業の研修は、教える内容から組み立てられることが多く、受ける人が何をできるようになるかから逆算されていないことがあります。教員として「この授業の後に生徒が何をできるようになるか」から組み立ててきた人は、その組み立て方をそのまま持ち込めます。研修の設計の型は[研修を設計する](/media/fukugyo-skill-kensyu/)に、面談の型は[1on1を設計する](/media/fukugyo-skill-1on1/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜教員の経験のうち、人事の副業で売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>授業の計画を立ててきた</strong><span>新人研修や管理職研修の、目標と順番の設計 ／ 研修が講義の寄せ集めになっている</span></li>
+    <li><strong>生徒や保護者と面談してきた</strong><span>一対一の面談の進め方と、記録の型づくり ／ 上司の面談が雑談で終わる</span></li>
+    <li><strong>成績の基準を決めて評価してきた</strong><span>評価の観点と段階を言葉にした基準表づくり ／ 評価が上司の印象で決まる</span></li>
+    <li><strong>進路の相談に乗ってきた</strong><span>新卒採用で、学生が何に迷うかを踏まえた説明会や面接の設計 ／ 学生に会社の魅力が伝わらない</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 教員経験者が売りにくいのは、企業の採用の実務を経験していないこと、企業の言葉や数字の感覚に慣れていないこと、そして「先生」として教える姿勢が、大人の社員には合わない場面があることです。

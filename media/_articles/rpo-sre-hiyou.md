@@ -49,6 +49,15 @@ SREは比較的新しい職種名で、会社によって指している仕事�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜SREという職種名の幅</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運用の自動化・改善</strong><span>手作業の運用を自動化し、監視や障害対応の仕組みを整える ／ インフラエンジニアからの転向が多い</span></li>
+    <li><strong>信頼性の目標づくり</strong><span>サービスの信頼性の目標を決め、開発チームと優先順位を調整する ／ 開発とインフラの両方の経験がある人</span></li>
+    <li><strong>プラットフォームの構築</strong><span>開発者が使う基盤やツールを作り、開発の生産性を上げる ／ ソフトウェア開発の経験が深い人</span></li>
+  </ul>
+</figure>
+
 ## 今かかっている時間から逆算する
 
 SREを採りたい会社では、多くの場合、その仕事を今は誰かが兼務しています。払える額の手がかりは、その兼務にかかっている時間です。

@@ -77,6 +77,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜その場で送るかの基準</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>その場で送る</strong><span>保存した検索の「外せない一つ」を満たし、「経歴の特徴」に近く、送ってはいけない相手ではない ／ 一段落目だけ個別の型で、その日の送信の時間帯に送る</span></li>
+    <li><strong>保留にする</strong><span>外せない一つは満たすが、経歴の特徴から遠い。または、要件との照合に時間が要る ／ 保留の一覧に入れ、週次の送信で通常の型で送る。数日以内</span></li>
+    <li><strong>送らない</strong><span>外せない一つを満たさない。送ってはいけない相手。活動の状態が新着に見えるだけで、実際は動いていない ／ 記録に「見たが送らない」と理由を残す</span></li>
+  </ul>
+</figure>
+
 ## その場で送るかの基準
 
 新着を見て、その場で送るか、保留にするか、送らないかを決める基準です。迷わないために、三つに分けます。

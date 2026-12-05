@@ -45,6 +45,15 @@ serviceConfirm_caster: "対象の管理環境、日程と連絡・入力の範�
 
 七つのうち、一の決定、四の語る部分、六の判断、七の決まりは会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「語る」と「回す」を分ける</strong><span>カジュアル面談を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「面談で会社の話を語る」が会社の側にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、スカウトの返信が来ても、面談の設定までに日数がかかっているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

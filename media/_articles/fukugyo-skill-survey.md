@@ -105,6 +105,16 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-engagement", "fukugyo-skill-exit-
 
 「一つ決める」は、[課題を構造化する](/media/fukugyo-kouzou-ka/)と同じで、複数を同時に直すとどれが効いたか分かりません。決めた一つを動かす型は[エンゲージメント施策を作る](/media/fukugyo-skill-engagement/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜回答のデータを担当者が持たない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>回答の生データを担当者の端末に置かない</strong><span>匿名でも、属性の組み合わせで個人が分かることがある</span></li>
+    <li><strong>集計は依頼側の環境で</strong><span>担当者は集計の結果（単位ごとの傾向）だけを受け取る</span></li>
+    <li><strong>自由記述の原文を担当者が読む場合</strong><span>依頼側の決まりの範囲で。要約だけを一枚に。原文を残さない</span></li>
+    <li><strong>案件の終了時</strong><span>手元の集計の結果も消す。型だけを残す</span></li>
+  </ul>
+</figure>
+
 ## 回答のデータを担当者が持たない
 
 | 線 | 理由 |

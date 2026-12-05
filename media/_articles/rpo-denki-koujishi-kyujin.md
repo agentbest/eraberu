@@ -67,6 +67,15 @@ related: ["rpo-denki-koujishi-casual", "rpo-denki-koujishi-naitei", "rpo-denki-k
 
 社内の人の名前や、職人の個人的な話も書きません。職場の雰囲気を伝えたいなら、「二十代と五十代の職人が一緒に現場に出ている」「昼は現場の近くで一緒に食べることが多い」のように、人が特定されない形で書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験の層ごとに求人を分けるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験者向けと未経験者向けに分ける</strong><span>両方の層を採りたい ／ 経験者向けは任せる範囲と手当、未経験者向けは教える体制と資格の道筋</span></li>
+    <li><strong>経験者向けだけにする</strong><span>即戦力が急いで必要 ／ 工事の種類と任せる工程を具体的に書く</span></li>
+    <li><strong>未経験者向けだけにする</strong><span>育てる体制が整っている ／ 最初の数か月の過ごし方と、先輩の関わり方を書く</span></li>
+  </ul>
+</figure>
+
 ## 経験の層ごとに求人を分けるか
 
 一つの求人票で、経験者と未経験の人の両方に呼びかけると、どちらにも響かない書き方になりがちです。経験者は、任される範囲や手当を知りたいのに対し、未経験の人は、教えてもらえる体制や資格の取り方を知りたいからです。

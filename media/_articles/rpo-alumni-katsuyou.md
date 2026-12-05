@@ -42,6 +42,15 @@ serviceConfirm_officialalumni: "関係構築と再雇用の目的、対象者と
 
 構造の大半は、「辞め方」と「関係の続け方」に設計が無いことです。「戻ってきてほしい」と思ったときには、関係が切れています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>退職者の再雇用が進まない構造</strong><span>退職者の再雇用が進まないのは、次の構造で起きます。</span></li>
+    <li><strong>辞め方の設計</strong><span>辞め方の要点は、「関係を切らない」ことと「辞めた理由を記録して直す」ことです。</span></li>
+    <li><strong>関係の続け方</strong><span>辞めた後の関係を、続ける仕組みです。</span></li>
+  </ul>
+</figure>
+
 ## 辞め方の設計
 
 再雇用は、辞め方から始まります。

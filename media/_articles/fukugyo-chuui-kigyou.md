@@ -28,6 +28,15 @@ related: ["fukugyo-kankyou", "fukugyo-kojin-jouhou", "fukugyo-mail", "fukugyo-se
 
 違いの要点は、「注意すべき依頼は、試さない」ことです。合わない依頼は、短い区切りで試して判断できますが、注意すべき依頼は、試している間に危うい状態に入ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「合わない」と「注意すべき」の違い</strong><span>二つを分けると、断る理由と、断る強さが変わります。</span></li>
+    <li><strong>七つの型</strong><span>注意すべき依頼を七つの型に分け、それぞれ何が危ういか、どう見えるかを整理します。</span></li>
+    <li><strong>見分け方</strong><span>七つの型は、打診や面談で、次のような言葉で現れます。</span></li>
+  </ul>
+</figure>
+
 ## 七つの型
 
 注意すべき依頼を七つの型に分け、それぞれ何が危ういか、どう見えるかを整理します。

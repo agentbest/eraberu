@@ -42,6 +42,15 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜学部ごとに違う関心の入口から仕事を見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工学系（機械・電気・情報）</strong><span>機器の仕組みと、それを作る技術 ／ 開発、生産技術、フィールドサービス</span></li>
+    <li><strong>医療系（臨床工学・看護・検査など）</strong><span>医療の現場で機器が果たす役割 ／ 臨床の支援、営業、教育の担当</span></li>
+    <li><strong>文系</strong><span>医療を支える仕事としての営業や企画 ／ 営業、マーケティング、管理部門</span></li>
+  </ul>
+</figure>
+
 ## 学部ごとに違う関心の入口から仕事を見せる
 
 医療機器の会社には、工学系、医療系、文系と、さまざまな学部の学生が集まります。学部によって、関心を持ちやすい入口が違うため、入口に合わせて仕事を見せます。

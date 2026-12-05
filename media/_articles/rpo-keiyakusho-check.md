@@ -29,6 +29,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **契約後にもめるのは、たいてい範囲と終わり方**です。お金の条項は金額が明記されるので認識がずれにくく、範囲と終わり方は解釈の幅があるためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜契約書は三つのかたまりで読む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>範囲</strong><span>何を、誰が、どこまでやるか ／ 業務内容、指揮命令、再委託、担当体制</span></li>
+    <li><strong>お金</strong><span>いくらを、いつ、どう払うか ／ 委託料、支払条件、実費、追加費用</span></li>
+    <li><strong>終わり方</strong><span>どう終わり、何が残るか ／ 期間、更新、解約、成果物、データ、秘密保持</span></li>
+  </ul>
+</figure>
+
 ## 確認する10項目
 
 **一.業務範囲が工程で書かれているか**。「採用支援業務」の一行で終わっている契約書は、範囲の解釈が後で分かれます。母集団形成・応募対応・日程調整・一次仕分け・レポート、のように分解し、別紙に落としてもらいます。「その他付随する業務」で締めるなら、何が付随に入るかの目安も決めておきます。

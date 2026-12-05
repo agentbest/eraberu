@@ -55,6 +55,14 @@ related: ["fukugyo-kensyu-koushi-fukugyo", "fukugyo-kensyu-koushi-hajimekata", "
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜当日の前：会場か接続、事前の確認の回収、上司への案内、素材の最終確認</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上司への案内（研修の翌週、受講者に何を見てほしいか。現場での確認の協力）</strong><span>上司への依頼は会社から ／ 上司が研修の中身を知らず、翌週に何も見ない</span></li>
+    <li><strong>受講者への案内（目的、持ち物、事前の確認、研修の様子を評価に使わないこと）</strong><span>案内は会社から ／ 評価に使わないことが伝わっていない</span></li>
+  </ul>
+</figure>
+
 ## 当日の前：会場か接続、事前の確認の回収、上司への案内、素材の最終確認
 
 | やること | 依頼側に持ってもらうこと | 落とし穴 |

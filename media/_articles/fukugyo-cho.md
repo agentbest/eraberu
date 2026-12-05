@@ -30,6 +30,15 @@ related: ["fukugyo-chokusetsu", "fukugyo-keiken-asai", "fukugyo-manager", "fukug
 
 構造の大半は、「視点を売り、顧問の形に流れる」ことです。切り出して、成果物と期間で区切れば、形になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験の三つの切り出し</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の設計</strong><span>事業の計画から採用の計画を逆算し、経路（スカウト、公募、紹介）の主従と、体制と、指標を設計する ／ 採用の計画の一枚、経路と体制の設計書、指標の表</span></li>
+    <li><strong>人事の立ち上げ</strong><span>人事の機能が無い会社で、最初の人事担当者が回せる形（採用の型、記録、手順、最低限の制度の考え方）を作り、渡す ／ 立ち上げの手順書、型と記録の表、担当者への引き渡し</span></li>
+    <li><strong>経営への翻訳</strong><span>現場の採用の状況を経営が判断できる形に翻訳し、経営の目標を人事の計画に落とす。経営向けの報告の形を作る ／ 報告の型、経営会議の資料の型、要件と目標の翻訳の一枚</span></li>
+  </ul>
+</figure>
+
 ## 経験の三つの切り出し
 
 責任者・CHROの経験を、副業の形になる三つに切り出します。

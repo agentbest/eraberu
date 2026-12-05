@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「PMなら誰でも」で探すときです。一覧が混ざり、文面も混ざります。決め方は[プロジェクトマネージャーの採用要件の作り方](/media/rpo-pjm-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「型・規模・権限・技術の担い手」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>型（受託か社内か）</strong><span>受託なら顧客との調整の経験、社内なら関係部署との調整の経験</span></li>
+    <li><strong>規模</strong><span>関係者の数と期間が近い人。大きすぎても小さすぎても合わない</span></li>
+    <li><strong>権限</strong><span>自社の権限と同じくらいの範囲で回した人。広い権限で回した人に狭い権限は合わない</span></li>
+    <li><strong>技術の担い手</strong><span>技術も見るなら技術の経歴、調整に徹するなら関係者の調整の経歴</span></li>
+  </ul>
+</figure>
+
 ## 資格や年数ではなく経験で組む
 
 条件に入れるのは、資格や年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（プロジェクトマネージャー、PM、PL、プロジェクトリーダー、ディレクター）を入れるか、入れずにプロフィールの言葉で読みます。

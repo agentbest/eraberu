@@ -34,6 +34,14 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜通算されない場合</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>労働基準法が適用されない場合</strong><span>フリーランス、独立、起業、共同経営、アドバイザー、コンサルタント、顧問、理事、監事等</span></li>
+    <li><strong>労働基準法は適用されるが労働時間規制が適用されない場合</strong><span>農業・畜産業・養蚕業・水産業、管理監督者・機密事務取扱者、監視・断続的労働者、高度プロフェッショナル制度</span></li>
+  </ul>
+</figure>
+
 ## 通算されない場合
 
 ガイドラインは、通算されない場合として、次の二つを挙げています。

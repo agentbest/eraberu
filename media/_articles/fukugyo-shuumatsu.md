@@ -29,6 +29,15 @@ related: ["fukugyo-hayaasa", "fukugyo-heijitsu-yoru", "fukugyo-schedule", "fukug
 
 時間差の要点は、「週末だけは、一週間単位で回る業務しか合わない」ことです。反面、まとまった時間が取れるので、細切れでは進まない業務（求人票の作り直し、選考基準の整理、一か月分の振り返り）には向いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>週末だけの稼働で起きる時間差</strong><span>平日夜と週末だけでは、依頼側との時間差の大きさが違います。</span></li>
+    <li><strong>週末だけで成り立つ業務</strong><span>一週間の遅れがあっても成り立つ業務を整理します。</span></li>
+    <li><strong>週末の稼働の組み立て</strong><span>週末だけで回すための組み立てを、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 週末だけで成り立つ業務
 
 一週間の遅れがあっても成り立つ業務を整理します。

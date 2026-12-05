@@ -41,6 +41,15 @@ UXリサーチャーとのカジュアル面談では、会社の良いところ
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考にしない聞き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「どんな調査手法が使えますか」</strong><span>「最近の調査で、手法をどう選びましたか」 ／ 経験の幅</span></li>
+    <li><strong>「転職理由を教えてください」</strong><span>「次の職場で、調査のどんなところを変えたいですか」 ／ 何を大切にしているか</span></li>
+    <li><strong>「当社の課題をどう解決しますか」</strong><span>「今の話を聞いて、気になったところはありますか」 ／ 問いの立て方</span></li>
+  </ul>
+</figure>
+
 ## 選考にしない聞き方
 
 カジュアル面談でも、候補者のことを知るために質問はします。問題になるのは、質問が評価に聞こえることです。次の表は、評価に聞こえやすい質問と、同じことを知るための言い換えを並べたものです。面談に出る人に、事前にこの表を共有しておくと、聞き方がそろいます。

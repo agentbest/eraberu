@@ -22,6 +22,16 @@ related: ["rpo-fitness-boshuudan", "rpo-fitness-kyujin", "rpo-fitness-jirei", "r
 
 説明会を分けるか、同じ説明会の中で話の順番を工夫するかは、会社の規模によって決めます。同じ説明会で話す場合は、前半で業界と仕事の全体像を、後半で二つの層それぞれに向けた話をする構成が使いやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜年齢を重ねた先の道筋を、社員の実例で示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>指導を深める</strong><span>専門の分野を持つトレーナー、後輩の指導役 ／ 専門性を高めてきた社員の歩みと、身につけた知識</span></li>
+    <li><strong>店舗を運営する</strong><span>店長、複数店舗の管理 ／ 店舗の数字と人を見る仕事の中身、店長になるまでの経験</span></li>
+    <li><strong>本部で支える</strong><span>商品やプログラムの企画、研修、出店、採用 ／ 現場の経験が本部の仕事にどう生きているか</span></li>
+    <li><strong>外に広げる</strong><span>法人や自治体との健康づくりの取り組みなど ／ 会社にその事業があれば、担当者の仕事の中身</span></li>
+  </ul>
+</figure>
+
 ## 年齢を重ねた先の道筋を、社員の実例で示す
 
 フィットネス業界の新卒採用で、学生や家族が最も気にするのが、年齢を重ねた先の働き方です。若いうちは体を動かす仕事を続けられても、その先はどうなるのかという問いに、具体的に答える必要があります。

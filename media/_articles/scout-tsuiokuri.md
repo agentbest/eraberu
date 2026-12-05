@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「段階ごとに、いつ・誰が・何を」が無いことです。設計すれば、追えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>追客が設計されていない構造</strong><span>追客が設計されていないのは、次の構造で起きます。</span></li>
+    <li><strong>追客の対象の分け方</strong><span>追客の対象を、止まった段階で分けます。</span></li>
+    <li><strong>段階ごとの追客の型</strong><span>段階ごとに、「いつ」「誰が」「何を」を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 追客の対象の分け方
 
 追客の対象を、止まった段階で分けます。「返信が無い人」は、追客ではなく再送の対象です。

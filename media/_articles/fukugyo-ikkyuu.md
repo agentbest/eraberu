@@ -36,6 +36,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜賃金が支払われた場合の扱い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>就業の性質</strong><span>臨時・一時的で、就業後も育児休業をすることが明らかであること</span></li>
+    <li><strong>就業日数・時間</strong><span>1支給単位期間で10日以下（超える場合は80時間以下）。在職中の事業所以外での就業も含む</span></li>
+    <li><strong>支払われた賃金</strong><span>休業開始時賃金日額×支給日数の80%以上なら支給額0円。80%未満でも減額の場合あり</span></li>
+  </ul>
+</figure>
+
 ## 賃金が支払われた場合の扱い
 
 就業の日数・時間とは別に、休業中に支払われた賃金によっても給付金は変わります。厚生労働省のQ&A（Q34）では、1支給単位期間において、**休業開始時賃金日額×支給日数の80%以上の賃金が支払われている場合は、育児休業給付金の支給額は0円**になるとされています。80%に満たない場合でも、支払われた賃金額に応じて減額される場合があるとされています。

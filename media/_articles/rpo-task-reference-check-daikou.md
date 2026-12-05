@@ -45,6 +45,15 @@ serviceConfirm_herptrust: "質問と回答者条件の設定、回答依頼・�
 
 八つのうち、一と二の決定、三の同意、七の決定、八の決まりは会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決める」と「集める」を分ける</strong><span>リファレンスチェックを工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「結果の整理」で代行が評価を付けないことです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、目的と項目は決まっているが、推薦者への依頼と日程と聞き取りに人事の時間が取れないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

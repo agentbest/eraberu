@@ -37,6 +37,15 @@ serviceConfirm_caster: "対応する工程と媒体、情報共有と現場へ�
 
 **この四つのうち、一番目と四番目が実務では効きます**。要件が曖昧な案件や、知名度がなく訴求の作り込みが要る案件では、価値が出ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>常駐で得られるもの</strong><span>書面や定例会では伝わらない温度感が伝わります。</span></li>
+    <li><strong>常駐に伴う論点</strong><span>同じ場所で働くと、日々の指示が出やすくなります。</span></li>
+    <li><strong>指揮命令をどう保つか</strong><span>常駐でも、業務委託の建て付けを保つ形はあります。</span></li>
+  </ul>
+</figure>
+
 ## 常駐に伴う論点
 
 **指揮命令の整理**。同じ場所で働くと、日々の指示が出やすくなります。**契約は業務委託でも、実態が労働者派遣に近づく論点が生じます**。線引きは[採用代行が偽装請負になる境界線](/media/rpo-gisou-ukeoi/)にまとめています。

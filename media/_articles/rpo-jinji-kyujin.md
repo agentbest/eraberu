@@ -22,6 +22,15 @@ related: ["rpo-jinji-boshuudan", "rpo-jinji-agent", "rpo-jinji-casual", "rpo-jin
 
 候補者の側から見ると、業務の列挙だけでは、自分が入社後に一日の大半を何に使うのかが分かりません。採用の担当を長く続けてきた人と、制度の企画をしてきた人とでは、同じ「人事業務全般」でも受け止め方が違い、どちらも応募を迷うことになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜具体的に書く三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務の比重</strong><span>入社後しばらくは採用が仕事の大半。半年ほど経ったら評価制度の見直しに加わる ／ 採用・労務・制度など人事業務全般</span></li>
+    <li><strong>経営との距離</strong><span>人事の方針は社長と週に一度の打ち合わせで決める。予算の決裁は社長 ／ 経営に近いポジション</span></li>
+    <li><strong>仕組みの成熟度</strong><span>評価制度は数年前に作ったが運用が止まっている。就業規則は外部の専門家と整備済み ／ 制度づくりから関われる</span></li>
+  </ul>
+</figure>
+
 ## 具体的に書く三つの情報
 
 求人票で具体的に書く三つの情報と、書き方の例を表にまとめます。右の列は抽象的になりがちな書き方です。自社の求人票がどちらに近いかを確かめ、左の列の粒度まで書けるかを試してください。

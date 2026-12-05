@@ -56,6 +56,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>困っている結果と、対象の条件をそろえる</strong><span>募集職種、実際の担当業務と条件、対象期間、必要人数と時期を確認します。</span></li>
+    <li><strong>仕事内容と条件の説明を、実態へ照合する</strong><span>今回の制作分野と工程、役割と判断範囲、勤務地や移動、時間と繁忙、報酬の構成、教育と支援を整理します。</span></li>
+    <li><strong>作品・経歴と、今回の技能を確認する</strong><span>作品名、工程、役割、判断や支援の範囲を整理します。</span></li>
+  </ul>
+</figure>
+
 ## 仕事内容と条件の説明を、実態へ照合する
 
 今回の制作分野と工程、役割と判断範囲、勤務地や移動、時間と繁忙、報酬の構成、教育と支援を整理します。作品への参加という言葉だけで、担当できる仕事や将来の配属を説明しないようにします。

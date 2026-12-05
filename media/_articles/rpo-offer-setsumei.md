@@ -22,6 +22,15 @@ related: ["rpo-nenshu-sagaru", "rpo-jitai-ooi", "rpo-shoudaku-go-jitai", "rpo-te
 
 直近のオファー面談を振り返り、どの形が多いかを確かめます。面談に出た人に、候補者から聞かれたこと、答えられなかったこと、候補者の反応が変わった場面を書き出してもらうと、傾向が見えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：準備・数字・進め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>準備</strong><span>候補者が聞きそうな項目の答えを用意していない ／ 面談で答えられなかった質問を書き出す</span></li>
+    <li><strong>数字の示し方</strong><span>年収・月給・手当・賞与の内訳と前提が伝わっていない ／ 提示した書面に内訳と前提が書かれているか見る</span></li>
+    <li><strong>面談の進め方</strong><span>会社の説明が中心で、候補者の懸念を聞く時間が少ない ／ 面談の時間のうち、候補者が話した割合を振り返る</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：準備・数字・進め方
 
 うまくいかない原因は、次の三つに分けられます。

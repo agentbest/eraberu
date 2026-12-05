@@ -21,6 +21,15 @@ CADオペレーターの経歴書には、「AutoCAD」「Jw_cad」「SolidWorks
 
 面接では、ソフトの名前の確認に時間を使わず、その先を聞きます。ソフトの操作は、近いソフトの経験があれば、入社後に比較的覚えやすいことが多いものです。一方で、図面の理解や、設計者とのやりとりの仕方は、身につけるのに時間がかかります。面接の限られた時間は、後者を確かめることに使います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの観点に絞る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>図面の理解</strong><span>描いている図面が何を表し、どう使われるかを分かっているか ／ 直近で描いた図面は、誰が何のために使うものでしたか</span></li>
+    <li><strong>指示の受け方</strong><span>あいまいな指示や矛盾に気づき、確かめられるか ／ 設計者の指示に食い違いがあったとき、どうしましたか</span></li>
+    <li><strong>修正と確かめ</strong><span>修正の依頼に正確に応え、自分で間違いを探せるか ／ 図面を提出する前に、どんな確かめをしていますか</span></li>
+  </ul>
+</figure>
+
 ## 三つの観点に絞る
 
 CADオペレーターの面接で確かめる観点を、三つに絞ります。

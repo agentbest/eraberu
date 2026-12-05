@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 三つ目は、見送りの理由が返っていないことです。書類を見送るときに「経験が合わない」とだけ返していると、紹介会社は次にどう推薦を変えればよいか分かりません。営業採用で求める経験の整理は[営業の採用要件の決め方](/media/rpo-sales-youken/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業採用で推薦がずれる理由</strong><span>推薦がずれる理由の多くは、求める人の伝え方にあります。</span></li>
+    <li><strong>売り方の型で求める人を伝える</strong><span>営業の経験を伝えるときは、「営業経験」という一つの言葉ではなく、売り方を要素に分けて伝えます。</span></li>
+    <li><strong>合わない人の例を伝える</strong><span>求める人を伝えるだけでなく、合わない人の例を伝えると、推薦のずれがさらに減ります。</span></li>
+  </ul>
+</figure>
+
 ## 売り方の型で求める人を伝える
 
 営業の経験を伝えるときは、「営業経験」という一つの言葉ではなく、売り方を要素に分けて伝えます。要素ごとに、自社で求めるものと、それが違うとどうなるかを紹介会社に伝えると、推薦の判断がしやすくなります。

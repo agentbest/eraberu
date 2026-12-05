@@ -46,6 +46,15 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼する部署の人を面談に入れる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事</strong><span>会社の概要、選考の流れ、働き方 ／ 訳す場面の話を一般論にしない</span></li>
+    <li><strong>依頼する部署の人</strong><span>自分の仕事で訳す場面、通訳・翻訳への期待 ／ 語学を試さない、評価の話をしない</span></li>
+    <li><strong>配属先の上司</strong><span>体制、依頼の受け付け方、評価の考え方 ／ 条件の交渉に入らない</span></li>
+  </ul>
+</figure>
+
 ## 依頼する部署の人を面談に入れる
 
 面談に誰が出るかは、候補者の受け止め方に大きく影響します。人事だけが出る面談では、訳す場面の話が一般論になりやすく、候補者の質問にも「配属先に確かめます」と答えることが増えます。

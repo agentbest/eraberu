@@ -20,6 +20,15 @@ related: ["fukugyo-mikeiken-jinji-hajimekata", "fukugyo-mikeiken-jinji-fukugyo",
 
 経験者の提案は、実績を示すことでこの不安に答えます。未経験の人は実績で答えられない分、提案の書き方そのもので答えます。依頼主の作業を正しく読み取っていること、自分にできることを具体的に書いていること、できないことを隠していないこと。この三つが揃った提案は、経験の少なさを補う材料になります。提案の全体の考え方は[副業の提案の組み立て方](/media/fukugyo-teian/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜できること、まだできないこと、学んでいること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>できること</strong><span>本業で続けてきた段取り・文章・記録の作業と、それが案件のどの作業に当たるか ／ 任せられる作業の範囲</span></li>
+    <li><strong>まだできないこと</strong><span>合否の判断、採用の計画、制度に関わる作業など、経験が要る作業 ／ 依頼主が持ち続けるべき作業</span></li>
+    <li><strong>学んでいること</strong><span>採用の流れや用語について、自分で調べたり学んだりしていること ／ 分からないことを放置しない姿勢</span></li>
+  </ul>
+</figure>
+
 ## できること、まだできないこと、学んでいること
 
 人事未経験の人の提案では、自分の力を三つに分けて書くと、依頼主が判断しやすくなります。

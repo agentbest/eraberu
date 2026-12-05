@@ -48,6 +48,15 @@ Indeedで返信率を上げたいとき、まず押さえるのは測る対象�
 
 返信率という数値は公開されていません。そのうえ三つの数値はいずれも条件つきの自社調べなので、自社の目標として置くには向きません。自社で見るのは、パフォーマンスレポートで確認できる求人情報ごとの表示回数、クリック率、応募あたりの費用です。スカウト側の設計は[Indeedのスカウト運用設計](/media/scout-indeed-unyou-sekkei/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜測るのは応募率と応募単価に置き換わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募率</strong><span>自動アプローチ機能で約1.6倍の向上を期待できる ／ Indeed調べ（日本）。Indeedエントリーを利用してIndeedに直接投稿された正社員・アルバイト・パートタイム・契約社員の求人</span></li>
+    <li><strong>3日以内応募確率</strong><span>約1.9倍の向上を期待できる ／ Indeed調べ（日本）。初めて応募が来るまでの期間が1年以内の求人のみを対象とし、2026年6月にJob Boostを利用した求人に限定</span></li>
+    <li><strong>クリック</strong><span>スポンサー求人は通常の求人情報に比べて最大3.5倍クリックされている ／ 自社調べ</span></li>
+  </ul>
+</figure>
+
 ## 見直す1点目：求人原稿
 
 クリック課金の媒体では、クリックされてから応募されないのがいちばん損になります。先に直すのは原稿です。

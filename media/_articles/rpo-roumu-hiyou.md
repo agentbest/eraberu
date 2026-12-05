@@ -51,6 +51,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で担う仕事と、外部に委託する仕事の線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社員が自社の手続きを行う</strong><span>自社の業務として行うもので、第27条の制限の対象とは考えにくい</span></li>
+    <li><strong>社会保険労務士に委託する</strong><span>社会保険労務士の業務として委託できる</span></li>
+    <li><strong>社会保険労務士でない外部の人に、報酬を払って手続きの書類作成・提出代行を頼む</strong><span>第27条の制限に関わるおそれがある</span></li>
+  </ul>
+</figure>
+
 ## 委託費から逆算する
 
 払える額の手がかりは、今労務の仕事にかかっている費用です。

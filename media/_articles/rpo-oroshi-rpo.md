@@ -56,6 +56,15 @@ serviceProfile: "attraction"
 
 事務は、仕事の量の波と、取引先とのやり取りの量を説明に入れます。選考では、受発注の正確さを確かめる簡単な課題を用意すると、見極めがしやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の使いどころ：職種ごとに任せる工程を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>物流の現場</strong><span>求人の掲載と更新、応募の受付と初回の連絡、面接の日程の調整、入社手続きの案内 ／ 必要な人数と時期の決定、面接と合否、勤務の条件</span></li>
+    <li><strong>営業</strong><span>営業担当への聞き取り、説明の一枚の下書き、スカウトの文面と送信 ／ 対象とする経験の範囲、評価と合否、処遇</span></li>
+    <li><strong>受発注の事務</strong><span>求人の掲載、応募の対応、日程の調整 ／ 選考の課題の中身、合否</span></li>
+  </ul>
+</figure>
+
 ## 外注の使いどころ：職種ごとに任せる工程を分ける
 
 採用代行に任せられる工程と、社内に残す判断を、職種ごとに分けます。

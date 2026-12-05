@@ -49,6 +49,15 @@ doda ダイレクトでスカウトを送っても返信が少ないとき、配
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見直す点一：送る相手を「今動いている人」に絞る</strong><span>最初に見直すのは、誰に送っているかです。</span></li>
+    <li><strong>見直す点二：合わない打診を減らして、職種ブロックを避ける</strong><span>合わない職種の打診を続けると、相手がその職種のスカウトをブロックし、同じ職種での声かけが届かなくなるおそれがあります。</span></li>
+    <li><strong>見直す点三：オファーの種類と、返信後の速さ</strong><span>三つ目は、オファーの種類と、返信の後の流れです。</span></li>
+  </ul>
+</figure>
+
 ## 見直す点二：合わない打診を減らして、職種ブロックを避ける
 
 二つ目は、打診の合い方です。dodaのヘルプによれば、求職者は、オファーの内容が職歴や希望に沿っていない場合、「職種ブロック」を設定でき、オファーの詳細の下部にある「この職種のスカウトをブロックする」ボタンから、職種ごとにスカウトを受け取らないようにできるとされています。

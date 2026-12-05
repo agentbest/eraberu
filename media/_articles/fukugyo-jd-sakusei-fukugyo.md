@@ -24,6 +24,15 @@ related: ["fukugyo-jd-sakusei-hajimekata", "fukugyo-jd-sakusei-shigoto", "fukugy
 | 採用要件 | その仕事を担えるのは、どんな経歴の人か | 人事、スカウトや書類選考を担う人 | 会社（優先） |
 | 求人原稿 | その仕事を候補者にどう伝えるか | 候補者 | 会社（条件と実態） |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜JD・採用要件・求人原稿の違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ジョブディスクリプション</strong><span>この役割は何をし、何を決め、どう評価されるか ／ 責任者、担当者、人事、面接官 ／ 責任者</span></li>
+    <li><strong>採用要件</strong><span>その仕事を担えるのは、どんな経歴の人か ／ 人事、スカウトや書類選考を担う人 ／ 会社（優先）</span></li>
+    <li><strong>求人原稿</strong><span>その仕事を候補者にどう伝えるか ／ 候補者 ／ 会社（条件と実態）</span></li>
+  </ul>
+</figure>
+
 ## JDの作成の案件の四つの型
 
 募集文は「JD作成」「職務記述書の整備」「ジョブ型への移行支援」と書かれていることが多いですが、任される範囲は四つに分かれます。受ける前に、どの型かを確かめます。

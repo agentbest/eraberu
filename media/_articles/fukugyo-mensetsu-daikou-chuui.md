@@ -77,6 +77,15 @@ related: ["fukugyo-gouhi", "fukugyo-marunage", "fukugyo-nensyu-teiji", "fukugyo-
 
 手順の要点は、「六で、事実と所感を分けて記録する」ことです。「経験が浅そうだった」は所感で、「〇〇の経験は一年と回答」は事実です。事実を型に沿って記録し、所感は別の欄に。依頼側は事実で判断でき、所感は参考にとどまります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者への見え方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社の面接官</strong><span>副業の人の言葉が会社の言葉になる。評価者だと思われる ／ 話してよいこと一覧の範囲で。条件や社風は「担当から」</span></li>
+    <li><strong>進行役</strong><span>「この人は進行で、評価は別の人」と分かる ／ 冒頭で「本日は私が進行し、〇〇（担当）が同席します」と示すと、候補者は役割を理解する</span></li>
+    <li><strong>外部の人</strong><span>依頼側が「外部の採用支援の方」と紹介した場合 ／ 候補者が「なぜ外部の人が」と思うことがある。依頼側と、紹介の仕方を決める</span></li>
+  </ul>
+</figure>
+
 ## 候補者への見え方
 
 面接の進行を副業の人が担うとき、候補者にどう見えるかと、その扱いを整理します。

@@ -52,6 +52,15 @@ serviceProfile: "team"
 
 研修の最後には、実際の電話の録音を聞いたり、先輩の応対を横で聞いたりする時間を設けます。実際の電話の雰囲気を知ってから一人で受け始めると、驚きが少なくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一人立ちの前後は、段階を分けて進む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>横で聞く</strong><span>先輩の電話を横で聞き、記録を付ける ／ 電話の後に、なぜそう答えたかを話す ／ 電話の流れを自分で説明できる</span></li>
+    <li><strong>先輩が横にいて受ける</strong><span>自分で電話を受け、困ったら先輩に代わる ／ 電話の後に、良かった点と直す点を一つずつ伝える ／ 簡単な用件の電話を一人で終えられる</span></li>
+    <li><strong>一人で受ける</strong><span>一人で電話を受け、困ったら手を挙げる ／ 相談役が呼ばれたらすぐ行き、一日の終わりに声をかける ／ 引き継ぎを自分で判断できる</span></li>
+  </ul>
+</figure>
+
 ## 一人立ちの前後は、段階を分けて進む
 
 研修の後、すぐに一人で電話を受けるのではなく、段階を分けて進みます。下の表は、一人立ちの前後の段階の例です。

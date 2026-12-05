@@ -53,6 +53,15 @@ Greenの運用の作業は、大きく二つに分かれます。企業から求
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>Greenの運用は「声をかける」と「返す」の二つに分かれる</strong><span>Greenの運用の作業は、大きく二つに分かれます。</span></li>
+    <li><strong>工程ごとに、外に出せるかを決める</strong><span>Greenの運用の工程ごとに、外に出しやすいか、社内に残すべきかを整理します。</span></li>
+    <li><strong>返信の速さは社内の体制で決まる</strong><span>Greenでは、応募者への対応が遅れると不利になる仕組みがあります。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、外に出せるかを決める
 
 Greenの運用の工程ごとに、外に出しやすいか、社内に残すべきかを整理します。

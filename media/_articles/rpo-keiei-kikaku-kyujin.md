@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 三つ目は、一緒に働く相手です。経営企画は少人数の部署であることが多く、上司が誰か、経営陣とどのくらい話せるか、経理や人事とどう分担しているかで、日々の働き方が決まります。求人票で比べてもらうためには、この三つを読み取れるように書く必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜具体的に書く四つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営との距離</strong><span>経営陣の右腕として活躍 ／ 社長直下の部署で、月次の経営会議に出席し論点を整理する</span></li>
+    <li><strong>最初に任せる論点</strong><span>全社戦略の立案 ／ 入社後はまず予算と実績の差の分析と、その報告の型づくりを担う</span></li>
+    <li><strong>管理部門との分担</strong><span>管理部門と連携 ／ 決算と税務は経理が担い、経営企画は計画と分析を担う</span></li>
+    <li><strong>会社の段階</strong><span>成長フェーズ ／ 事業が一つから複数に増える段階で、事業ごとの採算を見る仕組みがまだない</span></li>
+  </ul>
+</figure>
+
 ## 具体的に書く四つの情報
 
 候補者が比べる材料になる情報を、書き方の例と一緒に整理します。どれも、自社の事情に置き換えて一文から二文で書ける内容です。

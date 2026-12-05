@@ -22,6 +22,15 @@ related: ["rpo-building-maintenance-jirei", "rpo-building-maintenance-rpo", "rpo
 
 この三つは、原因も打ち手も違います。一つ目は現場の環境や人間関係、二つ目は求める条件と市場の合わなさ、三つ目は求人の伝え方や経路に原因があることが多くあります。どれに当たるかを先に決めると、手を打つ場所を絞れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：偏りの形ごとに確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>特定の建物で離職が続く</strong><span>辞めた時期、辞めた人が困っていたこと、現場責任者の関わり方 ／ 作業量が人数に合っていない、相談できる相手がいない</span></li>
+    <li><strong>特定の職種が埋まらない</strong><span>求める資格と経験、勤務条件、当直の有無 ／ 条件が高すぎる、当直や勤務時間が求人に書かれていない</span></li>
+    <li><strong>どの現場でも応募が少ない</strong><span>求人票の中身、募集経路、応募後の連絡の速さ ／ 建物や作業の情報がなく、働く姿が想像できない</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：偏りの形ごとに確かめる
 
 偏りの形ごとに、確かめる点を並べると次のようになります。偏りが複数ある場合は、契約上の体制に影響する不足から先に確かめます。

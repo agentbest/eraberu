@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 三つ目は、勤務の形です。シフトの有無、土日や夜の勤務、在宅での勤務ができるかは、生活に直結するため、候補者が最初に確かめる点の一つです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜具体的に書く四つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>窓口と問い合わせの中身</strong><span>お客様からのお問い合わせ対応 ／ 法人のお客様から、主にメールとチャットで、サービスの使い方の質問を受ける</span></li>
+    <li><strong>一日の流れ</strong><span>丁寧な対応をお願いします ／ 朝に前日の対応の引き継ぎを確かめ、日中は問い合わせに対応し、夕方に記録をまとめる</span></li>
+    <li><strong>勤務の形</strong><span>シフト制 ／ 平日のみの勤務で、早番と遅番の二つの時間帯を交代で担当する</span></li>
+    <li><strong>研修と相談の体制</strong><span>研修制度充実 ／ 最初は先輩の対応を見て学び、慣れたら簡単な問い合わせから担当する。迷ったときは近くの席の指導役にすぐ聞ける</span></li>
+  </ul>
+</figure>
+
 ## 具体的に書く四つの情報
 
 候補者が比べる材料になる情報を、書き方の例と一緒に整理します。

@@ -42,6 +42,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **取り決めを置くのは、上の三つで十分なことが多い**というのが実務の感覚です。すべての工程に時間を置くと、報告や管理の手間が増え、その手間も稼働として消費されます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>速さが効く工程と効かない工程</strong><span>まず、速さが結果に直結する工程を見分けます。</span></li>
+    <li><strong>何を基準に時間を決めるか</strong><span>時間の長さは、外部から借りてくるより自社の実態から決めるほうが噛み合います。</span></li>
+    <li><strong>取り決めの置き方</strong><span>具体的には、次のような項目を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 何を基準に時間を決めるか
 
 時間の長さは、外部から借りてくるより自社の実態から決めるほうが噛み合います。

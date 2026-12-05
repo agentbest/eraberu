@@ -41,6 +41,15 @@ serviceConfirm_marugoto: "現場への聞き取り、求人と選考の準備、
 
 つながっていないと、「要員計画では五人増なのに、採用は二人分しか動いていない」「採用計画にある求人が、要員計画のどこにも無い」が起きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>つながっていない構造</strong><span>要員計画と採用計画がつながっていないのは、次の構造で起きます。</span></li>
+    <li><strong>つなげる一つの表</strong><span>要員計画と採用計画を、一つの表にします。</span></li>
+    <li><strong>表の作り方</strong><span> 要員計画と採用計画を、そのまま横に置きます。</span></li>
+  </ul>
+</figure>
+
 ## つなげる一つの表
 
 要員計画と採用計画を、一つの表にします。

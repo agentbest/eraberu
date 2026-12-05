@@ -42,6 +42,15 @@ serviceConfirm_caster: "対象媒体と工程、オンラインの共有方法�
 
 そして、記録が残りやすい。チャットやメールでのやりとりは、後から検索できます。**対面の会話は記録に残りません**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>オンラインで足りる工程</strong><span>これらは、情報が画面上で完結する業務です。</span></li>
+    <li><strong>対面が効く場面</strong><span>事業の背景、組織の課題、求める人物像。</span></li>
+    <li><strong>差を埋める方法</strong><span>オンライン中心で運用する場合、次で対面の差を埋められます。</span></li>
+  </ul>
+</figure>
+
 ## 対面が効く場面
 
 **要件の初回の擦り合わせ**。事業の背景、組織の課題、求める人物像。**話が広がる場面では、対面のほうが情報量が多くなります**。

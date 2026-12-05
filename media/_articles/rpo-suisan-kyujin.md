@@ -30,6 +30,15 @@ related: ["rpo-suisan-boshuudan", "rpo-suisan-jirei", "rpo-suisan-rpo", "rpo-sui
 
 表を使うと、候補者は自分がどの工程に入るかを知ったうえで応募を判断できます。複数の工程を回る場合は、入ってから最初に担当する工程と、慣れた後に広がる工程を書きます。刃物を使う作業や重いものを扱う作業がない工程なら、そのことを書くだけで、応募をためらっていた人の不安が和らぎます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「水産加工」の一言を、流れの中の位置に置き直す</strong><span>業界の外の人にとって、「水産加工」という言葉は広すぎます。</span></li>
+    <li><strong>一日を時刻で書く</strong><span>水産の仕事は、水揚げの時刻や出荷の時刻に合わせて、一日の始まりと終わりが決まることが多くあります。</span></li>
+    <li><strong>作業場の環境を、数字に頼らず具体的に書く</strong><span>作業場の環境は、業界の外の人が最も気にする点の一つです。</span></li>
+  </ul>
+</figure>
+
 ## 一日を時刻で書く
 
 水産の仕事は、水揚げの時刻や出荷の時刻に合わせて、一日の始まりと終わりが決まることが多くあります。業界の外の人は、早朝から働く仕事であることを知らずに応募すると、入ってから生活が合わずに辞めてしまいます。求人票では、一日を時刻で書きます。

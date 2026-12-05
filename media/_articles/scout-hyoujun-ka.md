@@ -35,6 +35,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 どちらも、「文面のどの部分を、誰が、どう書くか」を分けていないことから起きます。文面を一つの塊として扱うと、標準化か属人化かの二択になります。部分に分ければ、両方を取れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>標準化と属人化、それぞれの問題</strong><span> 文面が型になり、候補者に「誰にでも送っている」と見える。</span></li>
+    <li><strong>標準化する部分</strong><span>文面のうち、次の部分は標準化します。</span></li>
+    <li><strong>属人化を残す部分</strong><span>一段落目の「なぜあなたに」だけは、標準化しません。</span></li>
+  </ul>
+</figure>
+
 ## 標準化する部分
 
 文面のうち、次の部分は標準化します。標準化とは、「書面にして、誰が書いても同じになるようにする」ことです。

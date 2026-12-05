@@ -28,6 +28,15 @@ related: ["rpo-chizai-agent", "rpo-chizai-casual", "rpo-chizai-kyujin", "rpo-chi
 
 選考の早い段階で、候補者の出身と、転職で何を求めているかを確かめておけば、その後の面接で、迷いやすい点に答える準備ができます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出身によって迷う点が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>特許事務所</strong><span>明細書を書く機会が減り、専門性が薄れないか ／ 社内で書く仕事の有無、事務所とのやり取りでの役割</span></li>
+    <li><strong>企業の知財部</strong><span>研究開発や事業にどこまで近づけるか ／ 研究開発の会議への参加、事業の判断への関わり</span></li>
+    <li><strong>研究者・技術者</strong><span>未経験から知財の仕事を覚えられるか ／ 誰が教えるか、最初に任せる範囲、学ぶ機会</span></li>
+  </ul>
+</figure>
+
 ## 研究開発部門の人と話す場を設ける
 
 知財の候補者にとって、研究開発部門との距離は、仕事のやりがいを大きく左右します。研究開発の人がどんな人たちで、知財の担当とどう関わっているかは、知財部の人の説明だけでは伝わりきりません。

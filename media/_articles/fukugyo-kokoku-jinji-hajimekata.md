@@ -22,6 +22,15 @@ related: ["fukugyo-kokoku-jinji-fukugyo", "fukugyo-kokoku-jinji-teian", "fukugyo
 
 機密保持の誓約書も読み返します。社員の情報や選考の記録に加え、クライアントの情報、出稿の予定、制作中の案件の情報も守秘の対象になっていることが多いはずです。副業の場で前の案件の話をするときも、社名や時期が分かる話は避けます。守秘の範囲は[守秘義務の範囲](/media/fukugyo-himitsu-hoji/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手順1：本業の規定と、取引先との関係を確かめる</strong><span>案件を探す前に、本業の就業規則と兼業・副業の規定を読みます。</span></li>
+    <li><strong>手順2：経歴を「選考を形にした経験」に書き直す</strong><span>広告業の人事の職務経歴は、「中途採用を担当」「新卒採用の説明会を運営」のように担当範囲で書かれがちです。</span></li>
+    <li><strong>手順3：最初の1件の入口を選ぶ</strong><span>広告業の人事の経験が求められやすいのは、次のような会社です。</span></li>
+  </ul>
+</figure>
+
 ## 手順2：経歴を「選考を形にした経験」に書き直す
 
 広告業の人事の職務経歴は、「中途採用を担当」「新卒採用の説明会を運営」のように担当範囲で書かれがちです。副業の依頼主にとって知りたいのは、担当範囲よりも、自社の困りごとに近い経験があるかどうかです。

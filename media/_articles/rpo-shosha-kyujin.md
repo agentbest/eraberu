@@ -42,6 +42,15 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜任される範囲を、入社後の時期で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社直後</strong><span>先輩の取引の受発注と納期の管理、商材の勉強 ／ 担当の先輩、営業事務の担当者</span></li>
+    <li><strong>慣れてきたころ</strong><span>既存のお客様の一部を引き継ぎ、注文と相談の窓口になる ／ 先輩が後ろで確かめる</span></li>
+    <li><strong>一人立ちのころ</strong><span>新しい商材の提案や、新しい仕入先の開拓を自分で進める ／ 上司に相談しながら自分で決める</span></li>
+  </ul>
+</figure>
+
 ## 任される範囲を、入社後の時期で書く
 
 取引の流れを書いたら、その中で入社した人がどこまで任されるかを書きます。専門商社は、少人数で多くの取引を回している会社が多く、若手のうちから一つの取引を最初から最後まで受け持つ場合があります。この点は、規模の大きな会社と比べたときに伝えたい違いです。

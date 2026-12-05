@@ -40,6 +40,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業の時間から単価を組み立てる</strong><span>組織サーベイの設計の作業は、次のように分けられます。</span></li>
+    <li><strong>回答者が特定されない設計にする</strong><span>組織サーベイで大切なのは、社員が本音で答えられることです。</span></li>
+    <li><strong>ストレスチェックとの違いと、回答の扱い</strong><span>組織サーベイと混同されやすいものに、ストレスチェックがあります。</span></li>
+  </ul>
+</figure>
+
 ## 回答者が特定されない設計にする
 
 組織サーベイで大切なのは、社員が本音で答えられることです。回答者が特定されるおそれがあると感じると、社員は当たり障りのない回答をするようになり、サーベイの意味が薄れます。設計の段階で、次の点を依頼先と決めてください。

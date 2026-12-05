@@ -26,6 +26,16 @@ related: ["fukugyo-ats-dounyu-fukugyo", "fukugyo-ats-dounyu-shigoto", "fukugyo-a
 
 いちばん差がつくのは三つ目です。「ATSを導入しました」ではなく、「面接官に判定の画面だけを渡し、面接の案内にリンクを入れ、三回同席したら、面接官が自分で書くようになり、表計算を止められた」と、やったことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見本を作る：比べる観点・対応表・手順書・面接官への一枚</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>比べる観点の表</strong><span>選考の流れを変えられるか、権限を閲覧と編集と項目で分けられるか、媒体連携、連絡のテンプレート、集計、書き出し、の観点を並べた空の表。埋め方の例を一行 ／ 特定の製品を推す形にしない。料金の欄は「公式で確認」と書く</span></li>
+    <li><strong>対応表</strong><span>架空の会社の表計算の列（応募日、名前、経路、段階、面接官、判定、次の予定…）を左に、ATSの項目と段階を右に対応させた例 ／ 実在の会社の表計算を使わない</span></li>
+    <li><strong>三つの画面の手順書</strong><span>応募者の一覧（毎朝）、候補者の詳細（段階と記録）、連絡の送信（テンプレート）を一枚に。製品名は伏せて骨格で ／ 全部の機能を書かない</span></li>
+    <li><strong>面接官への一枚</strong><span>判定の画面へのリンクの置き場、書く三項目、いつまでに。面接の案内の文面に組み込んだ例 ／ 長くしない</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：比べる観点・対応表・手順書・面接官への一枚
 
 ATSの導入は、成果物が手順書や表なので、見本を見せやすい仕事です。四つを、会社と製品が特定できない形で作ります。

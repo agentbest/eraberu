@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 求人票を直すときは、業界の外の人に一度読んでもらい、どこで止まったかを聞くのが一番早い方法です。社内の別部署の人や、入社したばかりの人に頼むと、業界に慣れていない目で読んでもらえます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事を「三段」で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品</strong><span>車載向け電子部品の製造 ／ 車のブレーキやエンジンを制御する装置の中の部品を作っています</span></li>
+    <li><strong>工程</strong><span>生産技術として量産化を担当 ／ 開発が終わった部品を、工場で毎日同じ品質で作れるようにする工程を担当します</span></li>
+    <li><strong>担当</strong><span>設備導入・工程改善 ／ 新しい設備の選定と据え付け、不良が出たときの原因調査と手順の見直しを行います</span></li>
+  </ul>
+</figure>
+
 ## 仕事を「三段」で書く
 
 仕事内容は、次の三段に分けて書くと伝わりやすくなります。いきなり担当業務から書くのではなく、外側から順に絞り込んでいく書き方です。

@@ -22,6 +22,15 @@ related: ["scout-cra-henshin-go", "scout-cra-kensaku", "scout-backend-engineer-b
 
 件名に入れないほうがよいのは、依頼元の製薬企業の名前や開発中の薬の情報のように、守秘に関わる言葉です。また、「好条件」「高収入」のように条件だけを強調する言葉は、条件だけで比べる人を集めやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名に入れる言葉</strong><span>臨床開発モニターの経験者の受信箱には、「CRA募集」「臨床開発職のご案内」といった件名が並びます。</span></li>
+    <li><strong>経験者に送る本文の例</strong><span>経験者に送る本文は、経歴への言及、自社の働き方の違い、次の一歩の三つの段落で組み、短くまとめます。</span></li>
+    <li><strong>医療職に送る本文の例</strong><span>医療職に送る本文は、仕事の説明から入ります。</span></li>
+  </ul>
+</figure>
+
 ## 経験者に送る本文の例
 
 経験者に送る本文は、経歴への言及、自社の働き方の違い、次の一歩の三つの段落で組み、短くまとめます。下の例は、CROで中枢神経の領域を担当してきた経験者に、領域の幅を広げる訴求で送る想定です。社名や細部は伏せています。

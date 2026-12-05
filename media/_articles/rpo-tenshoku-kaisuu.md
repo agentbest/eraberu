@@ -22,6 +22,16 @@ related: ["rpo-blank-oubo", "rpo-igyoushu-oubo", "rpo-inshou-chigau", "rpo-najim
 
 あわせて、社内で活躍している人の中に、転職回数の多い人がいるかを確かめます。いれば、その人がなぜ自社に長く定着しているのかが、判断の手がかりになります。早く辞めた人の中に、転職回数の多い人が偏っているかも確かめておくと、心配が当たっているのかが分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：回数の何を心配しているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>すぐ辞めるのではないか</strong><span>自社で長く働く条件（仕事・環境・期待）が本人の希望と合うか ／ 転職の理由と、次の職場に求めることを聞く</span></li>
+    <li><strong>経験が浅いのではないか</strong><span>各社でどんな経験を積んだか ／ 各社での役割と成果を具体的に聞く</span></li>
+    <li><strong>人間関係に問題があるのではないか</strong><span>周りとの協力の仕方 ／ 具体的な場面での協力の仕方を聞く</span></li>
+    <li><strong>我慢が足りないのではないか</strong><span>転職の判断に筋道があるか ／ 転職を決めたときの考えを聞く</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：回数の何を心配しているか
 
 転職回数の多い応募者を見送る理由になりやすい心配を、次のように分けて確かめます。

@@ -22,6 +22,16 @@ related: ["rpo-houmu-agent", "rpo-houmu-casual", "rpo-houmu-hiyou", "rpo-houmu-k
 
 三つ目は、相談の入り方です。法務の専任がいなかった会社では、事業部が契約の相談を管理部門の責任者や顧問の弁護士に直接持っていく習慣があります。法務が入社したことを周知し、相談の入り口を変えないと、入社した人のところに相談が届きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で整理しておく四つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資料の所在</strong><span>契約書、ひな形、規程、会議の資料の保管場所を一覧にする ／ 保管場所を知っている人の名前を一覧にする</span></li>
+    <li><strong>決裁と押印の流れ</strong><span>契約の種類ごとに承認者と押印の担当を文書にする ／ 最近の契約を数件たどり、誰が承認したかを示す</span></li>
+    <li><strong>相談の窓口</strong><span>事業部向けに相談の入り口と依頼の書式を用意する ／ 法務が入社したことと、相談先が変わることを周知する</span></li>
+    <li><strong>外部の弁護士との関係</strong><span>顧問の弁護士に入社した人を紹介する場を設ける ／ 顧問の弁護士の連絡先と、これまでの相談の記録を渡す</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で整理しておく四つのこと
 
 受け入れの準備として、採用の段階で整理しておく四つのことを表にまとめます。表の右の列は、整理が間に合わないときの最低限の準備です。

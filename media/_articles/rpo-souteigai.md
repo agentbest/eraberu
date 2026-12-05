@@ -22,6 +22,16 @@ related: ["rpo-igyoushu-oubo", "rpo-over-spec", "rpo-annai-mail", "rpo-baitai-ka
 
 三つ目は見落とされやすい違いです。現場は本人の力の問題と見ていても、実は本人が「聞いていた仕事と違う」と感じて意欲を失っている、ということがあります。本人の話も聞いて、双方の想定を並べることが大切です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：ずれが生まれた場所</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1</strong><span>要件 ／ 違うと感じた点が、採用要件に書かれていたか</span></li>
+    <li><strong>2</strong><span>選考での確かめ方 ／ 要件に書かれていた点を、選考でどう確かめたか。記録は残っているか</span></li>
+    <li><strong>3</strong><span>会社からの伝え方 ／ 仕事の中身や環境を、選考の中でどう伝えたか。本人の受け止めと合っているか</span></li>
+    <li><strong>4</strong><span>入社後の受け入れ ／ 入社後の役割や教え方が、採用時の想定どおりだったか</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：ずれが生まれた場所
 
 ずれが生まれた場所を、採用の流れに沿って順に確かめます。

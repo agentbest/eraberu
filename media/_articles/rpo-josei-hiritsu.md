@@ -66,6 +66,15 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募が偏る構造</strong><span>各項目がすべての女性に共通する事情や、応募・辞退・離職の原因だと決めつけず、職務別の件数と期間、本人から得られた理由、未確認の点を合わせて確認します。</span></li>
+    <li><strong>求人票の壁の取り除き方</strong><span>求人票にある「ためらわせる壁」を探し、取り除きます。</span></li>
+    <li><strong>経路の見直し</strong><span>経路ごとに、到達・応募から選考までの件数と対象職務・期間を確認します。</span></li>
+  </ul>
+</figure>
+
 ## 求人票の壁の取り除き方
 
 求人票にある「ためらわせる壁」を探し、取り除きます。

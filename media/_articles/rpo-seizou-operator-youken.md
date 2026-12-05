@@ -20,6 +20,15 @@ related: ["rpo-seizou-operator-rpo", "rpo-seizou-operator-boshuudan", "rpo-seizo
 
 一方で、入社後の教育では変えられないものもあります。勤務の時間帯、交替勤務や夜勤の有無、通勤の距離、立ち仕事や重いものを持つといった作業の条件です。これらが本人の暮らしや体に合わないと、どれだけ教育を整えても続きません。要件を考えるときは、教育で補えるものと、補えないものを分けることが出発点になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製造オペレーターの要件を考えるときの前提</strong><span>製造オペレーターの仕事は、多くの場合、入社後の教育で覚えられるように作業が決められています。</span></li>
+    <li><strong>要件を三つに分ける</strong><span>製造オペレーターでよく挙がる要件を、働き方の条件、作業の条件、仕事への姿勢の三つに分けて並べます。</span></li>
+    <li><strong>必須にしてよいもの、しないほうがよいもの</strong><span>必須にしてよいのは、担当する工程で入社した日から要るものと、働き方と作業の条件への合意です。</span></li>
+  </ul>
+</figure>
+
 ## 要件を三つに分ける
 
 製造オペレーターでよく挙がる要件を、働き方の条件、作業の条件、仕事への姿勢の三つに分けて並べます。表にしたのは、分類ごとに必須にするかどうかの考え方と、確かめる場面が違うためです。

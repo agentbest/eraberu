@@ -31,6 +31,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 この四つが分かれば、返却の手順が決まります。終了日の二週間前には確認を始めてください。終了日を過ぎると、代行会社の対応は遅くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>終了前に確認すること</strong><span>契約の終了日が決まったら、アカウントについて次を確認します。</span></li>
+    <li><strong>自社名義の場合：権限の回収</strong><span>自社名義なら、アカウントは残り、代行会社の権限を外すだけです。</span></li>
+    <li><strong>代行会社名義の場合：記録の引き出しと移管</strong><span>代行会社名義なら、契約が終わればアカウントは見られなくなります。</span></li>
+  </ul>
+</figure>
+
 ## 自社名義の場合：権限の回収
 
 自社名義なら、アカウントは残り、代行会社の権限を外すだけです。

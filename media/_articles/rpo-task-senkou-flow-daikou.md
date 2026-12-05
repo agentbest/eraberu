@@ -21,6 +21,15 @@ serviceProfile: "process"
 
 中身は採否の責任に直結するので、社内で決める必要があります。流れは、仕組みとして整えれば誰が回しても同じ結果になりやすいので、外部に任せやすい部分です。両者を分けずに「フローを作ってほしい」と依頼すると、代行側が中身まで決めることになり、社内の誰も説明できないフローができます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フローを「中身」と「流れ」に分けて考える</strong><span>選考フローには、二つの面があります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>工程ごとに、代行に出せるかを並べます。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>複数の職種を同時に採用していて、職種ごとにフローがばらばらになっている場合は、代行に流れの部分を整えてもらう意味が大きくなります。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 工程ごとに、代行に出せるかを並べます。この表は、委託の範囲を相談するときのたたき台として使ってください。

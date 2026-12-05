@@ -49,6 +49,15 @@ serviceConfirm_neo: "基準共有と初期調整の範囲、確認項目、社�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書類選考を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>基準づくり</strong><span>何を見て、どの条件なら通すかを決める ／ 社内が決める。外部は基準を言葉にするのを手伝える</span></li>
+    <li><strong>一次判定</strong><span>基準に沿って応募書類を読み、通す・保留・見送りに分ける ／ 外部が担える</span></li>
+    <li><strong>最終判断</strong><span>一次判定の結果を確かめ、選考に進める人を決める ／ 社内が担う</span></li>
+  </ul>
+</figure>
+
 ## 応募の数に比例する工数
 
 書類選考の工数は、応募の数に比例して増えます。見積もりを取るときは、次の要素を伝えてください。

@@ -63,6 +63,15 @@ ATSの導入で失敗する会社の多くは、「せっかく入れたのだ�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜毎日使う三つの画面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募者の一覧</strong><span>毎朝、新しい応募を確認。段階ごとの人数を見る。空欄（未対応）を見つける ／ 更新の担当</span></li>
+    <li><strong>候補者ごとの詳細</strong><span>段階を進める、面接の判定と根拠を記録する、次の予定を入れる ／ 更新の担当（判定は面接官）</span></li>
+    <li><strong>連絡の送信</strong><span>受付、面接の案内、結果、内定、不合格の連絡を、テンプレートから送る ／ 更新の担当</span></li>
+  </ul>
+</figure>
+
 ## 毎日使う三つの画面
 
 ATSで、毎日使う画面を三つに絞ります。

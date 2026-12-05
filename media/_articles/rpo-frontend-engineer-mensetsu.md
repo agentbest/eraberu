@@ -22,6 +22,15 @@ related: ["rpo-frontend-engineer-casual", "rpo-frontend-engineer-kyujin", "rpo-f
 
 そこで面接では、技術の名前の確認に時間を使うより、本人が決めたことと、その理由を聞くことに時間を使います。技術の名前は、面接の最初に軽く確かめる程度で足ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フロントエンドの経歴が似て見える理由</strong><span>フロントエンドの技術は移り変わりが早く、多くの会社が同じような道具を使っています。</span></li>
+    <li><strong>公開しているコードや作品を、面接でどう扱うか</strong><span>フロントエンドエンジニアの中には、個人で作ったサービスや、公開しているコードを持っている人がいます。</span></li>
+    <li><strong>作った画面を一つ選んでもらい、利用者の側からたどる</strong><span>面接の中心に置きたいのは、本人が作った画面を一つ選んでもらい、利用者の側から話をたどる質問です。</span></li>
+  </ul>
+</figure>
+
 ## 公開しているコードや作品を、面接でどう扱うか
 
 フロントエンドエンジニアの中には、個人で作ったサービスや、公開しているコードを持っている人がいます。これらは候補者の力を知る手がかりになりますが、扱い方には注意が要ります。公開物がある人を高く評価しすぎると、業務で力を発揮してきたが公開物を持たない人を見落とすからです。

@@ -22,6 +22,16 @@ related: ["rpo-tatenaoshi-keikaku", "rpo-tatenaoshi-uchisei", "rpo-tatenaoshi-rp
 
 一方で、欠員の補充で人数が多く必要な職種は、スカウトよりも求人の掲載や紹介のほうが工数に見合うことが多くあります。スカウトはその職種のうち、経験のある中心の一人を探すときだけ使う、という分け方もできます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜文面で会社の状況をどこまで書くか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社の状況</strong><span>事実を短く、取り組みと結びつけて ／ 隠す、または悲観的に長く書く</span></li>
+    <li><strong>任せたい仕事</strong><span>立て直しの中でどの役割を担うか ／ 「幅広くお任せ」のようなぼかし</span></li>
+    <li><strong>声をかけた理由</strong><span>経歴のどこが仕事に合うか ／ 誰にでも当てはまる褒め言葉</span></li>
+    <li><strong>会社として約束できること</strong><span>実際に用意している体制や権限 ／ 決まっていない待遇や将来の約束</span></li>
+  </ul>
+</figure>
+
 ## 文面で会社の状況をどこまで書くか
 
 立て直し期のスカウトで最も迷うのが、会社の状況をどこまで書くかです。業績が厳しいことを書けば返信が減るのでは、と心配になりますが、候補者は面談の前後に会社のことを調べるため、文面で触れなかった状況を後から知ると、不信感につながります。

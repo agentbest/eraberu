@@ -20,6 +20,16 @@ related: ["fukugyo-kensetsu-jinji-fukugyo", "fukugyo-kensetsu-jinji-hajimekata",
 
 そうした場面では、長い説明や人事の専門用語は読まれにくくなります。「採用ブランディング」「エンゲージメント」といった言葉より、「求人を見た若い人が、仕事の中身を思い浮かべられるようにする」「入って最初のころに、誰が声をかけるかを決める」のように、現場で使う言葉に置き換えます。依頼主が現場の責任者に「これ、どう思う？」と見せられる提案かどうかが、一つの目安になります。依頼主の困りごとの聞き取り方は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を、提案に書ける型と書かない情報に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場職の求人を書いてきた</strong><span>現場の一日の流れや身につく技術を、未経験の人にも分かる言葉で書く手順 ／ 本業の求人の文面、応募の状況</span></li>
+    <li><strong>所長や職長に面接に出てもらってきた</strong><span>現場の責任者が短い時間で面接に関われる段取り ／ 本業の現場の人員や工程の状況</span></li>
+    <li><strong>学校との関係を作ってきた</strong><span>学校を訪ねて案内する手順と時期の考え方 ／ 関係のある学校名や先生とのつながり</span></li>
+    <li><strong>若手の定着に声をかけてきた</strong><span>入社後の時期ごとに、誰がいつ声をかけるかの型 ／ 本業の離職の状況、個人の事情</span></li>
+  </ul>
+</figure>
+
 ## 経験を、提案に書ける型と書かない情報に分ける
 
 提案に使う経験を選んだら、書ける型と、本業の会社に属する情報を分けます。

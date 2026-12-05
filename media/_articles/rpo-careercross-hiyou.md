@@ -44,6 +44,15 @@ serviceConfirm_jacrpo: "媒体操作と対象工程、原稿・翻訳・連絡�
 
 三層すべてを使う形にはなりません。運営側の代行を使うなら外部は要件整理に絞る、外部に出すなら運営側の代行は使わない、という選び方になります。二層目と三層目が重なったまま契約すると、同じ送信作業に二か所へ払います。重なりの外し方は[運用代行会社の選び方](/media/rpo-careercross-erabikata/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用は三層になりうる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体費</strong><span>株式会社キャリアクロス ／ 掲載課金型は掲載に対して、成功報酬型は採用決定に対して</span></li>
+    <li><strong>運営側のスカウト代行</strong><span>株式会社キャリアクロス ／ 公式に記載なし。問い合わせで確認</span></li>
+    <li><strong>外部の代行費</strong><span>代行会社または担当者 ／ 契約期間中は毎月</span></li>
+  </ul>
+</figure>
+
 ## どちらが安いかは採用人数で逆転する
 
 公式の記載では、掲載課金型は大人数の採用を考えている企業や短期で決めたい企業に向き、成功報酬型はじっくり納得のいく人材を探したい企業や採用できない場合に料金を払いたくない企業に向くとされています。金額の記載はないので、どちらが安いかは自社の計画に当てて考えることになります。

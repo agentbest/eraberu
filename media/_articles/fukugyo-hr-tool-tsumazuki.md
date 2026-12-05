@@ -39,6 +39,16 @@ related: ["fukugyo-hr-tool-fukugyo", "fukugyo-hr-tool-hajimekata", "fukugyo-hr-t
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決める段階：設定の中に労務の判断が入っている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>勤怠の設定</strong><span>会社が決めた規則をツールの項目に当てはめる ／ 労働時間や休暇の規則そのものの解釈と決定</span></li>
+    <li><strong>給与の設定</strong><span>依頼先が決めた計算の項目を入力する手順の整理 ／ 給与計算や社会保険の手続きの判断</span></li>
+    <li><strong>評価の設定</strong><span>評価の流れと入力画面の設計 ／ 評価を賃金や処遇にどう結びつけるか</span></li>
+    <li><strong>採用の設定</strong><span>選考の工程と通知の文面の設定 ／ 応募者の情報をどこまで保存するかの方針</span></li>
+  </ul>
+</figure>
+
 ## 決める段階：設定の中に労務の判断が入っている
 
 勤怠や給与にかかわるツールでは、設定の中に会社の決まりが入り込んでいます。残業の数え方、休暇の付与の仕方、深夜や休日の扱い、社会保険の手続きの流れなどです。設定の担当者として「どう設定すればよいか」と聞かれ、自分の経験から決めてしまうと、会社の決まりや法令と食い違ったときに責任を問われます。

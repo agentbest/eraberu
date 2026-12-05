@@ -41,6 +41,15 @@ serviceConfirm_neo: "紹介会社の数、推薦の整理・結果連絡・日�
 
 紹介会社は、候補者を「決まりやすい会社」に優先して送ります。決まりにくい会社には、推薦しません。自社が「決まりにくい会社」になっている理由を、紹介会社の側から見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介が来ない構造</strong><span>紹介会社から推薦が来ないのは、次の構造で起きます。</span></li>
+    <li><strong>紹介会社から見た自社の求人</strong><span>紹介会社の担当者は、自社の求人をどう見ているか。</span></li>
+    <li><strong>推薦されやすい求人に直す</strong><span>紹介会社が推薦しやすい求人には、型があります。</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社から見た自社の求人
 
 紹介会社の担当者は、自社の求人をどう見ているか。聞き方を変えれば、分かります。

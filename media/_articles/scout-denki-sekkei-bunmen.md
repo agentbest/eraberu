@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「電気設計業務全般」と書くときです。電気設計は「何を設計する会社か分からない」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「何を設計するか」「任せる工程」「困っている点」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を設計するか</strong><span>「〇〇（産業機器）の制御盤と電装。〇〇（用途）向け」</span></li>
+    <li><strong>任せる工程</strong><span>「仕様の検討から回路設計、評価まで。基板は外部と」</span></li>
+    <li><strong>困っている点</strong><span>「〇〇の設計を一人が持っていて、新しい製品に手が回らない」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 電気設計が件名で見るのは、「自分の製品と工程を見ているか」「何を設計する会社か」の二つです。

@@ -35,6 +35,14 @@ related: ["fukugyo-ai-bunmen", "fukugyo-account-kanri", "fukugyo-jouhou-bunri", 
 
 線の要点は、「作業の種類ではなく、その作業に情報が要るか」で決めることです。「文面の作成」でも、構造の下書きは情報を含まず、中身は含みます。「資料の作成」でも、四段の骨格の整理は含まず、根拠の数字は含みます。同じ作業の中で、含む部分と含まない部分を分け、含まない部分だけをAIに任せます。情報の種類ごとの線は[個人情報の扱い](/media/fukugyo-kojin-jouhou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜線の根拠は守秘と責任</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>守秘</strong><span>AIのサービスに情報を入力することは、そのサービスの運営者に情報を渡すことになり得る。依頼側との秘密保持、候補者の個人情報の扱いの観点で、第三者への提供と見られる。サービスの規約で入力した情報の扱いが決まっているが、規約は変わり、依頼側はそれを前提にしていない</span></li>
+    <li><strong>責任</strong><span>候補者に送るもの、依頼側に出すものの責任は、AIではなく自分と依頼側にある。中身をAIに任せると、事実と違うこと、約束になる表現、依頼側の言い方と違う表現が混ざり、それに気づかずに送ることになる。責任を取れるのは、自分が中身を把握しているものだけ</span></li>
+  </ul>
+</figure>
+
 ## 線の根拠は守秘と責任
 
 なぜ「情報を含むか」が線になるのか、根拠を二つで押さえます。

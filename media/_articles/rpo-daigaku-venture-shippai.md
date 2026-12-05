@@ -29,6 +29,15 @@ serviceProfile: "process"
 
 表の上の二つは依頼の仕方、中の二つは選考の進め方と伝え方、下の一つは手続きの準備の問題です。自社でどの兆候が出ているかから、当たりを付けてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの関係に分けて見る</strong><span>大学発ベンチャーの採用代行の失敗を、どの関係で起きているかで分けると、直す相手と直す中身がはっきりします。</span></li>
+    <li><strong>依頼先とのあいだで起きる失敗</strong><span>研究者の創業者にとって当たり前の言葉は、外部の依頼先には伝わらないことがあります。</span></li>
+    <li><strong>候補者とのあいだで起きる失敗</strong><span>外部の依頼先が日程の調整を受け持っても、創業者の予定が埋まっていると、面接の日程が決まりません。</span></li>
+  </ul>
+</figure>
+
 ## 依頼先とのあいだで起きる失敗
 
 ### 研究の中身が伝わらず、探す人の像がずれる

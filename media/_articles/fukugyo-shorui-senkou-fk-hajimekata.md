@@ -26,6 +26,15 @@ related: ["fukugyo-shorui-senkou-fk-fukugyo", "fukugyo-shorui-senkou-fk-shigoto"
 
 いちばん差がつくのは三つ目です。「見る目があります」ではなく、「面接でずれた人の経歴に共通していた項目を基準に一行足したら、翌月からずれが減った」と、直したことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：職種・迷う人の扱い・基準に戻した経験</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種</strong><span>選考した職種と、経歴のどこ（担った仕事の中身、役割、規模）を見て判断してきたか ／ 自社の職種を、肩書と会社名ではなく中身で読めるか</span></li>
+    <li><strong>迷う人の扱い</strong><span>迷う人をどう定義し、どういう理由を付けて、誰に返してきたか ／ 迷う人を自分で振らず、会社に返せるか</span></li>
+    <li><strong>基準に戻した経験</strong><span>面接でずれた人が出たとき、基準の何を直したか。通過率がどう変わったか ／ 感覚で調整せず、基準で直せるか</span></li>
+  </ul>
+</figure>
+
 ## プロフィールに書くこと
 
 | 書くこと | 書き方の形 | 書かないこと |

@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「設計業務全般」と書くときです。建築設計は「分野も用途も決まっていない」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「分野・用途・段階」と「会社の作品」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分野・用途</strong><span>「意匠設計。用途は〇〇（商業・オフィス）が主」</span></li>
+    <li><strong>段階</strong><span>「基本設計から監理まで一通り」「実施設計が主。基本設計はチーフと」</span></li>
+    <li><strong>会社の作品</strong><span>「作品は〇〇（公開ページ）で。面談でも資料をお見せします」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 建築設計が件名で見るのは、「自分の作品を見ているか」「何の分野と用途の会社か」の二つです。

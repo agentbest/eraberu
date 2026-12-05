@@ -33,6 +33,16 @@ related: ["fukugyo-meishi", "fukugyo-qa-1", "fukugyo-qa-10", "fukugyo-qa-11"]
 
 工程の要点は、「影響する工程は、範囲から外せば済む」ことです。面接の同席や説明会の運営を範囲から外し、リモートで完結する工程だけを範囲にすれば、地方在住であることは依頼側にとって問題になりません。範囲の絞り方は[受ける範囲の決め方](/media/fukugyo-scope/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜対面の頻度で案件を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ゼロ</strong><span>依頼側がリモートでの採用に慣れている。定例も面接もオンライン ／ 合う。住所を気にする必要が無い</span></li>
+    <li><strong>契約の最初と節目だけ</strong><span>初回の打ち合わせと、更新のときに対面。それ以外はオンライン ／ 合う。年に数回の移動で済むなら、移動の費用と時間を条件に入れる</span></li>
+    <li><strong>月に一度程度</strong><span>定例の一部が対面、または月に一度の社内の会議に出る ／ 移動の負担次第。費用の扱いを契約で決める</span></li>
+    <li><strong>週に一度以上</strong><span>出社に近い形。面接の同席や社内の人との調整が中心 ／ 合わない。範囲を変えるか、受けない</span></li>
+  </ul>
+</figure>
+
 ## 対面の頻度で案件を選ぶ
 
 案件を選ぶとき、「対面がゼロか、月に一度か、週に一度か」で分けて考えます。

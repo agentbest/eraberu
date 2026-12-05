@@ -37,6 +37,15 @@ serviceReason_kyujinkoukoku: "露出不足を求人広告で補うと判断し�
 
 三つは、対処がまったく違います。一なら露出を、二なら内容と条件を、三なら動線を直します。原因を確かめずに原稿を直しても、一や三が原因なら動きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの原因</strong><span>応募が来ない原因は、次の三つのどれかです。</span></li>
+    <li><strong>五分で切り分ける手順</strong><span>手順一：応募の動線を、自分で試す（一分）。</span></li>
+    <li><strong>原因一「見られていない」の打ち手</strong><span> 社内の呼び名ではなく、市場で使われている職種名。</span></li>
+  </ul>
+</figure>
+
 ## 五分で切り分ける手順
 
 次の順で、五分で確認します。

@@ -22,6 +22,15 @@ related: ["rpo-denki-koujishi-kyujin", "rpo-denki-koujishi-naitei", "rpo-denki-k
 
 時間帯にも気を配ります。電気工事士は、平日の日中は現場に出ていることが多く、日中の面談には来られません。現場が終わった後の夕方以降や、休みの日の短い時間を候補に入れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>電気工事士にとってのカジュアル面談</strong><span>電気工事士の多くは、転職のときに面接は経験していても、カジュアル面談という形には馴染みがありません。</span></li>
+    <li><strong>場所と時間の選び方</strong><span>面談の場所は、会議室よりも、作業場や資材の置き場がよいと考えます。</span></li>
+    <li><strong>出る人と話の順番</strong><span>面談には、人事に加えて、一緒に働くことになりそうな職長か、年の近い若手が出るのがよいと考えます。</span></li>
+  </ul>
+</figure>
+
 ## 場所と時間の選び方
 
 面談の場所は、会議室よりも、作業場や資材の置き場がよいと考えます。電気工事士にとって、どんな道具を使い、どんな車に乗り、材料がどう管理されているかは、働きやすさを判断する手がかりです。作業場で話すと、話の材料が目の前にあるため、会話も自然に進みます。

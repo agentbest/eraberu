@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「経歴の表面（会社名、肩書、古い部分、要約）に触れている」ことです。中身に触れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信が増える経歴の三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、最近の経験</strong><span>直近の役割、直近の一〜二年で取り組んだこと ／ 候補者は「いまの自分」を見てほしい。古い経験に触れると、「いまを見ていない」</span></li>
+    <li><strong>二、本人が力を入れて書いている部分</strong><span>経歴の記述の中で、行数が多い、具体的に書かれている、成果が書かれている部分 ／ 本人にとって重要な経験。そこに触れると、「分かってくれた」と感じる</span></li>
+    <li><strong>三、送る役割と対応する部分</strong><span>その経験が、自社の役割の「何を決めるか」「何を担うか」に、どう活きるか ／ 「なぜ自分にこの役割か」が分かる。対応が無いと、「誰にでも送っている」</span></li>
+  </ul>
+</figure>
+
 ## 返信が増える経歴の三つの条件
 
 返信が増える経歴の触れ方は、三つの条件が重なる部分です。

@@ -49,6 +49,15 @@ serviceCheckedAt: "2026-11-15"
 
 条件や送信対象も同時に変えた場合、返信数の変化を文面だけの効果とは説明しません。[母集団形成の記事](/media/rpo-inside-sales-boshuudan/)では、応募不足と選考の停滞を分けて整理できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信がない理由を一つに決めない</strong><span>同じ職務・媒体・対象期間で、検索条件、送信対象、文面、通数、返信の内訳を確認します。</span></li>
+    <li><strong>前職名より、記載された仕事との接点を見る</strong><span>インサイドセールス、カスタマーサポート、フィールドセールス、電話営業などの名称だけで、聞き取り能力や商談化の経験、希望する役割を決めません。</span></li>
+    <li><strong>文面へ入れる材料を確認する</strong><span>文字数や項目数を一律に決める前に、今回の仕事を判断するための材料をそろえます。</span></li>
+  </ul>
+</figure>
+
 ## 前職名より、記載された仕事との接点を見る
 
 インサイドセールス、カスタマーサポート、フィールドセールス、電話営業などの名称だけで、聞き取り能力や商談化の経験、希望する役割を決めません。今回必要な仕事と、経歴で確認できる内容を照合します。

@@ -55,6 +55,15 @@ serviceConfirm_proscout: "現在対応と権限、経歴確認・個別制作、
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜取り消せない失敗一：確約を付けて、枠を超えて送る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の優先度が高く、面接官の予定を押さえられる</strong><span>付けて送る ／ 送信の上限を枠の数から逆算する</span></li>
+    <li><strong>要件が固まりきっていない</strong><span>付けずに送り、面談か書類選考かを示す ／ 返信が来ても枠をすぐには使わない</span></li>
+    <li><strong>面接官の予定がその月は埋まっている</strong><span>送信自体を翌月に回す ／ 確約を外して送るより、送らない月を作る</span></li>
+  </ul>
+</figure>
+
 ## 取り消せない失敗一：確約を付けて、枠を超えて送る
 
 レバテックダイレクトのページには、企業が1通1通厳選して送信し、全スカウトメールの95％が面接/面談確約の情熱スカウトだと書かれています（2026年1月〜3月実績）。確約を付けて送れば、返信が来た時点で面接・面談の枠を一つ使います。送信数を目標に置いて代行会社に任せると、返信が重なった週に枠が足りなくなり、確約した面接・面談を断るか、大きく先に延ばすことになります。

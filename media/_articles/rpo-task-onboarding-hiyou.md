@@ -50,6 +50,16 @@ serviceConfirm_helpyou: "手配・資料・連絡・記録の範囲、上司面�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜オンボーディングを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕組みづくり</strong><span>入社初日から一定期間の流れ、教える内容、関わる人の役割を決める ／ 外部が担える。社内の確認が要る</span></li>
+    <li><strong>入社時の研修</strong><span>会社の仕組み、ルール、使う道具の説明 ／ 外部が一部を担える</span></li>
+    <li><strong>定期的な面談</strong><span>入社後の一定の時期に、困りごとや不安を聞く ／ 外部が担える。現場とも共有する</span></li>
+    <li><strong>現場での受け入れ</strong><span>仕事の教え方、日々の声かけ、チームへの紹介 ／ 現場が担う</span></li>
+  </ul>
+</figure>
+
 ## 雇入れ時の安全衛生教育
 
 オンボーディングの中には、法律で行うことが定められているものもあります。労働安全衛生法第59条第1項は、事業者は、労働者を雇い入れたときは、厚生労働省令で定めるところにより、**その従事する業務に関する安全又は衛生のための教育**を行わなければならないと定めています。第2項は、労働者の作業内容を変更したときにも準用するとしています。

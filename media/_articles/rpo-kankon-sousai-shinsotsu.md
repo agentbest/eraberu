@@ -22,6 +22,16 @@ related: ["rpo-kankon-sousai-boshuudan", "rpo-kankon-sousai-jirei", "rpo-kankon-
 
 葬祭の仕事について話すときは、学生の中に身近な人を亡くした経験を持つ人がいることも考えます。場面の説明は落ち着いた言葉で行い、学生に経験を話させるような進め方は避けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜接点ごとに、伝えることを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>説明会</strong><span>参列した場面の裏側、婚礼と葬祭の仕事の違い ／ 冠婚葬祭は人の人生の節目を支える仕事である</span></li>
+    <li><strong>仕事体験</strong><span>打ち合わせや当日の段取りの一部を体験 ／ 自分にもできそうなこと、難しそうなこと</span></li>
+    <li><strong>面接</strong><span>配属の決め方、若手が任される範囲 ／ 入社後の最初の数年の見通し</span></li>
+    <li><strong>内定後</strong><span>勤務の形、先輩の働き方、家族への説明 ／ 入社までに不安を解消できること</span></li>
+  </ul>
+</figure>
+
 ## 接点ごとに、伝えることを分ける
 
 新卒採用には、説明会、仕事体験、面接、内定後の面談など、学生と会う機会がいくつもあります。すべての機会で同じ話をすると、学生は新しい情報を得られず、関心が薄れていきます。接点ごとに、伝えることを分けて設計します。

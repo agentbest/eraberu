@@ -20,6 +20,16 @@ related: ["rpo-sagyo-ryouhoushi-boshuudan", "rpo-sagyo-ryouhoushi-kyujin", "rpo-
 
 そのため、作業療法士は文面の中で、どの分野で、誰に、どんな作業療法を行う職場かを探します。ここが書かれていない文面は、他の職場との違いが分からず、比べる材料になりません。逆に、作業療法の具体が一文でも書かれていれば、その職場が作業療法士を理解していることが伝わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜分野ごとの刺さる訴求</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>回復期・急性期の身体障害</strong><span>生活に戻るための関わりに時間を使えること ／ 「退院前に自宅を訪ね、家事や入浴の動作を一緒に確かめています」</span></li>
+    <li><strong>精神科</strong><span>集団と個別の作業療法、地域での生活への関わり ／ 「病棟での集団の活動に加え、退院後の生活の準備を個別に支えています」</span></li>
+    <li><strong>小児・発達</strong><span>子どもと家族への関わり方、多職種との連携 ／ 「保護者の方と目標を話し合い、園や学校とも情報を共有しています」</span></li>
+    <li><strong>訪問・通所</strong><span>暮らしの場での関わり、本人の役割を取り戻す支援 ／ 「料理や買い物など、ご本人がしたいことを目標に関わっています」</span></li>
+  </ul>
+</figure>
+
 ## 分野ごとの刺さる訴求
 
 刺さる訴求は、分野によって変わります。下の表は、分野ごとに読み手が関心を持ちやすい点と、文面での書き方の例を並べたものです。自施設の実情に合う訴求を選び、事実と違うことは書かないようにします。

@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 採用の段階で、入社後に何を覚え、何を任せるかを決めておくと、こうした時間を短くできます。面接で聞いた本人の経験の中身は、この準備に生かせます。面接での確かめ方は[測量士の面接で見る点](/media/rpo-sokuryoushi-mensetsu/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上がりで覚えることは、技術より会社の流儀</strong><span>測量の基本的な考え方は会社が変わっても同じですが、実務の流儀は会社ごとに違います。</span></li>
+    <li><strong>入社からの段階ごとに、覚えることと任せることを決める</strong><span>入社から最初の繁忙期までを段階に分けて、覚えることと任せることの例を次の表にまとめました。</span></li>
+    <li><strong>最初の一週間：器械と決まりごとを事務所で覚える</strong><span>最初の一週間は、事務所で器械と決まりごとを覚える時間にあてます。</span></li>
+  </ul>
+</figure>
+
 ## 入社からの段階ごとに、覚えることと任せることを決める
 
 入社から最初の繁忙期までを段階に分けて、覚えることと任せることの例を次の表にまとめました。段階の長さは、本人の経験と会社の仕事の時期によって変わります。

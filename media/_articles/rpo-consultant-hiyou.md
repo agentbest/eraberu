@@ -49,6 +49,16 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考にかかる現役コンサルタントの時間</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書類確認</strong><span>要件照合と評価、追加確認と承認</span></li>
+    <li><strong>面接・課題</strong><span>設計準備と実施、記録や判断</span></li>
+    <li><strong>連絡・日程</strong><span>案内・再調整と承認待ち</span></li>
+    <li><strong>開始・見直し</strong><span>引き継ぎ、品質確認と報告</span></li>
+  </ul>
+</figure>
+
 ## 選考にかかる現役コンサルタントの時間
 
 書類確認や面接を担当する人、準備・評価記録や承認を含む時間を把握します。採用に使った時間の全てが、案件で売上を生むはずだった時間とは限りません。

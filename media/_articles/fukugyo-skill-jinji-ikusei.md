@@ -57,6 +57,16 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-engagement", "fukugyo-skill-exit-
 
 振り返りの型は、[面接官トレーニングを行う](/media/fukugyo-skill-mensetsukan/)の「記録の振り返り」と同じです。本人が自分の記録を読んで気づいたことは残り、担当者が指摘したことは残りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜判断の場面で問い、答えを渡さない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「この人に送ってよいですか」</strong><span>「要件の必須と照らすと、どうですか」</span></li>
+    <li><strong>「この条件で進めてよいですか」</strong><span>「条件を決めるのは誰でしたか。その人に、どう伝えますか」</span></li>
+    <li><strong>「面接官が評価シートを書いてくれません」</strong><span>「運用ルールの一枚では、誰がいつ書くことになっていますか。守られていないなら、どこを軽くしますか」</span></li>
+    <li><strong>「返信が来ません」</strong><span>「返信ゼロのときに疑う順番の一枚を、どこまで確かめましたか」</span></li>
+  </ul>
+</figure>
+
 ## 判断の場面で問い、答えを渡さない
 
 | 本人の問い | 担当者の返し |

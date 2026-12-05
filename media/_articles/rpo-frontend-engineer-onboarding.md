@@ -22,6 +22,15 @@ related: ["rpo-frontend-engineer-casual", "rpo-frontend-engineer-kyujin", "rpo-f
 
 最初の変更が早く利用者に届くと、本人は手応えを得られ、周りも本人の進め方を知る機会になります。最初の変更は小さなもので構いません。小さくても一度道のりを通ることで、二回目以降は格段に進みやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上がりは「最初の変更が利用者に届くまで」で測る</strong><span>フロントエンドエンジニアの立ち上がりを確かめるとき、「仕事に慣れたか」と漠然と見るより、最初の変更が利用者に届くまでの道のりで見るほうが、準備の抜けが分かりやすくなります。</span></li>
+    <li><strong>入社前に決めること</strong><span>最初の変更が利用者に届くまでの道のりを、入社後にすぐ通れるようにするには、入社前に決めておくことがあります。</span></li>
+    <li><strong>画面とコードの決まりごとを書き残しておく</strong><span>フロントエンドの開発には、画面の作り方の決まりと、コードの書き方の決まりがあります。</span></li>
+  </ul>
+</figure>
+
 ## 入社前に決めること
 
 最初の変更が利用者に届くまでの道のりを、入社後にすぐ通れるようにするには、入社前に決めておくことがあります。下の表は、決めておくことと担当、決まっていないときに起きることを並べたものです。

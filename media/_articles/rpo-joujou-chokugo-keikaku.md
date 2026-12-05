@@ -30,6 +30,16 @@ related: ["rpo-joujou-chokugo-scout", "rpo-joujou-chokugo-uchisei", "rpo-joujou-
 
 逆算した人数は、過去の採用の実績と比べて、実現できる数かどうかを確かめます。上場前の採用の実績を大きく超える人数を計画に置く場合は、採用の体制や手段を変える必要があります。計画の人数だけを増やしても、採用の力が追いつかなければ、計画は遅れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜事業部門の採用と、管理部門の補強を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>主な職種</strong><span>営業、開発、事業の企画など ／ 経理、法務、内部監査、IR、人事など</span></li>
+    <li><strong>人数の決め方</strong><span>成長の計画の前提から逆算 ／ 上場後に増える業務の量から</span></li>
+    <li><strong>急ぐ理由</strong><span>成長の見通しの実現 ／ 開示や内部管理の業務を回すため</span></li>
+    <li><strong>採用の難しさ</strong><span>職種による ／ 上場企業での経験者が少なく、採りにくいことが多い</span></li>
+  </ul>
+</figure>
+
 ## 事業部門の採用と、管理部門の補強を分ける
 
 上場直後は、事業を伸ばすための採用と、上場企業としての管理を担う人の補強が同時に必要になります。二つは採る人も、急ぐ理由も違うため、計画を分けて置きます。

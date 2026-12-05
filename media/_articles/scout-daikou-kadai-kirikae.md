@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 会社の問題なら切り替えます。担当者の問題なら、まず交代を求めます。社内の問題なら、切り替える前に社内を直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>切り替える前に整理すること</strong><span> レポートの形式が判断に使えない、記録を共有しない、返信対応の体制が無い、担当者の交代が頻繁。</span></li>
+    <li><strong>前回の経験を、次の選び方に使う</strong><span>切り替えると決めたら、前回の経験は、次を選ぶための最も具体的な材料です。</span></li>
+    <li><strong>会社ではなく担当者を選ぶ</strong><span>切り替えの判断を「どの会社にするか」で考えると、前回と同じ失敗をします。</span></li>
+  </ul>
+</figure>
+
 ## 前回の経験を、次の選び方に使う
 
 切り替えると決めたら、前回の経験は、次を選ぶための最も具体的な材料です。

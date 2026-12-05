@@ -35,6 +35,15 @@ serviceConfirm_marugoto: "計画・手順と変更理由、候補者の進行状
 
 **多くの引き継ぎ資料は、一番目だけで作られます**。二番目と三番目が入っているかで、資料の価値が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの層で構成する</strong><span>求人原稿、スカウト文面、検索条件、テンプレート。</span></li>
+    <li><strong>一.成果物として含めるもの</strong><span>求人原稿（媒体ごとの入稿内容を含む）</span></li>
+    <li><strong>二.判断の理由として含めるもの</strong><span>検索条件の設計意図（なぜこの条件か、どの層を外したか、その理由）</span></li>
+  </ul>
+</figure>
+
 ## 一.成果物として含めるもの
 
 - 求人原稿（媒体ごとの入稿内容を含む）

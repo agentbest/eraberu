@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 代行会社から見ても、一職種の依頼は運用しやすく、経験のある担当者を付けやすい形です。「一職種だけで申し訳ない」と思う必要はありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一職種で頼む利点</strong><span>一職種に絞ると、次のことが起きます。</span></li>
+    <li><strong>向く職種と向かない職種</strong><span>一職種で頼むなら、その職種がスカウトに向いているかを先に見ます。</span></li>
+    <li><strong>契約の形</strong><span>一職種の依頼では、契約の形をいくつか検討します。</span></li>
+  </ul>
+</figure>
+
 ## 向く職種と向かない職種
 
 一職種で頼むなら、その職種がスカウトに向いているかを先に見ます。

@@ -40,6 +40,16 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 止まりやすいのは、要件に必須と歓迎の区別が無いときです。先に要件を分けます。分け方は[エンジニアの採用要件の作り方](/media/rpo-engineer-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条件は「必須」だけで組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>必須：〇〇（言語や基盤）でのプロダクト開発の経験</strong><span>入れる ／ 無いと任される範囲をこなせない</span></li>
+    <li><strong>必須：設計から関わった経験</strong><span>入れる（工程で） ／ 実装だけの人には任される範囲が合わない</span></li>
+    <li><strong>歓迎：〇〇（特定のツール）の経験</strong><span>入れない ／ 入社後に覚えられる。文面で触れる</span></li>
+    <li><strong>歓迎：チームのリード経験</strong><span>入れない（役割で見る） ／ 検索で絞らず、プロフィールで読む</span></li>
+  </ul>
+</figure>
+
 ## 技術は「使った」ではなく「何を作ったか」で見る
 
 言語や基盤の名前で検索すると、「触ったことがある」人も「その技術で主要なプロダクトを作った」人も同じに出ます。検索は言語で入れても、プロフィールを読むときは「何を作ったか」で見ます。

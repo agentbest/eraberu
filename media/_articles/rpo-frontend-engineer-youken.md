@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 この書き出しは、現場のエンジニアだけでなく、一緒に働くデザイナーやプロダクトの担当者とも確認します。フロントエンドの仕事は周りの職種との境目にあるため、どこまでをフロントエンドの担当が決めるのかを合わせておかないと、要件に入れるべき経験もずれていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜必須にする基準と、歓迎に回す基準</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社直後に一人で担う仕事に欠かせないか</strong><span>必須 ／ 画面の部品を分けて実装し、APIからのデータを扱った経験</span></li>
+    <li><strong>入社後に数週間程度で覚えられるか</strong><span>歓迎 ／ 社内で使っている特定のライブラリ</span></li>
+    <li><strong>チームに教えられる人がいるか</strong><span>歓迎 ／ テストの書き方、ビルドの仕組み</span></li>
+    <li><strong>半年後以降に任せたい仕事に必要か</strong><span>歓迎 ／ デザインシステムの設計、技術選定の主導</span></li>
+  </ul>
+</figure>
+
 ## 必須にする基準と、歓迎に回す基準
 
 仕事を書き出したら、その仕事に必要な経験や知識を一つずつ挙げ、必須か歓迎かを分けます。分ける基準は次のとおりです。

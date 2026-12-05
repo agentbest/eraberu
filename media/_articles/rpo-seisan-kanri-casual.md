@@ -22,6 +22,16 @@ related: ["rpo-seisan-kanri-kyujin", "rpo-seisan-kanri-agent", "rpo-seisan-kanri
 
 この三つは、会社の紹介資料や求人票では伝わりにくい部分です。カジュアル面談は、この部分を伝えるのに向いた場です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の題材を一つ用意する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>急な受注の追加への対応</strong><span>忙しさの程度、営業との関係</span></li>
+    <li><strong>部材の遅れによる計画の組み直し</strong><span>購買や製造との連携、判断の進め方</span></li>
+    <li><strong>長期休暇の前の生産の前倒し</strong><span>繁忙の波、現場との調整の仕方</span></li>
+    <li><strong>計画の道具の見直し</strong><span>仕組みを良くしていく余地</span></li>
+  </ul>
+</figure>
+
 ## 面談の題材を一つ用意する
 
 この三つを伝えるには、抽象的な説明より、具体的な出来事を一つ話すほうが伝わります。面談の前に、自社の生産管理で最近あった出来事を一つ選び、題材として用意します。

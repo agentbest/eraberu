@@ -39,6 +39,15 @@ SREにスカウトを送っても返信が来ない会社の文面には、共�
 
 この三つから、文面の型が決まります。肩書ではなく役割、開発チームとの関係、改善の時間。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>SREがスカウトを読まない理由</strong><span>開発職・インフラ職と共通する理由（定型文、条件の不記載）に加えて、SREに特有の理由があります。</span></li>
+    <li><strong>先に決めるのは対象：肩書ではなく経験で絞る</strong><span>SREのスカウトでは、対象の絞り方が結果を分けます。</span></li>
+    <li><strong>文面の型：一行目は候補者の経験、二行目は役割の定義</strong><span>型の要点は、「二で役割の定義を、三から五で信頼性の実態を、会社より前に書く」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 先に決めるのは対象：肩書ではなく経験で絞る
 
 SREのスカウトでは、対象の絞り方が結果を分けます。「SRE」の肩書で検索すると、運用担当の呼び替えの人も、SREの経験者も混ざり、対象が広がります。

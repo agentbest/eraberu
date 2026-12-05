@@ -22,6 +22,15 @@ related: ["rpo-kagaku-kenkyu-boshuudan", "rpo-kagaku-kenkyu-rpo", "rpo-kagaku-ke
 
 そのうえで、環境を確かめます。使える装置や設備、チームの体制、学会発表や論文の扱い、事業部や工場との距離、勤務地です。待遇はもちろん大切ですが、研究者にとっては、研究の中身と環境が合うと分かってから比べる項目であることが多いと考えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>化学系の研究者がスカウトで確かめていること</strong><span>化学系の研究者は、スカウトを開いたとき、最初の数行で「自分の研究を見て送ってきたのか」を確かめます。</span></li>
+    <li><strong>刺さる訴求：候補者の研究と自社の研究の接点に触れる</strong><span>研究者に読まれやすい訴求は、どれも候補者の研究と自社の研究の接点に触れています。</span></li>
+    <li><strong>外す訴求：どの会社でも言えることを前に出す</strong><span>読まれにくいスカウトは、どの会社からでも届きそうな訴求を冒頭に置いています。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求：候補者の研究と自社の研究の接点に触れる
 
 研究者に読まれやすい訴求は、どれも候補者の研究と自社の研究の接点に触れています。下の表は、化学系の研究職で使われやすい訴求を、刺さる理由と書くときの注意で並べたものです。

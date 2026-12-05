@@ -29,6 +29,15 @@ serviceProfile: "engineer"
 
 紹介から来た候補者の場合、紹介者が話した内容と、面談で話す内容が食い違わないよう注意します。紹介者が社員なら、どんな話をしたかを事前に聞いておくと安心です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が来た経路で、面談の始め方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトへの返信</strong><span>会社のことをあまり知らず、スカウトの一部に関心を持った ／ スカウトのどこに関心を持ったかを聞き、その点から話す</span></li>
+    <li><strong>自分からの問い合わせ</strong><span>会社の情報を調べてから来ている ／ 調べて分からなかったことを聞き、そこに答える</span></li>
+    <li><strong>知人や社員からの紹介</strong><span>紹介者から話を聞いている ／ 紹介者から聞いた話を確かめ、違う点や足りない点を補う</span></li>
+  </ul>
+</figure>
+
 ## 口頭の説明より、実物を見せる
 
 クラウドエンジニアに環境の姿を伝えるには、口頭の説明より実物を見せるほうが早く伝わります。面談で見せられる実物には、次のようなものがあります。

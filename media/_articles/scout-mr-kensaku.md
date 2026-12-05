@@ -39,6 +39,15 @@ MRにスカウトを送る前の検索で、「MR経験〇年以上、認定MR�
 
 止まりやすいのは、「MR経験者」で領域と施設を決めないときです。一覧が混ざり、文面も混ざります。決め方は[MRの採用要件の作り方](/media/rpo-mr-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「領域と製品」「担当施設」「エリアと転勤」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域と製品</strong><span>領域が違えば、疾患の知識と医療従事者との関係の作り方が違う。近い領域は文面で触れれば対象</span></li>
+    <li><strong>担当施設</strong><span>大学病院と開業医では、活動の形（面会の取り方、情報提供の深さ）が違う</span></li>
+    <li><strong>エリアと転勤</strong><span>エリアが合わない人は動かない。転勤を避けたい人、地元に戻りたい人は有力</span></li>
+  </ul>
+</figure>
+
 ## 認定や年数ではなく経験で組む
 
 条件に入れるのは、認定や年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（MR、医薬情報担当者、医療機器の営業、学術）を入れるか、入れずにプロフィールの言葉で読みます。

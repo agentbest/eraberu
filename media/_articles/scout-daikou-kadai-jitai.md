@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 直近の辞退を、この四つに振り分けてください。どこに集中しているかで、直す場所が絞れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>辞退を時点で分ける</strong><span>辞退がどの時点で起きているかで、原因が違います。</span></li>
+    <li><strong>辞退を理由で分ける</strong><span>辞退の連絡があったときに、差し支えない範囲で理由を聞き、記録します。</span></li>
+    <li><strong>期待と実態のずれを直す</strong><span>「聞いていた話と違った」が多いなら、面談までに候補者が持った期待と、面談で見せた実態がずれています。</span></li>
+  </ul>
+</figure>
+
 ## 辞退を理由で分ける
 
 時点で分けたら、理由で分けます。辞退の連絡があったときに、差し支えない範囲で理由を聞き、記録します。理由は、だいたい次のどれかに収まります。

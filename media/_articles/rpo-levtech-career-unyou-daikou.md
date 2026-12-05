@@ -98,6 +98,15 @@ serviceConfirm_proscout: "現在の対応機能と権限、選定・個別制作
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜エージェントだけ使う場合は、線の位置が手前に寄る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>エージェントのみ</strong><span>一次評価のコメント、進捗の記録、面接官の予定調整、振り返りの資料 ／ 要件の決定、書類選考と面接の合否</span></li>
+    <li><strong>ダイレクトのみ</strong><span>検索条件の設計、抽出と読み込み、文面の作成、記録と振り返り ／ 要件の決定、送信の判断と確約の有無、条件の範囲</span></li>
+    <li><strong>両方</strong><span>上の二つを合わせたもの ／ 上の判断に加え、二つの経路への要件の版をそろえること</span></li>
+  </ul>
+</figure>
+
 ## エージェントだけ使う場合は、線の位置が手前に寄る
 
 ここまでは、レバテックダイレクトを使う場合の線引きです。転職エージェントサービスのレバテックキャリアだけを使う場合は、一つ目の基準でほとんどの工程が外れます。要件の整理、求人票の作成、紹介、面接の設定と結果連絡は、公式の流れでレバテック側が担うとされているからです。

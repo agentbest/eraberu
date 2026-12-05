@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四つのうち、四番目がスカウト特有です**。**媒体の名義が代行会社だと、そもそも運用を引き取れません**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>戻す条件</strong><span>候補者の経歴を読み、条件を組み、文面を書ける人。</span></li>
+    <li><strong>回収するもの</strong><span>使っている検索条件（条件の内容を文書で。</span></li>
+    <li><strong>送信履歴の引き継ぎ</strong><span>アカウントを維持していれば、履歴は残ります。</span></li>
+  </ul>
+</figure>
+
 ## 回収するもの
 
 **条件に関するもの**

@@ -28,6 +28,15 @@ related: ["scout-kaigai-eigyo-henshin-go", "scout-kaigai-eigyo-kensaku", "scout-
 
 避けたい件名は、「グローバル」「世界」「語学力を活かす」のような言葉だけで組んだものです。海外営業の経験者にとって、語学は前提であり、件名で強調されても関心は動きません。また、件名が長くなると一覧で途中までしか見えないため、地域や仕事の形を前半に置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名で「どこで、どんな形の仕事か」を出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地域と仕事の形を出す</strong><span>「東南アジアで、直接の取引先を一から開拓する営業です」 ／ 海外営業の経験者</span></li>
+    <li><strong>経歴への関心を出す</strong><span>「欧州の代理店管理のご経験を拝見し、ご連絡しました」 ／ 経歴に明確な接点がある人</span></li>
+    <li><strong>挑戦の機会を出す</strong><span>「国内営業のご経験を、海外の取引先との仕事で活かしませんか」 ／ 国内営業で海外の取引がある人</span></li>
+  </ul>
+</figure>
+
 ## 日本語で書くか、外国語で書くか
 
 海外営業へのスカウトでは、文面を日本語で書くか、外国語で書くかを決める必要があります。基本は、相手のプロフィールが書かれている言語に合わせます。日本語で書かれたプロフィールの人には日本語で、外国語で書かれたプロフィールの人には外国語で送ります。

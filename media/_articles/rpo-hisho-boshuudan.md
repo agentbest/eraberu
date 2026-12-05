@@ -27,6 +27,15 @@ serviceProfile: "attraction"
 
 三つが重なっていることもあります。その場合は、秘書の種類を言葉にすることから始めます。何の秘書を探しているかが決まらないと、公開の範囲も経路も決められないからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つのパターンを見分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>公開できない</strong><span>機密のため求人を出せず、声をかける相手もいない ／ 公開の範囲と、伏せたまま伝えられる情報</span></li>
+    <li><strong>経験者が来ない</strong><span>公開の求人に、秘書の経験が無い人の応募が中心になる ／ 秘書の種類の伝え方と、経路</span></li>
+    <li><strong>応募と期待がずれる</strong><span>応募は来るが、求める業務の経験と合わない ／ 秘書の種類と業務の範囲の書き方</span></li>
+  </ul>
+</figure>
+
 ## 一つ目：秘書の種類と業務の範囲を言葉にする
 
 秘書と一口に言っても、仕事の中身は大きく違います。一人の役員に付く秘書と、複数の役員や部署を担当する秘書では、求められる動き方が違います。社外の人との調整が多い秘書と、社内の会議の運営が中心の秘書でも違います。

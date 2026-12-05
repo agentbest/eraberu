@@ -71,6 +71,15 @@ serviceCheckedAt: "2026-11-09"
 
 受け入れの型は[入社後のオンボーディングの進め方](/media/rpo-task-onboarding-susumekata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜免許の課題：区分が要件に無い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「ドライバー募集」だけで、免許の区分が無い</strong><span>会社と専門家で、車両と配置と免許の区分の関係を整理し、「必須・取得の支援・歓迎」の区分に</span></li>
+    <li><strong>採ってから配置できる車両が無いと分かる</strong><span>書類の一次確認で区分を照合</span></li>
+    <li><strong>取得の支援の中身が無い</strong><span>若手を採るなら、支援の中身（費用の扱い、期間、取れなかった場合）を決め、求人票に</span></li>
+  </ul>
+</figure>
+
 ## 免許の課題：区分が要件に無い
 
 | 状態 | 直し方 |

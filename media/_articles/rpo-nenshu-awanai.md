@@ -40,6 +40,15 @@ serviceConfirm_bsearch: "年収の幅・内訳と役割の元情報、取材と�
 
 兆候が複数あれば、年収が市場と合っていない可能性が高いです。ただし、求人票が薄い、返信が遅い、といった別の原因も同じ兆候を出すので、切り分けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>市場と合っていない状態の見分け方</strong><span>年収が市場と合っていないかどうかは、記録で分かります。</span></li>
+    <li><strong>市場の水準の調べ方</strong><span>市場の水準を、自社で調べる方法です。</span></li>
+    <li><strong>年収を上げる以外の打ち手</strong><span>年収を上げられない、または上げる前にやることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 市場の水準の調べ方
 
 市場の水準を、自社で調べる方法です。

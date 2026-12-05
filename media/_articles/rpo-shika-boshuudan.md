@@ -20,6 +20,16 @@ related: ["rpo-shika-jirei", "rpo-shika-kyujin", "rpo-shika-rpo", "rpo-shika-shi
 
 ここで一度立ち止まって考えたいのは、今いる有資格者が、資格が必要な仕事にどれだけの時間を使えているかです。歯科医院では、有資格者が器具の準備や片付け、受付の補助、物品の管理など、資格がなくても担える仕事に多くの時間を使っていることがあります。これらの仕事を別の人に任せられれば、有資格者は資格が必要な仕事に集中でき、必要な人数そのものが変わる可能性があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜診療の流れの中で、資格の線を引き直す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>予約の管理、受付、会計</strong><span>資格は不要 ／ 受付を専任で置き、有資格者が受付に入る時間を減らす</span></li>
+    <li><strong>器具の準備・片付け・滅菌の作業</strong><span>作業の内容によって扱いが異なる ／ 資格がなくても担える範囲を確かめ、助手に任せる</span></li>
+    <li><strong>物品の発注と在庫の管理</strong><span>資格は不要 ／ 助手や受付に任せ、手順を決めておく</span></li>
+    <li><strong>患者さんの口の中に触れる処置</strong><span>資格が必要なものがある ／ 有資格者が担い、この仕事に時間を集める</span></li>
+  </ul>
+</figure>
+
 ## 診療の流れの中で、資格の線を引き直す
 
 まず、診療の一日の流れを書き出し、それぞれの仕事を誰が担っているかを確かめます。そのうえで、法令で資格が必要とされる仕事と、そうでない仕事を分けます。

@@ -57,6 +57,15 @@ serviceConfirm_caster: "サイト・ATSと現行対応、広告担当との分�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜スカウト代行の契約書をそのまま使えない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検索結果での露出</strong><span>スタンバイの管理画面 ／ 広告運用 ／ 上限額と単価を動かす権限</span></li>
+    <li><strong>求人ページの中身</strong><span>自社の採用サイト ／ 採用サイトの制作・原稿 ／ 修正の範囲と最終責任</span></li>
+    <li><strong>応募後の対応</strong><span>自社の応募フォームと連絡手段 ／ 採用事務の代行・RPO ／ 連絡の期限と記録の扱い</span></li>
+  </ul>
+</figure>
+
 ## 広告運用を委託するときの条項
 
 クリック課金である以上、この工程の中身は広告運用です。公開されている条件は、掲載料金・初期費用は無料、1クリック20円〜、日ごと・月ごとの上限額設定が可能、採用時の成功報酬は発生しない、というものです。掲載する求人の雇用形態によって下限クリック単価は異なり、掲載期間は1日単位で設定でき、掲載期限の設定はありません。無料掲載のみでの利用は現在案内されていないとされています。

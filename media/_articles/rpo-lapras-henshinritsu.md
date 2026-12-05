@@ -73,6 +73,16 @@ LAPRASで返信を増やしたいとき、送信数を増やす方向は取り�
 
 確認するのは、勤務形態、使いたい技術、関わりたい領域などの記述です。希望と提案が合わない場合、送らない判断も含めて考えます。合わない相手に送ると、返信は来ないうえに不快に思われる可能性があります。希望に沿えない部分がある場合は、そこに触れて説明する形にすると誠実に伝わります。たとえば希望の技術と違う領域を任せる場合、なぜその提案をするのかを一行書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送信数を増やす前に見ること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一行目に届いた理由が書かれていない</strong><span>公開情報の一点を根拠にして書き直す</span></li>
+    <li><strong>推測で書いた記述がある</strong><span>指せない記述を削るか、仮定の形に変える</span></li>
+    <li><strong>希望と提案が合っていない</strong><span>送る相手を変えるか、理由を一行添える</span></li>
+    <li><strong>三点が整っていて面談の枠に空きがある</strong><span>読める時間を増やしてから本数を上げる</span></li>
+  </ul>
+</figure>
+
 ## 送信数を増やす前に見ること
 
 三点を見直したうえで、判断に進みます。

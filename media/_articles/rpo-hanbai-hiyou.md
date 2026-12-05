@@ -60,6 +60,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店舗ごとに必要な作業を確認する</strong><span>最初に、募集する店舗、商材と担当作業、勤務地、雇用形態、勤務日と時間、採用人数と時期をまとめます。</span></li>
+    <li><strong>支出と社内時間を別に集計する</strong><span>費用表は、外部へ支払う金額、社内の時間、別途確認する影響に分けます。</span></li>
+    <li><strong>月額・成果報酬は総支出の条件で比べる</strong><span>月額型なら、含まれる時間・件数・店舗・職種と超過時の料金を確認します。</span></li>
+  </ul>
+</figure>
+
 ## 支出と社内時間を別に集計する
 
 費用表は、外部へ支払う金額、社内の時間、別途確認する影響に分けます。「広告費＋店長の時間＋採用のやり直し」をそのまま足すと、金額と時間が混ざり、同じ費用を二度数える場合もあります。

@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四つのうち、四番目が最も実務に活きます**。**同じ質問が繰り返されるなら、文面に書いておけば済みます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同席で得られるもの</strong><span>文面で伝えた内容が、どう受け取られていたか。</span></li>
+    <li><strong>候補者から見た構成</strong><span>同席する場合、候補者から見た人数が増えます。</span></li>
+    <li><strong>稼働と費用</strong><span>面談の時間、移動やオンラインの接続、その後の共有。</span></li>
+  </ul>
+</figure>
+
 ## 候補者から見た構成
 
 **同席する場合、候補者から見た人数が増えます**。

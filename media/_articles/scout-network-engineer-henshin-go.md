@@ -29,6 +29,16 @@ related: ["scout-network-engineer-bunmen", "scout-network-engineer-kensaku", "sc
 
 ネットワークエンジニアは、夜間の作業や障害の対応で、日中の予定が読みにくいことがあります。日程調整の途中で止まる人が多い場合は、候補の時間帯の幅を広げるだけで改善することがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の後に候補者が止まる四つの地点</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の返事の後</strong><span>返事が遅い、または日程の案内だけで面談の中身が分からない ／ 返信を受けた日のうちに、面談で話す内容と同席者を添えて返す</span></li>
+    <li><strong>日程調整の途中</strong><span>平日の日中の候補しかなく、作業の時間帯と合わない ／ 夕方以降やオンラインの短い時間の候補を加える</span></li>
+    <li><strong>面談の後</strong><span>選考の中身が分からず、技術面接への不安が残る ／ 面談の中で選考の形式と題材の例を伝える</span></li>
+    <li><strong>選考の日程を決める段階</strong><span>選考の回数や時間が負担に見える ／ 回数と各回の目的を示し、まとめられる回はまとめる</span></li>
+  </ul>
+</figure>
+
 ## 経験の段階を見立てて、面談の同席者を選ぶ
 
 返信をくれた候補者の経歴から、今の段階（運用と監視、構築、設計）をおおよそ見立て、面談の同席者を選びます。運用と監視が中心の人には、同じ段階から構築に移ったメンバーが同席すると、道筋を具体的に話せます。設計の経験がある人には、構成の判断を担っている責任者が同席すると、判断を任される範囲を話せます。

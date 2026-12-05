@@ -22,6 +22,16 @@ related: ["rpo-ryokou-jirei", "rpo-ryokou-kadai", "rpo-ryokou-boshuudan", "rpo-r
 
 三つ目は働き方の幅です。添乗員のように派遣や登録の形で働く人が多い職種もあれば、オンライン販売のように問い合わせ対応の時間帯がシフトで決まる職種もあります。正社員の採用と、契約社員や短時間の採用を同時に進めることが珍しくありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとに、任せやすい工程を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企画</strong><span>候補者の探索、初回の連絡、面談の日程調整 ／ 企画力の評価、仕入れ先との関係を踏まえた判断、採否</span></li>
+    <li><strong>手配</strong><span>原稿の作成、応募受付、書類の回収と整理 ／ 業務の正確さの評価方法、使うシステムの経験の扱い、採否</span></li>
+    <li><strong>店頭・オンライン販売</strong><span>媒体の運用、大量の応募への連絡、面接日程の調整 ／ 接客や提案の評価、シフトの条件、採否</span></li>
+    <li><strong>添乗</strong><span>応募者への案内と日程調整 ／ 添乗の経験や資格の確認方法、雇用の形の決定、採否</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとに、任せやすい工程を分ける
 
 外注する範囲は、職種ごとに分けて考えるほうが無理がありません。職種によって、応募者の集め方も、評価で見るところも違うためです。次の表は、旅行会社でよく募集される職種について、外部に任せやすい部分と社内に残す部分を並べたものです。

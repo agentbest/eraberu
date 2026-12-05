@@ -32,6 +32,15 @@ related: ["rpo-fukugyo-jinzai-itaku", "rpo-chuuto-kaiyaku", "rpo-hakenmoto-sekin
 
 **指示を出せることは利点でもあり、負担でもあります**。指示を出す人が社内にいなければ、派遣スタッフは動けません。逆に、範囲を決められないなら、代行に出しても機能しません。どちらを選ぶかは、社内にどちらの人がいるかで決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>指揮命令をどちらが持つか</strong><span>人材派遣では、派遣先である自社が、派遣スタッフに直接指示を出します。</span></li>
+    <li><strong>費用の出方が違う</strong><span>稼働した時間に派遣料金の単価を掛けた額が請求されます。</span></li>
+    <li><strong>繁閑への強さ</strong><span>募集開始直後は応募対応が集中し、選考が進むと日程調整が増え、内定後は落ち着きます。</span></li>
+  </ul>
+</figure>
+
 ## 費用の出方が違う
 
 派遣は時間に対して払います。稼働した時間に派遣料金の単価を掛けた額が請求されます。単価には、スタッフの賃金と社会保険料、派遣会社の運営費が含まれます。

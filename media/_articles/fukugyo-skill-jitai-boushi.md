@@ -26,6 +26,15 @@ related: ["fukugyo-skill-mikiwame", "fukugyo-skill-reference", "fukugyo-skill-ag
 
 内定を出してからできるのは、接点と、条件の判断（依頼側）だけです。速さと迷いは、選考の途中でしか手当てできません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの原因と見分け方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>速さ</strong><span>最初の連絡から内定まで何日か。他社と比べてどうか ／ 候補者リストの送信日・確定日、日程調整の往復回数と止まった日数</span></li>
+    <li><strong>迷い</strong><span>選考の各段で記録した迷いのうち、答えていないものがあるか ／ 評価シートの「候補者の質問と迷い」の欄と、次の段の一枚の「答えること」</span></li>
+    <li><strong>接点</strong><span>内定から辞退までの間に、依頼側から何回、誰が連絡したか ／ 内定後の接点の記録</span></li>
+  </ul>
+</figure>
+
 ## 三つの原因と見分け方
 
 | 原因 | 見分けるための問い | 記録のどこを見るか |

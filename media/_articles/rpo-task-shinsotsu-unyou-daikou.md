@@ -47,6 +47,15 @@ serviceConfirm_leggenda: "新卒設計と実務の範囲、時期ごとの体制
 
 八つのうち、一の決定、三の窓口、四で語ること、六の判定と内定、七で会うこと、配属は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決めて会う」と「段取りして回す」を分ける</strong><span>新卒採用の実務を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「説明会と選考」で語るのと見るのが社員であることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、人事が中途採用と兼ねていて、新卒の時期ごとの段取りが遅れ、広報や選考の開始が他社より遅くなっているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

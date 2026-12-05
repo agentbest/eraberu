@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この七段階に、自社の数字を置きます。過去の実績があればそれを、無ければ担当者の見立てを使います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>逆算の考え方</strong><span>採用は、いくつかの段階を順に通ります。</span></li>
+    <li><strong>段階ごとの日数を置く</strong><span>各段階の日数は、会社と職種で大きく違います。</span></li>
+    <li><strong>立ち上げの期間を足す</strong><span>逆算で出た開始日は、「送信が安定している状態」での開始日です。</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとの日数を置く
 
 各段階の日数は、会社と職種で大きく違います。置き方の考え方だけ書きます。

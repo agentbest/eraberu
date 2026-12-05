@@ -29,6 +29,16 @@ serviceProfile: "engineer"
 
 移行や刷新の計画があるなら、それも書きます。インフラエンジニアにとって、移行や刷新の経験は成長の機会であり、求人を選ぶ理由になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運用の体制と夜間対応を書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>監視の体制</strong><span>昼夜を問わず安定稼働を支える ／ 夜間の監視は外部の監視サービスに任せ、障害の通知があったときだけ当番が対応する</span></li>
+    <li><strong>当番の頻度</strong><span>当番制あり ／ 当番はチームの数名で交代し、一人あたりの担当は月に数回程度</span></li>
+    <li><strong>呼び出しの実態</strong><span>障害時は対応あり ／ 夜間の呼び出しは多くない。発生した場合は翌日の勤務を調整する</span></li>
+    <li><strong>負担を減らす取り組み</strong><span>働きやすい環境 ／ 呼び出しの基準を見直し、自動で復旧できる仕組みを増やしている</span></li>
+  </ul>
+</figure>
+
 ## 運用の体制と夜間対応を書く
 
 運用の体制と夜間対応は、インフラエンジニアが最も気にする情報の一つです。書かれていないと、候補者は「書けないほど負担が大きいのでは」と推し量ります。

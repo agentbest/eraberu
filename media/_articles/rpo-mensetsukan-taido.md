@@ -22,6 +22,16 @@ related: ["rpo-annai-mail", "rpo-gyaku-mensetsu", "rpo-kijun-shiranai", "rpo-ren
 
 集めた行動を並べると、特定の面接官に偏っているのか、多くの面接官に共通しているのかが分かります。共通しているなら、個人の問題ではなく、面接の進め方や準備の仕組みの問題です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：態度の問題の裏にあるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>準備の時間が無い</strong><span>本業の合間に面接が入り、書類を読まずに臨んでいる ／ 面接の前に準備の時間を確保する</span></li>
+    <li><strong>面接の目的が伝わっていない</strong><span>見極めだけが面接の目的だと思い、候補者に選ばれる場でもあることを知らない ／ 面接の役割を共有する</span></li>
+    <li><strong>決め事が無い</strong><span>何をしてはいけないか、何を伝えるべきかが決まっていない ／ 面接で守る決め事を作る</span></li>
+    <li><strong>面接の負担が偏っている</strong><span>一部の面接官に面接が集中し、疲れや苛立ちが出ている ／ 面接の担当を分散する</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：態度の問題の裏にあるもの
 
 面接官の態度の問題は、本人の性格の問題に見えがちですが、多くは状況から生まれています。次のどこに当てはまるかを確かめます。

@@ -22,6 +22,15 @@ related: ["rpo-joujou-keikaku", "rpo-joujou-hiyou", "rpo-joujou-rpo", "rpo-joujo
 
 こうした点に気を配る必要があるため、上場企業のスカウトでは、送る前の確認が重くなりがちです。確認を軽く保ちながら情報管理を守る仕組みが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上場企業のスカウトで気をつけること</strong><span>上場企業のスカウトで最も気をつけたいのは、文面や面談で話す内容に、未公表の情報が含まれることです。</span></li>
+    <li><strong>文面に書いてよい情報の線引き</strong><span>確認を軽くするために、まず文面に書いてよい情報と、書かない情報の線を引きます。</span></li>
+    <li><strong>公表済みの資料を素材に文面の型を組む</strong><span>文面の型は、公表済みの資料を素材にして組みます。</span></li>
+  </ul>
+</figure>
+
 ## 文面に書いてよい情報の線引き
 
 確認を軽くするために、まず文面に書いてよい情報と、書かない情報の線を引きます。線の引き方の基本は、「すでに公表している情報だけを書く」ことです。

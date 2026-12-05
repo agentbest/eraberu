@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「電気設計経験者」で対象を決めないときです。一覧が混ざり、文面も混ざります。決め方は[電気設計の採用要件の作り方](/media/rpo-denki-sekkei-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「製品（対象）」と「任せる工程」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品の対象</strong><span>産業機器と車載と家電は、要求される考え方（安全、規格、量産、コスト）が違う。隣の対象は文面で触れれば対象</span></li>
+    <li><strong>任せる工程</strong><span>仕様から一通り任せるなら一通りの経験者。回路設計が主なら回路の経験者。工程は広げられる</span></li>
+    <li><strong>一通りか一部か</strong><span>大手の分業で一部を担った人と、小さな会社で一通り担った人は、動き方が違う</span></li>
+  </ul>
+</figure>
+
 ## 資格や年数ではなく経験で組む
 
 条件に入れるのは、資格や年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（電気設計、回路設計、制御設計、電装設計、ハードウェア設計、電気技術者）を入れるか、入れずにプロフィールの言葉で読みます。

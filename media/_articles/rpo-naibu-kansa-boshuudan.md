@@ -22,6 +22,15 @@ related: ["rpo-naibu-kansa-rpo", "rpo-naibu-kansa-kyujin", "rpo-naibu-kansa-scou
 
 両方が起きている場合は、先に求人の中身を直します。対象を広げても、選ばれない求人のままでは、広げたぶんの候補者にも同じ印象を与えるためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>どこで止まっているかを先に確かめる</strong><span>応募が少ないといっても、止まっている場所によって打ち手が違います。</span></li>
+    <li><strong>最初に見直す：報告先・監査の範囲・最初の一年の仕事</strong><span>内部監査の経験者が求人で確かめたいのは、自分がどの立場で、何を確かめる仕事なのかです。</span></li>
+    <li><strong>次に見直す：対象の経歴の幅</strong><span>届いていない場合、多くは対象を「事業会社での内部監査の経験者」に絞りすぎています。</span></li>
+  </ul>
+</figure>
+
 ## 最初に見直す：報告先・監査の範囲・最初の一年の仕事
 
 内部監査の経験者が求人で確かめたいのは、自分がどの立場で、何を確かめる仕事なのかです。「内部監査業務全般」「内部統制の整備・運用」とだけ書かれた求人では、それが読み取れません。次の表は、求人で書きたい項目と、書き方の例、書けていないときに候補者が抱きやすい疑問を並べたものです。

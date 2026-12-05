@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「こだわりの料理」「独立支援あり」と書いて、料理長の言葉と支援の形を書かないときです。調理師は「実態が無い」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「料理長の考え方」「任せる範囲」「労働時間と休みの実態」「道筋と独立の支援の形」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>料理長の考え方</strong><span>「料理長は『〇〇』を大切にしていると話す。〇〇（修業先）を経て、〇〇の料理を」</span></li>
+    <li><strong>任せる範囲</strong><span>「〇〇（部門）を持ってもらう。メニューの提案は月に一度の会で。発注は料理長と」</span></li>
+    <li><strong>労働時間と休み</strong><span>「仕込みは〇時から、片付けは〇時まで。休憩は〇分。週〇日休み。連休は交代で年〇回」</span></li>
+    <li><strong>道筋と独立の支援</strong><span>「料理長への道筋は〇年で副料理長を目安に。独立の支援は〇〇（形）で、過去に〇名が独立」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 調理師が件名で見るのは、「自分の修業先と部門を見ているか」「料理長がどういう人か」の二つです。

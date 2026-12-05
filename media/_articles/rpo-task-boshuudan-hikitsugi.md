@@ -26,6 +26,15 @@ related: ["rpo-task-boshuudan-daikou", "rpo-task-boshuudan-shippai", "rpo-task-b
 | 資産 | 経路の契約、アカウント、過去に接点を持った人の記録 | 引き継ぎの期間中 | 集め直しに時間がかかる |
 | 判断 | 採りたい層の定義、経路ごとの実績、やめた経路と理由 | 並行期間の終わりまで | 同じ失敗を繰り返す |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜資料を三つに分ける理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>進行中</strong><span>選考の途中にいる人、返信への対応が途中の人 ／ 引き継ぎの最初 ／ 候補者が他社へ流れる</span></li>
+    <li><strong>資産</strong><span>経路の契約、アカウント、過去に接点を持った人の記録 ／ 引き継ぎの期間中 ／ 集め直しに時間がかかる</span></li>
+    <li><strong>判断</strong><span>採りたい層の定義、経路ごとの実績、やめた経路と理由 ／ 並行期間の終わりまで ／ 同じ失敗を繰り返す</span></li>
+  </ul>
+</figure>
+
 ## 進行中の人を最初に引き継ぐ
 
 引き継ぎの最初に、選考の途中にいる人と、返信への対応が途中の人を一覧にします。一覧には、どの経路から来たか、選考のどこにいるか、次に何をするか、誰がいつまでにするかを書きます。母集団形成の担当が代行で、選考は社内という分担の場合でも、返信を受けて日程を調整している途中の人は、母集団形成の担当の手元にいることが多いものです。

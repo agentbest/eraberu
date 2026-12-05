@@ -39,6 +39,15 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 止まりやすいのは、決めずに「インフラ全般」で探すときです。出てきた一覧が混ざり、文面も混ざります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「構築か運用か」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>設計・構築・移行</strong><span>立ち上げや移行を担った人 ／ 「設計」「構築」「移行」「選定」「立ち上げ」</span></li>
+    <li><strong>運用・監視・改善</strong><span>本番環境を長く守った人 ／ 「運用」「監視」「障害対応」「改善」「自動化」</span></li>
+    <li><strong>構築が主、運用も</strong><span>構築の経験があり運用も知っている人 ／ 「設計から運用まで」</span></li>
+  </ul>
+</figure>
+
 ## 条件は「必須」だけで組む
 
 要件の必須だけを条件にします。歓迎まで入れると狭くなりすぎ、必須を外すと広くなりすぎます。基盤の名前を条件に入れる場合も、複数を「かつ」で組まず、「または」にします。

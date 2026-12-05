@@ -43,6 +43,16 @@ HRBPの経験は、次のような作業に置き換えると、値付けしや�
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の計画から人の課題を見つけてきた</strong><span>事業の計画を聞き、次の一年に必要な人と組織の打ち手を整理する ／ 事業の計画が固まっていない</span></li>
+    <li><strong>採用・配置・育成・評価を組み合わせてきた</strong><span>人の課題ごとに、どの手を打つかの優先順位をつける ／ 課題が多い</span></li>
+    <li><strong>事業の責任者の相談に乗ってきた</strong><span>月に数回の相談の場で、人の判断の相談に乗る ／ 相談の頻度が高い</span></li>
+    <li><strong>難しい人の問題に向き合ってきた</strong><span>部下との関係や配置の悩みの整理と、社内での対応の手順 ／ 問題がこじれている</span></li>
+  </ul>
+</figure>
+
 ## 月の伴走で単価を組み立てる
 
 HRBPの副業は、月に一定の時間、相談に乗りながら人と組織の打ち手を一緒に進める伴走の形が多くなります。単価は次の手順で組み立てます。

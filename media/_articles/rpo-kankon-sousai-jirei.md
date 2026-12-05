@@ -26,6 +26,15 @@ related: ["rpo-kankon-sousai-kadai", "rpo-kankon-sousai-rpo", "rpo-kankon-sousai
 
 一つ目の条件が欠けると、外部の担当者は会社の魅力だけを伝えることになり、期待と実態のずれが大きくなります。二つ目が欠けると、外部が素早く日程を組んでも、繁忙期に判断が止まって候補者が離れます。三つ目が欠けると、応募者からの質問に答えられず、社内への確認が増えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜機能を分ける三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>伝える中身</strong><span>職種ごとの一日の流れと大変な場面が文書になっている ／ 仕事の魅力だけが整理され、実態は面接官ごとに説明が違う</span></li>
+    <li><strong>繁忙期の体制</strong><span>面接官の代わりと合否の期限が決まっている ／ 施行と重なると合否の判断が止まる</span></li>
+    <li><strong>依頼先の理解</strong><span>婚礼と葬祭を分けて説明でき、答えてよい範囲が決まっている ／ 「接客の仕事」として一括りに説明する</span></li>
+  </ul>
+</figure>
+
 ## 想定例1：婚礼の新卒採用で説明会の運営を任せる
 
 一つ目は、機能しやすい形の想定例です。複数の式場を運営する会社が、婚礼のプランナーを新卒で採用していると想定します。説明会の告知、申し込みの受付、参加者への連絡、面接の日程調整に多くの手間がかかり、採用担当は施行の応援にも入るため、対応が遅れがちだとします。

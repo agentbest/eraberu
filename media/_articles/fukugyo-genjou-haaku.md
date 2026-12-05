@@ -27,6 +27,16 @@ related: ["fukugyo-hearing", "fukugyo-kadai-teigi", "fukugyo-1nenme", "fukugyo-2
 
 見るものの要点は、「四つとも、依頼側の環境の中で見る」ことです。ダウンロードせず、印刷せず、画面上で見て、数と気づきだけを自分の整理に書きます。応募者の名前は整理に書きません。情報の扱いは[情報の取り扱いと端末の分離](/media/fukugyo-security/)を参照してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜何を見るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>文面</strong><span>スカウト文、求人票、応募者への返信の文面。誰に向けて、何を伝えているか。型があるか ／ 媒体の管理画面、依頼側のテンプレート、送信済みのメール</span></li>
+    <li><strong>数</strong><span>送信数、応募数、返信数、書類通過数、面接数、内定数。期間ごとに ／ 媒体の管理画面、応募のメール、管理の表</span></li>
+    <li><strong>管理の表</strong><span>応募者ごとの状況、日付、担当。あるか、更新されているか ／ 依頼側の共有フォルダ、応募者管理の仕組み</span></li>
+    <li><strong>媒体の画面</strong><span>掲載の状態、検索の条件、送信の設定、応募の通知先 ／ 媒体の管理画面</span></li>
+  </ul>
+</figure>
+
 ## 数を数える
 
 依頼側が数を把握していないことは多く、数えることが現状把握の中心になります。数え方の型を示します。

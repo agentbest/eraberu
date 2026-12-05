@@ -49,6 +49,15 @@ AMBIの参画のお問い合わせページには、参画の申し込みと資�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用は三つの層に分けて見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体費</strong><span>媒体の運営 ／ 媒体のプランと契約期間 ／ 資料請求で取り寄せる</span></li>
+    <li><strong>代行費</strong><span>代行会社または担当者 ／ 稼働時間、件数、成果のいずれか ／ 見積もりで内訳を出してもらう</span></li>
+    <li><strong>社内の工数</strong><span>自社の人件費 ／ 判断と面接にかかる時間 ／ 担当者の時間を週単位で数える</span></li>
+  </ul>
+</figure>
+
 ## 費用は三つの層に分けて見る
 
 AMBIの運用にかかる費用は、媒体に払う費用、代行に払う費用、社内でかかる工数の三つに分かれます。見積もりを比べるときは、この三つを分けて並べると、どこに大きな差があるのかが見えます。

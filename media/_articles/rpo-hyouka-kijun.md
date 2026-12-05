@@ -41,6 +41,15 @@ serviceConfirm_neo: "質問・評価シートだけの依頼可否、社内面�
 
 基準が言葉になっていないことは、面接官の能力の問題ではありません。言葉にする手順が無いことの問題です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>基準が言語化できていない会社で起きていること</strong><span>評価の基準が言葉になっていない会社では、次のことが起きています。</span></li>
+    <li><strong>言語化できない原因</strong><span>基準を言葉にできない原因は、いくつかあります。</span></li>
+    <li><strong>過去の判定から言葉を作る手順</strong><span>「良い人」を定義せず、過去の判定から言葉を作る手順です。</span></li>
+  </ul>
+</figure>
+
 ## 言語化できない原因
 
 基準を言葉にできない原因は、いくつかあります。

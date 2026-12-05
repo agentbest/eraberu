@@ -49,6 +49,16 @@ related: ["fukugyo-saiyo-senryaku-fukugyo", "fukugyo-saiyo-senryaku-hajimekata",
 
 なお、壁打ちの中で「良い人がいれば紹介してほしい」と頼まれることがあります。報酬を受けて求職者と企業をつなぐことは、有料職業紹介の許可に関わると一般に整理されています。壁打ちの範囲の外として、その場では応じずに断るか、会社が自分で接点を持つ方法を一緒に考えるに留めます。個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜終わり方：やめどきが決まっていない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前</strong><span>何を残す仕事かが決まらない ／ 毎回残す記録の形、話す相手</span></li>
+    <li><strong>初回から数回目</strong><span>答えを出す役になる、前提の情報が出てこない ／ 決めるのは会社であること、秘密保持の取り決め</span></li>
+    <li><strong>回を重ねる中</strong><span>実行の作業が増える ／ 実行は別の契約か範囲の追加として扱うこと</span></li>
+    <li><strong>終わり方</strong><span>やめどきが決まらない ／ 終える条件、終えるときに渡すもの</span></li>
+  </ul>
+</figure>
+
 ## 終わり方：やめどきが決まっていない
 
 壁打ちは、終わりの形が決まりにくい仕事です。毎月話すことが続く限り契約も続き、会社にとっては相談相手がいる安心感だけが残ることがあります。依存された状態が続くと、自分にとっても会社にとっても健全とは言えません。

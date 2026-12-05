@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "対象サイト・媒体への対応、渡す元情報�
 
 古い原稿は、応募を減らすだけでなく、合わない人を呼び、合う人を遠ざけます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>古い原稿で起きていること</strong><span>求人原稿が古いまま掲載されていると、次のことが起きます。</span></li>
+    <li><strong>更新の優先順位の付け方</strong><span>いま募集中で、応募が来ていない求人。</span></li>
+    <li><strong>原稿を直す手順</strong><span>いまの原稿を、現場の責任者と一緒に読む。</span></li>
+  </ul>
+</figure>
+
 ## 更新の優先順位の付け方
 
 全部を一度に直すのは無理です。優先順位を付けます。

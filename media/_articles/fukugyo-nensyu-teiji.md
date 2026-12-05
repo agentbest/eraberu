@@ -26,6 +26,15 @@ related: ["fukugyo-gouhi", "fukugyo-marunage", "fukugyo-mensetsu-daikou-chuui", 
 
 三段階の要点は、「整えると伝えるの間に線がある」ことです。候補者の希望を聞いて記録し、依頼側に渡すまでは、事務の範囲です。提示額を決め、候補者に伝え、交渉するのは、会社の判断と約束の範囲で、副業の人が関わると責任と立場の問題が生じます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三段階の線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>触れない</strong><span>候補者から条件を聞かれても答えない。自分から条件を持ち出さない ／ 基本の姿勢 ／ —</span></li>
+    <li><strong>整える</strong><span>候補者の希望を記録する。依頼側が提示額を決めるための材料（希望額、現年収の申告、市場の傾向を一般論で）を整理する ／ ここまで ／ 材料を受け取る</span></li>
+    <li><strong>伝える</strong><span>提示額を決める。候補者に提示する。候補者の反応を受けて調整する ／ 関わらない ／ 依頼側の担当か判断する人</span></li>
+  </ul>
+</figure>
+
 ## 関わってよい部分の中身
 
 「整える」の中身を、具体的に整理します。

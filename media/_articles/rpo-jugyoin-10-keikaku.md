@@ -22,6 +22,15 @@ related: ["rpo-jugyoin-10-uchisei", "rpo-jugyoin-10-hiyou", "rpo-jugyoin-10-rpo"
 
 計画といっても、細かい数字を並べた資料を作る必要はありません。誰を、いつまでに、どの手段で採るかが一枚にまとまっていれば十分です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人数は「辞めそうな人」と「増やしたい仕事」から数える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>辞めそうな人</strong><span>予定の時期と、その人が担う仕事 ／ 業務の引き継ぎ先を社内で決める</span></li>
+    <li><strong>働き方が変わる人</strong><span>減る時間と、穴が開く曜日・時間帯 ／ 他の人の勤務時間を調整する</span></li>
+    <li><strong>増やしたい仕事</strong><span>一人分の仕事になるか ／ 外部への業務委託、短時間の雇用</span></li>
+  </ul>
+</figure>
+
 ## 人数は「辞めそうな人」と「増やしたい仕事」から数える
 
 年間の採用人数は、二つの方向から数えます。一つは、今いる人のうち、この一年で辞めたり働き方が変わったりしそうな人です。退職の予定を聞いている人、家庭の事情で勤務時間を減らしたいと言っている人、体力的に今の仕事を続けるのが難しくなりそうな人を並べます。

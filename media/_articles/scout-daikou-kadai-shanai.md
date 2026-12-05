@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 どれも、代行の質とは関係のない詰まりです。代行を替えても直りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>関与が薄れると、どこで詰まるか</strong><span>社内の関与が薄れても、代行側の作業（抽出・文面・送信・返信対応）は続きます。</span></li>
+    <li><strong>なぜ薄れるか</strong><span>関与は、意図して減らすものではなく、自然に薄れます。</span></li>
+    <li><strong>最低限残す関与の三つ</strong><span>全部を戻そうとすると、また薄れます。</span></li>
+  </ul>
+</figure>
+
 ## なぜ薄れるか
 
 関与は、意図して減らすものではなく、自然に薄れます。

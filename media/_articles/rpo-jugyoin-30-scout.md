@@ -22,6 +22,15 @@ related: ["rpo-jugyoin-30-hiyou", "rpo-jugyoin-30-keikaku", "rpo-jugyoin-30-rpo"
 
 どれも、採用担当者一人に作業と判断が集まっていることから起きます。30名規模では、部署の責任者が現場の仕事をよく知っているため、その知識をスカウトに取り込む仕組みがあると、詰まりが解けやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送る人・選ぶ人・会う人を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送る人</strong><span>検索、候補の一覧づくり、送信、返信への一次対応 ／ 採用担当者</span></li>
+    <li><strong>選ぶ人</strong><span>候補の一覧から声をかける人を決める、声をかける理由を一言添える ／ 部署の責任者</span></li>
+    <li><strong>会う人</strong><span>カジュアルな面談、仕事の説明 ／ 部署の責任者や現場の社員</span></li>
+  </ul>
+</figure>
+
 ## 送る人・選ぶ人・会う人を分ける
 
 スカウトの作業を、役割ごとに分けます。ここでの考え方は、作業の量が多い部分を採用担当者が持ち、判断が要る部分を現場の責任者に借りる、というものです。

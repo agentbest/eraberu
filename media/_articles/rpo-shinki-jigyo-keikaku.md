@@ -22,6 +22,15 @@ related: ["rpo-shinki-jigyo-scout", "rpo-shinki-jigyo-shippai", "rpo-shinki-jigy
 
 段階で区切ると、次の段階に進めるかどうかの判断と、次の段階の採用を始めるかどうかの判断を、同じ場で行えます。事業が次の段階に進まないのに採用だけが進む、ということを防げます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人数は、社内異動と外部採用に分けて数える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仮説を確かめる段階</strong><span>事業の責任者、既存の顧客との橋渡し ／ その領域の専門家、試作をつくる人</span></li>
+    <li><strong>最初の顧客を得る段階</strong><span>社内の仕組みとの調整役 ／ 新しい市場での営業、顧客対応</span></li>
+    <li><strong>事業を広げる段階</strong><span>管理部門との連携 ／ 組織をまとめる管理職、運用を回す人</span></li>
+  </ul>
+</figure>
+
 ## 人数は、社内異動と外部採用に分けて数える
 
 段階ごとの人数を決めるときは、社内の異動で埋める人と、外から採る人を分けます。新規事業では、会社のことをよく知る社内の人と、新しい事業に必要な経験を持つ外の人の両方が必要になることが多くあります。

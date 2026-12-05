@@ -24,6 +24,15 @@ related: ["fukugyo-fukugyo-kinshi", "fukugyo-ikkyuu", "fukugyo-kadou-jikan", "fu
 
 利点を取り、負担を抑えるには、掛け持ちの条件を満たしてから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>掛け持ちの利点と負担</strong><span>掛け持ちには、利点と負担があります。</span></li>
+    <li><strong>掛け持ちできる条件</strong><span>掛け持ちを始める前に、次の条件を確認します。</span></li>
+    <li><strong>案件の組み合わせ方</strong><span>掛け持ちする案件は、組み合わせで負担が変わります。</span></li>
+  </ul>
+</figure>
+
 ## 掛け持ちできる条件
 
 掛け持ちを始める前に、次の条件を確認します。

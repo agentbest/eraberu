@@ -28,6 +28,15 @@ related: ["fukugyo-jinji-data-fukugyo", "fukugyo-jinji-data-tsumazuki", "fukugyo
 
 目的は、作業の正確さの水準を決めるために聞きます。人員の計画に使うなら、所属と等級が揃っていれば足りることもあります。システムの移行に使うなら、移行先の形式に合わせて全項目を整える必要があります。目的によって、作業の量が大きく変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：決めておくこと</strong><span>人事データの整備は、範囲が広がりやすく、個人情報も扱う案件です。</span></li>
+    <li><strong>データの所在の洗い出し：まだ直さない</strong><span>人事データがどこに、どんな形で、誰の管理で存在しているかを洗い出します。</span></li>
+    <li><strong>項目の意味を決めてもらう</strong><span>次に、項目ごとの意味を決めてもらいます。</span></li>
+  </ul>
+</figure>
+
 ## データの所在の洗い出し：まだ直さない
 
 最初の段階では、表を直しません。人事データがどこに、どんな形で、誰の管理で存在しているかを洗い出します。人事システム、給与システム、勤怠の仕組み、部署ごとの表計算、入社書類の保管場所などに、同じ従業員の情報が少しずつ違う形で残っていることがよくあります。

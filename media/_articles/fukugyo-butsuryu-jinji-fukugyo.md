@@ -62,6 +62,15 @@ related: ["fukugyo-butsuryu-jinji-hajimekata", "fukugyo-butsuryu-jinji-teian", "
 
 プロフィールには「拠点ごとの現場職の採用設計」「現場の責任者の面接の手引き」のように、仕事の中身で書きます。案件の探し方は[副業案件の探し方](/media/fukugyo-anken-sagashi/)に、建設業など資格職の採用と重なる部分は[建設業の人事が副業でできること](/media/fukugyo-kensetsu-jinji-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の決まり方：拠点の数と現場への関わり方で変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>拠点の数</strong><span>拠点ごとに求人や手引きを調整するため、数が増えるほど作業が増える ／ 拠点の数を範囲に書き、増えたら見直す</span></li>
+    <li><strong>現場への訪問</strong><span>拠点を見て回ると理解は深まるが、移動の時間がかかる ／ 訪問の有無と回数を分けて見積もる</span></li>
+    <li><strong>成果物か運用か</strong><span>求人や手引きは成果物、応募対応や改善は運用 ／ 作る工程は一式、回す工程は月の時間で</span></li>
+  </ul>
+</figure>
+
 ## 単価の決まり方：拠点の数と現場への関わり方で変わる
 
 単価は金額ではなく、何によって作業量が変わるかで考えます。物流業の人事の経験で受ける仕事は、拠点の数と、現場にどこまで関わるかで作業量が大きく変わります。

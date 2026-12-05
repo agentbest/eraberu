@@ -22,6 +22,15 @@ related: ["rpo-kouhou-pr-agent", "rpo-kouhou-pr-boshuudan", "rpo-kouhou-pr-casua
 
 三つ目は、過去の発信の記録が無い場面です。これまでに出した発表資料、報道された記事、取材を受けた記者の連絡先、問い合わせへの対応の記録がばらばらにあると、本人はそれを探すところから始めることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決めておく三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の発信のテーマ</strong><span>経営者 ／ 入社後の早い時期に発信したい話題と、その目的</span></li>
+    <li><strong>発信を確かめる人と順番</strong><span>経営者と関係部署 ／ 誰が何を確かめ、最後に誰が決めるか、確認にかける時間</span></li>
+    <li><strong>社内の話題を集める窓口</strong><span>経営者と各部署の責任者 ／ 部署ごとに話を聞く相手と、話を聞く場の設け方</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 三つの場面は、入社してから整えようとすると時間がかかります。採用の段階で、遅くとも内定を出す前に、次の三つを決めておきます。

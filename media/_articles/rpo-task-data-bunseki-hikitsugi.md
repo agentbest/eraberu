@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 そのため、引き継ぎの対象は「表」ではなく「表の作り方」だと考えると、何を書くべきかが見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>引き継ぐのは「表」ではなく「表の作り方」</strong><span>分析の引き継ぎで最初に渡されるのは、毎月の集計表や報告書の雛形です。</span></li>
+    <li><strong>引き継ぎ資料に書く項目</strong><span>引き継ぎ資料に入れる項目を、表にまとめます。</span></li>
+    <li><strong>代行へ渡すときに決めておくこと</strong><span>社内から外部へ分析を渡すときは、データの渡し方を先に決めます。</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぎ資料に書く項目
 
 引き継ぎ資料に入れる項目を、表にまとめます。右の列は、その項目が無いときに次の担当が困ることです。困ることが大きい項目から書くと、限られた時間でも重要なものが残ります。

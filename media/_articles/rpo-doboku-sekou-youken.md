@@ -20,6 +20,15 @@ related: ["rpo-doboku-sekou-agent", "rpo-doboku-sekou-boshuudan", "rpo-doboku-se
 
 もう一つの理由は、立場を決めずに要件を書くことです。所長として置く人と、所長の下で担当として動く人では、求める要件がまったく違います。立場を決めずに一つの求人で募集すると、所長に必要な要件と担当に必要な要件が混ざり、当てはまる人がいなくなります。要件を作る前に、採用する人の立場を一つに決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜要件を三つの層に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受注に要るもの</strong><span>配置技術者として置くための資格や実務経験 ／ 受注の計画に関わるため、配置する立場なら動かさない</span></li>
+    <li><strong>現場を回すのに要るもの</strong><span>工種の経験、工程や安全の管理、発注者との協議 ／ 立場ごとに、最初の現場で一人で担う範囲だけを必須にする</span></li>
+    <li><strong>育てれば足りるもの</strong><span>隣の工種の経験、ICTや測量機器の扱い、書類の作成ソフト ／ 歓迎にするか、入社後に教える前提で要件から外す</span></li>
+  </ul>
+</figure>
+
 ## 要件を三つの層に分ける
 
 要件の候補を、受注に要るもの、現場を回すのに要るもの、育てれば足りるもの、の三つの層に分けます。表は、それぞれの層に入りやすい要件と、必須にするかどうかの考え方を比べたものです。

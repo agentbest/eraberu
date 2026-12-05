@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 機能するペルソナは、「経歴で見分けられる」「市場に一定数いる」の二つを満たします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ペルソナが機能しない理由</strong><span>採用のペルソナとして作られるものの多くは、マーケティングのペルソナの型を借りています。</span></li>
+    <li><strong>軸一：担う範囲</strong><span>最初に書くのは、その人が入社後に担う範囲です。</span></li>
+    <li><strong>軸二：経歴の手がかり</strong><span>次に、担う範囲に合う人の経歴に、何が書かれているかを書きます。</span></li>
+  </ul>
+</figure>
+
 ## 軸一：担う範囲
 
 最初に書くのは、その人が入社後に担う範囲です。何を決める役割か、誰と決めるか、どこまで担うか、数字を持つか。

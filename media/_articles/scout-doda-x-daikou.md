@@ -64,6 +64,16 @@ doda ダイレクトに代行を入れる前に確かめたいのは、媒体の
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜前提：どの窓口の契約に代行を載せるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>パーソルキャリア エグゼクティブエージェント</strong><span>人材紹介（経営層・事業部長など上級管理職や幹部候補） ／ 要件整理と選考設計の支援。スカウトの作業はない</span></li>
+    <li><strong>doda人材紹介サービス</strong><span>人材紹介（管理職やスペシャリスト）。doda Xサイトへの求人掲載の相談もここ ／ 同上。掲載を希望する場合は求人原稿の作成</span></li>
+    <li><strong>doda ダイレクト</strong><span>企業が自分で検索して送る ／ 検索、文面、送信、応募後の一次連絡</span></li>
+    <li><strong>doda X Professional Search</strong><span>人材紹介会社（エージェント）向け ／ 企業は契約者にならない</span></li>
+  </ul>
+</figure>
+
 ## 条項1　作業の主体：誰のアカウントで、誰の求人として送るか
 
 最初の条項は、作業の主体です。この媒体には、人材紹介会社向けのdoda X Professional Searchという窓口があります。公式ページはこの窓口について、対象をハイクラス人材やエグゼクティブ人材を探すお客さま、アプローチ先を「doda X」とし、「doda Xのスカウト会員データベースにアクセスし、条件にマッチした人材を直接スカウトできます」と説明しています。代行を人材紹介会社に頼む場合、委託先が同じデータベースに自社の求人として送れる立場にあることがあります。

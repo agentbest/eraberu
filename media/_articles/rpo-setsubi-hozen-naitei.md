@@ -60,6 +60,15 @@ serviceProfile: "operations"
 
 家族の受け止めについては、聞き方に注意します。家庭の事情に踏み込むのではなく、「転居や働き方の変化について、ご家族と話す際に必要な資料があればお送りします」のように、候補者が家族に説明するための材料を用意する形で関わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条件の提示の仕方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条件の書面</strong><span>給与の内訳、手当の扱い、呼び出しの仕組み ／ 総額だけを示す</span></li>
+    <li><strong>返事の期限</strong><span>期限と、それまでに質問できる窓口 ／ 理由なく短い期限で急かす</span></li>
+    <li><strong>迷いへの対応</strong><span>迷っている点を聞き、絞って答える ／ 条件の上乗せだけで引き留める</span></li>
+  </ul>
+</figure>
+
 ## 条件の提示の仕方
 
 内定の条件を提示するときは、給与の金額だけでなく、内訳と、呼び出しの手当や資格の手当などの扱いを書面で示します。保全の候補者は手当の扱いでいまの職場と比べることが多く、内訳が分からないと正しく比べられません。

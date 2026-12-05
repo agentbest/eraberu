@@ -41,6 +41,16 @@ CFOの候補者は、人のつながりの中で見つかることが多くあ�
 
 株主や投資家に紹介を頼む場合は、任せる課題を共有します。投資家は、ほかの投資先のCFOや、財務の経験者とのつながりを持っていることがあります。紹介を頼むときに課題が伝わっていれば、合う人を思い浮かべてもらいやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三番目：対象を広げる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業会社の経理財務の責任者</strong><span>決算や予算の管理、管理部門の運営 ／ 資金調達や投資家との交渉</span></li>
+    <li><strong>監査法人の会計士</strong><span>会計の深い知識、上場の準備の知見 ／ 事業会社での実務と、組織の運営</span></li>
+    <li><strong>証券会社・投資銀行</strong><span>資金調達、資本政策、買収の知見 ／ 日々の経理と管理部門の運営</span></li>
+    <li><strong>コンサルティング会社・ファンド</strong><span>事業計画、経営の数字の扱い ／ 会計の実務と、管理部門の運営</span></li>
+  </ul>
+</figure>
+
 ## 三番目：対象を広げる
 
 経験のあるCFOだけを探していると、母集団はすぐに尽きます。次に、CFOを担える力を持つ周辺の層まで対象を広げます。

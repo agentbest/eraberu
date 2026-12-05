@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 中途の求人票では、新卒向けの言葉を使わず、中途の候補者が気にする点に一つずつ答える形で書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜中途の候補者が気にする三つの点</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>異動と転勤</strong><span>専門の仕事を続けられるか、転勤はあるか ／ 「この職種は本部の専門部署での採用で、営業店への異動は想定していません」「転勤の有無と範囲」を明記する</span></li>
+    <li><strong>処遇の位置づけ</strong><span>新卒中心の処遇の仕組みの中で、どう扱われるか ／ 中途の専門職の処遇の考え方、評価の基準、昇進の道を書ける範囲で示す</span></li>
+    <li><strong>仕事の進め方と決裁</strong><span>銀行は意思決定が遅いのではないか、どこまで任されるか ／ 担当する業務の範囲、決裁の流れ、関わる部署を具体的に書く</span></li>
+  </ul>
+</figure>
+
 ## 中途の候補者が気にする三つの点
 
 業界の外から来る中途の候補者が、銀行の求人票で特に気にする点は、次の三つに分けられます。

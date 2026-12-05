@@ -27,6 +27,16 @@ related: ["rpo-task-boshuudan-daikou", "rpo-task-boshuudan-hikitsugi", "rpo-task
 | 紹介会社の契約先を増やす | 推薦への返事が遅く、推薦されにくい | 推薦から返事までの日数 |
 | 代行に母集団形成を任せる | 選考で通過させる基準が厳しすぎる | 書類選考の見送り理由の内訳 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「足りない」の中身を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体を増やす</strong><span>原稿や条件が採りたい層に響いていない ／ 閲覧はあるのに応募が無いか</span></li>
+    <li><strong>スカウトの送信数を増やす</strong><span>送る対象の条件が要件とずれている ／ 返信者のうち書類を通る人の割合</span></li>
+    <li><strong>紹介会社の契約先を増やす</strong><span>推薦への返事が遅く、推薦されにくい ／ 推薦から返事までの日数</span></li>
+    <li><strong>代行に母集団形成を任せる</strong><span>選考で通過させる基準が厳しすぎる ／ 書類選考の見送り理由の内訳</span></li>
+  </ul>
+</figure>
+
 ## 失敗一：数を目標にして、層を見ない
 
 母集団形成の目標を「応募の数」だけに置くと、担当者は数を増やしやすい経路に力を入れます。条件を広げた原稿、対象を広げたスカウトで数は増えますが、採りたい層の人の割合は下がります。数は目標に届いているのに、書類選考を通る人が増えない、という状態になります。

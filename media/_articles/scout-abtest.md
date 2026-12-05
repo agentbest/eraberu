@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「比べる前に条件を決めていない」ことです。決めれば、少ない送信数でも意味のある比較になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜比べる前に決める三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一箇所だけ変える</strong><span>件名、一段落目、材料、長さ、次の一歩、送り主、送る時間のうち一つ。他は同じ ／ 差の原因が分からない</span></li>
+    <li><strong>同じ層に同じ時期に送る</strong><span>相手の層（経験、職種、年代の幅）をそろえ、同じ週に、交互か無作為に振り分けて送る ／ 相手や時期の差を見てしまう</span></li>
+    <li><strong>何で判定するか</strong><span>開封率か、返信率か、面談に至った率か。変えた箇所に対応する指標を一つ。件名なら開封、本文なら返信 ／ 都合の良い指標で判定してしまう</span></li>
+  </ul>
+</figure>
+
 ## 比べる前に決める三つ
 
 ABテストを始める前に、三つを決めます。

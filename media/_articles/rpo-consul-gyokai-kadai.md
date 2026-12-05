@@ -103,6 +103,16 @@ serviceCheckedAt: "2026-11-09"
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出身区分と募集経路を分けて確認する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経歴</strong><span>本人の担当経験と確認できた能力</span></li>
+    <li><strong>採用区分・職務</strong><span>新卒・中途等と必要な業務、教育・条件</span></li>
+    <li><strong>募集経路</strong><span>媒体・紹介等と到達、応募選考の実績</span></li>
+    <li><strong>本人の希望</strong><span>確認できた動機・条件と未確認事項</span></li>
+  </ul>
+</figure>
+
 ## 出身区分と募集経路を分けて確認する
 
 | 分けて記録するもの | 確認する内容 |

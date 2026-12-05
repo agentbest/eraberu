@@ -22,6 +22,16 @@ related: ["fukugyo-gaikokujin-roumu-fukugyo", "fukugyo-gaikokujin-roumu-hajimeka
 
 では何を受けられるかというと、内定から退職までの流れを一覧にすること、確認が要る点に印を付けて専門家に聞く形を整えること、受け入れの説明の型を作ること、記録の形式を整えることなど、判断の手前の「仕組み」の部分です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜専門家との線を表にしておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>在留の資格に仕事内容が合うかの判断、申請の取次</strong><span>行政書士・弁護士などの専門家 ／ 判断に要る事実を整理して渡す形を作る</span></li>
+    <li><strong>労働・社会保険の届出書類の作成と提出の代行</strong><span>社会保険労務士、または会社自身 ／ 期日の一覧と、誰が出すかの担当表を作る</span></li>
+    <li><strong>労働条件の決定、本人への回答</strong><span>会社 ／ 説明の型と、伝わったかを確かめる欄を作る</span></li>
+    <li><strong>入社から退職までの流れの一覧、記録の形式</strong><span>自分が受けやすい ／ 期日や要件の欄は専門家の確認後に記入する</span></li>
+  </ul>
+</figure>
+
 ## 専門家との線を表にしておく
 
 受ける前に、案件の中に出てくる仕事を「自分が受ける」「専門家に任せる」「会社が行う」の三つに分けておくと、途中で頼まれたときに迷いにくくなります。下の表は一般的な整理の例で、実際の線は依頼側の体制と専門家の意見で調整します。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 変更日・変更の理由・今動いている案件の扱い・問い合わせ先を一画面にまとめます。「試行の終了日と提出物」を参照し、旧ルールを使う例外の終了日も書きます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜手順の切り替え</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>変更前に確認</strong><span>試行の終了日と提出物</span></li>
+    <li><strong>担当が変える作業</strong><span>期間中に扱う作業と継続後の候補を依頼主と分ける</span></li>
+    <li><strong>切り替え後の確認</strong><span>継続判断に必要な記録が期限までにそろう</span></li>
+  </ol>
+</figure>
+
 ## 受け取る相手に必要な行動を伝える
 
 担当者向けの連絡には「期間中に扱う作業と継続後の候補を依頼主と分ける」と、いつから行うかを入れます。影響を受ける人が複数いる場合は、誰が受領確認し、誰が実際に変更するかを表にします。

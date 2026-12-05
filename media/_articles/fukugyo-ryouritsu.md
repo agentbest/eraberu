@@ -28,6 +28,15 @@ related: ["fukugyo-choki", "fukugyo-honngyou-eikyou", "fukugyo-yasumi", "fukugyo
 
 五つの要点は、「時間が足りない」という感覚の裏に、多くの場合、五つのどれかがあることです。時間を増やそうとしても、五つが欠けていれば、増やした時間も同じように消えます。「時間が足りない」と感じたら、時間ではなく、五つのどれが欠けているかを見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>崩れる五つの原因</strong><span>両立が崩れる原因は、五つに分かれます。</span></li>
+    <li><strong>崩れ方の順番</strong><span>両立は、一度に崩れるのではなく、順番に崩れます。</span></li>
+    <li><strong>原因ごとの防ぎ方</strong><span>五つの原因を、それぞれ防ぐ方法です。</span></li>
+  </ul>
+</figure>
+
 ## 崩れ方の順番
 
 両立は、一度に崩れるのではなく、順番に崩れます。順番を知っておくと、早い段階で止められます。

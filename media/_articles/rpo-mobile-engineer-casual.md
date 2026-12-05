@@ -42,6 +42,16 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の経歴ごとに話題を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>iOSかAndroidの片方が中心</strong><span>もう片方の経験が無くても務まるか ／ 担うOSの分け方と、もう片方を学ぶ機会</span></li>
+    <li><strong>クロスプラットフォームが中心</strong><span>ネイティブの知識をどこまで求められるか ／ 技術の選び方とその理由</span></li>
+    <li><strong>受託開発でアプリを作ってきた</strong><span>自社のアプリを長く育てる仕事に慣れるか ／ 公開後の改善の進め方</span></li>
+    <li><strong>Webの開発からモバイルに移りたい</strong><span>未経験の部分をどう補うか ／ 隣で支える人と、最初に任せる仕事</span></li>
+  </ul>
+</figure>
+
 ## 候補者の経歴ごとに話題を選ぶ
 
 モバイルの候補者の経歴は幅があり、同じ話をしても響き方が違います。面談の冒頭で今の仕事と関心を聞き、経歴に合わせて話題を選びます。よく見られる経歴と、重くする話題を表にまとめます。

@@ -22,6 +22,15 @@ related: ["rpo-pjm-agent", "rpo-pjm-hiyou", "rpo-pjm-kyujin", "rpo-pjm-mensetsu"
 
 経歴が分からない場合は、面談の冒頭で「これまでどんなプロジェクトに関わってこられましたか」と一言だけ聞き、その答えに合わせて話を組み直します。経歴の深掘りはしません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談の前に、候補者の経験の型を確かめておく</strong><span>面談の前に、候補者がどんな型のプロジェクトを経験してきたかを、分かる範囲で確かめておきます。</span></li>
+    <li><strong>冒頭で伝えること</strong><span>面談の冒頭では、選考ではないこと、合否は付けないこと、今日の時間の使い方を伝えます。</span></li>
+    <li><strong>進行中のプロジェクトを一つ題材にして話す</strong><span>面談の中心は、進行中のプロジェクトを一つ取り上げて話すことです。</span></li>
+  </ul>
+</figure>
+
 ## 冒頭で伝えること
 
 面談の冒頭では、選考ではないこと、合否は付けないこと、今日の時間の使い方を伝えます。プロジェクトマネージャーの候補者は、話の進め方に敏感な人が多く、最初に流れが示されると落ち着いて話を聞けます。

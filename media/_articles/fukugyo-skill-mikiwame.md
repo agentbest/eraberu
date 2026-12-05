@@ -26,6 +26,15 @@ related: ["fukugyo-skill-jitai-boushi", "fukugyo-skill-reference", "fukugyo-skil
 
 精度は、判断（記録）と結果（その後）を並べたときに初めて見えます。並べる材料が無いと、精度という言葉自体が意味を持ちません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの突き合わせ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一：書類と面接</strong><span>書類の○△×（必須ごと）と、一次面接の三択 ／ 書類で○を付けた必須が、面接で通らない→書類の読み方か、必須の言葉がずれている</span></li>
+    <li><strong>二：面接と入社後</strong><span>面接の三択（観点ごと）と、入社後の状態（一定の期間後） ／ 面接で通した観点が、入社後にずれている→基準か観点がずれている。迷うを引き継がずに通した→設計</span></li>
+    <li><strong>三：落とした人と辞退</strong><span>落とした理由（基準のどれか）と、通した人の辞退の理由 ／ 落とす基準が、実は辞退と関係ない→基準の重み。辞退の理由が面接の観点に無い→観点の欠け</span></li>
+  </ul>
+</figure>
+
 ## 三つの突き合わせ
 
 | 突き合わせ | 並べるもの | 見えること |

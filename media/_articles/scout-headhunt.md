@@ -43,6 +43,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 費用の形の違いは、採用単価の計算に影響します。スカウトは運用の期間に応じて費用がかかり、ヘッドハンティングは決まったときに大きな費用がかかる形が多い。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>探す先</strong><span>媒体に登録している候補者。経歴が見える ／ 媒体に載っていない人も含む。人脈・調査・紹介で特定する</span></li>
+    <li><strong>声をかける人</strong><span>会社の担当者、または代行の担当者。文面で ／ 専門の担い手（ヘッドハンター）。直接会って口説く</span></li>
+    <li><strong>費用の形</strong><span>媒体費＋代行費（月額や成果報酬） ／ 着手金＋成功報酬が多い。成功報酬は年収に対する割合が一般的</span></li>
+  </ul>
+</figure>
+
 ## スカウトが向く採用
 
 スカウトが向くのは、次の採用です。

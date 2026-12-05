@@ -28,6 +28,15 @@ related: ["scout-cloud-engineer-kensaku", "scout-cloud-engineer-henshin-go", "sc
 
 局面が複数にまたがる募集もあります。その場合も、入社後に最初に任せる仕事を一つ決め、それを文面の軸にします。すべてを並べると、候補者には「何でもやる人を探している」と読まれやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「どの局面の仕事か」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>移行</strong><span>移行の範囲と進め方、既存の制約 ／ 移行の対象と現在の段階、設計から関われるか</span></li>
+    <li><strong>新規構築</strong><span>技術選定の自由度、構成の決め方 ／ 誰と構成を決めるか、IaCなどの進め方</span></li>
+    <li><strong>運用改善</strong><span>運用の負担、改善に使える時間 ／ 改善の対象（監視・費用・権限など）、オンコールの扱い</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 件名は、候補者が一覧の中で開くかどうかを決める場所です。クラウド名だけ、または「急募」「好待遇」といった言葉だけの件名は、他のスカウトと見分けがつきません。件名には、候補者の経験と自社の局面がつながる一言を入れます。

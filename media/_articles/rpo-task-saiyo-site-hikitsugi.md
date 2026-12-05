@@ -20,6 +20,15 @@ related: ["rpo-task-saiyo-site-daikou", "rpo-task-saiyo-site-shippai", "rpo-task
 
 三つのうち、どれか一つが欠けると運用は止まります。鍵が無ければ更新できず、中身が無ければ大きな修正ができず、流れが無ければ何を更新すればよいかが決まりません。引き継ぎの前に、三つそれぞれがどこにあり、誰が持っているかを確かめるところから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用サイトの引き継ぎは「鍵」「中身」「流れ」に分ける</strong><span>採用サイトの引き継ぎで渡すものは、性質の違う三つに分けられます。</span></li>
+    <li><strong>鍵の一覧を作る</strong><span>鍵の一覧は、引き継ぎ資料の中で最も大切なものです。</span></li>
+    <li><strong>中身を受け取る</strong><span>中身の引き継ぎでは、サイトに載っている原稿や写真の最新版と、デザインの元ファイル、サイトの構成の資料を受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 鍵の一覧を作る
 
 鍵の一覧は、引き継ぎ資料の中で最も大切なものです。次の表は、一覧に入れる項目と、それぞれについて書いておくことを並べたものです。戻すときは右の列の「名義」を特に確かめてください。外部の名義になっているものは、終了の前に会社の名義へ移す手続きが必要です。

@@ -56,6 +56,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務と条件、足りない作業を整理する</strong><span>対象分野と職種、担当する工程と役割、判断範囲、勤務条件と教育を整理します。</span></li>
+    <li><strong>工程ごとに、作業と確認・承認を割り振る</strong><span>契約形態に関係なく、どのサービスでもすべて実施できるという意味ではありません。</span></li>
+    <li><strong>作品・課題の専門評価と、形式確認を分ける</strong><span>「作品に参加した」という記載は、担当範囲や技能の確認の出発点です。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、作業と確認・承認を割り振る
 
 | 工程 | 相談できる作業の例 | 合意する確認と承認 |

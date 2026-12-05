@@ -68,6 +68,16 @@ serviceProfile: "operations"
 
 模擬の課題を入れない場合でも、「直近で印象に残っている架電の場面を、最初の一言から話してください」と聞くと、話し方や組み立て方の一端が見えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜質問と評価の記録をそろえる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割の範囲</strong><span>ある一日の動きを朝から順に話してください ／ 自社の役割との違いと、生かせる経験</span></li>
+    <li><strong>成果の定義</strong><span>何をもって商談としていましたか ／ 定義の理解と、自社の定義への順応</span></li>
+    <li><strong>改善の経験</strong><span>成果が伸びない時期に何を変えましたか ／ 自分で考えて変えた範囲</span></li>
+    <li><strong>受け渡し</strong><span>商談の質を指摘されたとき、どうしましたか ／ 部署の間での話し合い方</span></li>
+  </ul>
+</figure>
+
 ## 質問と評価の記録をそろえる
 
 面接官ごとに聞くことが違うと、候補者を比べられません。観点ごとに質問の例と確かめたいことを決め、面接官の間でそろえておきます。

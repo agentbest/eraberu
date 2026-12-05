@@ -47,6 +47,16 @@ related: ["fukugyo-sns-unyou-fk-fukugyo", "fukugyo-sns-unyou-fk-hajimekata", "fu
 
 なお、メッセージで転職の相談を受けたとき、自分の知っている他の会社の求人を紹介したり、相談者を他社につないだりすることは、運用の範囲の外です。報酬を受けて求職者と企業をつなぐことは、有料職業紹介の許可に関わると一般に整理されています。個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜成果の場面：何で評価されるかが決まっていない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>アカウント</strong><span>持ち主と認証が自分に寄る ／ 会社名義での登録、権限の付与と返却</span></li>
+    <li><strong>投稿</strong><span>承認が遅れる、承認なしで出して行き違う ／ 投稿の種類ごとの承認の流れ</span></li>
+    <li><strong>反応</strong><span>自分の判断で返し、公式の見解に見える ／ 反応の種類ごとに返す人</span></li>
+    <li><strong>成果</strong><span>数だけを目標にされる ／ 採用に近い指標、報告の形</span></li>
+  </ul>
+</figure>
+
 ## 成果の場面：何で評価されるかが決まっていない
 
 運用を続けると、成果を問われます。フォロワーや反応の数が分かりやすいため、それが目標にされがちですが、採用のアカウントの目的は、応募の増加や、応募者が会社を理解したうえで選考に来ることにあるはずです。数だけを目標にすると、採用と関係の薄い話題で反応を集める方向に流れます。

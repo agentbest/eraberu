@@ -26,6 +26,16 @@ related: ["fukugyo-headhunter-fukugyo", "fukugyo-headhunter-teian", "fukugyo-hea
 
 持ち込まない情報も決めておきます。担当してきた候補者の名前や経歴、連絡先、企業ごとの採用条件、紹介の手数料の取り決めは、本業の会社と候補者のものです。「前に話した人で合いそうな人がいる」と思っても、副業の依頼側には伝えません。持ち出してよいのは、「この層はどこにいて、どんな言葉に反応するか」という、特定の人や会社を含まない型だけです。分け方は[案件ごとの情報の分け方](/media/fukugyo-jouhou-bunri/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴を「設計できる人」の言葉に置き換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種ごとに、どこに候補者がいるかを調べてきた</strong><span>採りたい層が、どの媒体や場にいるかを整理する ／ 探す場所と検索条件の一覧</span></li>
+    <li><strong>転職を考えていない人に声をかけてきた</strong><span>依頼側の名前で送る声かけの文面を作る ／ 声かけ文面の型と送り分けの方針</span></li>
+    <li><strong>候補者の関心を引き出す面談をしてきた</strong><span>経営者や現場が候補者と話すときの準備をそろえる ／ 面談で伝えることと聞くことの台本</span></li>
+    <li><strong>幹部の要件を経営者と詰めてきた</strong><span>幹部採用の要件と、譲れる条件を整理する ／ 要件と条件の整理表</span></li>
+  </ul>
+</figure>
+
 ## 経歴を「設計できる人」の言葉に置き換える
 
 ヘッドハンターの経歴をそのまま書くと、依頼側は「人を紹介してくれる人」だと受け取ります。最初の1件を取るには、経歴を依頼側が自分で使える成果物の言葉に置き換えます。

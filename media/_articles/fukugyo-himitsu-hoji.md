@@ -32,6 +32,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜副業先の秘密と、職業安定法の義務</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本業の会社</strong><span>労働契約上の秘密保持義務、就業規則 ／ 採用計画、給与水準、社員の情報</span></li>
+    <li><strong>副業先の会社</strong><span>業務委託契約の秘密保持条項 ／ 副業先の採用計画、条件、選考の評価</span></li>
+    <li><strong>候補者</strong><span>職業安定法第51条、第5条の5など ／ 経歴、連絡先、選考の状況、本人の事情</span></li>
+  </ul>
+</figure>
+
 ## 副業先の秘密と、職業安定法の義務
 
 副業先との関係では、まず業務委託契約の秘密保持条項が基本になります。多くの契約で、業務上知り得た情報を第三者に漏らさないこと、契約終了後も一定期間同じ義務を負うことが定められています。

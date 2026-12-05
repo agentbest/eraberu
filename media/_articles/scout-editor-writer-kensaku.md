@@ -22,6 +22,15 @@ related: ["scout-editor-writer-bunmen", "scout-editor-writer-henshin-go", "scout
 
 この二つが決まらないと、検索のたびに条件が揺れ、出てくる人の顔ぶれが毎回違うことになります。型と読者の近さを先に決め、条件の名前にも残しておくと、担当者が替わっても同じ考え方で探せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜型ごとに、経験の言葉で条件を組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体の方針を持つ編集者</strong><span>編集長、企画、ディレクション、メディア運営 ／ 外部ライター、品質管理、改善</span></li>
+    <li><strong>取材して書くライター</strong><span>取材、インタビュー、記事執筆 ／ 企業、事例、専門家</span></li>
+    <li><strong>文書を正確に整える書き手</strong><span>マニュアル、ヘルプ、技術文書、説明文 ／ 製品、正確、更新</span></li>
+  </ul>
+</figure>
+
 ## 型ごとに、経験の言葉で条件を組む
 
 多くの媒体では、職種の選択に加えて、経歴の本文に含まれる言葉で絞り込めます。編集者・ライターを探すときは、職種の選択を広めにし、本文の言葉で型に寄せていくと、取りこぼしが少なくなります。次の表は、型ごとに、経歴に出てきやすい言葉と、組み合わせると絞り込みに役立つ言葉を並べた例です。

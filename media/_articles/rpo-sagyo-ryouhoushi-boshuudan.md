@@ -20,6 +20,16 @@ related: ["rpo-sagyo-ryouhoushi-kyujin", "rpo-sagyo-ryouhoushi-mensetsu", "rpo-s
 
 順番を決めておくと、費用のかからない見直しから先に行えます。数を数えることと求人を書き直すことは、ほとんど費用がかかりません。経路を増やすことや条件を変えることは費用や社内の調整を伴うので、後に回します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一：どこで止まっているかを数える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人が見られていない</strong><span>掲載している経路が分野に合っていない、検索で出てこない ／ 三の経路の見直し</span></li>
+    <li><strong>見られているが応募がない</strong><span>求人に作業療法の中身や働き方が書かれていない ／ 二の求人の見直し</span></li>
+    <li><strong>応募はあるが面談に進まない</strong><span>連絡が遅い、面談の日程が合わない ／ 四の応募後の対応</span></li>
+    <li><strong>面談後に辞退される</strong><span>条件や働き方が合わない、職場の説明とのずれ ／ 五の条件と働き方</span></li>
+  </ul>
+</figure>
+
 ## 一：どこで止まっているかを数える
 
 最初に、候補者がどの段階で止まっているかを数えます。応募が少ないといっても、求人が見られていないのか、見られているが応募されないのか、応募はあるが面談に進まないのかで、打ち手は大きく変わります。

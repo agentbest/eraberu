@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 この二つの迷いを減らすことが、推薦の質を上げる近道です。そのために、役割の種類と、経歴を確かめるための質問を紹介会社に共有します。インサイドセールスで求める経験の整理は[インサイドセールスの採用要件](/media/rpo-inside-sales-youken/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜自社の役割の種類を具体的に伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>問い合わせへの対応</strong><span>資料請求や問い合わせのあった見込み客に連絡し、商談につなぐ ／ 見込み客への対応、顧客の状況を聞く仕事</span></li>
+    <li><strong>自分から接点をつくる</strong><span>狙う会社を選び、電話やメールで接点をつくる ／ 新規の開拓、狙う会社の調べもの</span></li>
+    <li><strong>既存の顧客への提案</strong><span>既存の顧客に連絡し、追加の提案や更新の相談につなぐ ／ 既存の顧客の担当、顧客の活用の支援</span></li>
+    <li><strong>仕組みづくり</strong><span>話す内容の型や、営業への引き渡しのルールをつくる ／ チームの運営、業務の改善</span></li>
+  </ul>
+</figure>
+
 ## 自社の役割の種類を具体的に伝える
 
 紹介会社に伝えるときは、自社のインサイドセールスがどの種類の役割かを、具体的な中身と合わせて伝えます。複数の役割を兼ねる場合は、その比重も伝えます。

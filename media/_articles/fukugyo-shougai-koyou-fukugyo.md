@@ -27,6 +27,16 @@ related: ["fukugyo-shougai-koyou-hajimekata", "fukugyo-shougai-koyou-shigoto", "
 
 「受けられない範囲」は、公的な窓口、支援機関、専門家（社会保険労務士、医療の専門家など）と会社が持ちます。契約前に書面に残し、個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：副業で受けられる範囲と、受けられない範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務の分解と切り出し（「任せられる仕事が無い」を、業務を分解して崩す）</strong><span>制度の数値と要件の判断（雇用の義務、算定、報告に関わること）</span></li>
+    <li><strong>定着の面談の型と記録の仕組み（本人の同意の範囲で。会社の人が行う）</strong><span>本人への処遇、契約、条件の判断</span></li>
+    <li><strong>確認が要る点を、公的な窓口と専門家に橋渡しする質問の型</strong><span>本人の障害の内容を、同意の範囲を超えて会社の誰かに伝えること</span></li>
+    <li><strong>記録の整備（配慮の情報は、同意の範囲と置き場を限って）</strong><span>本人からの相談への回答（配慮、処遇、健康）</span></li>
+  </ul>
+</figure>
+
 ## 障害者雇用の実務の案件の四つの型
 
 募集文は「障害者雇用の推進支援」「受け入れ体制の構築」「定着支援」と書かれていることが多いですが、任される範囲は四つに分かれます。募集文の「制度の対応」を「受け入れと定着の運用の設計」に直して提案します。

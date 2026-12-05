@@ -68,6 +68,15 @@ related: ["fukugyo-skill-grade", "fukugyo-skill-hyouka", "fukugyo-skill-jinji-se
 
 全部を数字にすると、数字にならない役割が消えます。全部を行動にすると、結果が見えません。結果を一つか二つ、行動を一つか二つ、合わせて三つまでです。粒度は「期末に、できたかどうかが事実で分かるか」で確かめます。「頑張る」「意識する」は事実で分からないので、目標になりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜途中の確認：月次で三つだけ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>進み</strong><span>目標ごとに、いまどこか。一言</span></li>
+    <li><strong>障害</strong><span>進まないなら、何が邪魔しているか。上司が取り除けるものか</span></li>
+    <li><strong>変更</strong><span>前提が変わったなら、目標を変えるか。変えるなら記録に残す</span></li>
+  </ul>
+</figure>
+
 ## 途中の確認：月次で三つだけ
 
 | 確認すること | 中身 |

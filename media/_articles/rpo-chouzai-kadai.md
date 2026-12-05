@@ -25,6 +25,15 @@ related: ["rpo-chouzai-rpo", "rpo-chouzai-jirei", "rpo-chouzai-boshuudan", "rpo-
 
 この確認には、応募があった日、連絡した日、面接の日、内定の日、承諾や辞退の日、辞退の理由を記録しておくことが必要です。記録が無い場合は、まず数か月分を店舗ごとに残すことから始めます。紹介会社経由の応募も、媒体経由の応募と同じ形で記録します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：どの店舗の、どの工程で止まっているか</strong><span>まず、店舗と職種ごとに、採用の工程のどこで止まっているかを確かめます。</span></li>
+    <li><strong>原因の切り分け：上流から順に確かめる</strong><span>症状が分かったら、上流の工程から順に原因を確かめます。</span></li>
+    <li><strong>打ち手：症状ごとに直す場所を決める</strong><span>原因が分かったら、症状ごとに直す場所を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：上流から順に確かめる
 
 症状が分かったら、上流の工程から順に原因を確かめます。下流の症状に見えても、原因が上流にあることがよくあるためです。調剤薬局で起きやすい原因を、工程ごとに並べます。

@@ -39,6 +39,16 @@ related: ["fukugyo-career-mendan-fukugyo", "fukugyo-career-mendan-hajimekata", "
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜自分の線引きでつまずく：扱わない話題が出てくる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>眠れない、気分が落ち込むといった不調</strong><span>励ましや助言で済ませてしまう ／ 会社の健康相談の窓口や産業保健の担当、医療機関</span></li>
+    <li><strong>残業や休暇、ハラスメントの訴え</strong><span>自分の経験から「それは違法」と言ってしまう ／ 会社の相談窓口、社会保険労務士・弁護士</span></li>
+    <li><strong>社外への転職の相談</strong><span>求人や知人の会社を紹介してしまう ／ 本人の判断に委ね、紹介には応じない</span></li>
+    <li><strong>異動や昇格の希望</strong><span>実現を約束してしまう ／ 本人の同意を得て人事へ伝える</span></li>
+  </ul>
+</figure>
+
 ## 自分の線引きでつまずく：扱わない話題が出てくる
 
 面談を重ねると、キャリアの範囲を超える話題が出てきます。代表的なものと、つなぎ先の考え方を次の表にまとめます。表の右側は、面談の担当者が自分で判断せず、会社の仕組みや専門家につなぐ先です。

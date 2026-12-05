@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 営業職の詳しい探し方は[不動産営業の母集団形成](/media/rpo-fudosan-eigyo-boshuudan/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとに、外から来やすい前職</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>賃貸の仲介</strong><span>来店した人の希望を聞き、物件を案内する ／ 携帯電話や家電の販売、旅行の窓口、ホテルの接客</span></li>
+    <li><strong>売買の仲介</strong><span>売りたい人と買いたい人の条件を調整する ／ 住宅設備や車の営業、保険の営業、金融機関の窓口</span></li>
+    <li><strong>管理</strong><span>入居者や持ち主の相談に対応し、建物を保つ ／ ビルや設備の管理、コールセンター、ホテルの運営</span></li>
+    <li><strong>開発・用地</strong><span>土地を探し、建物を企画し、関係者と調整する ／ 建設会社、金融機関の法人営業、設計事務所</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとに、外から来やすい前職
 
 職種ごとに、業界の外から来やすい前職を挙げると、次のようになります。これは考え方の例で、実際にどこまで広げられるかは、会社の育成の体制によって変わります。

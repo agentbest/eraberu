@@ -93,6 +93,16 @@ serviceCheckedAt: "2026-11-14"
 
 必須を外した後に応募が増えても、媒体や時期・待遇が変わっていれば変更だけの効果とは言えません。確認したい技能が選考で分かったか、教育担当の負荷は確保した範囲かも点検します。少数の結果から一つの対策を最も効くとせず、何が未確認だったかを次の見直しへ残すことを勧めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部へは整理と文書・運用の範囲を相談する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務と要件の整理</strong><span>現場ヒアリング、項目と根拠の案の文書化 ／ 実態と必要技能、教育・分担の見通し</span></li>
+    <li><strong>確認方法</strong><span>質問票や記録欄、手順の案 ／ 評価基準と実施担当、未確認事項の扱い</span></li>
+    <li><strong>原稿と記録</strong><span>承認済み条件の反映、版と入力の整理 ／ 表示内容と変更、閲覧・入力権限</span></li>
+    <li><strong>振り返り</strong><span>応募選考の集計、改善案 ／ 比較条件、要件変更と採否の判断</span></li>
+  </ul>
+</figure>
+
 ## 外部へは整理と文書・運用の範囲を相談する
 
 | 工程 | 相談を検討する支援 | 社内で確認・承認する内容 |

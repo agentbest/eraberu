@@ -22,6 +22,15 @@ related: ["rpo-startup-series-a-hiyou", "rpo-startup-series-a-keikaku", "rpo-sta
 
 そこで、シリーズAでは送り手を職種ごとに分けます。開発者には開発の責任者、営業には営業の責任者、というように、入社後に一緒に働く人が送り手になる形です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>創業者一人の運用が止まる理由</strong><span>シード期の創業者によるスカウトがうまくいっていた会社ほど、シリーズAで同じ形を続けようとします。</span></li>
+    <li><strong>作業を四つに分け、現場には二つだけ担ってもらう</strong><span>送り手を現場に広げると、今度は現場の負担が問題になります。</span></li>
+    <li><strong>一週間の流れを決めて、作業を止めない</strong><span>作業を分けたら、それを一週間の決まった流れに載せます。</span></li>
+  </ul>
+</figure>
+
 ## 作業を四つに分け、現場には二つだけ担ってもらう
 
 送り手を現場に広げると、今度は現場の負担が問題になります。現場のメンバーは本業を抱えており、スカウトの作業をすべて任せると続きません。そこで、スカウトの作業を四つに分け、現場には判断が必要な部分だけを担ってもらいます。

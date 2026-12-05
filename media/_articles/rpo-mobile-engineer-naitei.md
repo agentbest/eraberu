@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 これらは、面接で候補者から質問が出れば話すものの、出なければ話さないまま内定に至ることがあります。候補者は内定の後に、聞きそびれたことを他社と比べながら考え、答えが無いまま迷うことになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜迷いのたねを選考の各段階で拾う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>カジュアル面談</strong><span>気になっていることを最後に聞く ／ 選考の面接官に引き継ぐ</span></li>
+    <li><strong>一回目の面接</strong><span>逆質問の内容を記録する ／ 答えきれなかった点を次の面接で補う</span></li>
+    <li><strong>最終面接</strong><span>他社と比べている点を率直に聞く ／ 条件を伝える場で答えを用意する</span></li>
+    <li><strong>面接の合間の連絡</strong><span>面接の感想と疑問を聞く ／ 早めに答える</span></li>
+  </ul>
+</figure>
+
 ## 迷いのたねを選考の各段階で拾う
 
 迷いのたねは、内定を出した後に聞くより、選考の各段階で拾っておくほうが手当てしやすくなります。段階ごとに、拾う方法と、拾ったものの扱いを表にまとめます。

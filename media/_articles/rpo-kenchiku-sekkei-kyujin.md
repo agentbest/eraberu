@@ -22,6 +22,16 @@ related: ["rpo-kenchiku-sekkei-casual", "rpo-kenchiku-sekkei-agent", "rpo-kenchi
 
 この四つは、設計者が転職を考える理由と深く結びついています。住宅から非住宅に移りたい、実施設計だけでなく基本設計から関わりたい、提出前の長時間の仕事を減らしたい、といった理由を持つ候補者は、求人票のこれらの情報で応募先を選びます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの情報の書き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>用途と規模</strong><span>多様な用途の建築設計 ／ 中規模の集合住宅とオフィスが中心で、改修の案件もある</span></li>
+    <li><strong>関わる段階</strong><span>設計業務全般 ／ 基本設計から監理まで一貫して担当する。入社後しばらくは実施設計から入る</span></li>
+    <li><strong>体制と立場</strong><span>チームで担当 ／ 一つの案件を担当者と主任の複数名で担当し、入社後は担当として主任の下に入る</span></li>
+    <li><strong>働き方</strong><span>残業少なめ ／ 提出の前は忙しくなり、その後は休みを取りやすい。在宅勤務の扱いを書く</span></li>
+  </ul>
+</figure>
+
 ## 四つの情報の書き方
 
 四つの情報を、比べやすく書く方法を表にまとめます。

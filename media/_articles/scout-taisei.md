@@ -76,6 +76,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜体制の三つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事中心</strong><span>人事 ／ 人事 ／ 責任者＋人事 ／ 責任者＋人事 ／ 人事 ／ 人事に専任か半専任の稼働がある。役割が少ない</span></li>
+    <li><strong>人事＋代行</strong><span>代行 ／ 代行（事実は人事から） ／ 責任者＋一緒に働く人 ／ 責任者＋人事 ／ 代行（送信と返信）＋人事（面談以降） ／ 人事が兼務。役割が複数。速さが要る</span></li>
+    <li><strong>現場主導＋支援</strong><span>人事か代行（材料は現場） ／ 人事か代行 ／ 現場＋責任者 ／ 責任者 ／ 人事か代行 ／ 現場が採用に関わる文化がある。役割が専門的</span></li>
+  </ul>
+</figure>
+
 ## 体制の三つの型
 
 五つの役割の担い方の、代表的な三つの型です。自社の規模と稼働で選びます。

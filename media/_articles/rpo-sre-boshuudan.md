@@ -100,6 +100,16 @@ SREの募集で起きる母集団の問題は、応募がまったく来ない�
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>役割の定義、指標の現状、改善の時間、開発チームとの関係、構成、体制を社内が出す ／ 聞き取って候補者に伝わる言葉にする。一行目の案</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断 ／ 媒体の選定、転向層を含めた経路の提案、運用、数の整理</span></li>
+    <li><strong>スカウト</strong><span>役割の定義の確定 ／ 経験で絞った検索、一行目の個別化、送信、一次対応</span></li>
+    <li><strong>面接</strong><span>開発チームの責任者とインフラを見ている人の面接の枠、技術評価 ／ 一次返信、日程調整、経歴の分類、進捗の管理</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

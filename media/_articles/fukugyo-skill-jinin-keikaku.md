@@ -60,6 +60,15 @@ related: ["fukugyo-skill-keikaku", "fukugyo-skill-agent-brief", "fukugyo-skill-a
 
 選択肢を並べるのは、採用を減らすためではなく、依頼側が「採る」を選ぶ根拠を持つためです。並べた上で「採る」と決まれば、採用計画の行は揺れなくなります。決めるのは依頼側です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜辞める見込みと事業に要る人数は断定しない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「離職率〇%だから〇人辞める」</strong><span>「去年、この役割で〇人抜けた。今年も同程度と仮に置く。個人の予定は依頼側の把握の範囲で」</span></li>
+    <li><strong>「事業の計画から〇人要る」</strong><span>「事業の予定を依頼側に確認し、要る人数は依頼側が置く。担当者は列を作るまで」</span></li>
+    <li><strong>「業界では一人あたり〇件が標準」</strong><span>外部の数値を持ち込まない。依頼側の過去の一人あたりの担当の数から</span></li>
+  </ul>
+</figure>
+
 ## 辞める見込みと事業に要る人数は断定しない
 
 | 断定する書き方 | 置き換え |

@@ -29,6 +29,15 @@ related: ["fukugyo-choki", "fukugyo-fukusuu-kanri", "fukugyo-honngyou-eikyou", "
 
 理由の要点は、「依頼側は、担当者の時間帯を知らなければ、社員と同じ日中を提案する」ことです。依頼側に悪気はなく、担当者が日中に出られないことを知らないだけです。固定の時間帯を先に示せば、依頼側はその中で選び、日中の提案はなくなります。示さなければ、毎回、日中の提案から始まり、毎回、調整が要ります。本業への影響は[本業のパフォーマンスへの影響](/media/fukugyo-honngyou-eikyou/)に、有給の扱いは[有給を使って対応してよいか](/media/fukugyo-yuukyuu/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>都度合わせると崩れる理由</strong><span>打ち合わせを依頼側の都合に都度合わせると、どこが崩れるかです。</span></li>
+    <li><strong>固定の候補を二つ示す方法</strong><span>打ち合わせの時間帯は、固定の候補を二つ示します。</span></li>
+    <li><strong>時間帯ごとの向き不向き</strong><span>打ち合わせの時間帯には、それぞれ向き不向きがあります。</span></li>
+  </ul>
+</figure>
+
 ## 固定の候補を二つ示す方法
 
 打ち合わせの時間帯は、固定の候補を二つ示します。一つでは依頼側が選べず、三つ以上では自分の枠が減ります。

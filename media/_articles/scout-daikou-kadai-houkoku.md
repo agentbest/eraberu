@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 直近のレポートを読み返して、どれに当たるかを確認してください。複数に当たることもあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「薄い」の種類を分ける</strong><span> 送信数、返信率、面談設定数は書かれているが、「どこで落ちているか」「なぜか」「次に何を変えるか」が無い。</span></li>
+    <li><strong>原因を三つで切り分ける</strong><span> 契約時にレポートの項目を決めておらず、代行会社の標準の書式がそのまま使われている。</span></li>
+    <li><strong>求めていないなら、型を渡す</strong><span>一が原因なら、報告の型を発注側から渡します。</span></li>
+  </ul>
+</figure>
+
 ## 原因を三つで切り分ける
 
 **一.求めていない。** 契約時にレポートの項目を決めておらず、代行会社の標準の書式がそのまま使われている。標準の書式は数字が中心で、見立ては薄いことが多くあります。発注側が「次に何を変えるかを書いてほしい」と一度も言っていなければ、書かれません。

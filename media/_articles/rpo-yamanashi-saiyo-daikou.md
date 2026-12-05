@@ -114,6 +114,16 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜自社の座標を決めてから、見積もりを頼む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>規模の階層</strong><span>29人以下／30〜99人／100〜299人／300人以上のどれか ／ 同じ階層の求人と比べて何を訴求するか</span></li>
+    <li><strong>産業の中分類</strong><span>大分類と中分類（例：製造業のうち金属製品製造業） ／ 中分類の増減をどう報告に入れるか</span></li>
+    <li><strong>母集団の性格</strong><span>在職中の求職者が中心という前提でよいか ／ 在職者向けに面談の時間帯や連絡をどう組むか</span></li>
+    <li><strong>条件の見直し</strong><span>同じ階層・中分類の求人の増え方 ／ 条件の比較が起きたときの提示の仕方</span></li>
+  </ul>
+</figure>
+
 ## 自社の座標を決めてから、見積もりを頼む
 
 代行会社に相談する前に、次の材料を手元でそろえます。相手に委ねると、県全体の求人増の話から始まってしまうからです。

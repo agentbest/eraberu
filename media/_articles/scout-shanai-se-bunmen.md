@@ -42,6 +42,15 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 止まりやすいのは、経営者に聞かずに人事が「DX推進」で書くときです。割合が決まっていない会社は、文面の二段目が書けません。書けないなら、先に決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の一点＋割合</strong><span>「〇〇（相手が整えたもの）のご経験について｜ヘルプデスク〇割・基幹の保守〇割・導入〇割の社内SE」</span></li>
+    <li><strong>相手の一点＋一人目かどうか</strong><span>「〇〇（相手が整えた範囲）を見て｜ITの分かる人が一人いる、二人目の社内SE」</span></li>
+    <li><strong>相手の転向元＋割合</strong><span>「〇〇（SIer・SES）で〇〇をされてきた方へ｜運用と導入が中心の社内SE、決裁の範囲あり」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 件名は「相手が整えた範囲の一点＋自社の中身の割合」です。「DX推進」「社内SE募集」「上流工程」は、社内SEの受信箱では埋もれるか、疑われます。

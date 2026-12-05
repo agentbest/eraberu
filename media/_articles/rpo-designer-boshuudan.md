@@ -43,6 +43,16 @@ serviceCheckedAt: "2026-11-15"
 
 辞退理由は本人が伝えた内容と社内の推測を分けます。理由が分からない場合は未確認として残し、「デザインを理解しない会社だと思われた」と候補者の心理を決めつけないようにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜到達・応募と、選考の滞留を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>閲覧・到達が少ない</strong><span>掲載・検索条件、期間、配信と到達 ／ 一般媒体にはデザイナーがいない</span></li>
+    <li><strong>閲覧や配信に対し応募・返信が少ない</strong><span>対象、原稿の版、待遇・勤務条件、応募手順 ／ 作品へ触れなかったことだけが原因</span></li>
+    <li><strong>経験と必要業務の接点が分からない</strong><span>表示した職務・要件、応募経路、担当工程 ／ 領域名が違う人は技能を持たない</span></li>
+    <li><strong>作品確認や面接で止まる</strong><span>確認事項、担当と基準、連絡・日程、承認待ち ／ 評価者の不在だけが原因</span></li>
+  </ul>
+</figure>
+
 ## 制作するもの・責任と働く条件を説明する
 
 UI・UX、グラフィック、ブランド等の領域名に加え、実際に何を担うかを確認します。領域を一つへ絞ること自体を目的にせず、業務量と分担から今回必要な範囲を決めます。

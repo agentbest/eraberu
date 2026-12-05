@@ -35,6 +35,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この会社で止まっていたのは、代行の工程ではありませんでした。型ごとに違う詰まりを一つの頼み方で扱っていたこと、社内でしか決められない要件と勤務地の判断まで代行に寄せていたことです。以下では、型ごとに分けるところから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種の型ごとに、経路と任せる工程を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術職</strong><span>スカウトと紹介 ／ スカウトの母集団形成と一次対応 ／ 製品と工程の要件、見極め</span></li>
+    <li><strong>現場職</strong><span>地域の経路 ／ 地域の経路の運用と一次対応 ／ 勤務地と条件、見学の見せ方</span></li>
+    <li><strong>事務職</strong><span>掲載型 ／ 媒体の運用と一次対応 ／ 合否</span></li>
+  </ul>
+</figure>
+
 ## 職種の型ごとに、経路と任せる工程を分ける
 
 最初に決めるのは、型ごとの経路と、代行に任せる工程です。型の分け方は社内で決め、代行は型ごとの経路の運用を担います。経路と工程を型ごとに分けておけば、代行の担当者も型ごとに選べます。

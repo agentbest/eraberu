@@ -22,6 +22,15 @@ related: ["rpo-juku-boshuudan", "rpo-juku-shinsotsu", "rpo-juku-rpo", "rpo-juku-
 
 生徒の層もあわせて書きます。小学生が中心か、中学生か、高校生か。受験に向けた指導が中心か、学校の勉強の補習が中心か。生徒の層によって、保護者との関わり方や、忙しくなる時期が変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜教室の社員の一週間を、曜日と時間帯で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>出勤から夕方まで</strong><span>時間割の調整、保護者への連絡、講師の採用面接 ／ 体験授業、入塾の相談、保護者面談 ／ 休み、または研修と会議</span></li>
+    <li><strong>夕方から夜</strong><span>授業の見回り、講師への助言、自分の担当授業 ／ 授業、テスト対策 ／ ―</span></li>
+    <li><strong>授業の後</strong><span>生徒の記録の確認、翌日の準備、教室の締め ／ 一週間の振り返り ／ ―</span></li>
+  </ul>
+</figure>
+
 ## 教室の社員の一週間を、曜日と時間帯で書く
 
 業界の外の候補者が最も知りたいのは、入ってからの一週間の姿です。教室の社員の一週間を、曜日と時間帯に分けて書きます。次の表は、個別の指導が中心の塾を想定した例です。自社の実際に合わせて書き換えてください。

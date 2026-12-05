@@ -35,6 +35,15 @@ related: ["fukugyo-hayaasa", "fukugyo-schedule", "fukugyo-shuumatsu", "fukugyo-1
 
 切り分けの要点は、「作る・整える・まとめる業務は夜で回り、その場で返す業務は回らない」ことです。依頼側が手が回らない業務の多くは前者で、後者は依頼側の日中の業務として残ります。この分担が面談で確認できれば、夜だけの稼働は成り立ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>夜だけで回る業務と、回らない業務</strong><span>人事の業務を、日中の即応が要るかどうかで分けます。</span></li>
+    <li><strong>依頼側との時間差の埋め方</strong><span>型の要点は、「一日を、依頼側の日中と自分の夜で、一周させる」ことです。</span></li>
+    <li><strong>平日夜の週の組み立て</strong><span>平日夜の数時間で回すための、週の組み立ての手順を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 依頼側との時間差の埋め方
 
 依頼側は日中、自分は夜。この時間差を埋める型を整理します。

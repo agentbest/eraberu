@@ -22,6 +22,15 @@ related: ["rpo-task-fugoukaku-renraku-daikou", "rpo-task-fugoukaku-renraku-shipp
 
 もう一つ抜け落ちやすいのが、「まだ送っていない人」の一覧です。合否の判断が現場で止まっている候補者、判断は出たが送信を待っている候補者は、担当が変わる時期に最も漏れやすい層です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>不合格連絡の引き継ぎで抜け落ちやすいもの</strong><span>不合格連絡は、作業としては短いメールを一通送るだけに見えます。</span></li>
+    <li><strong>代行へ渡すときに用意する資料</strong><span>社内から代行へ渡すときは、代行が判断に迷わずに送れる状態を作ることが目的です。</span></li>
+    <li><strong>代行から戻すときに受け取る資料</strong><span>契約の終了や内製化で社内に戻すときは、渡したときの資料に加えて、代行が運用の中で積み上げたものを受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 代行へ渡すときに用意する資料
 
 社内から代行へ渡すときは、代行が判断に迷わずに送れる状態を作ることが目的です。次の表は、渡す資料と、その資料を誰が更新し続けるかを並べたものです。更新する人が決まっていないと、基準が変わったときに代行だけが古い基準で送り続けることになります。

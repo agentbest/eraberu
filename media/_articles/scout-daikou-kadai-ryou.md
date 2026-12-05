@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 根拠があるなら、次に進みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「届かない」を確認する前に、計画の数字を疑う</strong><span>送信数の計画は、契約時に「月〇通」と置かれます。</span></li>
+    <li><strong>詰まっている場所を五つで切り分ける</strong><span> 求人の条件に合う候補者が、媒体の中にどれだけいるか。</span></li>
+    <li><strong>発注側に原因があることは多い</strong><span>五つのうち、母数と承認は、発注側の判断や運用に原因があることが多い項目です。</span></li>
+  </ul>
+</figure>
+
 ## 詰まっている場所を五つで切り分ける
 
 **一.母数。** 求人の条件に合う候補者が、媒体の中にどれだけいるか。条件を絞るほど母数は減ります。母数が計画の数を下回っていれば、届きようがありません。担当者に、現在の条件で抽出できる候補者の数を聞きます。母数が足りないなら、条件を緩めるか、隣の職種を含めるか、媒体を足すかの判断で、発注側の領域です。

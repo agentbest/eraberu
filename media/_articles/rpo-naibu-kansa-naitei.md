@@ -24,6 +24,15 @@ related: ["rpo-naibu-kansa-casual", "rpo-naibu-kansa-kyujin", "rpo-naibu-kansa-m
 
 三つ目は、一人で抱えることへの不安です。担当が一人か少人数の会社では、相談できる相手がいるか、手が回らないときにどうするかが気になります。これは条件の話ではなく、働き方の話です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内部監査の候補者が迷う理由</strong><span>内部監査の候補者が内定の前後で迷う理由は、大きく三つに分けられます。</span></li>
+    <li><strong>辞退の芽を選考の早い段階で聞き出す</strong><span>辞退の理由の多くは、内定を出す前から候補者の中にあります。</span></li>
+    <li><strong>報告先の人と話す場を選考中に設ける</strong><span>内部監査の候補者にとって、報告先になる人と話すことは、立場を確かめる一番の手段です。</span></li>
+  </ul>
+</figure>
+
 ## 辞退の芽を選考の早い段階で聞き出す
 
 辞退の理由の多くは、内定を出す前から候補者の中にあります。それを選考の途中で聞き出せれば、説明を足したり、会う人を変えたりして手を打てます。

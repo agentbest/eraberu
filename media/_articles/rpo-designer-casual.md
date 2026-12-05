@@ -39,6 +39,16 @@ related: ["rpo-designer-agent", "rpo-designer-boshuudan", "rpo-designer-kyujin",
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜会社の側が見せるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社の主な制作物（画面、ロゴ、印刷物など）</strong><span>どの領域のデザインが求められているか ／ 社外に出ていないものは見せる範囲を事前に決める</span></li>
+    <li><strong>一つの制作物の、最初の案から最終案までの流れ</strong><span>案がどう決まっていくか、判断の流れ ／ 誰かの案を否定する話にならないようにする</span></li>
+    <li><strong>見た目の基準の資料（あれば）</strong><span>デザインの基準がどこまで整っているか ／ 未整備なら、そのことも伝えてよい</span></li>
+    <li><strong>今後取り組みたいデザインの課題</strong><span>入社したら何から始めるか ／ 課題の背景にある社内事情は詳しく話しすぎない</span></li>
+  </ul>
+</figure>
+
 ## 会社の側が見せるもの
 
 デザイナーとの面談では、会社の側から見せるものを用意しておきます。デザイナーは、言葉の説明より、実際の制作物と、それを作った過程を見ると、会社のデザインへの向き合い方を判断しやすくなります。

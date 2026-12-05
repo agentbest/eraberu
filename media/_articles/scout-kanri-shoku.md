@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 分解しないまま「管理職候補」と括ると、対象は広く、合う確率は低くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「マネジメント経験」が曖昧な理由</strong><span>「マネジメント」という言葉は、会社によって指すものが違います。</span></li>
+    <li><strong>管理職の役割を四つの軸で定義する</strong><span>自社の管理職の役割を、文面を書く前に、四つの軸で定義します。</span></li>
+    <li><strong>経歴から中身を読む</strong><span>四つの軸で定義したら、経歴の記述から、それに近い人を選びます。</span></li>
+  </ul>
+</figure>
+
 ## 管理職の役割を四つの軸で定義する
 
 自社の管理職の役割を、文面を書く前に、四つの軸で定義します。

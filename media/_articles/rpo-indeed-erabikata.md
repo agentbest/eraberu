@@ -50,6 +50,15 @@ Indeedで代行先を選ぶとき、先に押さえるのは二層構造です�
 
 この並びで分かるのは、代行に頼む仕事の中身が有料側に寄るということです。無料掲載だけなら、求人票を作って応募者を管理するだけで完結します。有料側に進むと、予算の設計と入札、レポートの読み方が加わります。有料運用を続けるかどうかの判断は[Indeedの有料運用を続けるべきか](/media/rpo-indeed-yuryou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>無料と有料の二層を押さえる</strong><span>この並びで分かるのは、代行に頼む仕事の中身が有料側に寄るということです。</span></li>
+    <li><strong>代行先を見る軸</strong><span>一つ目はクリック課金の運用経験です。</span></li>
+    <li><strong>見積もりで確認する項目</strong><span>無料掲載だけで進めるか、スポンサー求人を使うか</span></li>
+  </ul>
+</figure>
+
 ## 代行先を見る軸
 
 見るのは三つです。

@@ -22,6 +22,15 @@ related: ["rpo-game-planner-boshuudan", "rpo-game-planner-rpo", "rpo-game-planne
 
 この三つが文面から読み取れないと、候補者は判断材料が無いまま閉じるか、「詳しく話を聞いてから考える」という重い一歩を求められます。逆に、三つが書かれていれば、候補者は自分に合うかどうかをその場で判断できます。返信の数だけでなく、返信してくる人と募集の合い方も良くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プランナーが文面で最初に探す三つの情報</strong><span>ゲームプランナーがスカウトを開いたときに探すのは、主に三つの情報です。</span></li>
+    <li><strong>刺さる訴求と外す訴求を分ける</strong><span>同じ会社の同じ募集でも、書き方によって候補者の受け取り方は変わります。</span></li>
+    <li><strong>担当領域ごとに訴求の軸を変える</strong><span>担当領域が違えば、候補者が気にする点も違います。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と外す訴求を分ける
 
 同じ会社の同じ募集でも、書き方によって候補者の受け取り方は変わります。よく使われる訴求を、候補者に届きやすいものと外れやすいものに分けると、次のようになります。

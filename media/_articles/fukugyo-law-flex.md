@@ -45,6 +45,15 @@ sources:
 
 **「標準となる一日の労働時間」は定めます。**年次有給休暇を取得した日の労働時間の扱いなどに使う数字です。第一号は「定める場合には」という限定が付いていないので、コアタイムの有無にかかわらず定めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>二段構えの要件</strong><span>一段目：就業規則その他これに準ずるもの。</span></li>
+    <li><strong>清算期間が1か月を超える場合</strong><span>清算期間を平均し一週間当たりの労働時間が週四十時間を超えない範囲内。</span></li>
+    <li><strong>両立支援との接続と、会社に渡すもの</strong><span>育児介護休業法の「始業時刻変更等の措置」。</span></li>
+  </ul>
+</figure>
+
 ## 清算期間が1か月を超える場合
 
 **原則の枠（第32条の3第1項）。**清算期間を平均し一週間当たりの労働時間が**週四十時間**を超えない範囲内。

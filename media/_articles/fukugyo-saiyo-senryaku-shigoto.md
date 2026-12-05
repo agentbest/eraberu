@@ -69,6 +69,16 @@ related: ["fukugyo-saiyo-senryaku-fukugyo", "fukugyo-saiyo-senryaku-hajimekata",
 
 止まりやすいのは、始め方を「最近どうですか」にして、経営者の近況の話で時間が過ぎることです。前回の書面から始めれば、話は決めたことに戻ります。選択肢の出し方は[提案のまとめ方](/media/fukugyo-teian/)に、書面の残し方は[議事録の残し方](/media/fukugyo-gijiroku/)に、範囲外の扱いは[範囲外の依頼が増えたとき](/media/fukugyo-scope-creep/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜区切り：三か月ごとに、決めたことと数の推移を並べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決めたことの一覧と、実行されたか</strong><span>決めたが実行されないことが多いなら、実行する人がいない ／ 実行の体制を会社に決めてもらう。壁打ちの回数を減らす</span></li>
+    <li><strong>数の推移（絞った箇所の数が動いたか）</strong><span>動いたなら、次に絞る箇所へ。動かないなら、絞った箇所が違ったか、実行が足りないか ／ 次の三か月で絞る箇所を決める</span></li>
+    <li><strong>範囲外の記録</strong><span>採用以外の相談が多いなら、経営者の関心が採用から離れている ／ 範囲を広げる（別の見積もり）か、回数を減らすか、型を残して終えるか</span></li>
+    <li><strong>書面が読まれているか</strong><span>前回の書面を開いても経営者が覚えていないなら、書面が長い ／ 書面を短くする</span></li>
+  </ul>
+</figure>
+
 ## 区切り：三か月ごとに、決めたことと数の推移を並べる
 
 三か月ごとに、区切りの回を持ちます。見るのは、その月の数ではなく、「決めたこと」の一覧と、数の推移です。

@@ -41,6 +41,15 @@ serviceConfirm_leggenda: "条件を確認する工程と担当、決裁待ちの
 
 内定の場での交渉は、候補者にとっては「最後に条件を突きつけられた」場面です。面接の中ですり合わせていれば、その場面は来ません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>折り合わない構造</strong><span>年収交渉で折り合わないのは、次の構造で起きます。</span></li>
+    <li><strong>面接の早い段階で希望を聞く</strong><span>すり合わせは、一次面接から始めます。</span></li>
+    <li><strong>提示の額の決め方</strong><span>役割と経験で、幅の中の位置を決める。</span></li>
+  </ul>
+</figure>
+
 ## 面接の早い段階で希望を聞く
 
 すり合わせは、一次面接から始めます。

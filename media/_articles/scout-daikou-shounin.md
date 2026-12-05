@@ -39,6 +39,15 @@ serviceConfirm_caster: "利用媒体と管理環境、準備・調整する範�
 
 **そして、承認の遅れは自社側の問題として現れにくい**。「返信が来ない」という結果だけが見え、原因が承認の遅れだと気づきにくい。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>全件承認のコスト</strong><span>候補者は他社からも声をかけられています。</span></li>
+    <li><strong>全件承認が必要な場面</strong><span>この五つ以外では、全件承認を続ける必要は薄い。</span></li>
+    <li><strong>抽出に切り替える判断</strong><span>高くなったら、抽出に切り替えられます。</span></li>
+  </ul>
+</figure>
+
 ## 全件承認が必要な場面
 
 **立ち上げ期**。型が固まっていない段階。**最初の数十件は見る価値があります**。

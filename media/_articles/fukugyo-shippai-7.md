@@ -26,6 +26,15 @@ related: ["fukugyo-fukusuu-kanri", "fukugyo-keiyaku-koushin-koushou", "fukugyo-q
 
 三つの要点は、「無くせないものを、読めるようにしようとしない」ことです。候補者の動きを予測しようとしても、本業の予定を固定しようとしても、見積もりを正確にしようとしても、どれも限界があります。読めないことを前提に、読めなくても回る形を作るほうが、確かです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜読めなくなる三つの要因</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、候補者の動きは自分で決められない</strong><span>返信が来る日、辞退の連絡、面接の日程の変更。候補者の都合で、いつ来るかが決まる ／ 候補者は依頼側の外の人で、こちらの予定に合わせない</span></li>
+    <li><strong>二、本業の予定は後から変わる</strong><span>急な残業、出張、会議の追加、繁忙期のずれ ／ 本業の都合は、副業の予定より優先され、後から入る</span></li>
+    <li><strong>三、自分の見積もりが楽観的</strong><span>「文面の作成は一時間」と見積もり、実際は三時間かかる。「今週は余裕がある」と思い、実際は無い ／ 人は、自分の作業の時間を短く、自分の余裕を多く見積もる傾向がある</span></li>
+  </ul>
+</figure>
+
 ## 読めないまま進めると起きること
 
 読めない稼働を、読めるつもりで進めると、次のことが起きます。

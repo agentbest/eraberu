@@ -22,6 +22,16 @@ related: ["rpo-iyakuhin-jirei", "rpo-iyakuhin-rpo", "rpo-iyakuhin-boshuudan", "r
 
 職種は細かく分けて見ます。臨床開発と薬事と品質保証を「開発系」とまとめると、それぞれの負け方の違いが見えなくなります。数字の見方は[採用ファネルの見方](/media/rpo-funnel/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：四つの負け方に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>届いていない</strong><span>スカウトの返信や応募が少ない ／ 検索の条件、送った相手の経験、文面の中身</span></li>
+    <li><strong>比べて選ばれない</strong><span>面接に進んでも辞退が多い、他社を理由に挙げる ／ 候補者が比べた項目、自社の求人に書いている項目</span></li>
+    <li><strong>遅くて逃す</strong><span>書類や面接の後に間が空き、その間に辞退が出る ／ 各段の間の日数、判断に関わる人数と会議の頻度</span></li>
+    <li><strong>内定後に引き止められる</strong><span>承諾の前後で辞退が出る、現職に残ると言われる ／ 内定から承諾までの日数、候補者との連絡の内容</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：四つの負け方に分ける
 
 数と日数がそろったら、どの段で止まっているかから、負け方を四つに分けます。下の表は、負け方ごとに表に出やすい症状と、確かめる記録を並べたものです。

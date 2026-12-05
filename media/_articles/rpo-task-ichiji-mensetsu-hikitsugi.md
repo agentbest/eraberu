@@ -20,6 +20,15 @@ related: ["rpo-task-ichiji-mensetsu-shippai", "rpo-task-ichiji-mensetsu-daikou",
 
 また、前任者が面接の中で行っていた工夫も、質問の一覧には残りません。候補者の答えが抽象的なときに、どう具体的な場面を聞き出していたか。候補者が緊張しているときに、どう話しやすくしていたか。こうした進め方の工夫は、同じ場にいて見ることでしか伝わらないことが多いものです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>質問の一覧では評価が引き継げない理由</strong><span>一次面接の質問の一覧は、面接で何を聞くかを示しますが、なぜその質問をするのか、どんな答えなら通すのかまでは示しません。</span></li>
+    <li><strong>受け渡す資料</strong><span>一次面接の引き継ぎで受け渡す資料は、次のとおりです。</span></li>
+    <li><strong>同席して見る、交代して見てもらう</strong><span>資料を受け渡したら、新しい面接官が一人で面接を担う前に、二つの段階を経ます。</span></li>
+  </ul>
+</figure>
+
 ## 受け渡す資料
 
 一次面接の引き継ぎで受け渡す資料は、次のとおりです。中心になるのは観点と基準の設計書で、質問の一覧はその一部として扱います。

@@ -28,6 +28,15 @@ related: ["fukugyo-kyuyo-keisan-tsumazuki", "fukugyo-kyuyo-keisan-hajimekata", "
 
 なお、副業として会社に雇われ、社内の担当者として自社の給与計算を行う形は、外部から請け負う形とは扱いが異なると一般に整理されています。資格を持つ人の副業については[社会保険労務士が副業でできること](/media/fukugyo-sharoushi-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：資格に触れうる範囲と、周辺の範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格に関わる範囲</strong><span>賃金台帳など帳簿書類の作成、社会保険料の算定に関わる届出、税の書類の作成 ／ 受けない。専門家か会社の担当者に任せる</span></li>
+    <li><strong>判断が分かれうる範囲</strong><span>毎月の計算の作業の請負、計算の結果の確定、明細の作成 ／ 自分で判断せず、受ける前に専門家に確かめる</span></li>
+    <li><strong>周辺の範囲</strong><span>手順書と照合の型、勤怠の締めの段取り、システムの設定項目の整理、担当者の育成 ／ 受けやすい。結果の確定は担当者に残す</span></li>
+  </ul>
+</figure>
+
 ## 給与計算の周辺が外部に切り出される理由
 
 給与計算の周辺の仕事が外部に頼まれやすいのは、担当者が一人しかいない会社が多いからです。担当者が休んだり辞めたりすると、誰も計算できなくなり、手順もその人の頭の中にしかない、という状態になりがちです。依頼する側が困っているのは、計算の作業そのものよりも、手順が属人化していることと、計算の誤りに気づく仕組みがないことである場合が少なくありません。

@@ -20,6 +20,16 @@ related: ["rpo-fintech-boshuudan", "rpo-fintech-jirei", "rpo-fintech-kyujin", "r
 
 フィンテック企業では、次のような症状がよく見られます。管理部門の採用が、事業の新しいサービスの開始に間に合わない。金融機関出身の候補者が、最終面接の後に辞退する。エンジニアの採用は進むが、入社した人が開発の進め方に戸惑う。管理部門に入った人が、思っていたより体制が整っていないと感じて早く辞める。症状を職種群ごとに具体的に書くと、次の切り分けに進みやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：四つのずれに当てはめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>時期のずれ</strong><span>事業計画で必要な時期に、採用が間に合わない ／ 新サービスの開始前に人がそろわない</span></li>
+    <li><strong>見え方のずれ</strong><span>条件や安定性が、候補者の比較の物差しで伝わらない ／ 金融機関出身者が最終段で辞退する</span></li>
+    <li><strong>期待のずれ</strong><span>管理体制や開発の進め方が、候補者の想像と違う ／ 入社後に早く辞める</span></li>
+    <li><strong>進め方のずれ</strong><span>選考の速さや手順が、候補者の世界の常識と合わない ／ 途中で他社に決まる、選考が長いと言われる</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：四つのずれに当てはめる
 
 書き出した症状を、四つのずれに当てはめます。

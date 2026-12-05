@@ -31,6 +31,15 @@ related: ["fukugyo-ai-katsuyou", "fukugyo-account-kanri", "fukugyo-jouhou-bunri"
 
 分け方の要点は、「向く作業は、案件の情報が無くてもできる作業だけ」ということです。文面の構造の下書き、一般的な言い回しの整え、人事の一般的な知識の整理は、案件の情報が無くてもできます。候補者向けの文面、返信、報告は、案件の情報が無いと作れず、作るには情報を入力することになります。情報の種類ごとの線は[個人情報の扱い](/media/fukugyo-kojin-jouhou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>AIが向く作業と向かない作業</strong><span>文面に関わる作業を、AIが向くものと向かないものに分けます。</span></li>
+    <li><strong>入力してはいけない情報の線</strong><span>AIに入力してはいけない情報を、明確にしておきます。</span></li>
+    <li><strong>構造の下書きまでに留める理由</strong><span>AIを使ってよい範囲を、「構造の下書きまで」に留める理由は、情報の線だけではありません。</span></li>
+  </ul>
+</figure>
+
 ## 入力してはいけない情報の線
 
 AIに入力してはいけない情報を、明確にしておきます。悪気なく貼ることが、最も起きやすい越え方です。

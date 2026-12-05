@@ -34,6 +34,16 @@ serviceProfile: "engineer"
 
 条件を最初に置くのは、モバイルの職種では条件が母集団の大きさに与える影響が特に大きいためです。条件を緩められない事情がある場合は、その分だけ二番目以降の対策の比重を上げ、対象の一人ひとりに丁寧に届ける方針を取ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜順番1：OSと技術の条件を緩められるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>両方のOSの経験</strong><span>どちらか一方の経験を必須にし、もう一方は歓迎にする ／ もう一方のOSは、チームの担当と組んで少しずつ広げる</span></li>
+    <li><strong>特定の開発方法の経験</strong><span>専用技術と両方に対応する仕組みのどちらの経験も対象にする ／ 社内の方法に合わせた最初の仕事を用意する</span></li>
+    <li><strong>特定の設計手法の経験</strong><span>設計の考え方を説明できることを要件にし、手法の名前は歓迎にする ／ コードレビューで社内の設計の考え方を伝える</span></li>
+    <li><strong>モバイルの経験そのもの</strong><span>Webの画面開発の経験者も対象に含める ／ 育成の計画と、教える人の時間を確保する</span></li>
+  </ul>
+</figure>
+
 ## 順番1：OSと技術の条件を緩められるか
 
 条件の中で、緩められる可能性があるものを一つずつ確かめます。緩めた場合に、入社後にどう補うかも一緒に考えます。

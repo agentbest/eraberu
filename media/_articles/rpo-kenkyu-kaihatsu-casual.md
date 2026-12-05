@@ -42,6 +42,15 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜会社と候補者、双方の守秘の線引き</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究の問い</strong><span>解こうとしている技術的な課題の種類 ／ 対象の製品や顧客の名前</span></li>
+    <li><strong>研究の手法</strong><span>合成、解析、評価などの手法の種類 ／ 具体的な条件や数値</span></li>
+    <li><strong>研究の環境</strong><span>テーマの決め方、発表の扱い、設備の種類 ／ 予算の具体的な額</span></li>
+  </ul>
+</figure>
+
 ## 会社と候補者、双方の守秘の線引き
 
 研究開発のカジュアル面談では、会社も候補者も、話せない情報を抱えています。会社は研究の詳細を社外に出せず、候補者は前の職場や現職の研究について守秘義務を負っています。この線引きをあいまいにしたまま話すと、お互いに話しにくくなります。

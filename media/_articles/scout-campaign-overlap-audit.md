@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 月末直前に変更した件、担当交代を含む件、判断保留の期間が長かった件から確認します。「候補者IDと配信対象の求人ID」を起点に、処理の前後でIDや担当がつながるかを見ます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜月末点検の流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認する記録</strong><span>候補者IDと配信対象の求人ID</span></li>
+    <li><strong>修正する作業</strong><span>配信前に施策横断で候補者を照合する</span></li>
+    <li><strong>点検完了の条件</strong><span>重複候補に担当求人を一つ割り当てられる</span></li>
+  </ol>
+</figure>
+
 ## 点検結果を次の作業に結び付ける
 
 漏れを見つけたら当月中に修正する項目と翌月の手順変更に回す項目に分けます。「配信前に施策横断で候補者を照合する」が必要なら、対象・修正担当・確認担当・期限をそれぞれ別欄に記録します。

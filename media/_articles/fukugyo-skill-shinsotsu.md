@@ -26,6 +26,16 @@ related: ["fukugyo-skill-intern", "fukugyo-skill-agent-brief", "fukugyo-skill-ag
 
 中途の型で使えるのは、「面接で確かめる項目を場面で聞く」「記録は事実と判断を分ける」「迷いに答える」の三つです。それ以外は組み直します。新卒と中途の配分の考え方は[新卒と中途のどちらに投資すべきか](/media/rpo-shinsotsu-ka-chuuto/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜設計の四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年間の流れ</strong><span>いつ募集し、いつ選考し、いつ内定を出し、いつ入社か。時期の慣行は変わるので依頼側と確認</span></li>
+    <li><strong>役割と要件</strong><span>入社後にどの役割に就くか（配属の決め方）。要件は「場面で確かめる項目」が中心</span></li>
+    <li><strong>育てる体制</strong><span>入社後、誰が、どのくらいの期間、何を教えるか。無ければ採らない判断</span></li>
+    <li><strong>内定から入社までの接点</strong><span>時期ごとに、誰が、何を。迷いに答える</span></li>
+  </ul>
+</figure>
+
 ## 設計の四つ
 
 | 決めること | 中身 |

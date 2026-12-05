@@ -29,6 +29,16 @@ related: ["rpo-keibi-gyokai-boshuudan", "rpo-keibi-gyokai-kadai", "rpo-keibi-gyo
 
 右側の状態が多いほど、代行会社に任せても成果は出にくくなります。代行を入れる前に、自社がどちらに近いかを確かめておくと、依頼の範囲を決めやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条件を分けるのは「任せる工程」と「社内の受け皿」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>任せる工程</strong><span>連絡・日程・前日確認など手順が決まった工程 ／ 合否や配置まで含めて丸ごと任せる</span></li>
+    <li><strong>社内の受け皿</strong><span>面接官と面接枠、合否の期限が決まっている ／ 面接官が現場対応で不在がち、判断が止まる</span></li>
+    <li><strong>対応の時間帯</strong><span>応募が多い時間帯に連絡できる ／ 平日日中だけで、夜間・休日の応募が放置される</span></li>
+    <li><strong>伝える内容</strong><span>業務区分ごとの説明文と、答えてよい範囲がある ／ 外部の担当者が自分の言葉で仕事を説明する</span></li>
+  </ul>
+</figure>
+
 ## 想定例1：応募から面接までを外部で詰める進め方
 
 一つ目は、機能しやすい形の想定例です。応募は一定数あるものの、面接に来ない人が多い警備会社を想定します。採用担当は管制業務を兼ねていて、応募への返信が翌日以降になることがよくあるとします。

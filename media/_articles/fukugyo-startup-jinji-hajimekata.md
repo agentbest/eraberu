@@ -47,6 +47,15 @@ related: ["fukugyo-startup-jinji-fukugyo", "fukugyo-startup-jinji-teian", "fukug
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴の見せ方：立ち上げの経験を短い成果物で示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕組みのない状態から採用を始めた</strong><span>創業期の会社が最初にそろえる採用の一式を作れる</span></li>
+    <li><strong>創業者と会社の魅力を言葉にした</strong><span>創業者への聞き取りから、求人とスカウトの文面を作れる</span></li>
+    <li><strong>速く決めて速く直してきた</strong><span>選考の流れと、毎週見直す数字を一枚にまとめられる</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：立ち上げの経験を短い成果物で示す
 
 プロフィールや自己紹介では、「スタートアップで採用を立ち上げた」と書くだけでなく、立ち上げのときに何を作ったかを成果物の言葉で書きます。

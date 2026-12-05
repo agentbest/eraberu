@@ -115,6 +115,16 @@ related: ["fukugyo-heijitsu-yoru", "fukugyo-schedule", "fukugyo-shuumatsu", "fuk
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜夜や週末との組み合わせ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>早朝だけ</strong><span>短く区切れる作業が中心。一周の速さが活きる ／ 範囲を絞る</span></li>
+    <li><strong>早朝＋週末の一枠</strong><span>朝は反応の処理、週末はまとまった作業 ／ 週末のどちらか一日は空ける</span></li>
+    <li><strong>早朝＋平日夜の一日</strong><span>朝は処理、夜に一日だけ作る作業 ／ 夜を早く寝る日と分ける。両方の日を作らない</span></li>
+    <li><strong>早朝を朝と夜に分ける</strong><span>向かない ／ 一日に二回の稼働は本業を挟んで疲れる</span></li>
+  </ul>
+</figure>
+
 ## 夜や週末との組み合わせ
 
 早朝だけで足りないときの、組み合わせの考え方です。

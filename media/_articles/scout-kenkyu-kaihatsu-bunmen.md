@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「最先端の研究」「自由に研究できる」と書くときです。研究者は「テーマが決まっていない」「実態が無い」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「テーマの対象と目的」「自由度」「評価と発表」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>テーマの対象と目的</strong><span>「〇〇（分野）で、〇〇（目的：材料の〇〇の性能向上など）を目指す研究。詳細は面談で守秘のもとで」</span></li>
+    <li><strong>自由度</strong><span>「テーマの大枠は会社が決め、進め方と手法は研究者が決める。年に一度、提案の場がある」</span></li>
+    <li><strong>評価と発表</strong><span>「評価は事業への貢献と特許。論文の発表は事業に支障が無い範囲で可。昨年は〇件の学会発表」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 研究者が件名で見るのは、「自分の研究を読んでいるか」「何の分野のテーマか」の二つです。

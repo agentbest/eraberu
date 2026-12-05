@@ -23,6 +23,16 @@ serviceProfile: "team"
 
 この期間に、誰に何を聞けばよいかが分かっていれば、戸惑いは小さくなります。そのための準備は、採用の段階、つまり内定から教育の間に済ませておくことができます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時期ごとの受け入れの準備</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定から教育まで</strong><span>最初の現場の候補を決める、制服と装備を用意する ／ 最初の現場の見通し、持ち物、集合の場所</span></li>
+    <li><strong>教育の期間</strong><span>最初の現場と組む人を決める、現場の責任者に新しい人のことを伝える ／ 最初の現場、組む人、困ったときの連絡先</span></li>
+    <li><strong>最初の現場の数回</strong><span>経験のある人と組んで入る、現場の決まりごとを教える ／ 現場の決まりごと、分からないときの聞き方</span></li>
+    <li><strong>数回の勤務の後</strong><span>本人に話を聞き、勤務の形や現場を見直す ／ 続けにくい点があれば相談してよいこと</span></li>
+  </ul>
+</figure>
+
 ## 時期ごとの受け入れの準備
 
 内定から最初の現場に慣れるまでを、時期ごとに分けて準備します。下の表は一つの形です。業務の種類と自社の事情に合わせて書き換えて使ってください。

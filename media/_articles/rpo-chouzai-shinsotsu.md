@@ -27,6 +27,16 @@ related: ["rpo-chouzai-boshuudan", "rpo-chouzai-kyujin", "rpo-chouzai-jirei", "r
 
 この表は、他の業態を下げるためのものではありません。学生が持っている印象を前提に、調剤薬局の仕事をどの角度から伝えると比べやすいかを考えるための材料です。説明会では、学生がどの業態と迷っているかを質問の時間などで確かめ、その業態と比べる形で自社の仕事を伝えると、学生の判断に役立ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜学生は、業態を比べている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>病院</strong><span>医療の現場で専門性を高められる、チーム医療に関われる ／ 地域の医療機関や在宅の現場で、医師や看護師と連携する場面がある</span></li>
+    <li><strong>ドラッグストア</strong><span>市販薬や生活全般の相談、店舗の運営に関われる ／ 処方薬を通じて、同じ患者さんと長く関われる</span></li>
+    <li><strong>企業</strong><span>薬の開発や情報の仕事に関われる ／ 患者さんの反応を直接知りながら、薬の知識を深められる</span></li>
+    <li><strong>調剤薬局</strong><span>処方箋どおりに薬をそろえる仕事 ／ 服薬の説明、在宅、地域の健康相談など、患者さんとの関わりが広い</span></li>
+  </ul>
+</figure>
+
 ## 実務実習で見えにくかった仕事を伝える
 
 薬学生は、在学中に薬局と病院での実務実習を経験します。そのため、調剤薬局の基本の仕事はすでに知っています。ただし、実習の期間や実習先の薬局によっては、見えにくい仕事もあります。

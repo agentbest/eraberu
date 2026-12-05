@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、SVに聞かずに「アットホーム」「やりがい」で書くときです。経験者は、抽象語が多い文面ほど「実態を隠している」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の一点＋中身</strong><span>「〇〇（相手が対応してきたチャネルと相手）のご経験について｜〇〇（商品）の法人チャットサポート」</span></li>
+    <li><strong>相手の一点＋良くなる一点</strong><span>「〇〇（相手の経験）を見て｜クレームを一人で抱えない体制の〇〇サポート」</span></li>
+    <li><strong>相手の層＋中身</strong><span>「〇〇（接客・店舗）で〇〇をされてきた方へ｜〇〇の電話とメールのサポート、在宅あり」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 件名は「相手の経験の一点＋自社の中身」です。「カスタマーサポート募集」「未経験歓迎」「アットホーム」は、経験者の受信箱では埋もれるか、避けられます。

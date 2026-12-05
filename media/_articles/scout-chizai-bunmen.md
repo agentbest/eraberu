@@ -20,6 +20,15 @@ related: ["scout-chizai-kensaku", "scout-chizai-henshin-go", "scout-backend-engi
 
 技術分野が分からない件名は、開いてみるまで自分に関係があるか分かりません。忙しい候補者ほど、開かずに判断できる件名を優先して開きます。件名に技術分野を入れることは、合わない人の開封を減らす意味でも役立ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の三つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術分野先頭型</strong><span>扱う技術分野 ／ 電池材料の特許を、発明の発掘から担う知財担当を探しています ／ 技術分野が近い企業の知財部の出身者</span></li>
+    <li><strong>段階先頭型</strong><span>関われる段階 ／ 出願の依頼を受ける前から、研究者と発明を掘り起こす知財の仕事です ／ 特許事務所の出身者</span></li>
+    <li><strong>体制先頭型</strong><span>知財の体制や位置づけ ／ 知財担当一人目として、開発の会議から関わっていただけませんか ／ 立ち上げに関心のある人、研究者からの転向</span></li>
+  </ul>
+</figure>
+
 ## 件名の三つの型
 
 知財のスカウトの件名は、先頭に何を置くかで三つの型に分けられます。候補者の経歴によって、どの型が合うかが変わります。

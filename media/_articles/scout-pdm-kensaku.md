@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、範囲と段階を決めずに「PdM経験者」で探すときです。一覧が混ざり、文面も混ざります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「決めてもらう範囲」と「段階」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>優先順位と要件</strong><span>機能の優先順位と要件を決めて開発と進めた経験</span></li>
+    <li><strong>対象顧客と価値の定義まで</strong><span>誰に何の価値かを決めて、プロダクトの方向を変えた経験</span></li>
+    <li><strong>事業の数字まで</strong><span>売上や利用者の目標を持ち、施策を決めて動かした経験</span></li>
+  </ul>
+</figure>
+
 ## 肩書ではなく「何を決めたか」で組む
 
 条件に入れるのは、肩書ではなく、要件の必須に当たる「決めた経験」です。肩書は「または」で複数（PdM、プロダクトオーナー、プロダクト企画、事業企画、サービス企画）を入れるか、入れずにプロフィールの言葉で読みます。

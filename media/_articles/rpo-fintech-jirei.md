@@ -20,6 +20,15 @@ related: ["rpo-fintech-rpo", "rpo-fintech-boshuudan", "rpo-fintech-kadai", "rpo-
 
 担当者は、採用代行にエンジニアと管理部門の両方の探索を任せることを考えています。以下では、この想定のもとで、三つの場面ごとに分かれ目を見ていきます。どれも特定の会社の結果ではなく、よくある進め方を一般化した例です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜場面一：要件をつくる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件をつくる</strong><span>他社の求人を参考に職種名で書く ／ 事業の計画と必要な業務から社内でつくる</span></li>
+    <li><strong>候補者に会う</strong><span>一つの言葉で両方の世界に話す ／ 出身の世界ごとに説明と面接官を変える</span></li>
+    <li><strong>情報を渡す</strong><span>範囲を決めずに資料を渡す ／ 渡す範囲と管理の方法を先に決める</span></li>
+  </ul>
+</figure>
+
 ## 場面一：要件をつくる
 
 機能しない形では、担当者は管理部門の要件を、他社の求人を参考に「金融機関でのコンプライアンス業務の経験」とだけ書いて代行に渡します。代行はこの要件で候補者を探しますが、金融機関のコンプライアンスと言っても、扱う分野も担う業務も人によって大きく違います。面接に進むと、経営陣は「この経験では新サービスに合わない」と感じ、選考が進みません。

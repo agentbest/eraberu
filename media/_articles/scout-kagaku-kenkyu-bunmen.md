@@ -29,6 +29,16 @@ related: ["scout-kagaku-kenkyu-kensaku", "scout-kagaku-kenkyu-henshin-go", "scou
 
 どの型でも、件名は短くし、分野の言葉を前に置きます。表示される文字数は媒体によって異なるため、前半だけで意味が通るようにしておくと安心です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名で伝えるのは「分野」と「なぜあなたか」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分野＋手法への言及</strong><span>【高分子材料の研究職】重合条件の検討のご経験を拝見しました ／ 手法が経歴に具体的に書かれている人</span></li>
+    <li><strong>分野＋研究の段階</strong><span>【電池材料・製品開発】研究を製品につなげる役割のご相談 ／ 製品に近い仕事を求めていそうな人</span></li>
+    <li><strong>分野＋送り主</strong><span>【有機合成】研究所の担当者から研究のお話をさせてください ／ 研究者からの声かけに応じやすい人</span></li>
+    <li><strong>分野＋新しく挑めること</strong><span>【触媒研究】これまでの合成のご経験を新しい用途で ／ 研究の幅を広げたい人</span></li>
+  </ul>
+</figure>
+
 ## 本文を五つの段落で組む
 
 本文は、五つの段落で組みます。下の例は、高分子材料の製品開発の募集で、重合の経験がある研究者に送る想定の文面です。社名や用途は伏せています。

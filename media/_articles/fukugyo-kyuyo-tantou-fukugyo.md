@@ -66,6 +66,15 @@ related: ["fukugyo-kyuyo-tantou-hajimekata", "fukugyo-kyuyo-tantou-teian", "fuku
 
 最後の会社のように、専門家と依頼側の間で、社内側の準備を整える仕事もあります。この場合も、自分が担うのは社内の段取りであり、専門家の業務を代わりに行うのではない点をはっきりさせます。探し方は[副業案件の探し方](/media/fukugyo-anken-sagashi/)に、引き継ぎの資料づくりは[引き継ぎ資料の作り方](/media/fukugyo-skill-hikitsugi/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の考え方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>成果物</strong><span>手順書、確認の一覧、段取り表、設定項目の整理表 ／ 対象の範囲（雇用の形の数、拠点の数など）を決めて一式</span></li>
+    <li><strong>伴走</strong><span>社内の担当者への説明、締めの前後の質問への対応 ／ 期間と月の時間を決める</span></li>
+    <li><strong>移行の支援</strong><span>システムの入れ替え時の段取りと確認の型づくり ／ 移行の期間を区切って見積もる</span></li>
+  </ul>
+</figure>
+
 ## 単価の考え方
 
 単価は、具体的な金額ではなく、何を単位に値付けするかで考えます。周辺の仕事は、成果物で受けるものと、期間を決めて伴走するものに分かれます。

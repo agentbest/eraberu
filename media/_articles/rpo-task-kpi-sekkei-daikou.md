@@ -47,6 +47,15 @@ serviceConfirm_bsearch: "媒体運用なしでの依頼可否、対象工程と�
 
 八つのうち、三、六、八は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決める」と「材料を出して回す」を分ける</strong><span>採用KPIの設計を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「三つの決定」が会社の側にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、採用人数しか指標が無く、月ごとに何が良くて何が悪いか言えないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

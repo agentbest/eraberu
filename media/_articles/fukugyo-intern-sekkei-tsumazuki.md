@@ -35,6 +35,16 @@ related: ["fukugyo-intern-sekkei-fukugyo", "fukugyo-intern-sekkei-hajimekata", "
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用との関係の考え方を確かめないまま進む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プログラムの種類と期間、実施の時期</strong><span>会社 ／ 目的に合う選択肢と、それぞれの負担を示す</span></li>
+    <li><strong>参加した学生の情報を採用に使うか、どう使うか</strong><span>会社（最新の考え方と専門家の確認を経て） ／ 確かめる項目の一覧と、使う場合の流れの案を作る</span></li>
+    <li><strong>学生への説明の内容</strong><span>会社 ／ 募集の案内に書く項目の型を作る</span></li>
+    <li><strong>参加後の学生との接点</strong><span>会社 ／ 接点の種類と時期の案を作る</span></li>
+  </ul>
+</figure>
+
 ## 採用との関係の考え方を確かめないまま進む
 
 インターンシップと採用の関係については、プログラムの種類や期間、時期などによって、参加した学生の情報を採用の選考に使えるかどうかの考え方が政府から示されています。この考え方は見直されることがあり、以前の経験のまま設計すると、今の考え方と合わない形になるおそれがあります。

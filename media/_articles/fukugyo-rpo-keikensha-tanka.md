@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新しい案件を短い期間で立ち上げてきた</strong><span>求人・スカウトの文面・連絡の手順・記録の型を短い期間で整える ／ 職種が多い、依頼先の決まりが少ない</span></li>
+    <li><strong>複数の案件を並行して回してきた</strong><span>月の作業の量と優先順位を決めた運用 ／ 依頼先が複数ある</span></li>
+    <li><strong>スカウトや連絡の型を持っている</strong><span>スカウトの対象の絞り込み、文面の作成、送信と追客 ／ 送信の数が多い</span></li>
+    <li><strong>依頼先への報告をしてきた</strong><span>月の数字の報告と、改善の提案 ／ 報告の頻度が高い</span></li>
+  </ul>
+</figure>
+
 ## 立ち上げと運用を分けて組み立てる
 
 採用代行の経験者の副業は、立ち上げと運用に分けて単価を組み立てます。

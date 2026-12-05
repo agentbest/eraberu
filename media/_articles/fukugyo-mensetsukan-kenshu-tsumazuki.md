@@ -35,6 +35,16 @@ related: ["fukugyo-mensetsukan-kenshu-fukugyo", "fukugyo-mensetsukan-kenshu-haji
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜当日の場でつまずく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>参加者の温度差</strong><span>現場の管理職が「忙しいのに呼ばれた」と感じ、話を聞かない ／ 冒頭で現場にとっての利点を話してもらうよう、人事責任者に依頼する</span></li>
+    <li><strong>経験の差</strong><span>面接をしたことがない人と、何年も担ってきた人が混ざる ／ 参加者の経験を事前に聞き、組分けや練習の役割を変える</span></li>
+    <li><strong>練習の題材</strong><span>模擬面接の題材が会社の実際の求人と合わない ／ 実際の求人をもとに、個人を特定しない題材を会社と作る</span></li>
+    <li><strong>時間の配分</strong><span>質疑が長引き、練習の時間が足りなくなる ／ 質疑の時間を区切り、残りは後で文書で回答する形にする</span></li>
+  </ul>
+</figure>
+
 ## 当日の場でつまずく
 
 研修の当日にも、準備の段階では見えなかったつまずきがあります。よく起きる場面と、事前にできる準備を並べます。

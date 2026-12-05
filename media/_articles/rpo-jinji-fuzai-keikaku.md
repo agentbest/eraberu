@@ -30,6 +30,15 @@ related: ["rpo-jinji-fuzai-scout", "rpo-jinji-fuzai-uchisei", "rpo-jinji-fuzai-h
 
 三つの問いへの答えを並べれば、採用する役割と人数の案ができます。案は、急ぎの順に並べておきます。人数の決め方の考え方は[要員計画と採用計画をつなぐ](/media/rpo-jinin-keikaku/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜役割を「決める人・動く人・会う人」に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決める人</strong><span>採る役割と人数、合否、条件 ／ 経営者、部門の責任者</span></li>
+    <li><strong>動く人</strong><span>求人の掲載、応募への連絡、日程調整、記録 ／ 管理部門の兼務者、または外部</span></li>
+    <li><strong>会う人</strong><span>面談、面接、職場の案内 ／ 部門の責任者、現場の社員、経営者</span></li>
+  </ul>
+</figure>
+
 ## 役割を「決める人・動く人・会う人」に分ける
 
 採用の工程は、決める人、動く人、会う人の三つの役割に分けて計画に書きます。専任の人事がいない会社では、この三つが同じ人に集まったり、誰が担うか決まっていなかったりすることがよくあります。

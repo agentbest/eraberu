@@ -53,6 +53,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の採用構造：店舗の数だけ採用がある</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店舗のパート・アルバイト</strong><span>販売・レジ・品出し ／ 1人あたりは小さいが、件数が多く年間で大きくなる</span></li>
+    <li><strong>店舗の正社員</strong><span>店長候補、売場の責任者 ／ 登用と中途採用を並べて比べる</span></li>
+    <li><strong>本部</strong><span>企画、バイヤー、販促、管理部門 ／ 少人数だが経験者が限られ、1人あたりが高くなりやすい</span></li>
+  </ul>
+</figure>
+
 ## 店舗数と繁忙期から年間の予算を組む
 
 小売業界では、繁忙期の前と出店の前に、店舗ごとに必要な人数が動きます。採用の予算は、1人ずつの採用を積み上げるより、年間の計画から組むほうが実態に合います。

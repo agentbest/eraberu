@@ -22,6 +22,16 @@ related: ["rpo-annai-mail", "rpo-gyaku-mensetsu", "rpo-mensetsukan-taido", "rpo-
 
 あわせて、問い合わせが届いてから答えるまでにかかった日数と、答えられないまま残っている問い合わせの数を確かめます。答えるのに時間がかかっている種類と、答えられずに残っている種類は、原因が違うことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ答えきれないのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ質問が繰り返し届く</strong><span>求人票や案内に書かれていない情報を、候補者が一人ずつ聞いている ／ 種類ごとの件数のうち、同じ内容が多いものを見る</span></li>
+    <li><strong>答えを社内に確認しないと分からない</strong><span>採用担当が答えを持っておらず、現場や人事に聞いている ／ 答えるまでの日数が長い種類を見る</span></li>
+    <li><strong>窓口が決まっていない</strong><span>複数の連絡先に問い合わせが届き、誰が答えるかが曖昧 ／ 問い合わせが届いた経路と、答えた人を見る</span></li>
+    <li><strong>答える時間が取れない</strong><span>採用担当が他の業務と兼務している ／ 答えが遅れた時期と、他の業務の繁忙期を見る</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ答えきれないのか
 
 答えきれない原因は、次の四つに分けられます。

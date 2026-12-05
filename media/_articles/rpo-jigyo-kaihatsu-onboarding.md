@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 この二つが重なると、事業開発の人材は社外の動きばかりが増え、社内では理解されないまま案件が止まる、という状態に陥ります。受け入れの準備は、この状態を防ぐために行います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の九十日を三つに区切る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の一か月</strong><span>社内を知る。既存の事業、顧客、技術、人を理解する ／ 社内の資産と、話を聞いた相手の一覧</span></li>
+    <li><strong>二か月目</strong><span>テーマを絞る。社外の声を聞き、取り組むテーマを決める ／ 取り組むテーマと、試す内容の案</span></li>
+    <li><strong>三か月目</strong><span>小さく試す。社内の協力を得て最初の試みを始める ／ 試みの結果と、続けるかの判断材料</span></li>
+  </ul>
+</figure>
+
 ## 最初の九十日を三つに区切る
 
 採用の段階で、入社後の最初の九十日ほどを三つの期間に区切って決めておきます。区切りを決めておくと、本人も周りも、今は何をする時期なのかを共有できます。

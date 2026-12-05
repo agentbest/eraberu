@@ -31,6 +31,15 @@ related: ["fukugyo-roumu-jitsumu-fukugyo", "fukugyo-roumu-jitsumu-hajimekata", "
 
 止まりやすいのは、「とりあえず今月の締めを手伝って」で始めるときです。今月の締めは、数字の確定と手続きの実行で、受けられない範囲です。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、見積もりの出し方は[見積もりの出し方](/media/fukugyo-mitsumori/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜第1週：いまの流れと抜けの整理</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>専門家との往復の実態（何を聞いていて、何を聞いていないか。往復にかかる時間）</strong><span>専門家とのやり取りの記録 ／ 専門家がいない</span></li>
+    <li><strong>社員からの相談の実態（何が来て、誰がどう答えているか）</strong><span>担当者の記憶 ／ 相談の中身に自分が答え始める</span></li>
+    <li><strong>個人情報の置き場（どこに何があり、誰が見られるか）</strong><span>置き場の確認 ／ 自分が全部見られる権限をもらう</span></li>
+  </ul>
+</figure>
+
 ## 第1週：いまの流れと抜けの整理
 
 第1週は、一覧を作らず、手続きも触りません。いまの流れと、抜けと、落としかけた期日と、専門家との往復の実態を整理します。

@@ -30,6 +30,16 @@ serviceProfile: "operations"
 
 表の右と左で、外に出しやすさが大きく違います。第二創業期の会社が採用代行を使うなら、まず左の列を外に出し、社内の時間を右の列に回す、という発想が出発点になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜第二創業期は、採用の種類が二つに分かれる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求める人の像</strong><span>過去の採用から分かっている ／ 経営者の頭の中にあり、まだ言葉になっていない</span></li>
+    <li><strong>選考の流れ</strong><span>決まった手順で回せる ／ 候補者ごとに話す中身が変わる</span></li>
+    <li><strong>判断する人</strong><span>現場の責任者と人事 ／ 経営者が中心</span></li>
+    <li><strong>外に出しやすさ</strong><span>手順と基準を渡せば出しやすい ／ 定義が固まるまで出しにくい</span></li>
+  </ul>
+</figure>
+
 ## 最初に出す業務：既存事業の補充の実務
 
 既存事業の補充で外に出しやすいのは、求人の掲載と更新、応募への最初の返信、書類の一次確認、面接の日程調整、選考状況の記録です。どれも手順と基準を渡せば代行会社が回せる仕事で、社内でやると細切れの時間を取られます。経営者や人事が新しい事業に時間を使いたい時期には、ここを手放す効果が大きくなります。

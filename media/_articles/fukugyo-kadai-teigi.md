@@ -28,6 +28,15 @@ related: ["fukugyo-genjou-haaku", "fukugyo-hearing", "fukugyo-teian", "fukugyo-1
 
 型の要点は、「なぜ」を、人の責任ではなく構造で書くことです。「担当がさぼっている」ではなく「担当が日中の業務で手が回らない」。「判断する人が遅い」ではなく「判断の返事の目安が決まっていない」。構造で書くと、直し方が見え、依頼側も受け取れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ずれを課題に変える</strong><span>現状把握で見えたずれは、そのままでは課題ではありません。</span></li>
+    <li><strong>範囲の中と外に分ける</strong><span>課題の形にしたら、自分の範囲で直せるものと、依頼側に渡すものに分けます。</span></li>
+    <li><strong>一つに絞る基準</strong><span>自分の範囲の中にある課題が複数あるとき、最初の一つを選ぶ基準です。</span></li>
+  </ul>
+</figure>
+
 ## 範囲の中と外に分ける
 
 課題の形にしたら、自分の範囲で直せるものと、依頼側に渡すものに分けます。

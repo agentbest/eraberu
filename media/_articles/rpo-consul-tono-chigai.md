@@ -40,6 +40,15 @@ serviceCheckedAt: "2026-11-09"
 
 たとえば、設計資料だけを想定した契約で運用まで頼めると認識していると、作業が未対応になる可能性があります。これは想定例です。対象外の作業と変更方法、担当・期限を確認します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>名称より、提供範囲と担当を確認する</strong><span>コンサル名義でも運用支援を含む場合、RPOでも設計支援を含む場合があります。</span></li>
+    <li><strong>今回の課題から必要な支援を整理する</strong><span>複数に当てはまる場合は、必要な分析と候補者対応等を並行して検討します。</span></li>
+    <li><strong>併用と一体型</strong><span>設計と運用を同じ支援先へ頼む方法、別々に頼む方法があります。</span></li>
+  </ul>
+</figure>
+
 ## 今回の課題から必要な支援を整理する
 
 以下は相談内容の例で、症状だけでサービスや原因を確定する分類ではありません。複数に当てはまる場合は、必要な分析と候補者対応等を並行して検討します。

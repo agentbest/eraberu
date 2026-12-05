@@ -37,6 +37,15 @@ serviceConfirm_marugoto: "指摘の共有先、方針・原稿・運用の修正
 
 **この四つを守ると、指摘が改善の相談になります**。相手も何を変えればよいかが分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事実で伝える</strong><span>「対応が遅い」ではなく「この案件で、応募から一次連絡まで三営業日かかっています」。</span></li>
+    <li><strong>個人と業務を分ける</strong><span>「あなたの対応が悪い」ではなく「この工程で時間がかかっている」。</span></li>
+    <li><strong>良い点も伝える</strong><span>うまくいっている部分を具体的に伝える。</span></li>
+  </ul>
+</figure>
+
 ## 個人と業務を分ける
 
 **業務上の事実として伝える**。「あなたの対応が悪い」ではなく「この工程で時間がかかっている」。

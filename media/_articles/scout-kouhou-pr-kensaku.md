@@ -22,6 +22,16 @@ related: ["scout-kouhou-pr-bunmen", "scout-kouhou-pr-henshin-go", "scout-backend
 
 この二つを決めないまま検索を始めると、条件を足したり外したりするたびに顔ぶれが変わり、どの条件で誰が出ているのか分からなくなります。重心と経歴ごとに条件を分けておくと、後から返信の状況を比べられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜重心ごとに、経験の言葉で条件を組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報道対応</strong><span>プレスリリース、メディアリレーション、取材対応 ／ 企画、発表、記者</span></li>
+    <li><strong>社内広報</strong><span>社内報、インナーコミュニケーション、社内イベント ／ 経営方針、浸透、従業員</span></li>
+    <li><strong>発信の運営</strong><span>オウンドメディア、公式アカウント、情報発信 ／ 方針、企画、改善</span></li>
+    <li><strong>危機対応の準備</strong><span>危機管理広報、リスク対応、記者会見 ／ 手順、マニュアル、経営</span></li>
+  </ul>
+</figure>
+
 ## 重心ごとに、経験の言葉で条件を組む
 
 多くの媒体では、職種の選択に加えて、経歴の本文に含まれる言葉で絞り込めます。広報を探すときは、職種の選択を広めにしたうえで、本文の言葉で重心に寄せていくと、取りこぼしと混ざりの両方を減らせます。次の表は、重心ごとに、経歴に出てきやすい言葉と、組み合わせると絞り込みに役立つ言葉を並べた例です。

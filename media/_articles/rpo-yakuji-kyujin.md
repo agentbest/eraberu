@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 この三つが求人票から読み取れないと、経験者は応募の判断を先送りにします。逆に、この三つがはっきり書かれていれば、合わない人は応募を控え、合う人は安心して応募できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当範囲を「手続きの段階」で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品</strong><span>当社製品 ／ 家庭用の管理医療機器と、その周辺の雑貨</span></li>
+    <li><strong>担当範囲</strong><span>薬事申請業務全般 ／ 新製品の届出と、販売中の製品の変更の手続きが中心</span></li>
+    <li><strong>段階</strong><span>申請業務 ／ 開発との方針相談から、提出と照会への回答まで</span></li>
+    <li><strong>関わる相手</strong><span>社内外の関係者 ／ 開発、品質保証、営業、外部の受託機関</span></li>
+  </ul>
+</figure>
+
 ## 担当範囲を「手続きの段階」で書く
 
 担当範囲は、手続きの名前を並べるよりも、どの段階を担うのかで書くと伝わりやすくなります。たとえば、新しい製品の申請なら「開発部門と申請の方針を相談する段階から、資料をまとめて提出し、審査側からの照会に答える段階まで」のように書きます。

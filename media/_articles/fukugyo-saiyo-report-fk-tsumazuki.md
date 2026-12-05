@@ -22,6 +22,16 @@ related: ["fukugyo-saiyo-report-fk-fukugyo", "fukugyo-saiyo-report-fk-hajimekata
 
 受ける前に、読む人を一人に絞ってもらい、その人が報告を見て決めることを一つか二つ挙げてもらいます。読む人が複数いる場合は、報告を分けるか、最初の一枚を最も上の人向けにして、詳細を後ろに置く形にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜数字の出どころと定義がそろわない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募数</strong><span>同じ人が複数の経路から応募した場合の数え方、辞退の扱い ／ どの仕組みの数を正とするかを決めてもらう</span></li>
+    <li><strong>書類の通過</strong><span>保留の扱い、判断が遅れている分の扱い ／ どの時点の状態で数えるかを決める</span></li>
+    <li><strong>内定の承諾</strong><span>承諾の後の辞退をどこで数えるか ／ 承諾と入社を別の数字として持つ</span></li>
+    <li><strong>経路ごとの効果</strong><span>最初に接点を持った経路と、応募した経路の違い ／ どちらで数えるかを決め、報告に明記する</span></li>
+  </ul>
+</figure>
+
 ## 数字の出どころと定義がそろわない
 
 採用レポートの数字は、採用管理の仕組み、媒体の管理画面、紹介会社からの連絡、担当者の手元の表など、複数の場所から集まります。それぞれで数え方が違うと、同じ「応募数」でも合わなくなります。

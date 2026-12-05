@@ -20,6 +20,16 @@ related: ["fukugyo-shinsotsu-unyou-fk-fukugyo", "fukugyo-shinsotsu-unyou-fk-haji
 
 受ける前に、年間のどの時期にどんな作業が増えるかを会社と一緒に書き出し、自分がその時期にどれくらい動けるかを照らし合わせておきます。本業の繁忙期と重なる場合は、その時期だけ担う範囲を小さくする、会社の担当者と二人で見られるようにしておく、といった調整を契約の段階で決めます。山の時期に急に動けなくなると、学生への返信が止まり、会社の印象に直結するためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜学生とのやり取りの線を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>説明会や選考の案内、日程の調整</strong><span>担いやすい ／ 会社の名前で送る文面の型、返信までの時間の目安</span></li>
+    <li><strong>選考の手順や持ち物などの事務的な質問</strong><span>担いやすい ／ よくある質問と答えの一覧を会社と作っておく</span></li>
+    <li><strong>仕事の中身、配属、待遇などの質問</strong><span>会社に返す ／ 受ける側は質問を取り次ぎ、会社が答える</span></li>
+    <li><strong>合否の連絡、内定の条件の説明</strong><span>会社が担う ／ 受ける側は連絡の型と記録を整えるまで</span></li>
+  </ul>
+</figure>
+
 ## 学生とのやり取りの線を決める
 
 運用代行では、学生とのやり取りが多く発生します。どこまでを受ける側が担い、どこからを会社が担うかを決めておかないと、運用の途中で判断に迷う場面が増えます。

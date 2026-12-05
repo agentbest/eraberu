@@ -20,6 +20,16 @@ related: ["scout-video-creator-bunmen", "scout-video-creator-henshin-go", "scout
 
 職種の分類で一つだけを選ぶと、ほかの呼び方で登録している人が抜け落ちます。職種の選択は、隣接する呼び方も含めて広めにとり、その中から経歴の記述で絞り込むほうが、取りこぼしを減らせます。広報やマーケティングの職種で登録しながら、実際には動画を作っていた人もいるため、キーワード検索も組み合わせます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜用途と工程で検索条件を組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>SNS短尺の編集担当</strong><span>縦型、ショート、SNS、リール ／ 編集、カット、テロップ</span></li>
+    <li><strong>会社紹介映像の担当</strong><span>企業VP、紹介映像、ブランド ／ 構成、撮影、ディレクション</span></li>
+    <li><strong>広告動画の担当</strong><span>広告、クリエイティブ、運用型 ／ 編集、検証、改善</span></li>
+    <li><strong>説明・研修動画の担当</strong><span>研修、マニュアル、解説 ／ 構成、図解、モーション</span></li>
+  </ul>
+</figure>
+
 ## 用途と工程で検索条件を組む
 
 検索条件は、動画の用途と担う工程の二つの軸で組みます。用途は広告、SNS、会社紹介、採用、研修、配信など。工程は企画、撮影、編集、モーション、運用分析です。この二つの軸を組み合わせると、自社が探す人の姿がはっきりします。

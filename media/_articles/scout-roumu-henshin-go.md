@@ -22,6 +22,16 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-henshin-go"
 
 忙しい時期を聞いたら、記録に残します。面談だけでなく、その後の選考の日程や、内定の後の連絡でも使う情報だからです。スカウトの送信を代行に任せている場合は、代行の担当者にもこの情報を共有します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の業務の周期に合わせて日程を組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談</strong><span>候補者の締めの時期を避けた週に、短い時間で設ける ／ 平日の夜など、在職中でも出やすい時間を候補に入れる</span></li>
+    <li><strong>一次面接</strong><span>面談の後、候補者の次の忙しい時期の前に設ける ／ 面談から間が空きすぎないようにする</span></li>
+    <li><strong>最終面接</strong><span>候補者の忙しい時期が過ぎた後に設ける ／ 判断の時間が取れる時期にする</span></li>
+    <li><strong>内定の連絡</strong><span>最終面接の後、候補者が落ち着いて検討できる時期に伝える ／ 返事の期限は候補者の業務の周期を踏まえて決める</span></li>
+  </ul>
+</figure>
+
 ## 候補者の業務の周期に合わせて日程を組む
 
 面談と選考の日程は、候補者の業務の周期に合わせて組みます。次の表は、返信から選考までの流れを、候補者の業務の周期に重ねた例です。

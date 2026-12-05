@@ -60,6 +60,15 @@ related: ["rpo-jinji-agent", "rpo-jinji-hiyou", "rpo-jinji-kyujin", "rpo-jinji-n
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の後の反応に応じた次の連絡</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考に進みたいと伝えられた</strong><span>選考の流れと面接官を伝え、日程の候補を出す ／ 面談の当日か翌日</span></li>
+    <li><strong>関心はあるが迷っている</strong><span>面談で出た疑問への回答と、追加で話せる相手を案内する ／ 面談から数日以内</span></li>
+    <li><strong>今は転職の時期ではないと伝えられた</strong><span>お礼と、今後の連絡の可否を確かめる ／ 面談の当日か翌日</span></li>
+  </ul>
+</figure>
+
 ## 面談の後の反応に応じた次の連絡
 
 面談の後の候補者の反応は、大きく三つに分かれます。反応ごとに、次の連絡の仕方を変えます。次の表は、反応と連絡の例です。

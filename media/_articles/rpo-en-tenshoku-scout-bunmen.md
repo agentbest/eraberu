@@ -48,6 +48,15 @@ serviceConfirm_enbsearch: "原稿と文面の担当、個別制作と事実確�
 
 この三つから、文面の型が決まります。共通部分は求人原稿から作り、書き分ける部分は履歴書の読み方から作る、という分け方です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜文面の前提になる三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>35歳以下が約7割</strong><span>経験の深さより、伸ばせることと最初の仕事を書く ／ 入社後3か月の仕事の中身</span></li>
+    <li><strong>氏名などが伏せられている</strong><span>個別にできるのは履歴書を読んだ箇所だけ ／ 履歴書のどこを見るかの一覧</span></li>
+    <li><strong>枠が毎日付与され繰り越せない</strong><span>毎日一定数を書ける作り方が要る ／ 共通部分と書き分ける部分の分離</span></li>
+  </ul>
+</figure>
+
 ## 文面を四つの部品に分ける
 
 返信が来る文面は、毎回ゼロから書かれているわけではありません。部品に分けて、書き分ける部品だけに時間を使っています。エン転職の場合は、次の四つに分けると扱いやすくなります。

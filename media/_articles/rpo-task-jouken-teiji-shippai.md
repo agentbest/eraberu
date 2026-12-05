@@ -31,6 +31,15 @@ related: ["rpo-task-jouken-teiji-daikou", "rpo-task-jouken-teiji-hikitsugi", "rp
 
 表から分かるように、外部が関わることで増えやすい失敗は、伝える人が増えることと、決める権限の線があいまいなことから来ています。外部に任せるなら、誰が何を伝え、誰が何を決めるかの線を先に引く必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗が起きる三つの場面</strong><span>条件提示の失敗は、提示の前の準備、オファー面談での伝え方、回答を待つあいだの対応、の三つの場面で起きます。</span></li>
+    <li><strong>提示の前の失敗：動かせる範囲が決まっていない</strong><span>一つ目の失敗は、条件の動かせる範囲が決まっていないことです。</span></li>
+    <li><strong>オファー面談の失敗：金額だけを伝える</strong><span>三つ目の失敗は、オファー面談で金額だけを伝えることです。</span></li>
+  </ul>
+</figure>
+
 ## 提示の前の失敗：動かせる範囲が決まっていない
 
 一つ目の失敗は、条件の動かせる範囲が決まっていないことです。候補者の希望と社内の基準が合わないとき、誰に相談すればよいか、どこまで上げられるかが決まっていないと、承認を取るまでに時間がかかります。そのあいだに候補者は他社の内定を受けることがあります。

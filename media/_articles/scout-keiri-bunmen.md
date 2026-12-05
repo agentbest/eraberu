@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「経理全般」と書くときです。経理は「全般」を「何をやらされるか分からない」「一人で全部」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「水準」「規模」「分担」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>記帳と支払い</strong><span>実務の経験者。会計事務所の担当者も ／ 「日々の記帳と支払い、経費の処理を担当。月次以降は上司が」</span></li>
+    <li><strong>月次の締めまで</strong><span>月次を一人で締めた経験者 ／ 「月次の締めを担当。決算は税理士と上司が」</span></li>
+    <li><strong>年次決算まで</strong><span>決算を回した経験者 ／ 「決算まで担当。開示は無い」</span></li>
+    <li><strong>開示・連結・税務</strong><span>上場か大規模の経験者 ／ 「開示と連結を担当。監査法人との対応も」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 経理が件名で見るのは、「自分の水準と規模を見ているか」「体制と引き継ぎがあるか」の二つです。

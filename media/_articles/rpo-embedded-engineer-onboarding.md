@@ -22,6 +22,15 @@ related: ["rpo-embedded-engineer-casual", "rpo-embedded-engineer-kyujin", "rpo-e
 
 立ち上がりの遅れは、本人の意欲にも響きます。せっかく入社したのに何もできない時間が続くと、「この会社で力を出せるのか」という不安につながります。受け入れの準備は、採用の最後の工程として扱うのがよいと考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>組み込みの立ち上がりは「実機に触れるまで」で遅れる</strong><span>組み込みエンジニアの立ち上がりが遅れる原因は、本人の力よりも、仕事を始める条件がそろっていないことにある場合が多いです。</span></li>
+    <li><strong>入社前にそろえるものを一覧にする</strong><span>受け入れの準備は、内定の承諾が出た時点で始めます。</span></li>
+    <li><strong>最初の時期は、製品とコードを読む時間を仕事として認める</strong><span>組み込みエンジニアは、入社してすぐに新しい機能を作り始めるより、まず既存の製品の仕組みとコードを読み込む時間が必要です。</span></li>
+  </ul>
+</figure>
+
 ## 入社前にそろえるものを一覧にする
 
 受け入れの準備は、内定の承諾が出た時点で始めます。何をそろえるかを一覧にし、それぞれの担当者と期限を決めます。下の表は、組み込みエンジニアの受け入れでそろえておきたいものと、遅れたときに起きることを並べたものです。

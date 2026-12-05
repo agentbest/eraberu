@@ -93,6 +93,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼側に決めてもらう形</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>型を絞り、候補を二つまで出す</strong><span>どの媒体と契約するか</span></li>
+    <li><strong>要る運用の時間と役割を示す</strong><span>誰が運用するか</span></li>
+    <li><strong>確認する項目（料金・上限・機能）を並べる</strong><span>費用の判断</span></li>
+    <li><strong>期限・見る数字・やめる条件の案を出す</strong><span>期限と条件の確定</span></li>
+  </ul>
+</figure>
+
 ## 依頼側に決めてもらう形
 
 媒体の契約は費用が出ることなので、決めるのは依頼側です。副業の担当者は、比べる軸をそろえ、候補を絞り、判断の材料を一枚にするところまでです。

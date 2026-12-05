@@ -22,6 +22,15 @@ QAの仕事は、会社によって「QAエンジニア」「テストエンジ�
 
 最初の条件は、求める経験のうち必須のものだけで組みます。歓迎の条件まで入れると、対象が少なくなりすぎます。必須と歓迎の分け方は[QAエンジニアの採用要件の作り方](/media/rpo-qa-engineer-youken/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜プロフィールを三つの問いで読む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を確かめるかを決めていたか</strong><span>計画、観点、設計 ／ 設計を担ってきた人向け</span></li>
+    <li><strong>どの段階から関わっていたか</strong><span>仕様のレビュー、設計の段階 ／ 工程の品質を担ってきた人向け</span></li>
+    <li><strong>仕組みを変えた経験があるか</strong><span>自動化の導入、防ぐ仕組み ／ 自動化か工程の品質の人向け</span></li>
+  </ul>
+</figure>
+
 ## プロフィールを三つの問いで読む
 
 検索で出てきた候補者のプロフィールは、次の三つの問いで読みます。この三つに答えられるかどうかで、送るかどうかと、どの文面を使うかを決めます。

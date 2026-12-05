@@ -40,6 +40,16 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜勤務の組み方を、内定の前に具体的に示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>土曜・遅番の頻度</strong><span>入社後に想定より多く、不満につながる ／ 月の勤務の組み方の例</span></li>
+    <li><strong>最終の予約の後の時間</strong><span>片付けで帰りが遅くなる ／ 片付けの分担と、終わる時間の目安</span></li>
+    <li><strong>担当の持ち方</strong><span>担当制だと思っていたのに違った ／ 入社後のどの時期から担当を持つか</span></li>
+    <li><strong>休みの取り方</strong><span>希望の休みが取りにくい ／ 休みの申請の方法と、取り方の実際</span></li>
+  </ul>
+</figure>
+
 ## 勤務の組み方を、内定の前に具体的に示す
 
 勤務の条件は、内定を出すときに初めて書面で示すのではなく、選考の中で具体的に話しておきます。とくに歯科衛生士が気にするのは、次のような点です。

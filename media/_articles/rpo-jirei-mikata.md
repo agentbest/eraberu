@@ -74,6 +74,15 @@ serviceConfirm_caster: "対象媒体と工程、担当者の経験、業務量�
 
 事例は、相手を評価する材料であると同時に、**自社の準備を知る材料**でもあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見るべき五つの項目</strong><span>技術職と営業職では、候補者の見方も文面も違います。</span></li>
+    <li><strong>条件の類似性を確かめる</strong><span>事例が自社に効くかは、条件の近さで判定します。</span></li>
+    <li><strong>再現性を聞く質問</strong><span>事例を読んだ後に聞くと、判断が進む質問です。</span></li>
+  </ul>
+</figure>
+
 ## 条件の類似性を確かめる
 
 事例が自社に効くかは、条件の近さで判定します。

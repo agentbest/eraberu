@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四つのうち、四番目が根本です**。**基準がなければ、一番目から三番目のばらつきも抑えられません**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ばらつきが生まれる四つの原因</strong><span>文面の書き方、候補者の見方、返信の返し方。</span></li>
+    <li><strong>基準を言語化する</strong><span>何を「良い」とするかを決めてください。</span></li>
+    <li><strong>型を作る</strong><span>そして、型は自社が確認して固定してください。</span></li>
+  </ul>
+</figure>
+
 ## 基準を言語化する
 
 **何を「良い」とするかを決めてください**。

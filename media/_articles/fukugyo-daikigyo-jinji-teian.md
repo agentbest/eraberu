@@ -20,6 +20,16 @@ related: ["fukugyo-daikigyo-jinji-fukugyo", "fukugyo-daikigyo-jinji-hajimekata",
 
 大手の経験を書くと、どうしても「整った仕組み」「多くの関係者」「大きな予算」の話が中心になります。依頼主はそれを読んで、立派だが自社には合わないのでは、仕組みを入れるのに手間がかかるのでは、と感じます。提案で必要なのは、経験の大きさを示すことではなく、その経験を依頼主の規模で使うとどうなるかを示すことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を依頼主の規模に縮めて書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>大量の応募を段階ごとに回した</strong><span>応募が増えたときに漏れを防ぐ順番 ／ 応募が今の倍になっても連絡が漏れない流れを、一枚の表で作ります</span></li>
+    <li><strong>多くの面接官の評価をそろえた</strong><span>見る点を少数に絞ってそろえる方法 ／ 面接官の見る点を三つに絞り、短い打ち合わせでそろえます</span></li>
+    <li><strong>承認の流れを整えて合意を取った</strong><span>誰が何を決めるかを先に決める考え方 ／ 採用で誰が何を決めるかを、一枚にまとめて合意を取ります</span></li>
+    <li><strong>外注先を契約と品質で管理した</strong><span>提案の比べ方と続けるかの判断の軸 ／ 媒体や紹介会社の提案を、同じ軸で比べられる表を作ります</span></li>
+  </ul>
+</figure>
+
 ## 経験を依頼主の規模に縮めて書く
 
 大手の経験を提案に変えるときは、経験を「規模」「仕組み」「関係者」の三つの面で依頼主に合わせて縮めます。縮めたときに残るものが、提案で書くべき強みです。

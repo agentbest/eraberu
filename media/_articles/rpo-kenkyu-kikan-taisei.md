@@ -28,6 +28,15 @@ related: ["rpo-kenkyu-kikan-rpo", "rpo-kenkyu-kikan-shippai", "rpo-kenkyu-kikan-
 
 役割を書き出すと、研究室ごとに事務部門の関わり方が違う、委員会の日程調整を誰が担うか決まっていない、といった点が見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜事務部門・研究室・選考委員会の役割を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事務部門</strong><span>要項の形式の確認、応募の受付、委員会の日程、契約の手続き ／ 求人の掲載、応募の受付、契約の手続き</span></li>
+    <li><strong>研究室の責任者</strong><span>必要な分野と役割の提案、候補者の研究の確認 ／ 担う業務の決定、面接、採否</span></li>
+    <li><strong>選考委員会</strong><span>業績と研究計画の審査、採否の決定や推薦 ／ 置かない場合が多い</span></li>
+  </ul>
+</figure>
+
 ## 公募の標準の手順を文書にする
 
 研究室ごとに公募の進め方が違うと、事務部門は研究室ごとに違う対応をすることになり、手間が増えます。応募者から見ても、同じ機関なのに要項の形式や連絡の仕方が違うことになります。

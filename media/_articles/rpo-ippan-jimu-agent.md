@@ -71,6 +71,15 @@ related: ["rpo-ippan-jimu-boshuudan", "rpo-ippan-jimu-rpo", "rpo-ippan-jimu-scou
 
 内定を出すときの条件の伝え方も、担当者と相談しておきます。給与や入社日の希望は、候補者が会社に直接言いにくく、担当者には話していることがあります。担当者から事前に聞いておくと、条件の提示で行き違いが起きにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜紹介会社を増やすか、絞るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>少数に絞って情報を厚く渡す</strong><span>求める人の像がはっきりしている ／ 推薦の数が少ない期間がしばらく続くことがある</span></li>
+    <li><strong>数を増やして広く出す</strong><span>求める人の幅が広く、急いでいる ／ 情報の更新と見送り理由の返却が追いつかなくなる</span></li>
+    <li><strong>紹介会社と求人広告を併用する</strong><span>応募の数も見たい ／ 同じ候補者が二つの経路から来たときの扱いを決めておく</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社を増やすか、絞るか
 
 推薦が来ないときに、紹介会社の数を増やす方法があります。数を増やすと、求人を見る担当者は増えますが、それぞれの担当者に仕事の手触りや見送りの理由を伝える手間も増えます。伝える手間をかけられないまま数だけ増やすと、どの紹介会社からも推薦が来ない状態が広がるだけになりがちです。

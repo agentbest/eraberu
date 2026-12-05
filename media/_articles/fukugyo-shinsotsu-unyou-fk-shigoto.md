@@ -28,6 +28,15 @@ related: ["fukugyo-shinsotsu-unyou-fk-fukugyo", "fukugyo-shinsotsu-unyou-fk-haji
 
 報酬は、月ごとの決まった額にするか、時期ごとに変えるかを話し合います。山の時期の稼働が大きいので、一年を同じ額にすると、どちらかに無理が出ることがあります。条件の詰め方は[条件のすり合わせ](/media/fukugyo-jouken-suriawase/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：時期ごとの稼働と、返事の時間を決める</strong><span>新卒採用の運用は、時期によって必要な時間が大きく変わります。</span></li>
+    <li><strong>山の前：管理の表と連絡の型を整える</strong><span>山の時期が来る前に、二つのものを整えます。</span></li>
+    <li><strong>山の時期：毎朝の手順と、週ごとの集計</strong><span>説明会と選考が重なる時期は、毎日の手順を決めて崩さないことが大切です。</span></li>
+  </ul>
+</figure>
+
 ## 山の前：管理の表と連絡の型を整える
 
 山の時期が来る前に、二つのものを整えます。一つは、段階ごとに学生を一覧にする管理の表です。学生ごとに、今どの段階にいるか、次に何の連絡をいつまでにするか、最後に連絡した日を並べます。会社が採用管理の仕組みを使っている場合は、その中で同じことができるかを確かめます。

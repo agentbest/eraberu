@@ -29,6 +29,16 @@ serviceProfile: "team"
 
 最初の三回は、お客様の少ない時間帯に入れます。開店前の準備から入ってもらうと、営業が始まる前に店の中を覚えられ、落ち着いた状態で営業を迎えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決めること2：ピークの時間に入るまでの段階</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の数回</strong><span>開店前の準備と、お客様の少ない時間帯 ／ 店の中の配置と衛生の決まりを覚える</span></li>
+    <li><strong>慣れてきた頃</strong><span>ピークの前後の時間帯 ／ 一つの持ち場を一人で担える</span></li>
+    <li><strong>基本が身についた後</strong><span>ピークの時間帯（慣れたスタッフと一緒に） ／ 周りの指示を受けながら動ける</span></li>
+    <li><strong>その後</strong><span>ピークの時間帯（一人の持ち場として） ／ 周りを見て自分から動ける</span></li>
+  </ul>
+</figure>
+
 ## 決めること2：ピークの時間に入るまでの段階
 
 ピークの時間に入るのは、基本の動きを覚えてからにします。ピークの時間は、慣れたスタッフでも忙しく、新しく入った人に教える余裕はありません。基本の動きが身についていない状態でピークに入ると、何もできずに立っているだけになり、本人は自信をなくします。

@@ -22,6 +22,15 @@ related: ["rpo-jinji-agent", "rpo-jinji-casual", "rpo-jinji-hiyou", "rpo-jinji-k
 
 三つ目は、任せる範囲のずれです。選考の途中で、採用だけを任せるつもりだったのか、制度まで任せるつもりだったのかが面接官によって違うと、候補者は入社後の役割を判断できません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事の候補者が辞退を決める場面</strong><span>人事の候補者が辞退を決めるきっかけには、ほかの職種と違う特徴があります。</span></li>
+    <li><strong>選考の段階ごとに確かめること</strong><span>辞退を減らすには、選考の段階ごとに、会社が伝えることと候補者から確かめることを決めておきます。</span></li>
+    <li><strong>経営者との面接で話すこと</strong><span>経営者との面接は、評価の場であると同時に、候補者が経営者の人事への考え方を確かめる場です。</span></li>
+  </ul>
+</figure>
+
 ## 選考の段階ごとに確かめること
 
 辞退を減らすには、選考の段階ごとに、会社が伝えることと候補者から確かめることを決めておきます。次の表は、段階ごとの確かめることの例です。表の右の列は、確かめ方の例です。

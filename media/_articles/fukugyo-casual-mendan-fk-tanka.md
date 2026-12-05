@@ -39,6 +39,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜準備に時間がかかる理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社の理解</strong><span>事業、組織、仕事の中身、働き方を学ぶ ／ 最初に大きくかかる。その後は更新の分だけ</span></li>
+    <li><strong>候補者ごとの準備</strong><span>候補者の経歴を読み、関心がありそうな点を考える ／ 面談ごとにかかる</span></li>
+    <li><strong>面談</strong><span>会社を説明し、候補者の関心を聞く ／ 面談の長さで決まる</span></li>
+    <li><strong>記録と引き継ぎ</strong><span>面談で聞いたことを記録し、社内の担当者に伝える ／ 面談ごとにかかる</span></li>
+  </ul>
+</figure>
+
 ## 単価を組み立てる
 
 単価を組み立てるときは、次のように分けて考えてください。

@@ -60,6 +60,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時期の課題：切り替わりと学期の途中</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>退職の申し出が出てから募集を始める</strong><span>前の年度の記録から逆算し、申し出を待たずに科目ごとに募集を始める</span></li>
+    <li><strong>学期の途中に非常勤が抜ける</strong><span>通年で募集を開き、途中の入職を受け入れる型を作る。掛け持ちの講師の予備の枠を持つ</span></li>
+    <li><strong>離職の理由を記録していない</strong><span>退職面談で「コマ数」「方針」「授業以外の仕事」「保護者対応」「条件」「私的な事情」に分けて記録</span></li>
+  </ul>
+</figure>
+
 ## 時期の課題：切り替わりと学期の途中
 
 | 状態 | 直し方 |

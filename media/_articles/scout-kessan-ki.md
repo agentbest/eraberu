@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 四つとも、目標の置き方と、期末に向けた動き方の設計で防げます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>期末採用で起きる問題</strong><span>期末を目標にした採用で、よく起きることがあります。</span></li>
+    <li><strong>目標を「内定承諾」に置き直す</strong><span>期末を入社日にすると、現職のある候補者は、退職の申し出から引き継ぎまでの期間を考えると、期末の二か月から三か月前には内定承諾している必要があります。</span></li>
+    <li><strong>期末に向けた三段階の動き方</strong><span>目標を承諾に置いたうえで、期末までを三つの段階に分けます。</span></li>
+  </ul>
+</figure>
+
 ## 目標を「内定承諾」に置き直す
 
 期末を入社日にすると、現職のある候補者は、退職の申し出から引き継ぎまでの期間を考えると、期末の二か月から三か月前には内定承諾している必要があります。つまり、実際の目標は「期末の二〜三か月前に承諾」で、送信の開始はさらにその前です。

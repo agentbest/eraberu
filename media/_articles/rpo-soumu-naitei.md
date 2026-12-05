@@ -22,6 +22,15 @@ related: ["rpo-soumu-casual", "rpo-soumu-agent", "rpo-soumu-hiyou", "rpo-soumu-k
 
 三つ目の条件の差は、会社の制度で決まる部分が大きく、選考の中で変えにくいものです。一方で、一つ目と二つ目は、選考の途中で情報を出し、候補者の疑問に答えておくことで小さくできます。条件の差が小さいときほど、範囲と体制の不安が辞退の決め手になりやすいと考えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の回ごとに確かめておくこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次</strong><span>前の会社での総務の範囲と、次に担いたい業務 ／ 自社の総務の範囲と、主な業務の重み</span></li>
+    <li><strong>二次</strong><span>一人で担当することへの考え、相談の仕方 ／ 総務の体制、相談先、休みの取り方</span></li>
+    <li><strong>最終</strong><span>他社の選考状況、決めるときに重視すること ／ 入社後に任せる範囲の広がり方</span></li>
+  </ul>
+</figure>
+
 ## 選考の回ごとに確かめておくこと
 
 辞退を減らすには、内定を出す前の選考の回ごとに、候補者の不安を聞き出して答えておくことが大切です。下の表は、回ごとに確かめておくことの一例です。

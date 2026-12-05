@@ -31,6 +31,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 特徴の要点は、「早さと不安定さが、同じ源から来ている」ことです。経営者が直接判断するから早く、経営者が直接判断するから思いつきで変わる。早さだけ取って不安定さを消すことはできず、不安定さを型で受け止めることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者直下の特徴</strong><span>担当を通す案件と比べたときの、経営者直下の特徴を整理します。</span></li>
+    <li><strong>判断の早さを活かす型</strong><span>経営者の判断の早さは、使い方次第で最大の利点になります。</span></li>
+    <li><strong>範囲と時間を守る型</strong><span>判断の早さを活かしつつ、範囲と時間を守る型を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 判断の早さを活かす型
 
 経営者の判断の早さは、使い方次第で最大の利点になります。活かす型を整理します。

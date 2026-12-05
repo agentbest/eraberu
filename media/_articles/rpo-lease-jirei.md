@@ -40,6 +40,16 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜想定例B：説明づくりから任せた場合に起きやすいこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上がり</strong><span>早い ／ 数週間遅れる</span></li>
+    <li><strong>候補者からの質問</strong><span>仕事の中身の質問が多く、人事に戻る ／ 処遇や条件など社内でしか答えられないものに絞られる</span></li>
+    <li><strong>人事の手間</strong><span>質問への回答で増えやすい ／ 最初の確認に集中し、その後は減りやすい</span></li>
+    <li><strong>次の募集への引き継ぎ</strong><span>説明が残らない ／ 説明の一枚が残り、次の職種にも使える</span></li>
+  </ul>
+</figure>
+
 ## 想定例B：説明づくりから任せた場合に起きやすいこと
 
 想定例Bでは、最初の数週間はスカウトを送りません。代行会社が営業の責任者と若手の営業に聞き取りを行い、誰に何を提案するのか、販売店とどう組むのか、一件の提案にどれくらいの関係者が関わるのか、どんな経験が活きるのかを言葉にします。人事と営業の責任者がその下書きを確認し、外に出してよい範囲を決めます。

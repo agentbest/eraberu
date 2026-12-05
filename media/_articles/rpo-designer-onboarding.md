@@ -26,6 +26,15 @@ related: ["rpo-designer-agent", "rpo-designer-boshuudan", "rpo-designer-casual",
 
 四つ目は、素材と権限がそろっていないことです。ロゴや写真の元のデータ、過去の制作物のファイル、制作に使うツールの権限がそろっていないと、最初の数日を探し物に費やすことになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>デザイナーの立ち上がりを遅らせるもの</strong><span>デザイナーの立ち上がりを遅らせるものは、主に四つあります。</span></li>
+    <li><strong>採用の段階で、最初の制作物を決める</strong><span>立ち上がりを左右するのは、最初に何を作ってもらうかです。</span></li>
+    <li><strong>入社前に整える素材と権限</strong><span>最初の制作物に必要な素材と権限を、入社前にそろえます。</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で、最初の制作物を決める
 
 立ち上がりを左右するのは、最初に何を作ってもらうかです。最初の制作物は、入社してから考えるのではなく、採用の段階で決めておきます。面接で本人の作品と領域を見た人が、どの制作物なら力を出しやすいかを判断できるからです。

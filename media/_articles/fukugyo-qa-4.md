@@ -27,6 +27,16 @@ related: ["fukugyo-qa-12", "fukugyo-burnout", "fukugyo-chiimu", "fukugyo-choki"]
 
 見ている要点は、「量が多くても、いつ動くか分からない人より、量が少なくても、いつ動くかが決まっている人が選ばれる」ことです。「空いた時間に週に十時間くらい」より、「火曜と木曜の夜に二時間ずつと、土曜の午前に二時間」のほうが、依頼側は候補者への返信と定例の時間を組め、任せやすくなります。固定できる枠の見つけ方は[週何時間から受けられるか](/media/fukugyo-kadou-jikan/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時間の量より、枠の固定が先である理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者への返信が、決まった時間に来るか</strong><span>候補者を待たせない。「毎日夜に返信が来る」なら依頼側は予定を組める</span></li>
+    <li><strong>定例の時間が固定できるか</strong><span>週に一度、同じ曜日の同じ時間に話せるか</span></li>
+    <li><strong>繁忙期に止まらないか</strong><span>本業が忙しい月でも、最低限の工程が回るか</span></li>
+    <li><strong>稼働の見込みが立つか</strong><span>「週に〇時間」ではなく「〇曜と〇曜の夜、土曜の午前」のように、いつ動くかが分かるか</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに要る枠の種類
 
 人事の副業の工程を、要る枠の種類で分けます。自分の枠がどの種類かで、受けられる工程が決まります。

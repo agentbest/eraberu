@@ -55,6 +55,15 @@ related: ["rpo-denki-koujishi-agent", "rpo-denki-koujishi-casual", "rpo-denki-ko
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験者と未経験者で道筋を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の数週間</strong><span>会社の施工の決まりと記録の残し方を覚える。職長と同じ現場で作業する ／ 材料の運搬や片付けを通じて、工具と材料の名前を覚える</span></li>
+    <li><strong>一か月を過ぎたころ</strong><span>小さな工事を一人で任され、職長が仕上がりを確かめる ／ 先輩について配線や器具の取り付けの補助をする</span></li>
+    <li><strong>数か月を過ぎたころ</strong><span>段取りや材料の拾い出しを任される ／ 資格の勉強を始め、決まった作業を一人でできるようになる</span></li>
+  </ul>
+</figure>
+
 ## 経験者と未経験者で道筋を分ける
 
 立ち上がりの道筋は、経験者と未経験者で分けます。経験者には、会社の決まりに慣れることを最初の目標にし、未経験の人には、体と言葉に慣れることを最初の目標にします。

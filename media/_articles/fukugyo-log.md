@@ -26,6 +26,15 @@ related: ["fukugyo-choki", "fukugyo-fukusuu-kanri", "fukugyo-honngyou-eikyou", "
 
 三つの要点は、「自分の稼働の上限を守る」ことです。副業は本業の合間なので、少しずつ積み重なった稼働が、月で見ると想定を大きく超えていることがあります。ログがあれば、月の途中で「このままだと上限を超える」と分かり、稼働を調整できます。ログが無いと、超えてから気づきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ログが要る三つの理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>請求の根拠</strong><span>時間単価なら額そのもの。月額固定でも、稼働の実態を示す根拠 ／ 依頼側の経理に内訳を聞かれて答えられない。請求のタイミング</span></li>
+    <li><strong>報告の材料</strong><span>月次の稼働報告の「工程別の時間」と「やったこと」は、ログから作る ／ 月末に思い出して書くことになり、報告が薄くなる</span></li>
+    <li><strong>自分の稼働の上限を守る</strong><span>本業と副業を合わせた稼働が、決めた上限に収まっているかを見る ／ 気づかないうちに上限を超え、本業か体調に影響する。稼働時間の上限</span></li>
+  </ul>
+</figure>
+
 ## 記録する単位と項目
 
 ログは、細かすぎると続かず、粗すぎると使えません。工程の単位で、五つの項目を記録します。

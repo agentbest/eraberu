@@ -45,6 +45,15 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜看護部と配属部署で、質問の担当を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>看護部の責任者</strong><span>看護の考え方、今後の働き方 ／ 大切にしてきた看護、教育や役割への関心</span></li>
+    <li><strong>配属部署の師長</strong><span>チームでの動き方 ／ 部署の場面を題材にした質問</span></li>
+    <li><strong>人事</strong><span>働き方の条件 ／ 夜勤、勤務の形、配属の希望、入職の時期</span></li>
+  </ul>
+</figure>
+
 ## 看護部と配属部署で、質問の担当を分ける
 
 病院の面接では、看護部の責任者と配属部署の師長、人事が出ることが多くあります。それぞれの役割を分けておきます。次の表は、役割の分け方の一例です。

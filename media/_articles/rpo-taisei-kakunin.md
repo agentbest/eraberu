@@ -42,6 +42,16 @@ serviceConfirm_helpyou: "体制と実務担当、管理・確認者、対応時�
 
 **確認するのは、自社の依頼がどの形で回されるか**です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜体制のパターン</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一人担当</strong><span>実務も窓口も同じ人 ／ 情報が落ちない。稼働が止まると全体が止まる</span></li>
+    <li><strong>メイン＋補助</strong><span>メインが判断、補助が処理 ／ 量を出せる。役割の線引きが要る</span></li>
+    <li><strong>メイン＋管理</strong><span>実務と、品質を確認する人 ／ 担当交代時に安定する。原価は上がる</span></li>
+    <li><strong>チーム制</strong><span>複数人が工程ごとに担当 ／ 処理量は多い。情報の共有が課題</span></li>
+  </ul>
+</figure>
+
 ## 誰が手を動かすかを特定する
 
 商談では、次を聞きます。

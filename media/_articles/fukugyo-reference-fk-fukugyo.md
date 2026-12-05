@@ -20,6 +20,15 @@ related: ["fukugyo-reference-fk-tsumazuki", "fukugyo-reference-fk-hajimekata", "
 
 もう一つ、オンラインのリファレンスチェックのサービスを入れた会社でも、質問の項目をどう選ぶか、返ってきた回答を面接官にどう読ませるかが決まっていないことがあります。サービスが用意する質問をそのまま使うと、自社の選考で確かめたい点とずれることがあり、その調整を外部に頼む相談もあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜求められる経験</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考の設計</strong><span>面接で何を確かめ、何が残るかを整理できるか ／ 面接の評価項目を作り、確かめきれない点を洗い出した経験</span></li>
+    <li><strong>聞き取り</strong><span>初対面の相手から、事実を具体的に聞き出せるか ／ 面接官、退職面談、社員への聞き取りの経験</span></li>
+    <li><strong>情報の扱い</strong><span>個人の情報を、同意の範囲で扱えるか ／ 候補者や社員の情報の扱いの決まりを守って運用した経験</span></li>
+  </ul>
+</figure>
+
 ## 求められる経験
 
 依頼する側が求める経験は、大きく三つに分けられます。

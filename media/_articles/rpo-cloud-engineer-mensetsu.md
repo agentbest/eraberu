@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 もう一つ分かりにくいのは、チームの中での立場です。大きな移行の案件では、構成を決める人と作る人が分かれていることが多く、本人がどちらを担ったかは聞かないと分かりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事の型ごとに、中心の質問を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>移行</strong><span>移す前の環境をどう調べ、移す順番をどう決めたか ／ 既存の仕組みを読み解く力と、止めない工夫</span></li>
+    <li><strong>新しい基盤づくり</strong><span>最初の構成を決めるとき、何を後から変えられるようにしたか ／ 先を見越した設計の考え方</span></li>
+    <li><strong>運用の改善</strong><span>動いている環境で、自分から変えたことと、その理由は何か ／ 課題を見つけて直す力</span></li>
+  </ul>
+</figure>
+
 ## 仕事の型ごとに、中心の質問を変える
 
 クラウドエンジニアの仕事は、既存のシステムをクラウドに移す仕事、新しい基盤をクラウドで作る仕事、動いている環境を改善する仕事、などの型に分けられます。自社の募集がどの型に近いかによって、面接の中心に置く質問を変えます。

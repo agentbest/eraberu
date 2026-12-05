@@ -61,6 +61,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 費目の分け方は依頼側の会計の区分に合わせます。上の型は考え方で、名称と区分は依頼側の決まりに従います。費用の内訳の考え方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)に、媒体費と代行費を分ける理由は[媒体費と代行費を分けて見るべき理由](/media/rpo-baitai-hi-betsu/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜金額と相場を担当者が断定しない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「媒体の掲載は〇〇円くらい」</strong><span>「媒体に見積もりを取ってから並べる。料金は期間と枠で変わる」</span></li>
+    <li><strong>「紹介の手数料は一般に〇%」</strong><span>「紹介会社との契約の条件を依頼側が確認する。契約ごとに違う」</span></li>
+    <li><strong>「採用一人あたりの費用の相場は〇〇円」</strong><span>「御社の去年の記録から、費目ごとの実績を出す。外部の相場は条件が違う」</span></li>
+    <li><strong>総額を担当者が提案する</strong><span>費目と構造を担当者が作り、金額は見積もりと依頼側の判断で埋める</span></li>
+  </ul>
+</figure>
+
 ## 金額と相場を担当者が断定しない
 
 | やらないこと | やること |

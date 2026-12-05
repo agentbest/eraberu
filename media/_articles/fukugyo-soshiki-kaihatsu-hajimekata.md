@@ -20,6 +20,15 @@ related: ["fukugyo-soshiki-kaihatsu-fukugyo", "fukugyo-soshiki-kaihatsu-teian", 
 
 依頼側の経営者は、「組織開発をお願いしたい」とはあまり言いません。言うのは、「部署の間で話が通じない」「新しい管理職のチームがまとまらない」「サーベイを取ったが何をすればよいか分からない」といった困りごとです。組織開発の担当にとって、これらはまさに自分が扱ってきた課題ですが、言葉が違うために、依頼側と自分の経験が結びつきません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴を「見立て・場・確かめ」で書き直す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見立て</strong><span>サーベイや聞き取りから、職場の状態と課題の仮説を立てた経験 ／ 何が起きているのかを外の目で整理してもらえる</span></li>
+    <li><strong>場</strong><span>対話の場や管理職の振り返りの場を設計し、進めた経験 ／ 話し合いが空回りせず、次の行動が決まる</span></li>
+    <li><strong>確かめ</strong><span>場の後に何が変わったかを、声や行動で確かめた経験 ／ やりっぱなしにならず、続けるかを判断できる</span></li>
+  </ul>
+</figure>
+
 ## 経歴を「見立て・場・確かめ」で書き直す
 
 伝わりにくさを解く方法として、経験を三つに分けて書き直します。下の表は、三つの区分と、経歴に書く内容、依頼側にとっての意味を並べたものです。

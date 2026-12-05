@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>短い期間に複数の職種を同時に採ってきた</strong><span>増員の計画（いつ、どの職種を、何人、どの経路で）の設計 ／ 職種が多い、事業計画が固まっていない</span></li>
+    <li><strong>組織の形が変わる中で要件と配置を決めてきた</strong><span>次の組織の形から逆算した要件の整理 ／ 経営陣の考えがそろっていない</span></li>
+    <li><strong>採用の仕組みを無い状態からつくってきた</strong><span>要件の型、面接の流れ、記録、受け入れの仕組みづくり ／ 既存のやり方が人によってばらばら</span></li>
+    <li><strong>現場のリーダーを面接官に育ててきた</strong><span>面接に慣れていない管理職向けの手引きと同席での育成 ／ 面接官が多い、拠点が分かれている</span></li>
+  </ul>
+</figure>
+
 ## 立ち上げは一括、運用は月額で組み立てる
 
 ベンチャーの案件は、仕組みをつくる立ち上げと、その後の運用で、時間のかかり方が違います。単価は二つに分けて組み立てます。

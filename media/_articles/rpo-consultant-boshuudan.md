@@ -105,6 +105,16 @@ serviceCheckedAt: "2026-11-09"
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原稿</strong><span>取材・制作と更新 ／ 職務条件・利用可能素材、公開変更の承認</span></li>
+    <li><strong>経路</strong><span>媒体比較・運用と記録 ／ 到達と費用、契約と外部利用権限</span></li>
+    <li><strong>スカウト</strong><span>対象・文案と送信、返信管理 ／ 承認と必要情報、例外回答と停止</span></li>
+    <li><strong>選考</strong><span>案内・日程、記録と課題の送付等 ／ 作業可否・専門経験、評価方法と採否の承認</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 工程 | 相談する実務の例 | 社内で確認すること |

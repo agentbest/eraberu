@@ -22,6 +22,16 @@ related: ["rpo-iryo-houjin-keikaku", "rpo-iryo-houjin-rpo", "rpo-iryo-houjin-shi
 
 体制全体の組み方は[医療法人の採用体制の作り方](/media/rpo-iryo-houjin-taisei/)で扱っています。この記事では、そのうちスカウトの運用に絞って書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に決めること：どの職種をスカウトで追うか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>病棟の看護職</strong><span>地域と条件による ／ 医療職向けの媒体に多い ／ 夜勤や配属の条件を明示して絞って送る</span></li>
+    <li><strong>認定資格を持つ看護職・専門職</strong><span>来にくい ／ 数は少ないが登録はある ／ 送る数を少なくし、文面を個別に書く</span></li>
+    <li><strong>医療事務・医事課</strong><span>比較的来やすい ／ 一般の転職媒体に多い ／ 応募が足りないときだけ補助的に使う</span></li>
+    <li><strong>事務長候補・管理部門</strong><span>来にくい ／ 管理職向けの媒体にいる ／ 理事長や事務長が送り手になる</span></li>
+  </ul>
+</figure>
+
 ## 最初に決めること：どの職種をスカウトで追うか
 
 医療法人の募集職種をすべてスカウトで追う必要はありません。求人広告や紹介会社、職員からの紹介で充足できている職種はそのままにし、スカウトでしか会えない層がいる職種に絞ります。

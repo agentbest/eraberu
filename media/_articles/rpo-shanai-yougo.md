@@ -22,6 +22,16 @@ related: ["rpo-jigyo-tsutawaranai", "rpo-koukai-dekinai", "rpo-kyuyo-koukai", "r
 
 あわせて、候補者からの質問や、紹介会社からの問い合わせに、言葉の意味を確かめるものが多くないかを見ます。言葉の意味の確認が多いなら、言葉が通じていない証拠です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：通じないことで何が起きているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種名</strong><span>候補者が検索で求人を見つけられない、自分に関係ないと思って読まない ／ 一般的な職種名を主にする</span></li>
+    <li><strong>役割の呼び方</strong><span>仕事の中身が想像できず、応募をためらう ／ 仕事の中身を具体的に書く</span></li>
+    <li><strong>等級・役職の名前</strong><span>入社する立場の大きさが分からず、条件や将来を判断できない ／ 任せる範囲・責任・報告先で伝える</span></li>
+    <li><strong>制度・仕組みの略称</strong><span>説明の意味が伝わらず、質問が増える ／ 一般的な言葉に置き換える</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：通じないことで何が起きているか
 
 社内の言葉が通じないことで起きていることを、次のように分けて確かめます。

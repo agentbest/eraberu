@@ -22,6 +22,16 @@ related: ["fukugyo-eigyo-manager-hajimekata", "fukugyo-eigyo-manager-fukugyo", "
 
 営業マネージャー経験者は、この二つのずれを、現場の側から見てきた人です。提案では、依頼主の会社でどちらのずれが起きているかを聞き取り、一つを選んで書きます。両方を一度に直す提案は範囲が広がりすぎるため、最初は一つに絞ります。聞き取りの進め方は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜現場の経験を、提案に書ける型に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接で活躍しそうな人を見極めてきた</strong><span>営業職の面接で確かめる行動と、その聞き方の型 ／ 部下の名前や評価、採用した人の話</span></li>
+    <li><strong>新人を一人前にしてきた</strong><span>入社後の時期ごとに、誰が何を教えるかを決める計画の型 ／ 本業の研修の資料や営業の手法</span></li>
+    <li><strong>数字で進み具合を追ってきた</strong><span>選考や立ち上げの進み具合を、段階ごとに追う表の型 ／ 本業の営業の数字や目標</span></li>
+    <li><strong>伸び悩む人の理由を見てきた</strong><span>立ち上げでつまずきやすい点と、先に手を打つ点 ／ 特定の部下の事情や退職の理由</span></li>
+  </ul>
+</figure>
+
 ## 現場の経験を、提案に書ける型に分ける
 
 提案に書く前に、営業マネージャーとしての経験を「どの会社でも通じる進め方の型」と「本業の会社に属する情報」に分けます。営業の経験は、顧客や数字、部下の評価と結びついているため、事例として話すと本業の情報が混ざりやすくなります。

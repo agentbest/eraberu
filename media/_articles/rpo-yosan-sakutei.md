@@ -70,6 +70,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 そして、この行を毎期更新すると、採用体制の変化が数字で追えます。人が増えた期、外注を増やした期、内製に戻した期。総額がどう動いたかが分かると、翌期の判断が速くなります。会計の科目には出てこない数字ですが、**予算の議論ではこの一行がいちばん効きます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行費用をどう置くか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>月額固定型</strong><span>月額×契約月数。期初に読める</span></li>
+    <li><strong>時間単価型</strong><span>上限時間×単価。上限を契約で決めておく</span></li>
+    <li><strong>成果報酬型</strong><span>想定件数×単価。月次では変動する前提</span></li>
+    <li><strong>併用型</strong><span>固定部分と変動部分を分けて置く</span></li>
+  </ul>
+</figure>
+
 ## 代行費用をどう置くか
 
 代行費用の置き方は、料金体系によって変わります。

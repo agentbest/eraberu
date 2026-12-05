@@ -109,6 +109,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>中身・扱う製品や装置、任せる工程と範囲、分担と作る側との関係、実態の開示範囲、設計環境、工夫を設計部長と経営者が出す ／ 聞き取って候補者に伝わる言葉にする。「機械設計業務全般」を消す。守秘の範囲で製品を具体的に</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断。紹介の見返りの設計。協力工場や取引先に声をかける判断 ／ 中身に合わせた経路の提案、運用、数の整理。紹介の仕組みの運用</span></li>
+    <li><strong>スカウト</strong><span>中身・対象・工程と任せる範囲の確定 ／ 中身で分けた検索、担当した装置に触れた一行目の個別化、送信、当日の一次対応</span></li>
+    <li><strong>面接</strong><span>設計部長が資料を見て設計の話をし、判断を聞き、実態を話す。合否 ／ 設計部長の予定の確保、当日の一次対応、資料の受け取りと守秘の扱い、中身と経路の分類、内定後の連絡</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

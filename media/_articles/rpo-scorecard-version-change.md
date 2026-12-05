@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 変更日・変更の理由・今動いている案件の扱い・問い合わせ先を一画面にまとめます。「評価票の版と対象の選考段階」を参照し、旧ルールを使う例外の終了日も書きます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜手順の切り替え</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>変更前に確認</strong><span>評価票の版と対象の選考段階</span></li>
+    <li><strong>担当が変える作業</strong><span>切り替え日と旧版で扱う選考を決める</span></li>
+    <li><strong>切り替え後の確認</strong><span>どの評価票で判断したかを候補者ごとに追える</span></li>
+  </ol>
+</figure>
+
 ## 受け取る相手に必要な行動を伝える
 
 担当者向けの連絡には「切り替え日と旧版で扱う選考を決める」と、いつから行うかを入れます。影響を受ける人が複数いる場合は、誰が受領確認し、誰が実際に変更するかを表にします。

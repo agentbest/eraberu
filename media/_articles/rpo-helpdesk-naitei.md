@@ -29,6 +29,15 @@ serviceProfile: "process"
 
 聞いた答えは、選考に関わる人で共有します。比べる相手が分かっていれば、二次面接や最終面接で何を伝えるかを準備できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が比べている相手を、一次面接で聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>他社の自社雇用の求人</strong><span>仕事の範囲、入社後の道筋、勤務の形、給与 ／ 段階の広がり、過去に進んだ道の例</span></li>
+    <li><strong>派遣や常駐の仕事</strong><span>働く場所の安定、仕事の幅、収入の見通し ／ 自社の社員として働く利点と、求められること</span></li>
+    <li><strong>今の職場に残る</strong><span>慣れた環境、人間関係、引き止めの条件 ／ 転職で得られるもの、入社後の最初の仕事</span></li>
+  </ul>
+</figure>
+
 ## 他社の求人と比べている人には、段階の広がりを伝える
 
 他社の自社雇用の求人と比べている人は、仕事の範囲と入社後の道筋を重く見ていることが多くあります。どちらの会社でも、最初は問い合わせの受け付けから始まるとして、その先にどんな仕事に進めるのかが比べる点になります。

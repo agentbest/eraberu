@@ -43,6 +43,16 @@ YOUTRUSTの費用を考えるとき、まず押さえるのは無料と有料の
 
 同じ所属先のユーザーの意欲については、無料・有料を問わず閲覧の対象外とされています。料金体系については、採用ニーズや機能に応じて有料プランを複数用意しているとされ、詳細は問い合わせへの案内になっています。ページ上に金額の記載はなく、料金表はダウンロードでの提供です。費用の分け方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜無料と有料の違いは「範囲」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>メッセージ送信</strong><span>「直接の友達」にのみ無制限 ／ 「友達の友達」まで（プランにより上限数が異なる）</span></li>
+    <li><strong>意欲の閲覧</strong><span>「直接の友達」の範囲 ／ 「友達の友達」の範囲まで</span></li>
+    <li><strong>検索</strong><span>— ／ 「友達の友達」までの検索が可能</span></li>
+    <li><strong>募集</strong><span>— ／ 無制限で出すことが可能</span></li>
+  </ul>
+</figure>
+
 ## 有料にする判断は、友達の友達に何人いるか
 
 有料で得られるのは範囲なので、判断は数で出せます。手順は次のとおりです。

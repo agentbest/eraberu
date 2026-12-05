@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらは、定例会の設計を最初に決めていないことから起きます。頻度、出る人、議題の型、決め方。この四つを最初に決めておくと、ほとんど防げます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>定例会で起きがちなこと</strong><span>定例会がうまく機能しない形は、だいたい決まっています。</span></li>
+    <li><strong>頻度と時間</strong><span>対象や文面を変えた結果が数字に出るまでには、送信から返信、面談設定までの時間がかかります。</span></li>
+    <li><strong>出る人</strong><span>発注側からは、決められる人が一人出ます。</span></li>
+  </ul>
+</figure>
+
 ## 頻度と時間
 
 頻度は、判断の周期に合わせます。対象や文面を変えた結果が数字に出るまでには、送信から返信、面談設定までの時間がかかります。変えた翌週に結果を判断しても、まだ出ていません。週に数十通以上を送る規模なら隔週、それより少なければ月次が目安です。

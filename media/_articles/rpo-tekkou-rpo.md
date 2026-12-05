@@ -27,6 +27,16 @@ related: ["rpo-tekkou-kadai", "rpo-tekkou-boshuudan", "rpo-tekkou-jirei", "rpo-t
 
 この表から読み取ってほしいのは、一つの採用手法で全職種をまかなうのは難しいということです。オペレーターは地域の媒体と学校、保全や技術は他業界の経験者、研究は大学や大学院と、職種ごとに母集団の作り方を変える必要があります。外部に任せるときも、職種ごとに任せる範囲を分けて考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の採用構造：職種ごとに候補者のいる場所が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製造オペレーター</strong><span>地域の求人媒体、ハローワーク、高校 ／ 交代勤務の周期、通勤、暑さや騒音への対策</span></li>
+    <li><strong>設備保全</strong><span>他の製造業の保全職、電気・機械の技術者 ／ 担当する設備の種類、呼び出しの有無</span></li>
+    <li><strong>生産技術・品質</strong><span>他の素材・製造業の技術職、理工系の新卒 ／ 任される範囲、改善の進め方</span></li>
+    <li><strong>研究開発</strong><span>理工系の大学院、他社の研究職 ／ 研究テーマの分野、成果の扱い</span></li>
+  </ul>
+</figure>
+
 ## 業界特有の難しさ：三つの壁
 
 素材・鉄鋼業界の採用が難しくなる理由として、よく挙がるのは次の三つです。

@@ -60,6 +60,15 @@ Talencoの公式案内では、依頼業務、職種・人数、応募件数と�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>制作業務と採用の依頼範囲を明らかにする</strong><span>UI・UX、グラフィック、ブランド等の名称だけでなく、入社後に何を担当するかを具体化します。</span></li>
+    <li><strong>初期・継続・追加費用と社内工数を並べる</strong><span>比較する期間と業務量を決め、予定より短く終わる場合と延長する場合も見ます。</span></li>
+    <li><strong>制作委託と社員採用は、同じ仕事量・期間で比較する</strong><span>社員採用、制作会社・フリーランスへの制作委託、社内分担は、何をどの期間担う必要があるかから比べます。</span></li>
+  </ul>
+</figure>
+
 ## 初期・継続・追加費用と社内工数を並べる
 
 比較する期間と業務量を決め、予定より短く終わる場合と延長する場合も見ます。採用の時期は確定していない前提で、支払額と業務を変えられる条件を確認します。

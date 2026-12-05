@@ -28,6 +28,15 @@ related: ["fukugyo-saiyo-report-fk-fukugyo", "fukugyo-saiyo-report-fk-hajimekata
 
 数字の出どころと権限は、特に丁寧に決めます。数字を自分で取るのか、社内の担当者に書き出してもらうのかで、作業の量と扱う情報が変わります。個人情報を見る権限が要る場合は、範囲と期間を決め、終了時に返すことを取り決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：決めておくこと</strong><span>採用レポートの作成は、継続の案件になりやすく、最初に決めたことが毎回の作業量を左右します。</span></li>
+    <li><strong>読む人と目的の聞き取り</strong><span>最初の段階では、レポートを作りません。</span></li>
+    <li><strong>数字の定義と出どころを決める</strong><span>次に、レポートに載せる数字ごとに、何を数え、何を含めないか、どの時点で数えるかを決めてもらいます。</span></li>
+  </ul>
+</figure>
+
 ## 読む人と目的の聞き取り
 
 最初の段階では、レポートを作りません。読む人に、今の報告で何が分かりにくいか、どんな判断をするときに数字が欲しいかを聞きます。聞く相手は、依頼の窓口の担当者だけでなく、実際に読む経営や現場の責任者にもできるだけ広げます。窓口の担当者が考える「読む人の関心」と、読む人の実際の関心がずれていることがよくあるためです。

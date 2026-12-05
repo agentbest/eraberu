@@ -37,6 +37,15 @@ sources:
 
 **実務での読み方。**この二つを裏返すと、「応募者の適性・能力に関係のないことを、選考で把握しない」という一本の線になります。面接官に伝えるときも、項目を暗記させるより、この一本の線を先に伝えるほうが伝わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用選考の基本的な考え方</strong><span>厚生労働省の「公正な採用選考の基本」のページでは、採用選考を実施する際の基本として、次の二つが示されています。</span></li>
+    <li><strong>配慮すべき14事項</strong><span>厚生労働省の「採用選考時に配慮すべき事項」のページでは、次の三つの区分で項目が挙げられています。</span></li>
+    <li><strong>面接官に渡す形</strong><span>個別の質問の適否の判断は、ハローワークや都道府県労働局にご確認ください。</span></li>
+  </ul>
+</figure>
+
 ## 配慮すべき14事項
 
 厚生労働省の「採用選考時に配慮すべき事項」のページでは、次の三つの区分で項目が挙げられています。

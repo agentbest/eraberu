@@ -41,6 +41,15 @@ serviceConfirm_bsearch: "対象媒体と改善作業、変更記録、広告と�
 
 **上から順に見て、最初に詰まっている工程から手をつけます**。下の工程を直しても、上が詰まっていれば全体は動きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>変える対象を一つか二つに絞る</strong><span>同じ月に変えるのは、一つか二つまで。</span></li>
+    <li><strong>工程ごとの打ち手</strong><span>条件の書き方を見直す（年収の幅、勤務地の表記）</span></li>
+    <li><strong>サイクルの周期</strong><span>定例会で数字を見て、次に変えることを決める。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの打ち手
 
 **送信件数が出ていない**

@@ -27,6 +27,16 @@ related: ["fukugyo-saiyo-kpi-fk-hajimekata", "fukugyo-saiyo-kpi-fk-shigoto", "fu
 
 型ごとに、受ける側に求められる経験が違います。指標の設計は採用の工程の全体を見渡した経験、数字の取り方の整備は記録と集計の実務の経験、見る場の設計は会議を回して判断を引き出した経験、運用の伴走はそのすべてを続けた経験が生きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用KPIの設計支援の案件の四つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>指標の設計</strong><span>何を追えばよいか分からない ／ 採用の工程の分解、追う指標の候補と選んだ理由 ／ 指標を選ぶのは誰か</span></li>
+    <li><strong>数字の取り方の整備</strong><span>指標はあるが、数字の出し方が人によって違う ／ 定義の一覧、記録の項目、集計の手順 ／ 採用管理システムや表計算の権限</span></li>
+    <li><strong>見る場と見方の設計</strong><span>数字は出ているが、見ても次の手が決まらない ／ 定例の進め方、見る順番、判断の基準 ／ 誰が出席し、誰が決めるか</span></li>
+    <li><strong>運用の伴走</strong><span>仕組みはあるが続かない ／ 定例の資料の準備と進行、数字の読み解き ／ 伴走の期間と終わり方</span></li>
+  </ul>
+</figure>
+
 ## 求められる経験を棚卸しする
 
 採用KPIの案件で見られるのは、数字を作った経験よりも、数字を使って何かを変えた経験です。採用担当として月ごとの数字を報告してきた人は多くいますが、報告した数字から工程の何を直したかまで語れる人は多くありません。棚卸しでは、数字と、それを見て変えたことを組にして書き出します。

@@ -51,6 +51,15 @@ serviceConfirm_caster: "利用ATSと工程別対応、広告担当との分担�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用は「媒体費・ATS・代行費」の三層で見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体費</strong><span>Indeed PLUS（求人の有料広告掲載） ／ 求人がクリックされた分だけ ／ 3,000円から利用でき、予算上限を自分で設定でき、いつでも停止できる</span></li>
+    <li><strong>ATS</strong><span>利用するIndeed PLUS連携ATS ／ ATSごとに異なる ／ Airワーク 採用管理は連携ATSの一つ。初期費用は問い合わせ</span></li>
+    <li><strong>代行費</strong><span>外部の代行会社 ／ 契約の型による ／ 媒体側の情報ではない。見積もりで確認</span></li>
+  </ul>
+</figure>
+
 ## クリック課金では「予算を誰が握るか」が費用の中心になる
 
 公式の掲載案内には、予算上限を自分で設定できるので想定以上の費用が発生しないこと、いつでも利用を停止でき、その時点までの料金しか発生しないこと、費消金額は随時確認できることが書かれています。さらに、アプローチ機能を通じた求人閲覧数もクリック課金の対象として、設定した予算から費消されると注記されています。

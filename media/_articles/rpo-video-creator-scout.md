@@ -55,6 +55,15 @@ related: ["rpo-video-creator-boshuudan", "rpo-video-creator-rpo", "rpo-video-cre
 
 裁量については、何を自分で決められるかを書きます。表現の方向性、使う素材、尺の長さ、公開のタイミングなど、どこまでが担当者の判断で、どこからが承認を得る範囲かを示します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出身ごとに訴求を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>制作会社・プロダクション</strong><span>一つのブランドに腰を据えて関わる経験 ／ 自社の動画を継続して育てる仕事であること</span></li>
+    <li><strong>事業会社のインハウス</strong><span>扱える表現や用途の広がり ／ 新しい用途や媒体に挑戦できること</span></li>
+    <li><strong>個人・フリーランス</strong><span>安定した環境とチームでの制作 ／ 働き方の条件と、チームでの役割</span></li>
+  </ul>
+</figure>
+
 ## 出身ごとに訴求を変える
 
 動画クリエイターの経歴は、大きく分けて、制作会社や映像プロダクションで受託の制作をしてきた人、事業会社の中で自社の動画を作ってきた人、個人で発信や受託をしてきた人に分かれます。出身によって、次の職場に求めるものが違う傾向があります。

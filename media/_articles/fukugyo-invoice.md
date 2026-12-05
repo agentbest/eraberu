@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜登録すると何が変わるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>インボイスの交付</strong><span>できない ／ 依頼側から求められたら交付する</span></li>
+    <li><strong>消費税の申告</strong><span>免税事業者なら不要 ／ 課税事業者として必要</span></li>
+    <li><strong>依頼側の仕入税額控除</strong><span>原則として受けられない（経過措置あり） ／ 受けられる</span></li>
+    <li><strong>事務の量</strong><span>変わらない ／ 請求書の記載事項、写しの保存、申告が増える</span></li>
+  </ul>
+</figure>
+
 ## 依頼側が登録を求める理由
 
 依頼側が登録番号を聞いてくるのは、自社の消費税の計算に関わるからです。国税庁の案内では、仕入税額控除を受けるには、原則として売手であるインボイス発行事業者からインボイスを受け取って保存する必要があるとされています。登録していない人に支払った報酬は、原則として仕入税額控除の対象になりません。

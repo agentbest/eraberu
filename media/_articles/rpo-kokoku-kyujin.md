@@ -38,6 +38,16 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜問い3：一つの仕事はどう始まり、どう終わるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相談を受ける</strong><span>得意先の課題と予算を聞く ／ 必要に応じて同席する ／ ― ／ ―</span></li>
+    <li><strong>計画を立てる</strong><span>提案をまとめて得意先に出す ／ 伝え方と表現の案を考える ／ 出す場所と配分の案を出す ／ 制作の日程を見積もる</span></li>
+    <li><strong>作る・出す</strong><span>得意先の確認を取りまとめる ／ 広告を制作する ／ 配信を設定する ／ 関係者の日程を管理する</span></li>
+    <li><strong>測って直す</strong><span>結果を得意先に報告する ／ 表現の改善案を出す ／ 数字を見て設定を調整する ／ 修正の日程を組む</span></li>
+  </ul>
+</figure>
+
 ## 問い3：一つの仕事はどう始まり、どう終わるか
 
 広告の仕事は、案件ごとに始まりと終わりがあります。一つの案件の流れを想定例として書き、その中で職種ごとにどこを担うかを示すと、候補者は自分の仕事の位置を理解できます。次の表は、新商品の広告の案件を例にした整理です。自社の実際の流れに合わせて作り直してください。

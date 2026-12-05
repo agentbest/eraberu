@@ -22,6 +22,16 @@ related: ["rpo-annai-mail", "rpo-baitai-katayori", "rpo-blank-oubo", "rpo-busho-
 
 どの段階かによって、手を入れる場所が違います。一つ目なら振り返りの機会をつくるところから、二つ目なら振り返りで答える問いを決めるところから、三つ目なら振り返りの結果を次の採用につなぐ流れをつくるところから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ振り返りが続かないのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1</strong><span>振り返りの時期が決まっているか ／ 決まっていないため、次の募集に押されて後回しになる</span></li>
+    <li><strong>2</strong><span>振り返りで答える問いが決まっているか ／ 何を話せばよいか分からず、感想で終わる</span></li>
+    <li><strong>3</strong><span>振り返りの材料（数字や記録）があるか ／ 材料が無く、記憶に頼った話になる</span></li>
+    <li><strong>4</strong><span>振り返りの結果が使われているか ／ 次の採用で読まれず、振り返る意味を感じられない</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ振り返りが続かないのか
 
 振り返りが続かない理由を、次の順で確かめます。

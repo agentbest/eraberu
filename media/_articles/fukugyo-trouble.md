@@ -27,6 +27,16 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 四種類の要点は、「伝える相手が違う」ことです。候補者のトラブルは依頼側の担当に、情報のトラブルは依頼側にすぐ、本業のトラブルは本業の規定に沿って。相手を間違えると、対応が遅れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四種類のトラブル</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一 候補者</strong><span>対応が遅いという苦情、見送りへの不満、条件の食い違い、連絡の行き違い ／ 依頼側の担当 ／ 依頼側の窓口が対応。副業の人は事実を整理</span></li>
+    <li><strong>二 依頼側</strong><span>認識のずれ（範囲、成果、稼働）、支払いの遅れ、担当の交代による前提の消失、範囲外の要求 ／ 依頼側の担当と判断する人 ／ 書面。区切りでの見直し</span></li>
+    <li><strong>三 情報</strong><span>誤送信、端末の紛失、別の依頼側への混入、候補者情報の漏れ ／ 依頼側の担当、すぐに ／ 依頼側の規程と指示。専門家</span></li>
+    <li><strong>四 本業</strong><span>本業の同僚や取引先が候補者に、本業の規定との衝突、本業に副業が伝わる ／ 本業の規定に従う。依頼側にも必要な範囲で ／ 本業の規定。専門家</span></li>
+  </ul>
+</figure>
+
 ## 共通の対応の順番
 
 四種類に共通する、対応の順番を番号付きで整理します。

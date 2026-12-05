@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 前の会社と似た商材を扱っていた人は一つ目と二つ目が早く、まったく違う商材から来た人は時間がかかります。どの人でも、三つ目と四つ目は入社してから覚えるしかありません。採用の段階で、候補者がどの理解を既に持っていて、どれを新しく覚えるのかを把握しておくと、受け入れの準備が具体的になります。営業職で求める経験の整理は[営業の採用要件の決め方](/media/rpo-sales-youken/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決める：立ち上がり期間の目標の置き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社直後</strong><span>商材と社内手続きの理解（説明できるか） ／ 配属先の上司</span></li>
+    <li><strong>同行の時期</strong><span>先輩の商談への同行と、一部の進行 ／ 同行する先輩</span></li>
+    <li><strong>独り立ちの時期</strong><span>自分で進める商談の数と進み具合 ／ 配属先の上司</span></li>
+    <li><strong>本格稼働</strong><span>受注の目標（既存の営業に近づけていく） ／ 上司と人事</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決める：立ち上がり期間の目標の置き方
 
 立ち上がりが遅れたと感じる原因の一つは、入社直後から既存の営業と同じ目標を置いていることです。既存の営業と同じ受注目標をすぐに課すと、本人は焦って準備の段階を飛ばし、かえって立ち上がりが遅れることがあります。

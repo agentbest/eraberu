@@ -47,6 +47,15 @@ serviceConfirm_helpyou: "対応時間帯と件数、手順・文面、日程変�
 
 **この切り分けが、使い分けの基本になります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分かれ目は即時性</strong><span>副業人材に任せにくいのは、日中の即時対応が要る業務です。</span></li>
+    <li><strong>二つの強みは違う</strong><span>副業人材の強みは、現役の知見と、判断が要る業務です。</span></li>
+    <li><strong>併用のパターン</strong><span>副業人材が条件と文面を設計し、代行会社が送信と対応を担う。</span></li>
+  </ul>
+</figure>
+
 ## 二つの強みは違う
 
 | | 副業人材 | 代行会社 |

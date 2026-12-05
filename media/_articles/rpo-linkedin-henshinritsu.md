@@ -42,6 +42,15 @@ LinkedInで返信が来ないとき、送信数を増やす前に見る順番が
 
 三つを分けて記録します。反応が返った割合が高いのに返信率が低い場合は、相手の精度は合っていて文面が合っていない状態です。両方が低い場合は、送る相手から見直します。クレジットの確認場所としては、InMailレポートと製品の設定の使用状況の概要が案内されています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信率の前に「反応が返った割合」を見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>反応が返った割合</strong><span>受諾と辞退の合計÷送信数 ／ 送る相手の精度</span></li>
+    <li><strong>返信率</strong><span>受諾÷送信数 ／ 文面と相手の相性</span></li>
+    <li><strong>承認待ちの割合</strong><span>承認待ち÷送信数 ／ 消えるクレジットの見込み</span></li>
+  </ul>
+</figure>
+
 ## 見直す1点目：件名と本文の使い方
 
 文字数の制限は、件名が最大200文字、メッセージ本文が最大1,900文字とされています。本文に1,900文字まで入る一方、件名に200文字という幅があるのが特徴です。

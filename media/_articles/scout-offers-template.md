@@ -102,6 +102,16 @@ AI RPOの流れの一段階目は、RPO専門チームが担うディープイ�
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜避けたい言い回しと、送る前の確認</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「モダンな技術スタック」</strong><span>何が新しいのかが分からない ／ 使っている技術と、それを選んだ理由</span></li>
+    <li><strong>「裁量があります」</strong><span>どこまで決められるのかが分からない ／ 入って最初に決めてもらうこと</span></li>
+    <li><strong>「風通しが良い」</strong><span>どの会社でも書ける ／ 意思決定の進め方の具体例</span></li>
+    <li><strong>媒体の統計の引用（登録者数や平均日数など）</strong><span>媒体の数字であって、自社の話ではない ／ 自社の採用やチームの事実</span></li>
+  </ul>
+</figure>
+
 ## 避けたい言い回しと、送る前の確認
 
 素材シートを書くときにも、ばら撒きに見える言葉は持ち込まないようにします。素材に入った言葉は、文面にもそのまま出てくる可能性があるためです。抽象的な言葉を見つけたら、事実に置き換えられないかを考えます。

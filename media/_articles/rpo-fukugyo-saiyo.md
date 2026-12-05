@@ -41,6 +41,15 @@ serviceConfirm_caster: "既存の副業人材への採用実務の受託可否�
 
 副業から本採用は、うまく設計すれば、最も外れの少ない採用の経路です。お互いを見た上で決めるからです。設計しなければ、気まずさと条件のずれで終わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>副業から本採用で起きていること</strong><span>副業の人材を本採用につなげようとする会社では、次のことが起きています。</span></li>
+    <li><strong>最初から可能性を置く設計</strong><span>副業で関わってもらう最初の段階で、本採用の可能性を置きます。</span></li>
+    <li><strong>本採用を切り出す時期と伝え方</strong><span>伝え方の要点は、「断っても副業は続く」を先に言うことです。</span></li>
+  </ul>
+</figure>
+
 ## 最初から可能性を置く設計
 
 副業で関わってもらう最初の段階で、本採用の可能性を置きます。

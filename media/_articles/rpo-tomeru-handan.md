@@ -22,6 +22,16 @@ related: ["rpo-busho-yuusen", "rpo-saiyo-tomatta-go", "rpo-shanai-koubo", "rpo-u
 
 あわせて、止められない理由を、事業の責任者や現場の責任者に聞きます。「いい人がいれば採りたい」「止めると後で困るかもしれない」「止めると言い出しにくい」といった理由が出てくることが多くあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ止められないのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>止める条件が決まっていない</strong><span>始めるときに終わりを決めておらず、判断のきっかけが無い ／ 見直す時期と止める条件を決める</span></li>
+    <li><strong>判断する人が決まっていない</strong><span>採用担当も現場も、自分が決めるものだと思っていない ／ 判断する人を決める</span></li>
+    <li><strong>「いい人がいれば」で続けている</strong><span>必要性があいまいなまま、可能性だけで続けている ／ ポジションの必要性を確かめる</span></li>
+    <li><strong>止めることへの心理的な抵抗</strong><span>止めると失敗を認めるようで言い出しにくい ／ 止めることを計画の一部として扱う</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ止められないのか
 
 採用を止められない理由は、次のようなものが多くあります。

@@ -26,6 +26,15 @@ related: ["fukugyo-jinji-seido-hajimekata", "fukugyo-jinji-seido-shigoto", "fuku
 
 揃わないなら、制度の設計ではなく、JDの作成や評価の運用の支援など、手前の範囲を提案します。丸投げの見分け方は[丸投げ案件をどう扱うか](/media/fukugyo-marunage/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：この仕事を副業で受けてよいか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自分が社内で制度を設計し、運用まで見た経験がある</strong><span>等級・評価・報酬を作り、導入し、一年以上回して、直した経験。運用の経験だけ、設計の経験だけでは足りない ／ 他社の制度を写す形になり、その会社に合わない</span></li>
+    <li><strong>専門家と組む前提を会社が受け入れる</strong><span>社会保険労務士など、就業規則と労務の確認をする専門家が入る。費用は会社が持つ ／ 就業規則の変更や不利益な変更の論点を、副業の人が一人で判断する形になる</span></li>
+    <li><strong>決めるのは会社という線を会社が理解している</strong><span>等級の定義、評価の基準、報酬の水準は、経営者が決める。副業の人は材料と選択肢と進行 ／ 「全部作ってほしい」と丸投げされ、責任だけが残る</span></li>
+  </ul>
+</figure>
+
 ## 人事制度の設計の案件の四つの型
 
 募集文は「人事制度の構築」「評価制度の設計」「等級・報酬の見直し」と書かれていることが多いですが、任される範囲は四つに分かれます。どの型でも、専門家の関与と決めるのは会社という前提は同じです。

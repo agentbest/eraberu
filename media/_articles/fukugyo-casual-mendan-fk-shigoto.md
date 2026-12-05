@@ -31,6 +31,16 @@ related: ["fukugyo-casual-mendan-fk-fukugyo", "fukugyo-casual-mendan-fk-hajimeka
 
 止まりやすいのは、「まず溜まっている返信者に面談の案内を出してください」で始めるときです。出る人と枠と選考にしない決まりだけは、誘う前に決めます。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜第1週：誘わない週</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>目的と出る人の確認（誰を、何のために、誰が出て、面談後に何が起きてほしいか）</strong><span>出る人の確定と枠 ／ 目的が「とりあえず会う」のまま</span></li>
+    <li><strong>誘い・日程・当日の案内・翌日の連絡の文面の承認</strong><span>承認と名義の確定 ／ 誘いの文面が選考の案内になっている</span></li>
+    <li><strong>記録の型（関心、二度以上触れたこと、質問、懸念、次の一歩の希望。評価の欄は無し）</strong><span>置き場の確定 ／ 評価の欄がある記録の型</span></li>
+    <li><strong>出る人との打ち合わせ（役割の分担、自分の紹介の仕方、戻し方の合図）</strong><span>出る人の時間 ／ 出る人と初対面で面談に入る</span></li>
+  </ul>
+</figure>
+
 ## 第1週：誘わない週
 
 第1週は、候補者を誘いません。目的と出る人の確認、語ることの骨格と流れの設計、文面の承認、記録の型、出る人との打ち合わせに使います。設計の無いまま誘うと、面談の中身が出る人任せになり、ばらつきます。

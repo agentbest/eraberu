@@ -101,6 +101,15 @@ serviceCheckedAt: "2026-11-09"
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜拠点の所の就職率と、景況・倒産の情報を並べて見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>有効求人倍率・新規就職率</strong><span>秋田労働局（ハローワーク別） ／ 集計対象・期間・定義。自社の応募採用率と直接比較しない</span></li>
+    <li><strong>県内の景況に関する情報</strong><span>日本銀行秋田支店 ／ 対象産業と期間。将来の求人数を断定しない</span></li>
+    <li><strong>県内の企業倒産</strong><span>株式会社東京商工リサーチ秋田支店 ／ 調査の対象と基準。求職者数や転職先の希望とは区別する</span></li>
+  </ul>
+</figure>
+
 ## 拠点の所の就職率と、景況・倒産の情報を並べて見る
 
 ハローワーク別の求人・求職や紹介・就職の統計は、地域の背景を知る資料です。新規就職率は、自社の応募者が採用される割合とは対象も分母も異なり、自社の選考効率を評価する基準にはできません。年齢別の集計も個人の能力・希望や採用可能性を示すものではありません。

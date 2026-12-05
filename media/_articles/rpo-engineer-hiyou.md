@@ -56,6 +56,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初に、役割と必要な工程をそろえる</strong><span>同じエンジニア採用でも、担当する領域、工程、責任範囲と必要時期で、確認や運用に必要な作業は変わります。</span></li>
+    <li><strong>外部支出、社内時間、入社後の費用を分ける</strong><span>採用経路を比べるための費用と、必要な総予算を区別します。</span></li>
+    <li><strong>紹介や開発委託、遅延の影響は同じ役割で比べる</strong><span>紹介会社を使う場合は、実際の手数料表や契約、対象業務、料金発生と返金等の条件を確認します。</span></li>
+  </ul>
+</figure>
+
 ## 外部支出、社内時間、入社後の費用を分ける
 
 採用経路を比べるための費用と、必要な総予算を区別します。採用代行へ任せても、技術情報の確認や面接・承認等の作業が残る場合があります。減る時間と新しく必要な準備・管理の時間を両方確認します。

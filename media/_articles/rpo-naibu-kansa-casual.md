@@ -20,6 +20,15 @@ related: ["rpo-naibu-kansa-kyujin", "rpo-naibu-kansa-mensetsu", "rpo-naibu-kansa
 
 こうしたことは、求人票やスカウトの文面だけでは伝わりにくいものです。面談は、会社の人が自分の言葉で語るのを聞いて、候補者が判断する場です。だからこそ、面談で会社側が話す量を十分に取る必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内部監査の経験者が面談で確かめたいこと</strong><span>内部監査の経験者が面談で確かめたいことは、仕事の中身より前に、会社の姿勢であることが多くあります。</span></li>
+    <li><strong>誰が面談に出るか</strong><span>内部監査のカジュアル面談には、監査の位置づけを話せる人が出るのがよいと考えます。</span></li>
+    <li><strong>話の順番</strong><span>面談の話の順番は、会社側の話を先にするのが基本です。</span></li>
+  </ul>
+</figure>
+
 ## 誰が面談に出るか
 
 内部監査のカジュアル面談には、監査の位置づけを話せる人が出るのがよいと考えます。候補は、報告先になる役員、すでにいる監査の担当者、管理部門の責任者などです。人事の担当者だけが出る場合は、監査について聞かれたときに答えられず、候補者の関心に応えられないことがあります。

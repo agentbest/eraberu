@@ -41,6 +41,16 @@ serviceConfirm_helpyou: "対象作業と件数、担当・確認者、手順と�
 
 **経歴に書かれていないことは、話して確かめます**。前の案件で何が難しかったか、どう対処したか。ここに経験の質が出ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つのタイプ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>得意なこと</strong><span>要件の言語化、原因の切り分け、打ち手の提案 ／ 処理量、正確さ、期日の遵守</span></li>
+    <li><strong>向く案件</strong><span>要件が固まっていない、詰まりの原因が不明 ／ 要件も文面も決まっていて手が足りない</span></li>
+    <li><strong>噛み合わないとき</strong><span>手を動かす量が求められる案件 ／ 判断を求められる案件</span></li>
+    <li><strong>見分け方</strong><span>質問が多い、背景を聞く ／ 手順を確認する、期日を確認する</span></li>
+  </ul>
+</figure>
+
 ## 二つのタイプ
 
 担当者には、大きく二つの傾向があります。**どちらが優れているという話ではありません**。

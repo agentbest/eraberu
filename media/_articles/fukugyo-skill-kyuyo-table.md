@@ -68,6 +68,16 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-engagement", "fukugyo-skill-exit-
 
 形の選択肢を並べ、依頼側が選びます。「一般にこの形」とは言いません。依頼側の役割の段階と、いまの分布から、合う形を並べます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜上がり方は評価の判断と対応させる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>期待を超える</strong><span>段が二つ上がる、など</span></li>
+    <li><strong>期待どおり</strong><span>段が一つ上がる、など</span></li>
+    <li><strong>期待に届かない</strong><span>段が動かない、など</span></li>
+    <li><strong>等級の定義を満たした</strong><span>等級が上がる。段は新しい等級の下の段から、など</span></li>
+  </ul>
+</figure>
+
 ## 上がり方は評価の判断と対応させる
 
 | 評価の判断 | 段の動きの対応（例の形） |

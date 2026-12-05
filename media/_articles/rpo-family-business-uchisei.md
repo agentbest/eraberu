@@ -22,6 +22,16 @@ related: ["rpo-family-business-keikaku", "rpo-family-business-rpo", "rpo-family-
 
 親族の役員が採用を担う場合もあります。その場合も、採用の判断をどこまで任せるのか、オーナーが最後に確かめる場面はどこかを決めておくと、社員から見ても役割が分かりやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部に任せていた工程を「判断」と「作業」に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人の掲載</strong><span>どの媒体に、どんな見せ方で出すか ／ 原稿の作成と更新</span></li>
+    <li><strong>書類選考</strong><span>誰を面接に進めるか ／ 応募書類の整理と連絡</span></li>
+    <li><strong>面接の調整</strong><span>面接官をどう割り振るか ／ 日程の調整と案内</span></li>
+    <li><strong>条件の提示</strong><span>給与の幅をどこに置くか ／ 条件通知書の作成</span></li>
+  </ul>
+</figure>
+
 ## 外部に任せていた工程を「判断」と「作業」に分ける
 
 次に、外部に任せていた工程を書き出し、それぞれを「判断」と「作業」に分けます。外部の担当者は、作業だけでなく、知らないうちに判断の一部も担っていることがあります。たとえば、書類選考で誰を通すか、どの媒体に予算を寄せるか、といった判断です。

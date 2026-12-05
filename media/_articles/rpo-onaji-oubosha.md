@@ -20,6 +20,16 @@ related: ["rpo-baitai-katayori", "rpo-jigyo-tsutawaranai", "rpo-koukai-dekinai",
 
 突き合わせには、氏名と連絡先で照合できる応募者の名簿が必要です。媒体ごとに管理画面が分かれていて照合できない場合は、まずそこから整えます。あわせて、前回見送った理由が記録に残っているかを確かめます。理由が残っていなければ、同じ人が来たときに、前回と同じ判断をすべきかどうかが分かりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ同じ人に届くのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一番目</strong><span>求人票の中身 ／ 前回と同じ文面を出し直していて、同じ検索で同じ人に表示される</span></li>
+    <li><strong>二番目</strong><span>出し先 ／ 同じ媒体、同じ掲載の型で出していて、届く層が変わらない</span></li>
+    <li><strong>三番目</strong><span>見送りの理由 ／ 要件と応募者の差が、求人票から読み取れない</span></li>
+    <li><strong>四番目</strong><span>再応募の扱い ／ 再応募の可否や期間を決めておらず、すべてを最初から選考している</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ同じ人に届くのか
 
 同じ応募者が来る理由を、求人の側と出し先の側に分けて確かめます。

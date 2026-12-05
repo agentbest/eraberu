@@ -22,6 +22,15 @@ related: ["rpo-task-agent-kaitaku-daikou", "rpo-task-agent-kaitaku-shippai", "rp
 
 もう一つ失われやすいのは、担当者との約束事です。「次の求人は先に相談する」「この職種は御社にだけ依頼する」といった口頭の約束が引き継がれないと、紹介会社との信頼が崩れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社の引き継ぎで失われやすいもの</strong><span>紹介会社とのやり取りは、メールや電話、打ち合わせの中で少しずつ積み重なります。</span></li>
+    <li><strong>代行へ渡すときに用意する資料</strong><span>社内から代行へ渡すときは、代行が既存の関係を壊さずに開拓を進められる材料を揃えます。</span></li>
+    <li><strong>代行から戻すときに受け取る資料</strong><span>契約の終了や内製化で社内に戻すときは、代行が開拓した紹介会社との関係を、そのまま引き取れる状態で受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 代行へ渡すときに用意する資料
 
 社内から代行へ渡すときは、代行が既存の関係を壊さずに開拓を進められる材料を揃えます。次の表は、渡す資料と、その資料を渡さないと起きることを並べたものです。

@@ -22,6 +22,16 @@ related: ["fukugyo-kaigo-ryouritsu-jinji-fukugyo", "fukugyo-kaigo-ryouritsu-jinj
 
 もう一つ、依頼主は「どこまで頼めるのか」をはっきりさせたいと考えています。範囲があいまいな提案は、たとえ内容が良くても、あとから追加の依頼が積み重なり、両立の負担が大きくなりがちです。範囲を狭く、はっきり書くことは、依頼主のためでもあり、自分の生活を守るためでもあります。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜介護の事情は、どこまで伝えるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>打ち合わせの時間帯</strong><span>定例は決まった曜日・時間で固定したい ／ 通院や付き添いの予定の中身</span></li>
+    <li><strong>連絡の手段と返信の目安</strong><span>連絡は文字で受け、返信の目安を決めておく ／ 家族の状態や病名</span></li>
+    <li><strong>中断が起きたときの扱い</strong><span>作業の途中経過を共有の場所に毎回残す ／ 介護の体制や家族の役割分担</span></li>
+    <li><strong>納期の置き方</strong><span>締め切りの前に余裕を持った中間の確認日を置く ／ 介護の見通しや今後の予定</span></li>
+  </ul>
+</figure>
+
 ## 介護の事情は、どこまで伝えるか
 
 介護の事情を提案にどこまで書くかは、本人が決めてよいことです。伝える義務があるわけではなく、家族の健康や生活に関わる情報なので、詳しく書く必要もありません。一方で、まったく触れずに稼働の条件だけを並べると、依頼主は理由が分からないまま制約を受け止めることになり、かえって不安を持たれることがあります。

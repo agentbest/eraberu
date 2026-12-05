@@ -28,6 +28,15 @@ related: ["rpo-jinji-hitori-scout", "rpo-jinji-hitori-uchisei", "rpo-jinji-hitor
 
 時期の区分は会社によって違います。自社の一年を振り返り、どの月に何の業務が重なっていたかを書き出すと、採用に使える月が見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人事の年間業務の暦と、採用を重ねる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手続きが集中する時期</strong><span>年度の替わり目や年末の手続き、新しく入った人の受け入れ ／ 新しい募集は始めず、進行中の選考だけを回す</span></li>
+    <li><strong>評価や制度の見直しの時期</strong><span>評価の取りまとめ、制度の改定 ／ 選考の日程を絞り、面接は部門に寄せる</span></li>
+    <li><strong>比較的落ち着いた時期</strong><span>日常の事務 ／ 新しい募集を始め、選考を進める</span></li>
+  </ul>
+</figure>
+
 ## 部門の要望を、一枚の様式で集める
 
 人数を決めるときは、部門の要望を一枚の様式で集めます。一人人事の会社では、部門の責任者から口頭やチャットで要望が届き、要望の背景や急ぎかどうかを確かめるだけで時間がかかります。様式を決めておけば、確かめる手間が減ります。

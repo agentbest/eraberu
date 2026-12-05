@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「同じ例外の判断を担当者ごとに繰り返す」状態がいつから起きたかを調べます。最終正常時点以降の記録を「質問・暫定回答・決裁者」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>同じ例外の判断を担当者ごとに繰り返す</span></li>
+    <li><strong>状況の照合</strong><span>質問・暫定回答・決裁者</span></li>
+    <li><strong>復旧した状態</strong><span>新しい担当者が古い判断を更新すべき条件を説明できる</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「個人名を含めず判断の前提と有効期限を残す」を行い、処理結果を確認してから範囲を広げます。

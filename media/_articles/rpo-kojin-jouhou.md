@@ -28,6 +28,15 @@ related: ["rpo-nda", "rpo-agent-tono-chigai", "rpo-aiaigasa", "rpo-ats-kengen"]
 
 この整理は建て付けによって変わり得ます。代行会社が自社の候補者データベースを使って提案してくる場合など、実態が委託と言えるかどうかは個別の検討が要ります。契約の形と実際の運用がずれていないかを見るところです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜委託・第三者提供・共同利用の違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>委託</strong><span>利用目的の達成に必要な範囲で、取り扱いを任せる ／ 応募者対応や日程調整を採用代行に任せる</span></li>
+    <li><strong>第三者提供</strong><span>他社が自らの目的で使えるように渡す ／ 別の会社に候補者を紹介する</span></li>
+    <li><strong>共同利用</strong><span>あらかじめ定めた範囲で共同して使う ／ グループ会社での共同採用</span></li>
+  </ul>
+</figure>
+
 ## 監督として実務で行うこと
 
 委託先の監督は、一般に次の三つの局面で説明されます。抽象的な義務に見えますが、実務に落とすと具体的な作業になります。

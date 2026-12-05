@@ -22,6 +22,16 @@ related: ["rpo-game-planner-boshuudan", "rpo-game-planner-rpo", "rpo-game-planne
 
 まず、今回の採用で解決したいことを一文で書きます。「運営中のタイトルで、月次イベントの企画担当が一人足りない」のように書ければ、要件の中心が決まります。一文で書けない場合は、要件より前に、何のために採るのかを社内で合わせる必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当領域を一つ決めて、求める経験を言葉にする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>システム・バトル</strong><span>仕様書を書き、実装後に検証まで関わった経験 ／ 数値設計の表計算、他ジャンルのシステム経験</span></li>
+    <li><strong>レベルデザイン</strong><span>ステージや配置を設計し、遊びの調整をした経験 ／ 制作ツールを自分で触った経験</span></li>
+    <li><strong>運営イベント</strong><span>施策を企画し、結果を見て次に生かした経験 ／ 報酬設計、データ抽出の経験</span></li>
+    <li><strong>シナリオ・世界観</strong><span>設定に沿った文章を書き、監修を受けた経験 ／ 外部ライターの進行管理</span></li>
+  </ul>
+</figure>
+
 ## 担当領域を一つ決めて、求める経験を言葉にする
 
 プランナーの担当領域ごとに、要件で見るべき経験は変わります。領域を一つ決めると、どの経験を必須にすべきかが見えやすくなります。

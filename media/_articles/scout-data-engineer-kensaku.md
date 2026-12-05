@@ -37,6 +37,15 @@ related: ["scout-data-engineer-bunmen", "scout-data-engineer-henshin-go", "scout
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの入口を分けて探す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>基盤経験者</strong><span>肩書、データの倉庫、取り込みの仕組み ／ 設計から担ったか、運用だけか ／ 構成を決める権限、次に作るもの</span></li>
+    <li><strong>バックエンド出身</strong><span>連携、集計の仕組み、処理の自動化 ／ データの流れを自分で作ったか ／ 開発の経験が生きる場面、学ぶ範囲</span></li>
+    <li><strong>分析出身</strong><span>集計、加工、分析用の表の整備 ／ 仕組みとして作ったか、手作業か ／ 仕組みづくりに軸足を移せること</span></li>
+  </ul>
+</figure>
+
 ## 三つの入口を分けて探す
 
 検索は、基盤経験者、バックエンド出身、分析出身の三つの入口に分けて行います。入口ごとに、検索の言葉、確かめる点、文面で伝えることが違うため、一つの検索条件にまとめず、別々の保存検索として管理します。

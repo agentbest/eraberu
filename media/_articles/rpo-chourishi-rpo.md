@@ -45,6 +45,15 @@ serviceCheckedAt: "2026-11-09"
 
 これらを確認し、社内の工数と応募・選考の実績、待ち時間から任せる工程を選びます。すべて社内で確定してからしか相談できないという意味ではありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当業務・必要な経験と条件を整理する</strong><span>一つ目は、実際に任せる業務と役割です。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>募集前に必要な条件を明確にし、正確な原稿・説明へ反映します。</span></li>
+    <li><strong>代行に出す前に社内で確認すること</strong><span>依頼時は、以下の情報と社内の確認・承認担当を共有します。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 社内の確認・承認 | 外部へ相談する実務と条件 |

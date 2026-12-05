@@ -29,6 +29,14 @@ related: ["fukugyo-gaikokujin-roumu-hajimekata", "fukugyo-gaikokujin-roumu-shigo
 
 「受けられない範囲」は、専門家（行政書士、社会保険労務士、弁護士など）と公的な窓口と会社が持ちます。契約前に書面に残し、個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：副業で受けられる範囲と、受けられない範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>記録（何をいつ誰が確認したか）の整備</strong><span>本人からの在留や条件に関わる相談への回答</span></li>
+    <li><strong>期日と抜けの管理の仕組み（期日そのものは専門家が確認）</strong><span>給与と勤怠の数字の確定、労働条件の判断</span></li>
+  </ul>
+</figure>
+
 ## 外国人雇用の労務の案件の四つの型
 
 募集文は「外国人材の労務サポート」「在留手続きの支援」「外国人社員の受け入れ支援」と書かれていることが多いですが、受けられる形に直すと四つの型になります。募集文の「手続きの支援」を「流れの整理と専門家への橋渡し」に直して提案します。

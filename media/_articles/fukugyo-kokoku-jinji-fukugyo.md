@@ -29,6 +29,16 @@ related: ["fukugyo-kokoku-jinji-hajimekata", "fukugyo-kokoku-jinji-teian", "fuku
 
 表で見てほしいのは、どの成果物も「依頼側が自分では作りにくいもの」だという点です。作品の見方や職種ごとの観点は、その職種を採ったことがない会社には分かりません。広告業の人事は、その知識を持っていることが強みになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜広告業の採用の特徴と、そこで身についたもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作品や実績から担った範囲を聞き出す力</strong><span>デザイナーやマーケターを初めて採る会社 ／ 作品の見方の手引き、面接での確認の問い</span></li>
+    <li><strong>職種ごとに評価の基準を分ける力</strong><span>職種が増え、同じ基準で評価して迷っている会社 ／ 職種ごとの評価の観点の一覧</span></li>
+    <li><strong>会社の魅力を候補者の言葉にする力</strong><span>求人の文面が会社の説明ばかりで応募が来ない会社 ／ 求人の文面の書き直し、採用広報の企画</span></li>
+    <li><strong>忙しい現場の面接官を動かす力</strong><span>現場の面接の時間が取れない会社 ／ 面接官の負担を減らす段取り</span></li>
+  </ul>
+</figure>
+
 ## 依頼側に伝わる言葉への言い換え
 
 広告業の人事が自分の経歴を語るとき、業界の言葉のまま話すと伝わりにくいことがあります。また、華やかな業界の印象から、「大きな会社の採用ブランドがあったからでは」と見られることもあります。そこで、経験を依頼側の悩みの言葉に言い換えて示します。

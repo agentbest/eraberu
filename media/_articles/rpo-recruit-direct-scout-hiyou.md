@@ -75,6 +75,16 @@ serviceConfirm_caster: "媒体の受託可否、直接・紹介経路の作業�
 
 確認しておくのは二つです。契約の開始月と終了月、そして1カ月前の連絡の期限をいつ社内の予定に入れるかです。自社の予算年度と契約期間がずれていると、使わない期間の判断が年度末にまたがります。更新の判断をする月を決め、その前月に実績を振り返る場を予定に入れておきます。三か月単位での振り返りの進め方は[スカウト運用設計の記事](/media/scout-recruit-direct-scout-unyou-sekkei/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行費を含めた総額の作り方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体費</strong><span>採用人数×想定年収×15%（幅で置く）</span></li>
+    <li><strong>代行費</strong><span>月額×契約月数</span></li>
+    <li><strong>社内工数</strong><span>返信対応と面談の月時間×時間あたり人件費×月数</span></li>
+    <li><strong>一人あたりの単価</strong><span>上の合計÷採りたい人数</span></li>
+  </ul>
+</figure>
+
 ## 代行費を含めた総額の作り方
 
 媒体費が成功報酬だけなので、総額は代行費と社内工数で決まります。

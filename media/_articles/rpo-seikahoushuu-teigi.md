@@ -35,6 +35,16 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **このうち四番と五番が、実務でもめる二大論点**です。契約書に書かれていないことが多く、しかも実際に発生します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業務ごとの成果の置き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウト送信の代行</strong><span>返信、面談設定 ／ 内定、入社</span></li>
+    <li><strong>母集団形成全般</strong><span>応募、書類通過 ／ 入社</span></li>
+    <li><strong>応募者対応・日程調整</strong><span>調整完了件数 ／ 面談実施</span></li>
+    <li><strong>選考支援まで含む</strong><span>面談実施、書類通過 ／ 内定承諾</span></li>
+  </ul>
+</figure>
+
 ## 業務ごとの成果の置き方
 
 依頼する業務によって、置ける成果の場所は変わります。

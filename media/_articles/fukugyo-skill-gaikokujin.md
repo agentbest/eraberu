@@ -26,6 +26,15 @@ related: ["fukugyo-skill-shougaisha", "fukugyo-skill-agent-brief", "fukugyo-skil
 
 実務は、「事実として確かめること」と「判断すること」を分けると回ります。担当者が担うのは前者の流れの設計で、後者は専門家と依頼側です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの柱</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>在留の確認</strong><span>候補者の在留資格と期間、就く仕事との関係。書類の確認の手順 ／ 専門家（行政書士等）と依頼側。担当者は「確認の手順を流れに置く」まで</span></li>
+    <li><strong>言語の実態</strong><span>仕事で要る言語の場面（顧客対応、社内の会議、書類）。候補者がその場面でどうか ／ 現場の責任者。面接で場面を確かめる</span></li>
+    <li><strong>受け入れの設計</strong><span>生活面の案内（住まい、手続き、生活の情報）、現場の準備（言語の配慮、一緒に働く人への共有） ／ 依頼側の人事と現場</span></li>
+  </ul>
+</figure>
+
 ## 三つの柱
 
 | 柱 | 確かめる事実 | 判断する人 |

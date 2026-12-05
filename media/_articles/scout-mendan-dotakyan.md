@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「確定した後の設計が無い」ことです。確定までは丁寧で、確定した後は当日まで放置、という運用がドタキャンを生みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ドタキャンが起きる構造</strong><span>面談のドタキャンが起きるのは、次の構造で起きます。</span></li>
+    <li><strong>ドタキャンの種類</strong><span>種類ごとに、防ぎ方と対応が違います。</span></li>
+    <li><strong>五つの設計</strong><span>ドタキャンを減らす、五つの設計です。</span></li>
+  </ul>
+</figure>
+
 ## ドタキャンの種類
 
 ドタキャンを、種類で分けます。種類ごとに、防ぎ方と対応が違います。

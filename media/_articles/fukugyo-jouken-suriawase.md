@@ -24,6 +24,15 @@ related: ["fukugyo-choka-kadou", "fukugyo-honmyo", "fukugyo-keiyaku-kikan", "fuk
 
 すり合わせは、面談と契約の間に置く、条件を決める段階です。面談の翌日から数日以内に、見積もりの一枚を出し、その一枚をもとに依頼側と合意し、合意した内容を契約書か覚書に反映します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談の「合った」と、契約の「合意」は別</strong><span>面談で話が合っても、次のことが決まっていないことが多い。</span></li>
+    <li><strong>すり合わせで決める八つ</strong><span>すり合わせで決めるのは、次の八つです。</span></li>
+    <li><strong>進め方の順番</strong><span>一.面談の翌日から数日以内に、一枚を出す。</span></li>
+  </ul>
+</figure>
+
 ## すり合わせで決める八つ
 
 すり合わせで決めるのは、次の八つです。

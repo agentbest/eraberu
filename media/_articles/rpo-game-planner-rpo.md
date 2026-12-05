@@ -20,6 +20,15 @@ related: ["rpo-game-planner-boshuudan", "rpo-game-planner-scout", "rpo-game-plan
 
 一方で、プランナーの作品資料の評価は、自社のタイトルの作り方を知っている人でないと難しいものです。企画書の見た目が整っていても、仕様に落とし込む力が足りないこともあれば、見た目は素朴でも、遊びの仕組みを筋道立てて考える力が見える資料もあります。代行に出すかどうかは、整理の手間と評価の質をどう両立させるかの問題です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ゲームプランナーの採用で、代行に出すか迷う理由</strong><span>ゲームプランナーの採用を外に出したいという相談の多くは、応募の数の多さから来ています。</span></li>
+    <li><strong>プランナーの仕事を、担当領域で分ける</strong><span>代行に出す範囲を決める前に、採用するプランナーがどの領域を担うのかを決めておきます。</span></li>
+    <li><strong>工程ごとの線引き</strong><span>担当領域が決まったら、工程ごとに線を引きます。</span></li>
+  </ul>
+</figure>
+
 ## プランナーの仕事を、担当領域で分ける
 
 代行に出す範囲を決める前に、採用するプランナーがどの領域を担うのかを決めておきます。プランナーと一口に言っても、担う領域によって求める経験と、見るべき作品資料が違います。

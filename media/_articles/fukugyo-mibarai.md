@@ -28,6 +28,15 @@ related: ["fukugyo-choka-kadou", "fukugyo-koushin", "fukugyo-mitsumori", "fukugy
 
 どの段階かを、感情ではなく事実で判断します。「二週間待った」「予定日が二回過ぎた」「連絡が三回無視された」。事実で段階を決めれば、次の対応が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>未払いの段階分け</strong><span>未払いは、状況によって段階が違います。</span></li>
+    <li><strong>段階一：確認</strong><span>支払いサイトの確認で書いた最初の対応です。</span></li>
+    <li><strong>段階二：書面での催告</strong><span>予定日を過ぎても入金が無い、予定日が示されない、「もう少し待って」が続く。</span></li>
+  </ul>
+</figure>
+
 ## 段階一：確認
 
 支払日を過ぎたら、まず確認します。[支払いサイトの確認](/media/fukugyo-shiharai-site/)で書いた最初の対応です。

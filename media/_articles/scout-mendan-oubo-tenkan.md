@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「面談の後に候補者が動くために必要なものが渡っていない」ことです。渡せば、動きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>転換率が上がらない構造</strong><span>面談の後で候補者が止まるのは、次の構造で起きます。</span></li>
+    <li><strong>転換率の定義と段階</strong><span>面談から応募までを、段階に分けます。</span></li>
+    <li><strong>五つの設計</strong><span>五つの要点は、「面談で判断の材料を渡し、面談後に入り口を軽くする」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 転換率の定義と段階
 
 面談から応募までを、段階に分けます。

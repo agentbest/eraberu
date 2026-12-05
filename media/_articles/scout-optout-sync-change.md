@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 変更日・変更の理由・今動いている案件の扱い・問い合わせ先を一画面にまとめます。「停止の意思表示と該当する送信範囲」を参照し、旧ルールを使う例外の終了日も書きます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜手順の切り替え</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>変更前に確認</strong><span>停止の意思表示と該当する送信範囲</span></li>
+    <li><strong>担当が変える作業</strong><span>運用ルールに沿って停止を記録し配信対象を更新する</span></li>
+    <li><strong>切り替え後の確認</strong><span>配信直前に停止対象を検索できる</span></li>
+  </ol>
+</figure>
+
 ## 受け取る相手に必要な行動を伝える
 
 担当者向けの連絡には「運用ルールに沿って停止を記録し配信対象を更新する」と、いつから行うかを入れます。影響を受ける人が複数いる場合は、誰が受領確認し、誰が実際に変更するかを表にします。

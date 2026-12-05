@@ -42,6 +42,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 最後の問いは、実際に内製する意思があるかどうかとは別に、「続けられる状態か」を問うものです。続けられるなら、任せているだけです。続けられないなら、依存しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依存の見分け方</strong><span>任せている状態と、依存している状態は、契約を切る場面を想像すると分かります。</span></li>
+    <li><strong>何が代行側に溜まるか</strong><span>依存は、次のものが代行側に溜まることで起きます。</span></li>
+    <li><strong>社内に残すべき資産の四つ</strong><span>依存を避けるために、次の四つを社内に残す運用にします。</span></li>
+  </ul>
+</figure>
+
 ## 何が代行側に溜まるか
 
 依存は、次のものが代行側に溜まることで起きます。

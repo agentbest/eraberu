@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 このうち、給与以外の情報が薄い求人票が多いため、ここを具体的に書くだけで、ほかの求人票との違いが出ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事の中身は「扱う車」と「一台のどこまで」で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>扱う車</strong><span>自動車全般 ／ 国産の乗用車が中心、ハイブリッド車の入庫も増えている</span></li>
+    <li><strong>作業の範囲</strong><span>車検・点検・修理 ／ 車検の整備と一般修理を担当、板金塗装は協力工場へ出す</span></li>
+    <li><strong>一台の担当</strong><span>チームで対応 ／ 一台を受け付けから引き渡しまで一人で担当、検査は検査員が行う</span></li>
+    <li><strong>入社後の役割</strong><span>経験に応じて ／ 最初の時期は先輩と組んで点検から、慣れたら車検を一人で担当</span></li>
+  </ul>
+</figure>
+
 ## 仕事の中身は「扱う車」と「一台のどこまで」で書く
 
 仕事の中身を書くときは、まず扱う車の範囲を書きます。「国産車全般、うち軽自動車とミニバンが多い」「トラックの整備が中心」「輸入車も一部扱う」のように書けば、候補者は自分の経験と重なるかを判断できます。

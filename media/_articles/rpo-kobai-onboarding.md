@@ -22,6 +22,15 @@ related: ["rpo-kobai-agent", "rpo-kobai-casual", "rpo-kobai-kyujin", "rpo-kobai-
 
 三つ目は、権限が整っていないことです。発注の入力、見積もりの依頼、承認の申請といったシステムの権限が入社後に申請されると、使えるまでの間、仕事が止まります。いずれも、採用の段階で決めておけば防げるものです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決めておく三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>引き継ぐ品目と取引先</strong><span>最初に担当する品目、その取引先の一覧 ／ 購買の責任者</span></li>
+    <li><strong>取引先への紹介の段取り</strong><span>紹介の時期、同行する人、対面かオンラインか ／ 購買の責任者と前任者</span></li>
+    <li><strong>入社時の権限</strong><span>発注や見積もり依頼の範囲、承認の流れ、システムの権限 ／ 購買の責任者と情報システムの担当</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 最終面接の前後、内定を出す頃までに、購買の責任者と次の三つを決めておきます。

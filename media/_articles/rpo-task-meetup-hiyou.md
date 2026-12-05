@@ -50,6 +50,16 @@ serviceConfirm_leggenda: "開催形式と対象者、説明会代行の工程、
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工程に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企画</strong><span>誰に向けて、何を話すかを決める。登壇する社員を決める ／ 外部が案を出せる。内容は社内が決める</span></li>
+    <li><strong>集客</strong><span>告知の文面をつくり、SNSやイベントの告知サイト、スカウトで参加を呼びかける ／ 外部が担える</span></li>
+    <li><strong>当日の運営</strong><span>会場や配信の準備、進行、参加者の受け付け ／ 外部が担える。登壇は社員</span></li>
+    <li><strong>その後の連絡</strong><span>参加者にお礼を送り、関心の高い人をカジュアル面談などにつなぐ ／ 外部が担える。面談は社内</span></li>
+  </ul>
+</figure>
+
 ## 集客とその後の連絡に工数がかかる
 
 採用イベントの工数で大きいのは、**集客**と**その後の連絡**です。

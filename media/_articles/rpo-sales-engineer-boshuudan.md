@@ -39,6 +39,16 @@ related: ["rpo-sales-engineer-agent", "rpo-sales-engineer-casual", "rpo-sales-en
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す二番目：どこから来る人を対象にするか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>システム開発・インフラの技術者</strong><span>技術の理解、顧客の要件を聞いた経験 ／ 商談の進め方、提案書の作り方</span></li>
+    <li><strong>ITの営業</strong><span>商談の進め方、顧客との関係づくり ／ 製品の技術的な理解、デモの進め方</span></li>
+    <li><strong>導入支援・カスタマーサクセス</strong><span>製品を使う顧客の課題の理解 ／ 導入前の商談の場面での提案</span></li>
+    <li><strong>社内SE・情報システム部門</strong><span>製品を選ぶ側の目線 ／ 売る側に立った提案の組み立て</span></li>
+  </ul>
+</figure>
+
 ## 見直す二番目：どこから来る人を対象にするか
 
 原稿を直しても応募が少ない場合は、対象にする出身を見直します。セールスエンジニアは、経験者だけを探すと対象が限られます。セールスエンジニアの経験はなくても、近い仕事をしてきた人を対象に含めると、母集団が広がります。

@@ -49,6 +49,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜専門分野をどこまで一致させるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>テーマとほぼ同じ専門</strong><span>すぐに研究を前に進めたい、専門性の高いテーマ ／ 候補者は極めて少なく、採用までに時間がかかる</span></li>
+    <li><strong>近い分野の専門</strong><span>基礎は共通していて、テーマ特有の知識は入社後に補える ／ 候補者が増え、採用までの期間を短くしやすい</span></li>
+    <li><strong>研究の進め方の経験</strong><span>分野は違っても、研究を計画し進めた経験を重視する ／ 候補者は多いが、立ち上がりに時間がかかることがある</span></li>
+  </ul>
+</figure>
+
 ## 外部との研究の費用から逆算する
 
 研究開発の担当者が足りない会社では、研究の一部を外部に頼んでいることがあります。払える額の手がかりは、次の費用です。

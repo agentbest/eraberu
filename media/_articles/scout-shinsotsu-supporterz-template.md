@@ -56,6 +56,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 **つまり、技術の話が通じる相手です。**「成長できる環境」「風通しのいい社風」のような抽象語ではなく、**何を作っているか、どう作っているか**を書いたほうが届きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜冒頭三行の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一行目</strong><span>抽出条件に使った技術を名指しする ／ 「◯◯で個人開発をされていると拝見して、ご連絡しました」</span></li>
+    <li><strong>二行目</strong><span>自社の技術と接続する ／ 「弊社の△△も◯◯で書いていて、□□の部分を作り直しているところです」</span></li>
+    <li><strong>三行目</strong><span>差し出すものを一つ置く ／ 「その話ができるエンジニアと、一度30分話しませんか」</span></li>
+  </ul>
+</figure>
+
 ## 冒頭三行の型
 
 | 行 | 置くもの | 書き方 |

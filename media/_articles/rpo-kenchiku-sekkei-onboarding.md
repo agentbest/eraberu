@@ -39,6 +39,16 @@ related: ["rpo-kenchiku-sekkei-agent", "rpo-kenchiku-sekkei-casual", "rpo-kenchi
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社前に渡すもの、入社日に整えるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>標準の資料</strong><span>図面の決まり、詳細図の見本、確認の流れの一枚 ／ 入社前（渡せる範囲で）</span></li>
+    <li><strong>案件の資料</strong><span>最初に担当する案件の概要、これまでの図面、打ち合わせの記録 ／ 入社前または入社日</span></li>
+    <li><strong>ソフトと環境</strong><span>ソフトの利用の権限、設定、部品のデータ、ファイルの置き場所 ／ 入社日までに整える</span></li>
+    <li><strong>関係者の一覧</strong><span>社内の主任や他分野の担当、協力する構造や設備の事務所 ／ 入社日</span></li>
+  </ul>
+</figure>
+
 ## 入社前に渡すもの、入社日に整えるもの
 
 内定の承諾を受けた後、入社前に渡せるものと、入社日までに整えるものを分けて準備します。

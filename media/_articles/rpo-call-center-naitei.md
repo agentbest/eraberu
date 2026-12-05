@@ -54,6 +54,16 @@ serviceProfile: "process"
 
 研修の開始日までの間に、確認の連絡を入れることも大切です。開始日の少し前に、集合の場所と時間、持ち物を伝える連絡を入れ、迷いが出ていないかを確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜理由4：派遣やほかのセンターと比べて決め手がない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研修と一人立ちまでの支え</strong><span>研修の後も、先輩がそばで聞いてくれる期間があること</span></li>
+    <li><strong>困ったときの助け</strong><span>席の近くに相談役がいて、難しい電話は引き継げること</span></li>
+    <li><strong>シフトの組みやすさ</strong><span>希望の出し方と、急な休みへの対応の仕方</span></li>
+    <li><strong>続けた後の働き方</strong><span>在宅への移り方や、相談役やリーダーへの道筋</span></li>
+  </ul>
+</figure>
+
 ## 理由4：派遣やほかのセンターと比べて決め手がない
 
 候補者は、同じような条件の求人を比べています。時給や勤務の時間帯が近ければ、細かな違いで決めます。比べられやすい点と、伝え方の例を整理すると、次のようになります。

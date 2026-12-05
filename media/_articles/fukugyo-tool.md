@@ -26,6 +26,15 @@ related: ["fukugyo-kankyou", "fukugyo-chuui-kigyou", "fukugyo-kojin-jouhou", "fu
 
 分け方の要点は、「依頼側の情報は、依頼側の環境の中だけで扱う」ことです。応募者の履歴書を自分の端末にダウンロードしない、候補者の名前を自分のメモに書かない、依頼側のチャットの内容を自分のツールに転記しない。この線を守ると、副業を終えたときに自分の側に何も残らず、依頼側は安心して権限を渡せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側の環境で使う</strong><span>依頼側が用意し、権限をもらって使う ／ 採用媒体の管理画面、応募者管理の仕組み、依頼側のチャットと共有フォルダ ／ 応募者情報、社内情報はここから出さない</span></li>
+    <li><strong>自分の側で持つ</strong><span>自分が用意し、依頼側の情報を入れない ／ 稼働の記録、請求書の控え、契約書の控え、自分の型（文面の雛形など） ／ 依頼側の情報は入れない。入れるなら依頼側の環境に</span></li>
+    <li><strong>本業のものを使わない</strong><span>本業の端末、本業のアカウント、本業のツール ／ — ／ 副業に一切使わない。規定に触れる</span></li>
+  </ul>
+</figure>
+
 ## 六つの用途で何を用意するか
 
 用途ごとに、誰の環境で使うか、無ければどうするかを整理します。特定の製品名は挙げず、種類で書きます。

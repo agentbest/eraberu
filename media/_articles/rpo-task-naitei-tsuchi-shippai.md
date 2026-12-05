@@ -27,6 +27,16 @@ related: ["rpo-task-naitei-tsuchi-daikou", "rpo-task-naitei-tsuchi-hikitsugi", "
 
 この表から読み取ってほしいのは、書類の作成そのものの失敗は四つのうち一つにすぎないことです。残りの三つは、作成の前後の段取りで起きています。テンプレートを整えても失敗が減らないのは、このためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失敗は四つの場面で起きる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条件の確定</strong><span>現場・人事・経営で合意した金額が一つに決まっていない ／ 口頭で聞いた額と書面の額が違い、不信感を持つ</span></li>
+    <li><strong>書類の作成</strong><span>前の候補者の書類を複製し、名前や日付を直し忘れる ／ 他人の情報が届く。個人情報の扱いとしても問題になる</span></li>
+    <li><strong>確認</strong><span>作った人が自分で見直すだけで終わる ／ 試用期間や勤務地などの細かな違いが残る</span></li>
+    <li><strong>送付と回収</strong><span>承諾の期限や返送の方法が書かれていない、送った版が分からない ／ いつまでに何をすればよいか迷い、判断が遅れる</span></li>
+  </ul>
+</figure>
+
 ## 条件の確定で起きる失敗
 
 最も影響が大きいのは、条件が一つに決まらないまま書類を作り始めることです。面接の最終段階で、現場の責任者が候補者に「この額で考えています」と伝え、その後に経営との調整で額が変わる、ということがあります。書類を作る担当者は、どの額が最新かを知らされず、古い額で作ってしまいます。

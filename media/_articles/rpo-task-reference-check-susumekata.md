@@ -38,6 +38,15 @@ serviceConfirm_herptrust: "質問と回答者条件の設定、回答依頼・�
 
 手順の要点は、一から五が「候補者に説明できる状態を作る」ことで、六と七が「集める型」であることです。多くの会社は六と七から始めて、一から五が無いまま聞き取りをしています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：目的を一つに決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経歴の事実の確認</strong><span>前職の上司か人事 ／ 在籍期間、役職、担当業務が経歴書のとおりか</span></li>
+    <li><strong>働きぶりの傾向を面接の補足として知る</strong><span>前職の上司と同僚 ／ 場面ごとの行動。強みと課題</span></li>
+    <li><strong>管理職としての振る舞いを知る</strong><span>前職の部下と上司 ／ チームでの決め方、部下への接し方、困難時の対応</span></li>
+  </ul>
+</figure>
+
 ## 手順一：目的を一つに決める
 
 リファレンスチェックで何を知りたいかを、一つに決めます。目的で聞く相手と項目が変わります。

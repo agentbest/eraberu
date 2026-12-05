@@ -52,6 +52,16 @@ related: ["fukugyo-skill-jinin-keikaku", "fukugyo-skill-agent-brief", "fukugyo-s
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜想定の日数は過去の記録から</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側の過去の記録がある</strong><span>同じ役割か近い役割の、段階ごとの日数の合計。一件ずつ並べ、長いものと短いものを見る</span></li>
+    <li><strong>記録が少ない</strong><span>一件でもあれば、その一件を仮に置き、「一件の実績」と明記</span></li>
+    <li><strong>記録が無い</strong><span>段階ごとに、日程の枠と確定の速さから仮の日数を置き、「仮」と明記。今期の記録で来期に直す</span></li>
+    <li><strong>やらないこと</strong><span>「一般に採用には〇か月」と外部の数値を置く。依頼側の段階と経路に合わない</span></li>
+  </ul>
+</figure>
+
 ## 想定の日数は過去の記録から
 
 | 出し方 | 中身 |

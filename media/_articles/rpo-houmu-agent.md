@@ -20,6 +20,15 @@ related: ["rpo-houmu-casual", "rpo-houmu-hiyou", "rpo-houmu-kyujin", "rpo-houmu-
 
 もう一つは、求人票の条件の書き方です。弁護士の資格や英語の力を条件に挙げると、紹介会社の担当者はそれを最優先の条件と受け取ります。会社にとっては「あれば望ましい」程度の条件でも、求人票の書き方によっては必須の条件のように伝わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>法務の推薦が目立つ条件に引っ張られる理由</strong><span>法務の推薦が目立つ条件に引っ張られる理由は、二つあります。</span></li>
+    <li><strong>紹介会社に渡す情報</strong><span>推薦のずれを減らすため、求人票に加えて、紹介会社に渡す情報を整理します。</span></li>
+    <li><strong>推薦の書類に書いてほしいこと</strong><span>紹介会社には、推薦の書類に次のことを書いてもらうようお願いします。</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に渡す情報
 
 推薦のずれを減らすため、求人票に加えて、紹介会社に渡す情報を整理します。次の表は、渡す項目と伝え方の例です。

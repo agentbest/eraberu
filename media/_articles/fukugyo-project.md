@@ -30,6 +30,15 @@ related: ["fukugyo-account-kanri", "fukugyo-ai-bunmen", "fukugyo-ai-katsuyou", "
 
 利点の要点は、「依頼側の担当者が社内で説明できる」ことです。担当者は、外部に頼んでいることを上長に説明する立場にあり、「毎月お願いしている」では、上長に「何のために」と聞かれます。「〇月までに〇〇を整える」と言えれば、上長は目的と期限で判断でき、予算も続きます。担当者の社内での立場は[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プロジェクトとして組む利点</strong><span>「毎月同じことを回す」形と、プロジェクトとして組む形で、依頼側と自分にとって何が変わるかを見ます。</span></li>
+    <li><strong>五つの要素の決め方</strong><span>プロジェクトの五つの要素を、副業の案件に合わせて決めます。</span></li>
+    <li><strong>依頼側との合意の形</strong><span>五つの要素は、自分の中で決めるだけでなく、依頼側と合意し、一枚にして共有します。</span></li>
+  </ul>
+</figure>
+
 ## 五つの要素の決め方
 
 プロジェクトの五つの要素を、副業の案件に合わせて決めます。一枚に収まる大きさにします。

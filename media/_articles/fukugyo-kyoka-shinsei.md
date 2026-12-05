@@ -28,6 +28,15 @@ related: ["fukugyo-fukugyo-kinshi", "fukugyo-kougyou-hishi", "fukugyo-riekisouha
 
 申請は、この四つに対して、「起きない」と示すものです。「副業をしたい理由」を長く書くより、四つの懸念への答えを短く書くほうが、通ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社が見ている四つの懸念</strong><span>会社が副業の申請を見るとき、見ているのは、副業の中身の面白さや、本人の意欲ではありません。</span></li>
+    <li><strong>申請の前に確認すること</strong><span>申請を出す前に、確認しておくことがあります。</span></li>
+    <li><strong>申請に書く項目</strong><span>申請の様式が指定されていれば、それに従います。</span></li>
+  </ul>
+</figure>
+
 ## 申請の前に確認すること
 
 申請を出す前に、確認しておくことがあります。

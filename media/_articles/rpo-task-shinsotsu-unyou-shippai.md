@@ -29,6 +29,15 @@ serviceProfile: "newgrad"
 | 選考 | 連絡が遅れる | 選考の途中で辞退が増える |
 | 内定後 | フォローの担当と内容が決まっていない | 入社の直前に辞退が出る |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗は四つの時期に分けて見る</strong><span>新卒採用の一年は、準備の時期、母集団をつくる時期、選考の時期、内定後の時期の四つに分けられます。</span></li>
+    <li><strong>準備の時期の失敗</strong><span>最も影響が大きいのは、採用の基準を決めずに始める失敗です。</span></li>
+    <li><strong>母集団づくりと選考の時期の失敗</strong><span>母集団づくりの時期には、エントリーの数だけを追う失敗がよく見られます。</span></li>
+  </ul>
+</figure>
+
 ## 準備の時期の失敗
 
 最も影響が大きいのは、採用の基準を決めずに始める失敗です。新卒採用では、職歴で判断できないため、何を見て合否を決めるかを言葉にしておかないと、面接官ごとに見るところが違ってきます。前の年の基準をそのまま使う場合でも、配属の予定や事業の方針が変わっていないかを確かめておく必要があります。

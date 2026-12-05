@@ -48,6 +48,15 @@ serviceCheckedAt: "2026-11-22"
 
 仕事に必要な能力と、資格・配置等の専門確認は分けます。厚生労働省の公正採用選考の案内は、応募者の適性・能力に基づく基準を基本としています。過去の勤務先や施設種別、家庭状況等から適性や勤務希望を一律に推測せず、今回の業務で何を確認するかを明確にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施設種別に加え、実際の仕事と勤務条件を共有する</strong><span>病院・病棟・クリニック・訪問看護等の名称だけで、仕事内容や必要な経験は決まりません。</span></li>
+    <li><strong>実行と判断の担当を工程ごとに決める</strong><span>この表は、各社が全作業に対応することを意味しません。</span></li>
+    <li><strong>教育・面談・見学は、現場の実行条件を確認する</strong><span>受け入れの計画には、指導者、時間、内容、習熟の確認、初めに任せる業務を含めます。</span></li>
+  </ul>
+</figure>
+
 ## 実行と判断の担当を工程ごとに決める
 
 | 工程 | 外部へ相談する作業の例 | 確認・承認すること |

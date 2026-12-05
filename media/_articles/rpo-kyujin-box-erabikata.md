@@ -43,6 +43,15 @@ serviceConfirm_helpyou: "応募を受ける管理環境と権限、連絡・日�
 
 連携方式の選択は、自社のサイト構成とWeb担当の体制で決まります。クローリング連携は準備が少ない代わりに、サイト改修で配信が止まる恐れがあります。XMLフィード連携は仕様に合わせた準備が必要です。運用方法は、代行先に求める技能に直結します。手動運用を選ぶなら入札の調整を任せることになります。契約の条項として範囲を書く形は[スカウト代行として任せられる範囲](/media/scout-kyujin-box-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選ぶ前に決める二つ</strong><span>連携方式の選択は、自社のサイト構成とWeb担当の体制で決まります。</span></li>
+    <li><strong>代行先を見る軸</strong><span>手動運用では25円から1000円の範囲で1円単位の設定ができるとされています。</span></li>
+    <li><strong>見積もりで確認する項目</strong><span>連携方式（クローリングかXMLフィードか）と、必要な準備</span></li>
+  </ul>
+</figure>
+
 ## 代行先を見る軸
 
 見るのは三つです。

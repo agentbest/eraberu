@@ -44,6 +44,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 確認の質問は単純です。「この見積もりで、定例会と報告書の作成は稼働に含まれますか」。含まれないと答えるなら、それらにかかる時間は別に発生するのか、無償で行われるのかを聞きます。無償なら、その分の負担がどこかに寄っていることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一つめ：稼働に数えない範囲が広くないか</strong><span>見かけの単価を下げる最も簡単な方法は、稼働に数える範囲を狭くすることです。</span></li>
+    <li><strong>二つめ：担当者の掛け持ち社数と経験</strong><span>一人が多くの会社を持てば、一社あたりの原価は下がります。</span></li>
+    <li><strong>三つめ：範囲外と追加費用の設計</strong><span>三つめは、基本の範囲を狭く見積もり、実際には追加が発生する設計になっていないかです。</span></li>
+  </ul>
+</figure>
+
 ## 二つめ：担当者の掛け持ち社数と経験
 
 原価に直結するのが担当者です。

@@ -28,6 +28,15 @@ related: ["scout-hotel-staff-bunmen", "scout-hotel-staff-henshin-go", "scout-bac
 
 言葉は、一つだけでは取りこぼしが出るため、似た意味の言葉を組み合わせます。媒体によって検索できる項目や言葉の扱いが違うため、試しに検索して出てくる人の経歴を見ながら、言葉を足したり外したりします。スカウトが向く部門と向きにくい部門の考え方は[ホテルスタッフ向けスカウト文面の型](/media/rpo-hotel-staff-scout/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜部門ごとに探す言葉を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フロント・予約</strong><span>フロント、受付、窓口、予約、案内 ／ 手続きを伴う接客、電話での対応</span></li>
+    <li><strong>レストラン・宴会</strong><span>ホール、配膳、宴会、婚礼、接客 ／ 繁忙時の接客、チームでの動き</span></li>
+    <li><strong>客室</strong><span>清掃、客室、ハウスキーピング、ベッドメイク ／ 手順の決まった作業、時間内の段取り</span></li>
+  </ul>
+</figure>
+
 ## 通える範囲と勤務の希望で絞る
 
 探す言葉を決めたら、次に通える範囲で絞ります。ホテルの仕事は早朝や深夜の勤務があることが多く、公共交通機関が動いていない時間に通う必要がある場合もあります。そのため、地図の上で近いだけでなく、勤務の時間帯に通えるかを考えて範囲を決めます。寮や住まいの支援があるなら、範囲を広げることもできます。

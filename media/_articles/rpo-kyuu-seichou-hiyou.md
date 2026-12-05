@@ -49,6 +49,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>この段階の採用の体制</strong><span>急成長フェーズでは、採用の件数が短い期間で大きく増えます。</span></li>
+    <li><strong>採用の遅れで失う売上から上限を置く</strong><span>1. 人が足りずに失っている売上を出す：断っている仕事、納期を延ばしている仕事、営業を止めている地域などから、月ごとに失っている売上の見込みを出す</span></li>
+    <li><strong>受け入れる側の体制を同時に整える</strong><span>急成長フェーズでは、採用と並行して、入社した人を受け入れる体制を整える必要があります。</span></li>
+  </ul>
+</figure>
+
 ## 採用の遅れで失う売上から上限を置く
 
 上限は、次の手順で出せます。

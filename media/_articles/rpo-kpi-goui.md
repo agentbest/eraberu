@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象媒体と工程、数値の定義、対応と承�
 
 **この五つを共有してから指標を決めると、現実的な数字になります**。共有せずに決めると、代行側は一般的な水準で答えることになり、後で合わなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>前提を共有する</strong><span>過去の応募数、採用数、選考の通過率。</span></li>
+    <li><strong>誰と合意するか</strong><span>営業だけと決めた指標は、実務者に引き継がれないことがあります。</span></li>
+    <li><strong>指標を選ぶ</strong><span>送信件数、返信率、一次連絡までの時間、日程調整の所要日数。</span></li>
+  </ul>
+</figure>
+
 ## 誰と合意するか
 
 **実務を担う担当者と合意する**。営業だけと決めた指標は、実務者に引き継がれないことがあります。**実際に動く人が納得しているかが重要です**。

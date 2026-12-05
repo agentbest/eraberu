@@ -105,6 +105,15 @@ related: ["fukugyo-2kenme", "fukugyo-1nenme", "fukugyo-anken-sagashi", "fukugyo-
 
 兆候の要点は、「既存の案件の数が動かなくなった」ことが最も重い兆候だという点です。数が動かないと、区切りで示せず、既存の案件が続かなくなります。増やした案件より、既存の案件を先に守ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜減らす判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>時間</strong><span>枠の合計が守れず、休息が無い。本業の繁忙期が長引く ／ 区切りで、一つを型を残して終える。時間を減らす相談</span></li>
+    <li><strong>型</strong><span>どの案件も型が渡らず、自分がいないと止まる ／ 一つに集中して型を渡し、残りは区切りで整理</span></li>
+    <li><strong>依頼側</strong><span>一つの依頼側の採用が縮んだ。支払いが遅れ続ける。範囲が広がり続ける ／ その案件を区切りで終える。継続してもらうために</span></li>
+  </ul>
+</figure>
+
 ## 減らす判断
 
 増やすだけでなく、減らす判断も、同じ三つの信号で行います。

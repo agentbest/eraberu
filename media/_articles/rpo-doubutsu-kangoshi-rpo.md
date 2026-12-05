@@ -22,6 +22,15 @@ related: ["rpo-doubutsu-kangoshi-boshuudan", "rpo-doubutsu-kangoshi-scout", "rpo
 
 採用しても早く辞める状態が続いているなら、代行の前に、辞めた人がどこで食い違いを感じたかを振り返ります。夜間や休日の勤務、担う業務の範囲、教える体制など、採用の段階で伝えていなかったことが見つかれば、それを伝える仕組みを先に作ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>代行を考える前に、採用で詰まっている場所を確かめる</strong><span>代行に出すかを決める前に、採用のどこで詰まっているかを確かめます。</span></li>
+    <li><strong>工程ごとに、任せられる範囲と残す判断を分ける</strong><span>動物看護師の採用を工程に分けると、外部に任せやすい作業と、病院に残したほうがよい判断が見えてきます。</span></li>
+    <li><strong>見学の設計は病院が持つ</strong><span>動物看護師の採用では、見学が大きな意味を持ちます。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、任せられる範囲と残す判断を分ける
 
 動物看護師の採用を工程に分けると、外部に任せやすい作業と、病院に残したほうがよい判断が見えてきます。

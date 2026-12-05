@@ -59,6 +59,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 種類の要点は、「別の役割で送る」と「時期をまたいで送る」は、意図してやるなら重複ではないことです。意図しているかどうかを、記録で区別します。「何通目か」と「意図した再送か」の列があれば、区別できます。時間を空けた再送の考え方は[時間を空けて再送するときの書き方](/media/scout-kikan-aketa/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜防ぐ四つの仕組み</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一つの表</strong><span>人事も代行も、全名義、全媒体の送信を、一つの表に書く。媒体の画面は表の代わりにならない ／ 場所ごとに記録が分かれ、照合できない</span></li>
+    <li><strong>送る前の照合</strong><span>送る候補者の一覧を作ったら、送る前に表と突き合わせる。過去に送った人、返信があった人、連絡不要の人を除く ／ 表があっても見なければ重複する</span></li>
+    <li><strong>当日の記録</strong><span>送った当日に表に書く。送信のたびに一行 ／ 記録の遅れの間に、別の人が送る</span></li>
+    <li><strong>一意の識別</strong><span>媒体をまたいで同じ人だと分かる識別子を持つ。媒体のIDを併記し、表示名や経歴の特徴で補う ／ 媒体をまたいだ重複に気づけない</span></li>
+  </ul>
+</figure>
+
 ## 防ぐ四つの仕組み
 
 重複を止める仕組みは、四つです。四つとも要ります。

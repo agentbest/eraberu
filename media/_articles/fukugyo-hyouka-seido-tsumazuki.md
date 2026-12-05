@@ -43,6 +43,16 @@ related: ["fukugyo-hyouka-seido-fukugyo", "fukugyo-hyouka-seido-hajimekata", "fu
 
 自分ができるのは、評価の結果を処遇に結び付ける考え方の選択肢を整理し、会社が選んだ考え方を、専門家が規程に落とし込みやすい形にまとめて渡すところまでです。新しい結び付け方で、評価の結果によって以前より給与が下がる社員が出る場合、その扱いは法令の判断が絡むため、会社に専門家の確認を勧めます。個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜不服の扱いの部品：個別の評価に関わってしまう</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>評価項目</strong><span>聞き取りと、会社の言葉での項目案 ／ 項目の決定</span></li>
+    <li><strong>評価の手順</strong><span>評価表、基準の説明、手引き（含める場合） ／ 評価の実施、評価者研修を頼むかの判断</span></li>
+    <li><strong>結果の使い方</strong><span>処遇との結び付け方の選択肢、整理した資料 ／ 結び付け方の決定、賃金規程への反映は専門家</span></li>
+    <li><strong>不服の扱い</strong><span>受け付けから回答までの流れの設計 ／ 個別の評価の判断と回答</span></li>
+  </ul>
+</figure>
+
 ## 不服の扱いの部品：個別の評価に関わってしまう
 
 制度を作った人は、評価の調整の会議で意見を求められたり、評価に納得しない社員の相談を受けたりすることがあります。特定の社員の評価について外部の人が意見を言うと、その意見が評価を左右したように見え、社員からも管理職からも信頼を失うおそれがあります。

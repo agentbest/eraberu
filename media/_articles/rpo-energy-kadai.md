@@ -55,6 +55,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に、困っている結果と対象を具体化する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募に至らない</strong><span>掲載・到達、問い合わせと応募、経路 ／ 全員が資格や勤務地を理由に見送った</span></li>
+    <li><strong>選考が滞る</strong><span>連絡・面接・承認の日付、未対応と理由 ／ 日数が長いことだけが辞退の原因</span></li>
+    <li><strong>必要時期に間に合わない</strong><span>案件計画、募集・承諾・入社の予定と実績 ／ 募集を早めれば必要人数を確保できる</span></li>
+    <li><strong>入社後に離れる</strong><span>配属と教育、面談、確認できた事情 ／ 技術は保安、営業は目標が原因</span></li>
+  </ul>
+</figure>
+
 ## 設備・職務と要件の関係を確認する
 
 技術職では、担当設備、実際の作業と責任範囲、必要な技能と確認方法を整理します。資格名や経験年数だけで今回の役割への適合を決めず、経歴から確認できることと専門評価が必要なことを分けます。

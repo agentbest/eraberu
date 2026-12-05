@@ -47,6 +47,15 @@ serviceConfirm_helpyou: "手配・資料・連絡・記録の範囲、上司面�
 
 八つのうち、三の教えること、四の話すこと、七、六と八の判断は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「設計して回す」と「教えて関係を作る」を分ける</strong><span>入社後のオンボーディングを工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「仕事を教える」が会社の側にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、入社後の計画が無く、配属先に任せきりで、部署によって定着が違うときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

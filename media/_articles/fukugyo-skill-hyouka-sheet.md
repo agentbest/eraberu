@@ -70,6 +70,16 @@ related: ["fukugyo-skill-kouzou-mensetsu", "fukugyo-skill-mensetsu-sekkei", "fuk
 
 面接の直後に五分で書く時間を、日程の枠に含めます。時間が経つと事実が印象に変わります。枠の預かり方は[日程調整を速くする](/media/fukugyo-skill-nittei/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決める人が読む一枚への集約</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者×観点の表</strong><span>各段の三択を横に並べる。「通さない」に色を付ける</span></li>
+    <li><strong>事実の抜粋</strong><span>「迷う」と「通さない」の観点だけ、事実の欄を添える</span></li>
+    <li><strong>候補者の迷い</strong><span>各段で出た質問と迷いをまとめる。最終の面接官が答える材料</span></li>
+    <li><strong>判断が割れた観点</strong><span>面接官ごとの事実と判断を並べる。担当者は並べるまで。決めるのは決める人</span></li>
+  </ul>
+</figure>
+
 ## 決める人が読む一枚への集約
 
 | 集約の形 | 中身 |

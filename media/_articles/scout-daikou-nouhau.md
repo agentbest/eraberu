@@ -57,6 +57,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四つのうち、二番目と三番目がスカウト特有です**。**そして、記録されていないことが多い**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>残すもの</strong><span>使っている検索条件（条件の内容を文書で）</span></li>
+    <li><strong>条件の設計意図が最も重要</strong><span>条件そのものは、管理画面を見れば分かります。</span></li>
+    <li><strong>文面の反応の記録</strong><span>どの文面が、どのくらい反応があったか。</span></li>
+  </ul>
+</figure>
+
 ## 条件の設計意図が最も重要
 
 **条件そのものは、管理画面を見れば分かります**。**ところが、なぜその条件にしたかは記録されません**。

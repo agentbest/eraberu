@@ -30,6 +30,16 @@ serviceProfile: "scout"
 
 ただ、すべての候補者に店舗訪問を勧める必要はありません。オンライン面談で関心が深まった人、雰囲気を見てから決めたいと話した人に絞ると、店舗と候補者の手間が釣り合います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信から選考までの流れを組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の返事</strong><span>返信へのお礼、質問への答え、面談の日程の提案 ／ 面談の日程が決まる</span></li>
+    <li><strong>オンライン面談</strong><span>営業の種類と報酬の決まり方、働き方の説明、候補者の関心を聞く ／ 店舗を見てみたいと関心が深まる</span></li>
+    <li><strong>店舗訪問</strong><span>店舗の雰囲気を見てもらい、現場の営業担当と話す ／ 応募の意思が固まる</span></li>
+    <li><strong>選考</strong><span>書類、面接、条件の説明 ／ 内定</span></li>
+  </ul>
+</figure>
+
 ## 報酬と働き方の質問には、決まり方で答える
 
 不動産営業からの返信には、報酬と働き方についての質問がよく含まれます。「歩合はどう計算されますか」「固定給はどのくらいですか」「休みは何曜日ですか」「自分で顧客を探す営業はありますか」といった質問です。

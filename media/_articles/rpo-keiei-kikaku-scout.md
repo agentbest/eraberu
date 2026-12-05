@@ -43,6 +43,15 @@ serviceCheckedAt: "2026-11-22"
 
 副業・業務委託の希望がある場合も、雇用とは契約や役割を分けて検討します。正社員への移行を当然の前提にせず、今回提供できる働き方と本人の希望を確認してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>対象は、肩書や出身より必要な能力から考える</strong><span>最初に、中期計画、予算管理、事業企画、経営会議、M&amp;A等のうち、担当業務と優先順位を整理します。</span></li>
+    <li><strong>文面に必要な情報を、確認済みの内容でそろえる</strong><span>経営者の発言を引用するなら、本人の確認と公開承認を取ります。</span></li>
+    <li><strong>文面例：計画・予算管理の経験へ声をかける</strong><span>送信時は仕事内容と条件を実態に置き換え、利用する媒体で必要な求人情報もそろえます。</span></li>
+  </ul>
+</figure>
+
 ## 文面に必要な情報を、確認済みの内容でそろえる
 
 | 項目 | 書く前の確認 |

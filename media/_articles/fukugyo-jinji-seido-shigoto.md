@@ -31,6 +31,15 @@ related: ["fukugyo-jinji-seido-fukugyo", "fukugyo-jinji-seido-hajimekata", "fuku
 
 止まりやすいのは、「まず制度の案を見せてほしい」で始めるときです。現状の整理の前に案を出すと、他社の制度を写した案になり、その会社に合いません。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、丸投げの見分け方は[丸投げ案件をどう扱うか](/media/fukugyo-marunage/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜現状の整理：処遇の実態、声、困りごと、課題の一覧</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>管理職の声（評価で困ること、部下に説明できないこと、他の管理職との差）</strong><span>管理職の時間（別々に） ／ 一緒に聞いて本音が出ない</span></li>
+    <li><strong>社員の声（何が評価されていると感じるか、納得していないこと、知りたいこと）</strong><span>社員の時間（別々に、または匿名の形で） ／ 聞いた人が特定される形で共有する</span></li>
+    <li><strong>課題の一覧と優先の案（最初に直す一つを提案。決めるのは会社）</strong><span>優先の決定 ／ 自分で優先を決める</span></li>
+  </ul>
+</figure>
+
 ## 現状の整理：処遇の実態、声、困りごと、課題の一覧
 
 設計の前に、いまの処遇がどう決まっているかを見ます。制度が無い会社にも、実態としての「決まり方」はあります。

@@ -22,6 +22,16 @@ related: ["rpo-franchise-keikaku", "rpo-franchise-rpo", "rpo-franchise-scout", "
 
 それぞれについて、どの作業を任せていて、費用がどれくらいかかっているかを書き出します。本部の支援の中身や費用、使うかどうかの扱いはフランチャイズ契約やチェーンの決まりによって異なるため、自店の契約を確かめてください。本部の支援を使わないことが契約上どう扱われるかなど、解釈に迷う点は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に戻すのは応募への最初の連絡</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募への最初の連絡</strong><span>一番目 ／ オーナーまたは店長 ／ 連絡の手段と時間を決め、文面を用意する</span></li>
+    <li><strong>面接の実施と採否</strong><span>二番目 ／ 店長（重要な採用はオーナー） ／ 面接の型を用意して判断をそろえる</span></li>
+    <li><strong>求人の原稿の作成</strong><span>三番目 ／ オーナー ／ 本部の表記の決まりを確かめる</span></li>
+    <li><strong>求人の掲載と媒体の管理</strong><span>必要に応じて ／ オーナーまたは本部の支援 ／ 費用と手間を比べて決める</span></li>
+  </ul>
+</figure>
+
 ## 最初に戻すのは応募への最初の連絡
 
 内製化で最初に自店に戻すのは、応募への最初の連絡です。アルバイトやパートの応募者は、複数の店舗に同時に応募していることが多く、最初に連絡をくれた店舗の面接に進む傾向があります。外部や本部の窓口を経由すると、どうしても連絡までに時間がかかることがあります。

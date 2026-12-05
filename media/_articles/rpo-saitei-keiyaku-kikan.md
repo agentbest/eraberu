@@ -35,6 +35,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **成果が出るまでに時間がかかるため**。採用は、動き出してから結果が出るまでに工程が積み重なります。スカウトを送り、返信を待ち、面談を設定し、選考が進み、内定が出る。この一連が一巡するまでに、それなりの時間が必要です。**短い期間で切ると、施策の良し悪しではなく、単に一巡していないだけの状態で判断することになります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜発注側から見た妥当な長さ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日程調整・事務連絡などの定型業務</strong><span>成果が即日で見えるので、長い期間を置く理由は小さい</span></li>
+    <li><strong>スカウト運用</strong><span>送信から面談化までの一巡が見える長さは要る</span></li>
+    <li><strong>母集団形成から選考支援まで</strong><span>内定が出るまでの一巡を見込む長さ</span></li>
+    <li><strong>要件の整理・採用設計から</strong><span>設計してから運用に移るぶん、さらに時間がかかる</span></li>
+  </ul>
+</figure>
+
 ## 発注側から見た妥当な長さ
 
 期間の長さは、依頼する業務の性質で考えると判断しやすくなります。

@@ -29,6 +29,15 @@ related: ["fukugyo-burnout", "fukugyo-chiimu", "fukugyo-choki", "fukugyo-fukusuu
 
 変わることの要点は、「判断の基準が持てる」ことです。副業の判断は、本業の経験だけでは足りない部分があり、同じ立場の人の考え方を聞くことで、自分の基準ができます。単価や断り方の判断は、[最初の1件の価格の決め方](/media/fukugyo-shoninka/)や[断り方](/media/fukugyo-kotowaru/)に書いてありますが、自分の場合に当てはめるときに、同じ立場の人の話が効きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仲間に求める三つの役割</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相談できる相手</strong><span>単価、断り方、依頼側とのやり取りで迷ったときに、考え方を聞ける ／ 同じ立場で副業をしていて、自分より少し先を歩いている。依頼側の情報を聞き出さない</span></li>
+    <li><strong>案件を回し合える相手</strong><span>自分の範囲に合わない案件を紹介できる。逆に紹介してもらえる ／ 範囲が自分と少し違う。互いに紹介の礼儀を守る。紹介につなげる</span></li>
+    <li><strong>範囲と稼働を知り合っている相手</strong><span>複数人で受ける案件が来たとき、すぐに組める ／ 互いの範囲、稼働できる時間、得意な工程を知っている。チームで動くときの分担</span></li>
+  </ul>
+</figure>
+
 ## 仲間に求める三つの役割
 
 仲間は多いほどよいわけではなく、役割で考えると、数人で足ります。

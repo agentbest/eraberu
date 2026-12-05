@@ -43,6 +43,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **このうち一番と三番が、同じ範囲でも金額が倍ほど違う理由になります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜範囲が同じでも中身は違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウト運用</strong><span>検索条件の設計を含むか。返信対応は入るか</span></li>
+    <li><strong>応募者対応</strong><span>事務連絡だけか、書類の一次仕分けまでか</span></li>
+    <li><strong>日程調整</strong><span>候補者側だけか、面接官の予定確保まで含むか</span></li>
+    <li><strong>レポート</strong><span>集計だけか、次の打ち手の提案まで含むか</span></li>
+  </ul>
+</figure>
+
 ## 範囲が同じでも中身は違う
 
 差の発生源を見る前に、そもそも範囲が本当に同じかを確認します。同じ言葉を使っていても、指している中身が違うことがあります。

@@ -31,6 +31,16 @@ serviceProfile: "operations"
 
 面談に出る人には、この三つを事前に伝えておきます。営業の現場の人は、普段の仕事で相手を見極める癖があるため、意識しないと面接の聞き方になりやすい傾向があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜誰が話すか：候補者の関心で選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>商材や顧客の具体的な姿</strong><span>現場で商談を担う営業 ／ 普段の商談の流れ、顧客の反応</span></li>
+    <li><strong>目標の置き方や評価</strong><span>営業チームの責任者 ／ 目標の決め方、評価の基準、キャリア</span></li>
+    <li><strong>会社の方向性や事業の伸び</strong><span>事業の責任者や役員 ／ 事業の今後、営業組織の役割</span></li>
+    <li><strong>働き方や職場の雰囲気</strong><span>年次の近い営業と人事 ／ 一日の過ごし方、チームの関わり方</span></li>
+  </ul>
+</figure>
+
 ## 誰が話すか：候補者の関心で選ぶ
 
 カジュアル面談に誰が出るかは、候補者が何に関心を持っているかで決めます。営業の候補者の関心は、事前のやりとりやスカウトへの返信の内容から、ある程度読み取れます。

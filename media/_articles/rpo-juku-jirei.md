@@ -53,6 +53,15 @@ related: ["rpo-juku-kadai", "rpo-juku-rpo", "rpo-juku-boshuudan", "rpo-juku-kyuj
 
 機能しにくいのは、日程の枠が決まっておらず、外部が日程を決めるたびに教室長に確認する場合です。確認の返事が遅れると、連絡を外部に任せた意味が薄れます。また、応募者から科目や勤務の条件について質問が来たときに、外部が答えられる範囲を決めておかないと、確認のやり取りが増えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの型で、機能する条件と機能しない条件を並べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>講習前の時期だけ</strong><span>講習前の講師不足 ／ 必要な科目と人数を事前にまとめ、研修から逆算して依頼する ／ 講習の直前に依頼し、研修が間に合わない</span></li>
+    <li><strong>通年</strong><span>時期ごとの欠員の繰り返し ／ 定期的に教室の状況を共有する場がある ／ 退職の予定などの共有が途切れる</span></li>
+    <li><strong>連絡だけ</strong><span>応募者への連絡の遅れ ／ 教室ごとの日程の枠と、答えてよい範囲を渡している ／ 日程を決めるたびに教室長に確認する</span></li>
+  </ul>
+</figure>
+
 ## 三つの型で、機能する条件と機能しない条件を並べる
 
 三つの型の機能する条件と機能しない条件を並べます。どの型を選ぶかは、塾がどの課題を直したいかと、どこまで情報を用意できるかで決まります。

@@ -20,6 +20,16 @@ related: ["fukugyo-hotel-jinji-fukugyo", "fukugyo-hotel-jinji-hajimekata", "fuku
 
 そのため、提案では経験を職場の名前ではなく、作業の言葉で書きます。「ホテルで人事をしていた」より、「忙しい時期から逆算して募集の時期を決め、入社から現場に立つまでの教える順番を組み立ててきた」と書くほうが、依頼主は自社の困りごとと結びつけやすくなります。提案の全体の考え方は[副業の提案の組み立て方](/media/fukugyo-teian/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜強みを季節と時期で提案する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>忙しい時期の数か月前</strong><span>毎年同じ時期に人が足りなくなる ／ 募集の時期と雇用の形を逆算した段取り表</span></li>
+    <li><strong>忙しい時期の直前</strong><span>新しく入った人を短い期間で現場に立てたい ／ 最初の期間の教える順番の一覧</span></li>
+    <li><strong>忙しい時期の後</strong><span>繁忙期に入った人が辞めてしまう、次も同じことが起きる ／ 振り返りの観点と、次の時期への引き継ぎの整理</span></li>
+    <li><strong>外国籍のスタッフを迎える前</strong><span>受け入れの準備が分からない ／ 受け入れの手順と説明資料の下書き</span></li>
+  </ul>
+</figure>
+
 ## 強みを季節と時期で提案する
 
 ホテル・観光業の人事の経験は、依頼主のどの時期に提案するかで、伝わり方が変わります。依頼主の忙しさの波を聞き、その波のどこにいるかに合わせて提案の中身を変えます。

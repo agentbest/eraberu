@@ -25,6 +25,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 採用人数は「見る指標」として残しますが、KPIにはしません。KPIは、採用人数の一つ手前の、動かせる数字に置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「採用人数」だけでは途中の判断ができない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>月の途中で進捗が分からない</strong><span>期末に「未達」と分かるだけ</span></li>
+    <li><strong>何を直せばよいか分からない</strong><span>応募を増やすのか、面接を速くするのか、判断できない</span></li>
+    <li><strong>担当者が動かせない</strong><span>採用人数は依頼側の最終の判断と候補者の意思で決まる</span></li>
+    <li><strong>未達の理由が「市場」になる</strong><span>直す場所が見つからない</span></li>
+  </ul>
+</figure>
+
 ## ファネルの一枚から選ぶ
 
 ファネルの一枚（段階×数・日数・理由）があれば、KPIの候補はそこにあります。一枚が無ければ、先に作ります。

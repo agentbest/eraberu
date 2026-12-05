@@ -20,6 +20,15 @@ related: ["rpo-busho-yuusen", "rpo-shanai-koubo", "rpo-tomeru-handan", "rpo-ukei
 
 再開を決めたら、まず止めた時点の記録を集めます。どの求人を、どの段階で止めたのか。選考中だった候補者には何と伝えたのか。紹介会社や媒体には何と連絡したのか。記録が残っていない場合は、当時の担当者に聞いて分かる範囲で埋めます。止めた時点の状態が分からないと、再開の連絡で候補者や紹介会社に食い違ったことを伝えてしまうおそれがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：再開でつまずくところ</strong><span>再開でつまずく場面は、大きく三つあります。</span></li>
+    <li><strong>原因の切り分け：止めた理由と、止めている間の変化</strong><span>再開の進め方は、止めた理由と、止めている間に何が変わったかで変わります。</span></li>
+    <li><strong>打ち手1：要件と選考の流れを今の組織で見直す</strong><span>再開する求人ごとに、配属先の責任者と一緒に、要件を見直します。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：止めた理由と、止めている間の変化
 
 再開の進め方は、止めた理由と、止めている間に何が変わったかで変わります。次の順番で確かめます。

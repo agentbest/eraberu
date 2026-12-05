@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「マーケティング全般」で探すときです。一覧が混ざり、文面も混ざります。決め方は[マーケターの採用要件の作り方](/media/rpo-marketer-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「領域」「段階」「予算」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域</strong><span>広告運用の経験者とコンテンツの経験者は、動かす数字も進め方も違う</span></li>
+    <li><strong>段階</strong><span>実行してきた人は「決める」に慣れておらず、決めてきた人は「実行だけ」に物足りなさを感じる</span></li>
+    <li><strong>予算</strong><span>大きな予算を配分してきた人は、予算が無い会社で工夫する動き方に慣れていないことがある。逆も</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組む
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（マーケター、マーケティング担当、広告運用、コンテンツマーケター、グロース、事業企画、販促）を入れるか、入れずにプロフィールの言葉で読みます。

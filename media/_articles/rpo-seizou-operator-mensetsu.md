@@ -20,6 +20,16 @@ related: ["rpo-seizou-operator-agent", "rpo-seizou-operator-casual", "rpo-seizou
 
 そのため、経歴書から読み取れる「経験」は、入社後の働きぶりを見通す材料としては弱いことが多くあります。代わりに見るべきなのは、働き方の条件に合意できるか、決まりを守って同じ作業を続けられるか、周りと声を掛け合って作業できるか、といった点です。これらは経歴書には書かれないため、面接で確かめる必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接の最初に働き方の条件を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>交替勤務・夜勤</strong><span>勤務の時間帯と切り替わりの周期を図で示す ／ 夜勤の週の生活の流れを聞く</span></li>
+    <li><strong>立ち仕事</strong><span>作業場の写真、一日の作業の流れ ／ 前の仕事で立ち仕事の経験があるか</span></li>
+    <li><strong>作業場の環境</strong><span>温度、音、服装の決まり ／ 気になる点があるかを聞く</span></li>
+    <li><strong>通勤</strong><span>通勤の手段、駐車場や送迎の有無 ／ 勤務の時間帯に通えるかを確かめる</span></li>
+  </ul>
+</figure>
+
 ## 面接の最初に働き方の条件を確かめる
 
 面接の最初に、働き方の条件を具体的に示します。交替勤務の形、夜勤の有無と頻度、立ち仕事か座り仕事か、作業場の温度や音、残業や休日の出勤の目安、通勤の手段。これらを言葉だけでなく、写真や図を使って示すと、応募者は自分の生活と照らし合わせやすくなります。

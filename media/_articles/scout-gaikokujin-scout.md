@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらは、国籍ではなく要件で選び、在留資格を早い段階で確認し、受け入れを設計することで、避けられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>外国籍候補者へのスカウトで起きること</strong><span>外国籍の候補者に声をかけるとき、次のことが起きます。</span></li>
+    <li><strong>国籍ではなく、要件で選ぶ</strong><span>対象の選定は、国籍ではなく、業務に必要な要件で行います。</span></li>
+    <li><strong>文面で示すこと</strong><span>外国籍の候補者を含めて送る文面では、次を示します。</span></li>
+  </ul>
+</figure>
+
 ## 国籍ではなく、要件で選ぶ
 
 対象の選定は、国籍ではなく、業務に必要な要件で行います。

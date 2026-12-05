@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時間の読める作業を選んで値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人の書き直し</strong><span>締め切りまでに自分の時間で進められる ／ 職種ごとの成果物として見積もる</span></li>
+    <li><strong>採用の手順や書式づくり</strong><span>自分の時間で進められる ／ 成果物として見積もる</span></li>
+    <li><strong>選考の数字の整理と報告</strong><span>決まった時期にまとめて進められる ／ 月の時間で見積もる</span></li>
+    <li><strong>面接の日程調整や応募者への連絡</strong><span>返事の速さが求められ、時間が読みにくい ／ 対応できる時間帯を依頼先と決めてから受ける</span></li>
+  </ul>
+</figure>
+
 ## 時間の読める作業を選んで値付けする
 
 この時期に受けやすいのは、時間が読めて、自分の都合で進められる作業です。

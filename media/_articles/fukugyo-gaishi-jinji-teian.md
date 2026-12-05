@@ -25,6 +25,14 @@ related: ["fukugyo-gaishi-jinji-fukugyo", "fukugyo-gaishi-jinji-hajimekata", "fu
 
 表から読み取ってほしいのは、日本の会社には「自社のやり方を壊さないこと」、外資系の日本拠点には「本社と日本の両方に説明できること」が求められている点です。提案書を書く前に、依頼主がどちらに当たるかを確かめ、書き方を変えます。同じ提案書を使い回すと、どちらの依頼主にも響きにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼主によって見ているものが違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日本の会社</strong><span>自社のやり方を壊さずに、仕事の中身を言葉にできるか ／ 求人や面接で、仕事の中身と求める成果を書く型を、自社に合う形で作る</span></li>
+    <li><strong>外資系の日本拠点</strong><span>本社の方針を、日本の採用の事情に合わせて回せるか ／ 本社への説明と、日本の候補者への伝え方の両方を整える</span></li>
+  </ul>
+</figure>
+
 ## 役割を言葉にする経験を、提案の強みに変える
 
 外資系の人事の経験の中心は、仕事の役割と求める成果を言葉にし、関係者と合意をとってきたことです。提案では、この経験を依頼主の困りごとに当てはめて書きます。

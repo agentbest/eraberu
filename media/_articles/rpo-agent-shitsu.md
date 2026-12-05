@@ -40,6 +40,15 @@ serviceConfirm_neo: "紹介会社の数、推薦の整理・結果連絡・日�
 
 「質が低い」と一括りにして紹介会社に伝えても、紹介会社は何を直せばよいか分かりません。分解して伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「質が低い」を分解する</strong><span>「質が低い」と感じる推薦は、原因が違います。</span></li>
+    <li><strong>質を測る記録の型</strong><span>推薦ごとに、落とした理由を分類して記録する。</span></li>
+    <li><strong>要件のずれを直す</strong><span>落とした理由に「要件の不足」が多い場合の直し方です。</span></li>
+  </ul>
+</figure>
+
 ## 質を測る記録の型
 
 感覚ではなく、記録で測ります。

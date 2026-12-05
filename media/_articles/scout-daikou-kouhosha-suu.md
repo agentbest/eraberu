@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 代行に「何名送れますか」と聞いたときの答えは、この五つのどこかを前提にしています。前提を聞かずに数だけを受け取ると、比較になりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「何名送れるか」に一つの答えが無い理由</strong><span>アプローチできる数は、五つの要素の掛け算で決まります。</span></li>
+    <li><strong>数は「必要数」から逆算する</strong><span>送れる上限から考えるのではなく、必要な面談数から逆算します。</span></li>
+    <li><strong>見積もりで聞くこと：数ではなく根拠</strong><span>代行の提案書には「月〇通」のような数字が書かれています。</span></li>
+  </ul>
+</figure>
+
 ## 数は「必要数」から逆算する
 
 送れる上限から考えるのではなく、必要な面談数から逆算します。

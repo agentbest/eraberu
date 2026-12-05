@@ -52,6 +52,16 @@ serviceProfile: "team"
 
 あわせて、更衣室や休憩の場所、道具の置き場、作業の記録の付け方も、初日に一緒に回りながら伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の数回：同行して、仕上がりの基準を見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>トイレの清掃</strong><span>終えた状態の写真と、見るべき点の一覧を一緒に見る ／ 本人が一人で仕上げた後に、一覧に沿って一緒に確かめる</span></li>
+    <li><strong>床の清掃</strong><span>汚れが残りやすい場所を、現場で指して伝える ／ 作業の後、残りやすい場所を本人に挙げてもらう</span></li>
+    <li><strong>備品の補充</strong><span>補充する量と、置き場の決まりを見せる ／ 補充の後に、置き場の写真と見比べる</span></li>
+    <li><strong>作業の記録</strong><span>記録の付け方を、実際の一日分で一緒に書く ／ 本人が書いた記録を、その日のうちに見る</span></li>
+  </ul>
+</figure>
+
 ## 最初の数回：同行して、仕上がりの基準を見せる
 
 初日の後、最初の数回の勤務は、教える人が同行して一緒に作業します。この期間に、作業の順番と仕上がりの基準を、実際の現場で見せながら伝えます。下の表は、清掃の作業ごとに、基準の伝え方と、身についたかの確かめ方を並べた例です。

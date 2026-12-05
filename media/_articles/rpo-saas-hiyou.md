@@ -51,6 +51,15 @@ SaaSの会社では、事業の段階によって、採用で求める人も人�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の採用構造：段階によって採用費のかけ方が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上げ</strong><span>少人数、幅広く動ける人 ／ 1人あたりに費用をかけてでも、少数を見極めて採る</span></li>
+    <li><strong>売上を伸ばす</strong><span>営業・CSなどをまとめて採る ／ 1人あたりを抑え、件数で費用を分散させる</span></li>
+    <li><strong>安定・拡大の仕組みづくり</strong><span>管理職・専門職を採る ／ 難しいポストに、絞って費用をかける</span></li>
+  </ul>
+</figure>
+
 ## 売上の計画から職種ごとの上限を置く
 
 SaaSの会社は、売上の計画と人員の計画がつながっていることが多く、採用費の上限も売上の計画から置けます。考え方は職種によって変わります。

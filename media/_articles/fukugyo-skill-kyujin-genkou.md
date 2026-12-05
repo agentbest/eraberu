@@ -95,6 +95,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼側に確認してもらう順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>いまうまくやっている人 ／ 直した「任せる仕事」「最初の三か月」が実態と合っているか</span></li>
+    <li><strong>二</strong><span>現場の責任者 ／ 必須の増減に問題が無いか</span></li>
+    <li><strong>三</strong><span>元の原稿を書いた人（分かる場合） ／ 変えた理由を伝え、残した箇所を示す。飛ばすと後で戻される</span></li>
+    <li><strong>四</strong><span>経営者・依頼側の決まりに従った確認 ／ 表現の可否。専門家の確認が要る表現があるか</span></li>
+  </ul>
+</figure>
+
 ## 依頼側に確認してもらう順番
 
 | 順 | 確認する人 | 確認すること |

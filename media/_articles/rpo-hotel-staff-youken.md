@@ -47,6 +47,15 @@ related: ["rpo-hotel-staff-boshuudan", "rpo-hotel-staff-rpo", "rpo-hotel-staff-s
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜語学の要件は「場面」と「程度」で決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決まった手続きの説明</strong><span>定型の言い回しで案内できる ／ 資料や道具で補えるなら歓迎</span></li>
+    <li><strong>館内や周辺の案内</strong><span>簡単な質問に答えられる ／ 周りの支えがあれば歓迎</span></li>
+    <li><strong>予定外の問い合わせや困りごと</strong><span>相手の話を聞き取り、対応を説明できる ／ 一人で対応する時間帯があれば必須を検討</span></li>
+  </ul>
+</figure>
+
 ## 語学の要件は「場面」と「程度」で決める
 
 ホテルの要件で最も迷いやすいのが語学です。「英語ができる方」と書くと、どの程度を求めているのかが分からず、語学に少し自信のある人は応募をためらい、得意な人は期待とのずれを心配します。

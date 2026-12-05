@@ -35,6 +35,15 @@ serviceConfirm_helpyou: "対象ATSへの対応、作業手順と権限、試行�
 
 **確認の重心は二番目と三番目にあります**。一番目は前提であって、判断材料にはなりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三段階で確認する</strong><span>基本的な画面の操作、候補者の登録、ステータスの変更。</span></li>
+    <li><strong>聞く質問</strong><span>このシステムで採用の運用を担当された経験はありますか</span></li>
+    <li><strong>権限の設計を先に決める</strong><span>対応の可否を確認するのと並行して、渡す権限を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 聞く質問
 
 **このシステムで採用の運用を担当された経験はありますか**

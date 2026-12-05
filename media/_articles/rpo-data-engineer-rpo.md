@@ -22,6 +22,15 @@ related: ["rpo-data-engineer-agent", "rpo-data-engineer-boshuudan", "rpo-data-en
 
 三つの問いに答えられない場合は、代行に依頼する前に、データ基盤の担当者と人事で一度話し合う時間を取ります。答えが無いまま依頼しても、代行の担当者は求人票やスカウトに書く中身を持てず、抽象的な説明しかできません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の前に、募集の中身を三つの問いで確かめる</strong><span>代行に依頼するかを決める前に、募集の中身が外部に説明できる状態かを確かめます。</span></li>
+    <li><strong>工程ごとに、任せる工程と残す工程を分ける</strong><span>三つの問いに答えられたら、採用の工程ごとに、外部に任せるか、社内に残すかを決めます。</span></li>
+    <li><strong>データの利用者を選考に関わらせる</strong><span>データエンジニアの仕事は、データを使う人とのやりとりが多い仕事です。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、任せる工程と残す工程を分ける
 
 三つの問いに答えられたら、採用の工程ごとに、外部に任せるか、社内に残すかを決めます。下の表は、データエンジニアの採用でよく見られる分け方です。自社の体制に合わせて調整してください。

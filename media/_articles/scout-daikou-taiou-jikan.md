@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **上の三つに絞って取り決めれば足ります**。すべての工程に速さを求めると、費用が上がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>速さが効く工程</strong><span>条件と文面が整ってから送るほうが結果は良くなります。</span></li>
+    <li><strong>決める項目</strong><span>答えられるものと、自社に戻すもので分けます。</span></li>
+    <li><strong>営業時間外の扱い</strong><span>候補者は在職中のことが多く、夜間や週末に媒体を見る人もいます。</span></li>
+  </ul>
+</figure>
+
 ## 決める項目
 
 **返信への一次対応**。受信から何営業時間以内に返すか。

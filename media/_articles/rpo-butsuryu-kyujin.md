@@ -46,6 +46,15 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運行の型ごとに書く中身を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>近い範囲を回る</strong><span>毎日家に帰れる、届け先が多い ／ 一日に回る届け先の考え方、荷物の積み下ろし</span></li>
+    <li><strong>決まった区間を行き来する</strong><span>同じ道を走ることが多い ／ 出発と帰着の時間、休憩の取り方</span></li>
+    <li><strong>遠くまで運ぶ</strong><span>泊まりがけになることがある ／ 家に帰れる頻度の決まり方、車中での休み方</span></li>
+  </ul>
+</figure>
+
 ## 運行の型ごとに書く中身を変える
 
 ドライバーの求人では、運行の型によって働き方が大きく違います。近い範囲を何度も回る型、決まった区間を行き来する型、遠くまで泊まりがけで運ぶ型などです。業界の中では言葉一つで伝わる違いも、外の人には説明が必要です。

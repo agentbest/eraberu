@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象媒体と原稿、現場情報の確認方法、�
 
 **この五つに分けると、伝えられる形になります**。「風通しが良い」「チャレンジを歓迎する」といった言葉より、具体的です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>文化を五つに分解する</strong><span>抽象的な説明を、具体的な切り口に分けます。</span></li>
+    <li><strong>二つめが最も効く</strong><span>辞めた人の話は、渡しにくい情報です。</span></li>
+    <li><strong>渡せる材料</strong><span>文化を説明する代わりに、材料を渡します。</span></li>
+  </ul>
+</figure>
+
 ## 二つめが最も効く
 
 **辞めた人の話は、渡しにくい情報です**。ただ、文化を伝えるうえでは最も効きます。

@@ -46,6 +46,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、領域を決めずに「デザイン全般」で探すときです。一覧が混ざり、文面も混ざります。決め方は[デザイナーの採用要件の作り方](/media/rpo-designer-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「領域」と「位置づけ」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プロダクトの画面</strong><span>アプリやWebの画面、導線 ／ 画面と導線を設計し、開発と一緒に出した経験</span></li>
+    <li><strong>サービスの体験</strong><span>利用者の調査から体験全体の設計 ／ 調査から設計した経験。画面の前の段階</span></li>
+    <li><strong>ブランド</strong><span>ロゴ、世界観、一貫した表現 ／ ブランドを作り、展開した経験</span></li>
+    <li><strong>広告・販促物</strong><span>バナー、LP、印刷物 ／ 目的に合わせて作り、結果を見た経験</span></li>
+  </ul>
+</figure>
+
 ## ツール名や年数ではなく経験で組む
 
 条件に入れるのは、ツール名や年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（UIデザイナー、UXデザイナー、プロダクトデザイナー、Webデザイナー、グラフィックデザイナー、アートディレクター）を入れるか、入れずにプロフィールの言葉で読みます。

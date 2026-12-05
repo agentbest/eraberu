@@ -22,6 +22,16 @@ related: ["rpo-sales-engineer-agent", "rpo-sales-engineer-boshuudan", "rpo-sales
 
 プロフィールを読むときは、今の職種だけでなく、次に何をしたいと書いているかも見ます。技術者でも、顧客と話す仕事をしたいと書いている人は対象になり、営業でも、技術を深めたいと書いている人は対象になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜技術から来る人に刺さる訴求と、外す訴求</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術を生かして顧客の課題を解く</strong><span>刺さりやすい ／ どんな課題に、どんな技術で答えるかを具体的に書く</span></li>
+    <li><strong>営業目標なし／チームで目標を負う</strong><span>刺さりやすい ／ 実態に合わせて、評価の仕組みを書く</span></li>
+    <li><strong>営業力が身につく</strong><span>外しやすい ／ 技術から離れる印象を与える。「顧客の課題を聞く経験」と言い換える</span></li>
+    <li><strong>高いインセンティブ</strong><span>外しやすい ／ 個人の売上目標を負う印象を与える。評価の仕組みを書く</span></li>
+  </ul>
+</figure>
+
 ## 技術から来る人に刺さる訴求と、外す訴求
 
 技術から来る人には、技術が生きる場面を具体的に示すことが訴求になります。顧客の技術的な課題を聞いて構成を提案する、デモ環境を自分で作る、導入の可否を技術的に判断する、といった場面です。製品の開発部門と話す機会があることも、技術から離れたくない人には魅力になります。

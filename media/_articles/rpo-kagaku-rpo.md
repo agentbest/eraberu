@@ -47,6 +47,15 @@ related: ["rpo-kagaku-kadai", "rpo-kagaku-jirei", "rpo-kagaku-boshuudan", "rpo-k
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>化学業界の採用構造：製品が見えないことから始まる</strong><span>化学の会社の採用は、候補者が仕事を想像しにくいところから始まります。</span></li>
+    <li><strong>打ち手の順番：伝える材料、職種の分解、経路の順に</strong><span>打ち手は、次の順に進めると手戻りが少なくなります。</span></li>
+    <li><strong>外注の使いどころ：依頼先に確かめる質問</strong><span>外部に任せやすいのは、原稿の作成、スカウトの対象の検索と文面の作成・送信、応募者への連絡と日程の調整、記録の集計です。</span></li>
+  </ul>
+</figure>
+
 ## 打ち手の順番：伝える材料、職種の分解、経路の順に
 
 打ち手は、次の順に進めると手戻りが少なくなります。

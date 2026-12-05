@@ -31,6 +31,16 @@ related: ["rpo-biyou-gyokai-kyujin", "rpo-biyou-gyokai-boshuudan", "rpo-biyou-gy
 
 表のように、経歴によって伝えることが違います。同じ求人票で新卒と中途のスタイリストを募集すると、どちらにも伝わりにくくなるため、経歴ごとに求人を分けるのが基本です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業態と経歴で採用の形が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒（美容学校卒）</strong><span>教え方、練習の時間と場所、お客様を担当するまでの流れ ／ 教育の流れ、練習の仕組み、先輩の様子</span></li>
+    <li><strong>中途のアシスタント</strong><span>前のサロンで身につけた技術の扱い、デビューまでの見通し ／ 技術の確認の仕方、残りの教育の流れ</span></li>
+    <li><strong>中途のスタイリスト</strong><span>指名の扱い、給与の仕組み、休日と働き方 ／ 給与と評価の仕組み、集客の支援、働き方の幅</span></li>
+    <li><strong>業務委託の技術者</strong><span>報酬の形、使える設備と材料、働く時間の自由度 ／ 契約の内容、サロンが提供するもの、守ってほしいこと</span></li>
+  </ul>
+</figure>
+
 ## 美容業界の採用でよくある詰まり方
 
 小さなサロンで多いのは、営業中に応募への返信ができず、候補者が他のサロンに決まってしまうことです。技術者は営業時間中は施術に入っているため、応募への返信は営業後になりがちです。サロン見学の日程も、営業の予定と合わせるのが難しく、やり取りが長引くことがあります。

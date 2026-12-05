@@ -22,6 +22,15 @@ related: ["rpo-security-engineer-agent", "rpo-security-engineer-casual", "rpo-se
 
 立ち位置と権限は、会社の規模や業種によって正解が違います。大切なのは、どのような立ち位置であっても、それを正直に書くことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者が最初に探すのは立ち位置と権限</strong><span>セキュリティエンジニアの候補者が求人票で最初に探すのは、その会社でセキュリティがどう位置づけられているかです。</span></li>
+    <li><strong>役割を「守る対象」と「担う工程」で書く</strong><span>仕事内容の欄は、「守る対象」と「担う工程」の二つの軸で書くと、候補者が自分の経験と照らし合わせやすくなります。</span></li>
+    <li><strong>書いておきたい項目と書き方の粒度</strong><span>立ち位置と役割に加えて、候補者が比べる項目があります。</span></li>
+  </ul>
+</figure>
+
 ## 役割を「守る対象」と「担う工程」で書く
 
 仕事内容の欄は、「守る対象」と「担う工程」の二つの軸で書くと、候補者が自分の経験と照らし合わせやすくなります。守る対象は、社員の端末やアカウント、自社のサービス、取引先から預かる情報、工場や店舗の設備などです。担う工程は、規程づくり、仕組みの設計と導入、監視と運用、診断、問題が起きたときの対応などです。

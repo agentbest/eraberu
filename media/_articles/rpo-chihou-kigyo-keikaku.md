@@ -22,6 +22,15 @@ related: ["rpo-chihou-kigyo-scout", "rpo-chihou-kigyo-rpo", "rpo-chihou-kigyo-sh
 
 人が動く時期が分かったら、その時期に求人が出ている状態をつくることを計画の軸にします。欠員が出てから探すのではなく、人が動く時期に合わせて、前もって募集を始めておく考え方です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人数は、地元で採る人と地域の外から呼ぶ人に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地元で採る</strong><span>地域に経験者が多い職種、経験を問わない職種 ／ 地元の媒体や紹介で、どの時期に募集するか</span></li>
+    <li><strong>地域の外から呼ぶ</strong><span>地域に経験者が少ない専門職、管理職 ／ Uターン・Iターンの候補者に、いつ、どう届けるか</span></li>
+    <li><strong>社内で育てる</strong><span>外から採るのが難しく、育成に時間がかかる職種 ／ 誰を、いつから育て始めるか</span></li>
+  </ul>
+</figure>
+
 ## 人数は、地元で採る人と地域の外から呼ぶ人に分ける
 
 次に、人数を決めます。地方企業では、同じ職種でも地元で採れる人と、地域の外から呼ばないと採れない人がいます。分けずに数えると、地元で採れない職種の募集がいつまでも埋まらず、計画全体が遅れます。

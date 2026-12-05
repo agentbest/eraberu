@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「候補者の合意日と受け入れ準備の日付が食い違う」状態がいつから起きたかを調べます。最終正常時点以降の記録を「候補者の合意日と準備タスクの期限」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>候補者の合意日と受け入れ準備の日付が食い違う</span></li>
+    <li><strong>状況の照合</strong><span>候補者の合意日と準備タスクの期限</span></li>
+    <li><strong>復旧した状態</strong><span>採用・労務・現場の予定日が一致する</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「更新先を台帳化して一件ずつ確認する」を行い、処理結果を確認してから範囲を広げます。

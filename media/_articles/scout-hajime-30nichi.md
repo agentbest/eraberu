@@ -35,6 +35,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 だから、最初の三十日の目標は「面談を〇件」ではなく、「二か月目から、対象・文面・返信対応が安定して回る状態にする」ことです。この目標なら、一か月で達成できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の三十日の位置づけ</strong><span>スカウトの運用は、対象設定・抽出・文面・送信・返信対応・面談・改善の七つの工程で回ります。</span></li>
+    <li><strong>一週目：整える</strong><span> 役割の定義（何を決めるか・誰と決めるか・どこまで担うか・数字を持つか）。</span></li>
+    <li><strong>二週目：少量を送る</strong><span>二週目は、少量を送り、運用を動かします。</span></li>
+  </ul>
+</figure>
+
 ## 一週目：整える
 
 一週目は、送りません。整えます。

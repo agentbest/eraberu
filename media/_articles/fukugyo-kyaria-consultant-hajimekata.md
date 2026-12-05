@@ -26,6 +26,16 @@ related: ["fukugyo-kyaria-consultant-fukugyo", "fukugyo-kyaria-consultant-tanka"
 
 この違いは、面談で聞いた話の扱いに表れます。企業から社員の面談を頼まれた場合、面談で聞いた話をどこまで会社に伝えるかを、面談の前に会社とも社員とも決めておかないと、社員の信頼を損ねるおそれがあります。最初の1件では、社員と直接面談する形より、会社の中で上司が面談するための仕組みを整える形のほうが、この難しさを避けやすいでしょう。面談の仕組みづくりは[キャリア面談の副業の始め方](/media/fukugyo-career-mendan-hajimekata/)にも整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴を、企業が使える仕組みの言葉にする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相談者の話を聞き、考えを整理してきた</strong><span>上司が部下の考えを聞き出す面談の進め方を整える ／ 面談の進め方の手引き</span></li>
+    <li><strong>働き方や将来の希望を言葉にする手伝いをしてきた</strong><span>社員が自分のキャリアを考えるきっかけをつくる ／ キャリアを考える研修の構成案</span></li>
+    <li><strong>相談の記録を残してきた</strong><span>面談で聞いた内容の残し方と扱いを決める ／ 面談の記録の様式と扱いの決まり</span></li>
+    <li><strong>離職を考える人の話を聞いてきた</strong><span>辞める前に気づくための声かけの段取りを決める ／ 定着のための面談の計画</span></li>
+  </ul>
+</figure>
+
 ## 経歴を、企業が使える仕組みの言葉にする
 
 キャリアコンサルタントの経歴は、「何人の相談に乗ってきたか」で語られがちですが、企業の依頼主が知りたいのは、自社の社員と上司の関係にどう効くかです。経歴を、企業の中で使える成果物の言葉に置き換えます。

@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年間の採用計画を立ててきた</strong><span>事業計画から逆算した採用計画（職種・人数・時期・経路・予算） ／ 職種が多い、事業計画が固まっていない</span></li>
+    <li><strong>職種ごとの進み具合を数字で追ってきた</strong><span>応募から入社までの数字の見方と、毎月の振り返りの仕組み ／ 記録がばらばら</span></li>
+    <li><strong>採用担当や面接官を束ねてきた</strong><span>社内の誰が何をするかの分担と、面接官の基準のそろえ方 ／ 関わる人が多い</span></li>
+    <li><strong>外部の採用代行や紹介会社を使い分けてきた</strong><span>外部のサービスの選び方と、契約の条件の確かめ方 ／ 外部のサービスが多い</span></li>
+  </ul>
+</figure>
+
 ## 設計と伴走を分けて組み立てる
 
 採用マネージャーの副業は、仕組みをつくる設計と、動かすのを見届ける伴走に分けると、単価を組み立てやすくなります。

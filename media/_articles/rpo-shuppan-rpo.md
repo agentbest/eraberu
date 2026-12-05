@@ -29,6 +29,16 @@ related: ["rpo-shuppan-jirei", "rpo-shuppan-kadai", "rpo-shuppan-kyujin", "rpo-s
 
 この違いを踏まえずに、一つの代行会社に「出版社の採用をお願いします」と頼むと、どの職種にも同じ手順が当てはめられてしまいます。職種ごとに重い工程を見極めてから、任せる範囲を決めるのが出発点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出版業界の採用構造：職種によって応募の量が逆になる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>編集</strong><span>多い（未経験を含む） ／ 書類の整理、一次の選別 ／ 応募の受付、書類の形式確認、日程調整</span></li>
+    <li><strong>デジタル</strong><span>少ない（他業界と競合） ／ 候補者の探索と声かけ ／ スカウト送信、紹介会社との連絡</span></li>
+    <li><strong>営業</strong><span>中程度（他業界から来る） ／ 仕事の中身の説明 ／ 母集団形成、日程の管理</span></li>
+    <li><strong>制作進行・権利管理</strong><span>少ない（経験者が限られる） ／ 経験の見極め ／ 探索と連絡、面接の調整</span></li>
+  </ul>
+</figure>
+
 ## よくある詰まり方：編集は選びきれず、デジタルは見つからない
 
 編集職でよく起きるのは、応募が多いことで書類の確認に時間がかかり、面接に進むまでに候補者を待たせてしまうことです。編集長や編集部員が日々の進行の合間に書類を見るため、確認が後回しになりやすく、その間に有力な候補者が他社で決まることがあります。

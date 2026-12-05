@@ -30,6 +30,15 @@ related: ["fukugyo-mitsumori", "fukugyo-scope", "fukugyo-yasuuke", "fukugyo-chok
 
 一から四は、稼働と報酬の問題です。五は、丸投げの問題で、稼働より深刻です。[丸投げになってしまっている](/media/scout-daikou-kadai-marunage/)は依頼側向けの記事ですが、受ける側にも同じ構造が見えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>範囲外の依頼の五つの型</strong><span>範囲外の依頼は、五つの型に分かれます。</span></li>
+    <li><strong>早い段階のサイン</strong><span>範囲外の依頼が増え始めるとき、サインがあります。</span></li>
+    <li><strong>その場の返し方</strong><span>範囲外の依頼が来たとき、その場で「できます」と答えない。</span></li>
+  </ul>
+</figure>
+
 ## 早い段階のサイン
 
 範囲外の依頼が増え始めるとき、サインがあります。

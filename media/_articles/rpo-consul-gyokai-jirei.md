@@ -36,6 +36,16 @@ serviceCheckedAt: "2026-11-09"
 
 評価の記録不足は確認する課題の一つで、業界最大の原因とは断定しません。応募・選考数や率だけで、要件と評価のどちらが原因かを確定することもできません。職務・条件と対象者、各工程の実施内容を照合し、評価の根拠と未確認事項を記録します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴・募集経路と評価の記録を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経歴と必要業務</strong><span>本人の担当経験、確認できた能力と未確認事項</span></li>
+    <li><strong>説明内容</strong><span>職務・条件と教育、本人からの質問と回答</span></li>
+    <li><strong>募集経路</strong><span>媒体・紹介等、原稿と到達・応募</span></li>
+    <li><strong>選考</strong><span>評価方法と根拠、判断者と実施時点</span></li>
+  </ul>
+</figure>
+
 ## 経歴・募集経路と評価の記録を分ける
 
 同業・事業会社の出身区分と、媒体・紹介等の募集経路、新卒等の採用区分は分けて記録します。出身だけで本人の知識・希望や不通過となる段階を推定せず、今回の必要業務に対応する要件・評価方法を確認します。

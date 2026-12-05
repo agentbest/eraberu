@@ -25,6 +25,15 @@ serviceProfile: "team"
 
 三つ目は、気持ちの負担です。厳しい言葉を受けたとき、分からないことを聞けないとき、新しい人は一人で抱え込みがちです。気持ちの負担が積み重なると、早期の退職につながります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜問い合わせを難しさで段階に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の段階</strong><span>手引きに答えが書いてある、使い方の基本的な質問 ／ 手引きを使って正しく答えられる</span></li>
+    <li><strong>二つ目の段階</strong><span>状況を聞き取って調べる必要がある質問や、軽い不具合 ／ 調べ方と引き継ぎの判断ができる</span></li>
+    <li><strong>三つ目の段階</strong><span>料金や契約に関わる問い合わせ、ご不満のお声 ／ 指導役の確認なしで対応を任せられる</span></li>
+  </ul>
+</figure>
+
 ## 問い合わせを難しさで段階に分ける
 
 受け入れの準備の中心は、問い合わせを難しさで段階に分け、簡単な段階から順に任せていくことです。採用の段階でこの段階を決めておくと、入社後に何から始めるかに迷いません。

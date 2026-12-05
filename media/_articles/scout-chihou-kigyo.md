@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらは、対象の層を分け、層ごとに設計することで、一つずつ乗り越えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地方企業で起きること</strong><span>拠点が都市部以外にある会社のスカウトでは、次のことが起きます。</span></li>
+    <li><strong>対象を三つの層に分ける</strong><span> その地域に住んでいて、転職を考えている人。</span></li>
+    <li><strong>層ごとの文面と訴求</strong><span>一段落目は、通常のスカウトと同じく、役割と「なぜあなたに」。</span></li>
+  </ul>
+</figure>
+
 ## 対象を三つの層に分ける
 
 地方企業の対象は、三つに分けます。

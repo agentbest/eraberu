@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 だから、運用で取り組むのは、絞ることではなく、壁を取り除くことです。壁が無くなれば、これまで返信しなかった層が返信し、応募の幅は自然に広がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>性別で絞ることの問題</strong><span>「女性に絞って送る」は、次の問題があります。</span></li>
+    <li><strong>ためらわせる壁の見つけ方</strong><span>特定の層が返信や応募をためらう要因は、文面、求人票、選考の中にあります。</span></li>
+    <li><strong>文面と求人票の直し方</strong><span>見つけた壁を、文面と求人票で取り除きます。</span></li>
+  </ul>
+</figure>
+
 ## ためらわせる壁の見つけ方
 
 特定の層が返信や応募をためらう要因は、文面、求人票、選考の中にあります。見つけ方は、次のとおりです。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 冒頭に「誰に、何を、いつまでに決めてほしいか」を一行で書きます。続けて「再開に必要な求人情報と面接枠」から確認できた事実と、まだ確認していない点を記載します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜定例に持ち込む三つの項目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報告の根拠</strong><span>再開に必要な求人情報と面接枠</span></li>
+    <li><strong>提案する対応</strong><span>前回の募集からの変更点を承認者と確認する</span></li>
+    <li><strong>次回の確認</strong><span>公開内容と選考案内が再開時点の承認版にそろう</span></li>
+  </ul>
+</figure>
+
 ## 提案と根拠を同じ段に置く
 
 提案欄には「前回の募集からの変更点を承認者と確認する」を記載します。どの案件を対象にするか、誰の確認が必要か、今週見送ると何が滞るかを書き、単なる進捗報告と分けます。

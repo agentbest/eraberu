@@ -22,6 +22,15 @@ related: ["rpo-data-scientist-boshuudan", "rpo-data-scientist-kyujin", "rpo-data
 
 これらは、会社の説明資料にはあまり書かれていない情報です。資料の説明に時間を使うより、これらに答える時間を取るほうが、候補者にとって価値のある面談になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜誰が出て、何を見せるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>データの所在と分析の環境の概要図</strong><span>どんなデータがどこにあり、どんな道具で分析しているか ／ 一度作れば使い回せる</span></li>
+    <li><strong>過去の分析の流れ（数値を伏せた形）</strong><span>依頼から結果の報告まで、どう進むか ／ 題材を選ぶ手間がかかる</span></li>
+    <li><strong>チームの構成と、事業部とのやりとりの流れ</strong><span>誰と働き、どう相談しているか ／ 口頭でも説明できる</span></li>
+  </ul>
+</figure>
+
 ## 誰が出て、何を見せるか
 
 データサイエンティストとのカジュアル面談には、配属先の分析の担当者が出ることを勧めます。データの環境や分析の使われ方は、実際に分析している人でなければ具体的に話せないからです。人事は、面談の進行と、会社の方針や働き方の説明を担います。

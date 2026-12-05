@@ -44,6 +44,15 @@ JAC Recruitmentの費用を考えるとき、押さえるのは年収連動で�
 
 JAC RPOについては、採用計画の立案から候補者の獲得、選考、入社に至るまで採用活動のすべてのプロセスを一貫して支援し、入社後のオンボーディングまでを含めた包括的な支援を提供するとされています。料金についての記載はないので、形も額も商談で確認する項目です。三つのうちどれを主に使うかで、費用の性質が成果連動か固定費かに分かれます。費用の分け方そのものの考え方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用の形は三つに分かれる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人材紹介</strong><span>採用された方の年収などをもとに算出（料率は非公開） ／ 採用が決まったとき</span></li>
+    <li><strong>JAC RPO</strong><span>公式に金額の記載なし ／ 契約の条件による</span></li>
+    <li><strong>外部の代行会社</strong><span>契約期間中は毎月 ／ 契約時</span></li>
+  </ul>
+</figure>
+
 ## 年収連動を採用単価に直す
 
 固定費型の提案と比べるには、年収連動を金額に直します。料率が公開されていないので、商談で聞いた料率を当てて幅で出します。

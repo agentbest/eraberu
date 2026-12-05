@@ -95,6 +95,16 @@ serviceConfirm_caster: "対象媒体と職種、共通窓口と職種別記録�
 
 設計の要点は、「共通の工程を一人が、職種ごとの工程を現場が」です。人事が職種ごとの工程（面接の同席、判定）まで抱えると、回りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜並行の数の目安</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事が一人、兼務</strong><span>一〜二職種。それ以上は、共通の工程が回らない</span></li>
+    <li><strong>人事が一人、専任</strong><span>二〜三職種</span></li>
+    <li><strong>人事が一人＋採用代行の担当者</strong><span>三〜五職種。共通の工程を担当者が回す前提</span></li>
+    <li><strong>人事が二人以上</strong><span>四職種以上。ただし、面接官の枠が取れるかで決まる</span></li>
+  </ul>
+</figure>
+
 ## 並行の数の目安
 
 同時に回せる職種の数には、限りがあります。目安です。

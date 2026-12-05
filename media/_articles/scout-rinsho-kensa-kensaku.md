@@ -27,6 +27,16 @@ related: ["scout-rinsho-kensa-bunmen", "scout-rinsho-kensa-henshin-go", "scout-b
 
 この表は、限られた対象の中で、どこから送り、どこで止めるかを決めるためのものです。第一の対象は多くないことがほとんどなので、第二と第三のどちらに進むかを、検査部門と先に決めておきます。即戦力を求めるなら第二へ、育てる体制があるなら第三へ進むのが基本です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つの軸で対象を四つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>第一の対象</strong><span>合う ／ 圏内に住む ／ 最優先で送る。冒頭の一文で分野の経験に触れる</span></li>
+    <li><strong>第二の対象</strong><span>合う ／ 圏外に住む ／ 転居の意向や希望勤務地を確かめてから送る</span></li>
+    <li><strong>第三の対象</strong><span>近い、または浅い ／ 圏内に住む ／ 教育の体制がある場合に送る。学べることを前に出す</span></li>
+    <li><strong>第四の対象</strong><span>合わない ／ 圏外に住む ／ 原則として送らない</span></li>
+  </ul>
+</figure>
+
 ## 分野は、経歴に書かれた検査の名前で見る
 
 分野が合うかどうかは、経歴に書かれた検査の名前で見ます。臨床検査技師の経歴には、「生理機能検査」のような分野の名前より、「心電図」「腹部エコー」「心エコー」「血液検査」「細菌検査」のような具体的な検査の名前が書かれていることが多くあります。

@@ -22,6 +22,15 @@ related: ["rpo-frontend-engineer-boshuudan", "rpo-frontend-engineer-casual", "rp
 
 担当者が技術の名前に頼るのは、会社から他の手がかりが渡されていないからです。求める型や、技術の条件の重みを伝えれば、担当者は経歴書の別の部分にも目を向けられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見た目寄りか仕組み寄りかを伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見た目寄り</strong><span>画面の見た目や動き、使い勝手を細かく作り込む ／ 画面の設計、使い勝手の改善、デザイナーとの協働</span></li>
+    <li><strong>仕組み寄り</strong><span>画面を支える構成、性能、テストや開発の仕組みを整える ／ 設計の見直し、表示速度の改善、開発環境の整備</span></li>
+    <li><strong>両方を担う</strong><span>小さなチームで画面の見た目から仕組みまで一人で担う ／ 立ち上げ、一人で担当、全体の設計</span></li>
+  </ul>
+</figure>
+
 ## 見た目寄りか仕組み寄りかを伝える
 
 フロントエンドエンジニアの得意な領域は、おおまかに見た目寄りと仕組み寄りに分けられます。実際には両方を担う人が多いですが、どちらに重心があるかを伝えるだけでも、推薦の精度は上がります。下の表は、二つの型と、得意なこと、経歴書に出やすい言葉を並べたものです。

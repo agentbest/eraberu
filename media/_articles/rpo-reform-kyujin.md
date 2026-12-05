@@ -40,6 +40,16 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜誤解二「職人の仕事」：自分でする作業と、職人に任せる作業を分けて書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現地の確認</strong><span>お客様の家を見て、傷みや寸法を確かめる ／ 必要に応じて同行し、工事の方法を相談する</span></li>
+    <li><strong>提案と見積もり</strong><span>工事の内容を考え、商品を選び、見積もりを作る ／ 工事の手間や材料の量を担当者に伝える</span></li>
+    <li><strong>工事</strong><span>職人を手配し、工程を組み、現場で進み具合と仕上がりを確かめる ／ 実際の工事を行う</span></li>
+    <li><strong>完了後</strong><span>お客様と仕上がりを確かめ、その後の相談の窓口になる ／ 不具合があれば補修する</span></li>
+  </ul>
+</figure>
+
 ## 誤解二「職人の仕事」：自分でする作業と、職人に任せる作業を分けて書く
 
 職人の仕事だという誤解を打ち消すには、担当者が自分でする作業と、職人に任せる作業を分けて書きます。リフォームの担当者の仕事は、お客様の希望を聞き、工事の内容を考え、見積もりを作り、職人を手配して工事の進み具合を確かめることです。実際の工事は、大工や設備、内装の職人が行います。

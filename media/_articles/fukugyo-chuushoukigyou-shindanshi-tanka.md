@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営を多くの面から診断してきた</strong><span>事業の計画から、必要な人と組織の課題を洗い出す診断 ／ 事業の計画が固まっていない</span></li>
+    <li><strong>改善の打ち手を経営者と考えてきた</strong><span>採用・育成・評価のうち、何を先に打つかの優先順位づけ ／ 課題が多い</span></li>
+    <li><strong>数字で経営を見てきた</strong><span>人件費と採用費の見方、採用の投資の回収の考え方 ／ 数字の記録が少ない</span></li>
+    <li><strong>補助金や支援策に詳しい</strong><span>人の確保に使える公的な支援の情報の整理 ／ 対象の制度が多い</span></li>
+  </ul>
+</figure>
+
 ## 診断と伴走を分けて組み立てる
 
 単価は、診断と、その後の伴走に分けて組み立てます。

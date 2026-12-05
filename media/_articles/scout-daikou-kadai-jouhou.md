@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 四つとも、共有の量を減らしても直りません。形を変える必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>追いつかない原因</strong><span>情報共有が追いつかないのは、量が多いからではなく、形が合っていないからです。</span></li>
+    <li><strong>流す情報と置く情報を分ける</strong><span>流す情報は、受け取ったらすぐ動くものです。</span></li>
+    <li><strong>窓口を一人にする</strong><span>担当者からの連絡を受ける人を、社内で一人に決めます。</span></li>
+  </ul>
+</figure>
+
 ## 流す情報と置く情報を分ける
 
 情報を、二種類に分けます。

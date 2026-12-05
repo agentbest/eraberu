@@ -61,6 +61,16 @@ serviceProfile: "attraction"
 
 五は、小規模の会社ほど後回しになりやすい工程です。応募があったら何日以内に連絡するか、社長の面接に使える曜日と時間はいつかを決めておくだけでも、候補者を逃すことが減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の使いどころ：任せられる工程と、社内に残す判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>説明づくり</strong><span>社長や担当への聞き取り、仕事の範囲と集客の方法の下書き ／ 内容の確認と、外に出す範囲の判断</span></li>
+    <li><strong>母集団</strong><span>求人広告の原稿の作成と掲載、スカウトの送信 ／ 対象とする経験の範囲の決定</span></li>
+    <li><strong>選考</strong><span>応募の受付と初回の連絡、日程の調整、ショールームや現場の見学の段取り ／ 面接と合否、給与と条件の決定</span></li>
+    <li><strong>内定後</strong><span>入社までの連絡、書類の案内 ／ 育成の段取りと教える人の決定</span></li>
+  </ul>
+</figure>
+
 ## 外注の使いどころ：任せられる工程と、社内に残す判断
 
 採用代行に任せられる工程と、社内に残す判断を分けます。

@@ -20,6 +20,16 @@ related: ["fukugyo-soumu-kenmu-jinji-fukugyo", "fukugyo-soumu-kenmu-jinji-teian"
 
 総務と人事を兼ねている人は、社員の住所や家族、給与、健康に関わる情報など、扱う情報の範囲が広いのが特徴です。こうした情報は、副業の場で事例として話すことも含めて使いません。社内の規程の文面や、取引先の情報、会社の契約の内容も同じです。守秘の考え方は[守秘義務の考え方](/media/fukugyo-himitsu-hoji/)に、個人情報の扱いは[個人情報保護法と採用実務](/media/fukugyo-law-kojin-jouhou/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順2：経験を「請けられる」と「専門家に任せる」に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の募集と面接の段取り</strong><span>求人の原稿づくり、選考の流れと日程の決まりづくり ／ 人の紹介（有料職業紹介の許可が要る）</span></li>
+    <li><strong>入社の準備と受け入れ</strong><span>入社前後の段取り表、初日の案内の型づくり ／ 社会保険の資格取得の手続き</span></li>
+    <li><strong>給与や勤怠の取りまとめ</strong><span>勤怠の締めの流れや、社内の問い合わせの整理 ／ 給与計算、社会保険・労働保険の手続き</span></li>
+    <li><strong>社内の規程の整理</strong><span>規程の所在の一覧や、社員向けの案内の下書き ／ 就業規則の作成・変更・届出</span></li>
+  </ul>
+</figure>
+
 ## 手順2：経験を「請けられる」と「専門家に任せる」に分ける
 
 総務と兼務の人事の経験には、資格がなくても請けられるとされる仕事と、資格が要る仕事が混ざっています。副業を探す前に、自分の経験をこの二つに分けておきます。分けずに経歴を書くと、相手から手続きの代行を期待され、資格の線を越えた依頼を受けてしまうおそれがあります。

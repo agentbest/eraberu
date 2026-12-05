@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "対象ツールと作業、手順・担当経験、接�
 
 **三番目と四番目は、どちらのものを使うかで運用が変わります**。自社のチャットに入ってもらうか、代行会社のツールでやりとりするか。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ツールは四種類に分かれる</strong><span>チャット、メール、日程調整のツール。</span></li>
+    <li><strong>自社のツールを使ってもらう場合</strong><span>経験がない場合、習熟にどのくらいかかるか</span></li>
+    <li><strong>代行会社のツールを使う場合</strong><span>代行会社が独自の管理ツールを持っていることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 自社のツールを使ってもらう場合
 
 **確認すること**

@@ -20,6 +20,16 @@ related: ["rpo-kankon-sousai-boshuudan", "rpo-kankon-sousai-rpo", "rpo-kankon-so
 
 検索で求人を見る人は、職名と最初の数行で開くかどうかを決めます。業界の外の人が「これは自分にもできるかもしれない」と思えるかどうかは、この一行で決まることが多くあります。説明の一行には、業界の言葉を使わず、仕事の相手と場面を入れることを意識します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事は、一件の受付から終わりまでの流れで書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>始まり</strong><span>見学に来た二人の相談を受ける ／ ご家族からの連絡を受け、搬送と安置を手配する</span></li>
+    <li><strong>準備</strong><span>数か月かけて衣装・料理・演出などを一緒に決める ／ 短い時間で日程・形式・費用をご家族と決める</span></li>
+    <li><strong>当日</strong><span>式の進行を見守り、関係する担当と連携する ／ 通夜と葬儀の進行を担い、参列者の対応も支える</span></li>
+    <li><strong>終わったあと</strong><span>お礼の連絡、記念日の案内など ／ 法要の相談、手続きの案内など</span></li>
+  </ul>
+</figure>
+
 ## 仕事は、一件の受付から終わりまでの流れで書く
 
 仕事内容を「打ち合わせ、見積もり、当日の進行」のように並べるだけでは、業界の外の人には全体の流れが見えません。一件の仕事が、どこから始まり、どこで終わるのかを順に書くと、仕事の長さと関わり方が伝わります。

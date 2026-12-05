@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「古い職務内容や面接枠がそのまま復活する」兆候がある場合、処理中の全案件を一律に止める前に、対象IDと影響範囲を特定します。関連案件の候補が複数あるときは「再開に必要な求人情報と面接枠」で照合します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜例外が出たときの判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>例外の兆候</strong><span>古い職務内容や面接枠がそのまま復活する</span></li>
+    <li><strong>判断材料</strong><span>再開に必要な求人情報と面接枠</span></li>
+    <li><strong>再開前の確認</strong><span>公開内容と選考案内が再開時点の承認版にそろう</span></li>
+  </ul>
+</figure>
+
 ## 判断表に三つの行を置く
 
 確認済みなら担当が続行、情報不足なら不足項目の所有者へ照会、本来の判断権限を超える場合は承認者へ保留を依頼します。照会には「前回の募集からの変更点を承認者と確認する」に必要な事実と回答期限を添えます。

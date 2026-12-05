@@ -69,6 +69,16 @@ related: ["fukugyo-kyujin-raiting-fukugyo", "fukugyo-kyujin-raiting-hajimekata",
 
 止まりやすいのは、会社の理念から書き始めるときです。応募者は、自分に関係のある項目から読みます。理念は、関係のある項目の後に置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜初稿と現場の確認：実態との一致</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>中身の割合は実態どおりか</strong><span>割合の数字と言葉を現場の言葉に直す</span></li>
+    <li><strong>上司の描き方は本人と周りから見て合っているか</strong><span>良く見せた部分を削る</span></li>
+    <li><strong>現場の言葉になっているか（人事の言葉に翻訳されていないか）</strong><span>現場が使う言葉に戻す</span></li>
+    <li><strong>「聞いていたのと違う」が起きそうな箇所は無いか</strong><span>起きそうな箇所は、先に書く</span></li>
+  </ul>
+</figure>
+
 ## 初稿と現場の確認：実態との一致
 
 初稿は、現場が読みます。読んでもらうのは「文章が良いか」ではなく「実態と合っているか」です。

@@ -40,6 +40,15 @@ serviceCheckedAt: "2026-11-09"
 
 以上は確認の切り口で、これだけで委託工程が決まるものではありません。契約範囲と体制、必要な社内の引き継ぎ・確認時間も照合します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>今回の職務と体制から確認すること</strong><span>必要な領域・職位と、実際に任せる業務・責任範囲、教育と勤務条件を整理します。</span></li>
+    <li><strong>提案・承認と実務の担当を工程別に決める</strong><span>表は個別サービスの標準対応を保証するものではありません。</span></li>
+    <li><strong>代行に出す前に社内で確認すること</strong><span>全てを社内だけで完成させてから契約する固定順ではなく、整理支援と必要実務の並行も相談できます。</span></li>
+  </ul>
+</figure>
+
 ## 提案・承認と実務の担当を工程別に決める
 
 | 工程 | 相談する支援の例 | 社内で確認すること |

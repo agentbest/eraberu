@@ -25,6 +25,15 @@ serviceProfile: "process"
 
 四つ目は、現職の研究の区切りです。現職で進めている研究が途中の場合、候補者はそれを置いて転職することに迷いを感じます。現職の上司や共同研究者からの引き留めも、研究開発の候補者では起きやすい傾向があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜研究者同士で話す場を選考に組み込む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次面接の後</strong><span>候補者が研究で大切にしていること ／ 専門の近い研究者との対話</span></li>
+    <li><strong>二次面接の前後</strong><span>研究環境と発表の扱いへの関心 ／ 研究所の見学</span></li>
+    <li><strong>最終面接の前</strong><span>入社後のテーマについての考え ／ 研究部門の責任者とのテーマのすり合わせ</span></li>
+  </ul>
+</figure>
+
 ## 研究者同士で話す場を選考に組み込む
 
 四つの理由のうち、研究テーマ、研究環境、評価については、人事が説明するよりも、実際に研究している人が話すほうが伝わります。選考の中に、候補者と自社の研究者が話す場を組み込むと、候補者は職場の研究の実態を自分で確かめられます。

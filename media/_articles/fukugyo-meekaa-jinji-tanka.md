@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術職・技能職・事務職を分けて採ってきた</strong><span>職種の型ごとに、要件・経路・面接を分けた採用の設計 ／ 職種が多い、拠点が複数ある</span></li>
+    <li><strong>工場の管理者と一緒に採用を進めてきた</strong><span>現場の管理者が面接に出やすい流れと、見るべき点の手引き ／ 管理者が多い、交替勤務で時間が合わない</span></li>
+    <li><strong>長く働く前提で受け入れと育成を設計してきた</strong><span>入社後の受け入れの手順と、早期の離職を防ぐ面談の設計 ／ 受け入れの仕組みが何もない</span></li>
+    <li><strong>技術系の学校とのつながりをつくってきた</strong><span>学校や地域の経路の開拓の手順 ／ 地域に学校が少ない、つながりがない</span></li>
+  </ul>
+</figure>
+
 ## 訪問の有無で時間を分けて見積もる
 
 製造業の案件では、工場の様子を見たり、現場の管理者と直接話したりするために、訪問が要ることがあります。訪問の有無で時間が大きく変わるため、単価は分けて見積もります。

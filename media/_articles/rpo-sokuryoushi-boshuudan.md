@@ -41,6 +41,16 @@ related: ["rpo-sokuryoushi-kyujin", "rpo-sokuryoushi-rpo", "rpo-sokuryoushi-youk
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二番目：周辺の仕事からの転向を受け入れる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施工管理・工事の現場</strong><span>現場での段取り、丁張りや出来形の測定 ／ 測量の種類ごとの手順と計算</span></li>
+    <li><strong>建設コンサルの設計補助</strong><span>図面の読み書き、設計の考え方 ／ 外業の機器の扱い</span></li>
+    <li><strong>補償や用地の仕事</strong><span>用地の権利の知識、地権者との話し方 ／ 測量の機器と計算</span></li>
+    <li><strong>CADオペレーター</strong><span>図面の作成、ソフトの操作 ／ 外業と測量の理論</span></li>
+  </ul>
+</figure>
+
 ## 二番目：周辺の仕事からの転向を受け入れる
 
 測量の経験者だけを探していると、母集団はすぐに尽きます。次に、周辺の仕事からの転向を受け入れられるかを考えます。測量に近い仕事には、いくつかの種類があります。

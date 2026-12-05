@@ -20,6 +20,15 @@ related: ["rpo-tsuyaku-honyaku-boshuudan", "rpo-tsuyaku-honyaku-rpo", "rpo-tsuya
 
 次に確かめるのは、訳す仕事が会社の中でどう位置づけられているかです。会議の通訳を頼まれたときに事前に資料が共有されるのか、訳文の最終確認を誰がするのか、用語集や翻訳支援の道具が整っているのか。こうした点は、通訳・翻訳の品質と、働きやすさに直結します。スカウトでここに触れていると、「訳す仕事を分かっている会社だ」と受け取られやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通訳・翻訳の候補者がスカウトで確かめること</strong><span>通訳・翻訳の経験者がスカウトを開いたとき、最初に確かめるのは自分の得意な領域と合うかどうかです。</span></li>
+    <li><strong>刺さる訴求：訳した後の使われ方が見えるもの</strong><span>通訳・翻訳の経験者に響きやすいのは、訳した結果がどこで使われ、どう役に立つのかが見える訴求です。</span></li>
+    <li><strong>外す訴求：語学そのものを売りにする言葉</strong><span>一方で、通訳・翻訳の経験者に響きにくい訴求もあります。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求：訳した後の使われ方が見えるもの
 
 通訳・翻訳の経験者に響きやすいのは、訳した結果がどこで使われ、どう役に立つのかが見える訴求です。たとえば次のようなものがあります。

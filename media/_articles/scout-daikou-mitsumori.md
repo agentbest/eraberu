@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 だから、見積もりを比べる前に、各社の提案を同じ項目で並べ直します。以下の六つです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>月額だけを比べてはいけない理由</strong><span>提案書の一番目立つところに、月額が書かれています。</span></li>
+    <li><strong>一.稼働と担当者</strong><span>最初に確認するのは、金額の裏にある稼働です。</span></li>
+    <li><strong>二.業務範囲</strong><span>どこからどこまでを代行が担うかを、工程で分けて確認します。</span></li>
+  </ul>
+</figure>
+
 ## 一.稼働と担当者
 
 最初に確認するのは、金額の裏にある稼働です。

@@ -52,6 +52,15 @@ serviceIds: ["caster", "helpyou", "ikkatsu"]
 
 もう一つ、相場の数字が使いにくい理由があります。世の中に出ている相場表の多くは**月額固定型を前提に平均を出している**ため、成果報酬型や時間単価型の見積もりと横に並べると意味が変わってしまいます。支払いが発生する条件が違うものは、総額でしか比べられません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜料金体系は三つに分かれる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>月額固定型</strong><span>契約した業務範囲・稼働量に対して毎月定額 ／ 採用を継続的に回す。通年採用や複数職種 ／ 採用が止まっても費用は出ていく</span></li>
+    <li><strong>時間単価型</strong><span>実際に動いた時間に単価を掛けて精算 ／ 業務量の波が大きい。スポットで頼む ／ 稼働の見え方で金額が変わる</span></li>
+    <li><strong>成果報酬型</strong><span>面談設定・内定承諾など、決めた成果が出たとき ／ 成果が明確に定義できる単一業務 ／ 成果の定義でもめやすい</span></li>
+  </ul>
+</figure>
+
 ## 料金体系は三つに分かれる
 
 | 体系 | 支払いが発生する条件 | 向いている状況 | 注意する点 |

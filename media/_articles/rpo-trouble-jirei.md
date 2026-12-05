@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **予防**：成果の置き場所を、代行が影響を与えられる範囲の一番先にする。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一.範囲まわり</strong><span>採用は動き出すと隣接業務が生まれます。</span></li>
+    <li><strong>二.費用まわり</strong><span>時間単価型で上限を決めていない、従量課金の実費が読めていない。</span></li>
+    <li><strong>三.体制まわり</strong><span>担当者が知らないうちに替わっている。</span></li>
+  </ul>
+</figure>
+
 ## 二.費用まわり
 
 **想定を超えた請求が届く**。時間単価型で上限を決めていない、従量課金の実費が読めていない。

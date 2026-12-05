@@ -37,6 +37,15 @@ serviceConfirm_caster: "対象工程・媒体・件数、担当と稼働、原�
 
 **現状の課題は、正直に書いてください**。うまくいっていない部分を隠すと、それを前提にした提案が来ません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一.背景と目的</strong><span>なぜ外注を検討しているかを書きます。</span></li>
+    <li><strong>二.採用計画</strong><span>職種ごとの要件の概要（詳細は別紙でも可）</span></li>
+    <li><strong>三.依頼するスコープ</strong><span>母集団形成（媒体運用、スカウト、紹介会社の管理）</span></li>
+  </ul>
+</figure>
+
 ## 二.採用計画
 
 - 職種と人数、時期

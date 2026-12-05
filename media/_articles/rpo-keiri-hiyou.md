@@ -50,6 +50,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決算のどの段階まで担える人を採るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日次</strong><span>伝票の入力、経費の精算、入出金の管理 ／ 経験者が比較的多く、未経験からの採用もある</span></li>
+    <li><strong>月次</strong><span>月次の締め、試算表の作成、売掛金・買掛金の管理 ／ 一定の実務経験がある人</span></li>
+    <li><strong>年次</strong><span>決算の取りまとめ、税理士との調整、税務申告の準備 ／ 経験者が限られ、採用に時間がかかりやすい</span></li>
+    <li><strong>開示・連結</strong><span>上場企業の開示書類、連結決算 ／ 経験者がさらに限られる</span></li>
+  </ul>
+</figure>
+
 ## 外注費と残業から逆算する
 
 経理の担当者が足りないとき、多くの会社は次のような方法で穴を埋めています。払える額の手がかりは、そこにかかっている費用です。

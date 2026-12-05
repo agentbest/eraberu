@@ -56,6 +56,16 @@ related: ["fukugyo-jinji-system-tantou-hajimekata", "fukugyo-jinji-system-tantou
 
 探し方は、副業の案件を扱う登録型のサービスや、知人の紹介が中心になります。プロフィールには「人事業務の棚卸しとシステムに載せる範囲の整理」「社員の情報の項目と権限の設計」と、システムの名前ではなく仕事の中身を書きます。経験のあるシステムの名前は補足として添えます。人事のツールの導入支援の仕事の中身は[人事ツール導入の副業](/media/fukugyo-hr-tool-fukugyo/)に、採用の管理のシステムの導入は[採用管理システム導入の副業](/media/fukugyo-ats-dounyu-fukugyo/)に、人事のデータの扱いは[人事データの副業](/media/fukugyo-jinji-data-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の決まり方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>対象の業務の数</strong><span>採用・労務・評価など、載せる業務が増えるほど整理が増える ／ 最初の対象を絞り、段階に分けて見積もる</span></li>
+    <li><strong>移す情報の量と状態</strong><span>情報が散らばっているほど、整理と突き合わせに時間がかかる ／ 事前に情報の状態を見てから見積もる</span></li>
+    <li><strong>関わる部署の数</strong><span>部署ごとに要望を聞き、調整する時間がかかる ／ 打ち合わせの回数を範囲に書く</span></li>
+    <li><strong>導入後の定着</strong><span>使い方の説明や問い合わせへの対応が続く ／ 導入とは分けて、期間を決めた伴走で</span></li>
+  </ul>
+</figure>
+
 ## 単価の決まり方
 
 単価は、具体的な金額ではなく、何によって作業量が変わるかで考えます。人事システムの仕事は、対象の業務の数と、情報の量、関わる部署の数で作業量が大きく変わります。

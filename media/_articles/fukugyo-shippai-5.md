@@ -90,6 +90,15 @@ related: ["fukugyo-hantai-sareta", "fukugyo-shippai-1", "fukugyo-shippai-10", "f
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜巻き込まれないための三本の線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、窓口は担当者一人に固定する</strong><span>依頼側との連絡と判断の確認は、契約の窓口である担当者を通す。他の社内の人から直接連絡が来ても、「担当者を通してください」か、担当者に共有したうえで対応する ／ 担当者を飛び越えない。担当者に共有できない話は受けない。現場との関係の作り方</span></li>
+    <li><strong>二、判断は依頼側に返す</strong><span>「どちらが正しいか」「どうすべきか」を聞かれても、自分の意見を主張として出さない。「私の立場では判断できません。判断の材料として、事実は〇〇です」 ／ 意見を求められたら、選択肢と事実を出し、選ぶのは依頼側という形にする。改善提案の伝え方</span></li>
+    <li><strong>三、話すのは事実だけ</strong><span>依頼側の記録で確認できること、自分の範囲で起きたことだけを話す。人の評価、推測、他社との比較は言わない ／ 「担当者はどうか」と聞かれたら「私の範囲では、担当者との連絡は滞りなく進んでいます」と、事実で答える。評価はしない</span></li>
+  </ul>
+</figure>
+
 ## 巻き込まれないための三本の線
 
 三本の線を、最初から引いておきます。

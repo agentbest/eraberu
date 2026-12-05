@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 つまり、品質保証の担当者の立ち上がりは、顧客ごとの約束事をどれだけ早く手に入れられるかで決まります。受け入れの準備は、この約束事を渡すことを中心に考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決めておく：顧客の窓口を渡す順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同行</strong><span>顧客とのやり取りに同席し、報告書の下書きを書く ／ 顧客への説明を担い、下書きを直す</span></li>
+    <li><strong>共同</strong><span>顧客への説明を担い、報告書をまとめる ／ 同席し、必要なときに補う</span></li>
+    <li><strong>単独</strong><span>窓口として一人で対応する ／ 相談を受け、重要な判断に加わる</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく：顧客の窓口を渡す順番
 
 採用の段階で決めておきたいのは、顧客の窓口を、どの順番で本人に渡すかです。入社直後から主要な顧客の窓口を一人で任せると、約束事を知らないまま対応することになります。

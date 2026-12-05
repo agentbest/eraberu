@@ -35,6 +35,15 @@ related: ["rpo-designer-boshuudan", "rpo-designer-casual", "rpo-designer-kyujin"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ポートフォリオで見てほしい点を言葉で渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域が合っているか</strong><span>載っている作品の種類（画面、印刷物など） ／ 主に担当してきた制作物は何か</span></li>
+    <li><strong>担った範囲</strong><span>作品の説明に、担当範囲や役割が書かれているか ／ その作品で自分が決めたことは何か</span></li>
+    <li><strong>過程を説明できるか</strong><span>作品の説明に、目的や課題、検討した案が書かれているか ／ なぜその形にしたかを説明できるか</span></li>
+  </ul>
+</figure>
+
 ## ポートフォリオで見てほしい点を言葉で渡す
 
 紹介会社の担当者が、デザインの専門家でなくてもポートフォリオで判断できるよう、見てほしい点を言葉で渡します。見た目の良し悪しではなく、作品の説明文や構成から読み取れる点にすると、担当者も判断しやすくなります。

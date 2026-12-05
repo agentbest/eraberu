@@ -45,6 +45,15 @@ typeは、取材をもとに媒体側が原稿を作り、プランごとに決�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失敗二：4週間で持ち玉を使い残す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最後の週に慌てて送る</strong><span>週ごとの目安がない ／ 持ち玉を4週間で割り、週ごとの目安を決める</span></li>
+    <li><strong>再送の文面が間に合わない</strong><span>1通目しか用意していない ／ 2通目以降の文面と材料を掲載前に用意する</span></li>
+    <li><strong>現場の確認待ちで止まる</strong><span>判断する人と期限が決まっていない ／ 候補を誰がいつまでに見るかを決める</span></li>
+  </ul>
+</figure>
+
 ## 失敗二：4週間で持ち玉を使い残す
 
 二つ目は、持ち玉の使い方です。typeの法人向け公式ページによれば、スカウトメールはtype-Aで200名、type-Bで150名、type-Cで100名、いいねはtype-Aで400通からtype-Dで100通と、プランごとに決まっています。運営の手引きは、運用の体制を事前に組まないとスカウトメールの送信が後回しになり、媒体によっては有効期限があって使わないまま終わる企業も多いと書いています。

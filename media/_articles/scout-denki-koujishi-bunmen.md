@@ -51,6 +51,16 @@ related: ["scout-denki-koujishi-kensaku", "scout-backend-engineer-bunmen", "scou
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験の層ごとの書き換え方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ分野の経験者</strong><span>工事の種類を出す型 ／ 工事の規模や期間、任せる範囲、条件の実態</span></li>
+    <li><strong>別の分野の経験者</strong><span>働き方の事実を出す型 ／ 共通して生かせる作業、最初に教わる作業</span></li>
+    <li><strong>資格を取って間もない人</strong><span>次の段階を出す型 ／ 最初の作業、教える人、受験の支え方</span></li>
+    <li><strong>職長の経験がある人</strong><span>工事の種類を出す型 ／ 任せたい現場の規模、裁量、チームの人数</span></li>
+  </ul>
+</figure>
+
 ## 経験の層ごとの書き換え方
 
 同じ会社から送るスカウトでも、相手の経験の層によって、本文のどこを厚くするかを変えます。下の表は、層ごとに件名の型と、本文で厚く書く部分を比べたものです。

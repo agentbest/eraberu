@@ -22,6 +22,16 @@ related: ["rpo-annai-mail", "rpo-baitai-katayori", "rpo-blank-oubo", "rpo-busho-
 
 どの段階かによって、手を入れる場所が変わります。一つ目なら記録の仕組みから、二つ目なら書く項目から、三つ目なら評価の物差しから見直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ書かれないのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1</strong><span>書く場所が決まっているか ／ 書く場所がばらばら、または無く、書いても届かない</span></li>
+    <li><strong>2</strong><span>書く項目が決まっているか ／ 自由記述のため、何を書けばよいか分からず後回しになる</span></li>
+    <li><strong>3</strong><span>書く時間が確保されているか ／ 面接が連続し、次の予定の後には内容を忘れている</span></li>
+    <li><strong>4</strong><span>記録が使われているか ／ 書いても誰も読まず、書く意味を感じられない</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ書かれないのか
 
 記録が書かれない理由は、面接官の意識の問題に見えがちですが、多くは仕組みの問題です。次の順で確かめます。

@@ -47,6 +47,16 @@ ATSを入れて初期設定を終えると、次に頼まれるのは「運用�
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接官には自分の段だけのルールを渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次の面接官</strong><span>一次の候補者の一覧を見る。面接の直後に評価シートの欄を埋める。段階は人事が進めるので押さない。候補者の連絡先は見ない</span></li>
+    <li><strong>最終の面接官（経営者）</strong><span>最終の候補者だけ。判断の欄を埋める。それ以外は触らない</span></li>
+    <li><strong>人事</strong><span>五つの全部</span></li>
+    <li><strong>副業の担当者</strong><span>契約の範囲の部分。自分の権限で見えるものだけ</span></li>
+  </ul>
+</figure>
+
 ## 面接官には自分の段だけのルールを渡す
 
 | 渡す相手 | 渡すルール |

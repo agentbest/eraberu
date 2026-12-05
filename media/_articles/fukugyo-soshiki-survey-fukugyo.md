@@ -27,6 +27,15 @@ related: ["fukugyo-soshiki-survey-hajimekata", "fukugyo-soshiki-survey-shigoto",
 
 「扱わない」側を求められたら、専門家（産業医、社会保険労務士、弁護士など）の関与と、法令に基づく枠組みでの実施を会社に勧め、自分は受けません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：副業で扱うサーベイと、扱わない調査</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>制度の導入後の受け止めの確認</strong><span>個人の健康や病歴を尋ねる調査</span></li>
+    <li><strong>部署ごとの傾向の把握（匿名性が守られる単位で）</strong><span>個人を特定して対応するための調査（それは調査ではなく面談）</span></li>
+    <li><strong>退職者への理由の調査（本人の同意と匿名性の設計のもとで）</strong><span>ハラスメントの事実の調査（事実の調査は別の手続きで、専門家の関与が要る）</span></li>
+  </ul>
+</figure>
+
 ## 組織サーベイの設計の案件の四つの型
 
 募集文は「エンゲージメントサーベイの導入」「従業員満足度調査の設計」「組織診断」と書かれていることが多いですが、任される範囲は四つに分かれます。受ける前に、どの型かを確かめます。

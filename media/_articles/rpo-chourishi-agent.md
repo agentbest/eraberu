@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 推薦がずれる原因を店の側から見直すことで、紹介会社を変えなくても推薦の中身が良くなることがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の前に、探す層を一つに絞る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>料理と業態</strong><span>和食のコース料理 ／ 季節のコースを出す店で、煮方か焼き場を担ってきた人</span></li>
+    <li><strong>持ち場と役割</strong><span>料理長の補佐 ／ 料理長の次の立場で、仕込みの段取りを任されてきた人</span></li>
+    <li><strong>働き方の希望</strong><span>長く一つの店で腕を磨きたい人 ／ 店を転々とするより、腰を据えて働きたい人</span></li>
+  </ul>
+</figure>
+
 ## 依頼の前に、探す層を一つに絞る
 
 紹介会社に依頼する前に、今回の採用で探す層を一つに絞ります。調理師の場合、次のような軸で絞ると、紹介会社に伝えやすくなります。

@@ -22,6 +22,15 @@ related: ["scout-hoken-eigyo-henshin-go", "scout-hoken-eigyo-kensaku", "scout-ba
 
 このように分けると、候補者ごとに手を入れるのは冒頭だけになり、他の部品は層ごとに社内で確かめた文を使えます。仕事と仕組みの部品は、給与や契約の形にかかわる説明を含むため、社内で一度確かめた文を固定して使う方が、説明のずれを防げます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の部品</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同業の経験者</strong><span>経験＋他社との違い ／ 生命保険のご提案のご経験を、複数社の商品を比べる形で生かしませんか</span></li>
+    <li><strong>他業界の営業</strong><span>経験＋不安への答え ／ 法人営業のご経験を拝見し、見込み客を会社が集める保険営業をご案内します</span></li>
+    <li><strong>金融・接客の経験者</strong><span>経験＋仕事の場 ／ 窓口での相談のご経験を、来店型の保険相談で生かしていただけませんか</span></li>
+  </ul>
+</figure>
+
 ## 件名の部品
 
 件名は、候補者が一覧で見たときに自分宛てだと分かることを優先します。次の表は、層ごとの件名の型と例です。例はそのまま使わず、自社の事実に置き換えてください。

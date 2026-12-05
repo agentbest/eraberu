@@ -30,6 +30,15 @@ related: ["fukugyo-choka-kadou", "fukugyo-jouken-suriawase", "fukugyo-keiyaku-ki
 
 理由の多くは、「候補者や第三者に本名が出ること」への懸念で、「依頼側に本名を伝えること」への懸念ではありません。分けて考えれば、対応できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本名を出したくない理由の整理</strong><span>本名を出したくない理由を、整理します。</span></li>
+    <li><strong>依頼側との契約での扱い</strong><span>依頼側との契約、請求、税務では、本名が要ります。</span></li>
+    <li><strong>候補者への名義の扱い</strong><span>業務で接する候補者に対しては、本名を出さない形が取れます。</span></li>
+  </ul>
+</figure>
+
 ## 依頼側との契約での扱い
 
 依頼側との契約、請求、税務では、本名が要ります。

@@ -30,6 +30,15 @@ related: ["fukugyo-oubo-tsuika", "fukugyo-choka-kadou", "fukugyo-koushin", "fuku
 
 見積もりは、金額を伝える文書ではなく、「何を、どれだけ、いくらで」を合意する文書です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>金額だけの見積もりで起きること</strong><span>見積もりに金額だけを書くと、次のことが起きます。</span></li>
+    <li><strong>見積もりに書く五つの項目</strong><span> 依頼された業務を、工程に分けて列挙します。</span></li>
+    <li><strong>書き方の型</strong><span>見積もりの一枚は、次の型で書きます。</span></li>
+  </ul>
+</figure>
+
 ## 見積もりに書く五つの項目
 
 見積もりには、次の五つを書きます。一枚に収まります。

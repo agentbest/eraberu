@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 決め手は、選考の早い段階で聞いておきます。一次面接の終わりに「会社を選ぶときに、最も大切にしていることは何ですか」と聞くと、多くの候補者は答えてくれます。答えを記録し、後の面接の担当者にも共有します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の段階ごとに、聞くことと伝えること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次面接</strong><span>転職の理由、会社を選ぶ決め手、他社の選考状況 ／ 扱う案件の領域と顧客、選考の流れ</span></li>
+    <li><strong>二次面接</strong><span>決め手について気になっている点 ／ 配属の決まり方、評価の仕組み。決め手に関わる具体例</span></li>
+    <li><strong>最終面接</strong><span>他社との比較で迷っている点、現職の状況 ／ 入社後の最初の案件の見通し、一緒に働く人</span></li>
+    <li><strong>内定後</strong><span>返事までの迷い、家族の意見 ／ 決め手への自社の答えをまとめたもの</span></li>
+  </ul>
+</figure>
+
 ## 選考の段階ごとに、聞くことと伝えること
 
 決め手が分かったら、選考の段階ごとに、何を聞き、何を伝えるかを決めておきます。面接の担当者が段階ごとに違う場合も、記録を共有して、候補者の決め手に沿った話ができるようにします。

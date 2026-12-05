@@ -56,6 +56,15 @@ serviceCheckedAt: "2026-11-15"
 
 応募・選考通過の率には分母、期間、進行中の件数を添えます。媒体を変えた時期に待遇や要件も変わった場合、数字の変化を媒体だけの効果と説明しないようにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募不足と選考の停滞を分ける</strong><span>同じ職務・雇用形態・募集条件・集計期間で、媒体や経路ごとの件数を並べます。</span></li>
+    <li><strong>募集する仕事を職種名から一段具体化する</strong><span>インサイドセールスという名称だけで、担当範囲を共通と考えないことが大切です。</span></li>
+    <li><strong>経験のある人と育成が必要な人を同じ基準で整理する</strong><span>応募対象を広げる前に、入社時に必要な仕事と、入社後に学べる仕事を分けます。</span></li>
+  </ul>
+</figure>
+
 ## 募集する仕事を職種名から一段具体化する
 
 インサイドセールスという名称だけで、担当範囲を共通と考えないことが大切です。社内の実務担当と確認し、求人に書く内容と未決事項を分けます。

@@ -28,6 +28,15 @@ related: ["fukugyo-shakai-hoken-hajimekata", "fukugyo-shakai-hoken-tsumazuki", "
 
 社会保険の制度そのものの整理は[社会保険の適用範囲](/media/fukugyo-law-shakai-hoken/)に、資格を持つ人の副業については[社会保険労務士が副業でできること](/media/fukugyo-sharoushi-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：届出は独占業務、周辺は仕組み</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格に関わる範囲</strong><span>届出の書類の作成、提出の代行（電子申請を含む）、個別の扱いの判断と回答 ／ 受けない。社会保険労務士か会社の担当者に任せる</span></li>
+    <li><strong>判断が分かれうる範囲</strong><span>届出に使う情報の転記や入力、社員への制度の説明 ／ 自分で判断せず、受ける前に専門家に確かめる</span></li>
+    <li><strong>周辺の範囲</strong><span>発生する場面の一覧、期日の管理の仕組み、情報を集める流れ、受け渡しの型、担当者の育成 ／ 受けやすい。会社の名義と管理する場所で行う</span></li>
+  </ul>
+</figure>
+
 ## 社会保険の手続きの周辺が外部に切り出される理由
 
 社会保険の手続きの周辺が外部に頼まれやすいのは、手続きの抜けの多くが、届出の作業よりも前の段階で起きているからです。扶養の家族が増えたことを社員が会社に伝えていない、報酬が変わったことが担当者に届いていない、退職の日が決まったのに手続きの担当に知らされていない、といった情報の流れの抜けです。顧問の社会保険労務士がいる会社でも、社労士に渡す情報が揃わなければ手続きは進みません。

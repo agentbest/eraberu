@@ -46,6 +46,15 @@ serviceCheckedAt: "2026-11-15"
 
 要件は、採用時に必要な技能と教育で補う範囲を分けます。新卒や復職希望者ならこの仕事、という分け方はせず、本人の経験と希望、教育する担当と時間を照合します。[保育士の採用要件](/media/rpo-hoikushi-youken/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初に園別の職務・体制と現在の状況をそろえる</strong><span>施設の種類、担当作業、勤務地と勤務時間、賃金、必要人数と時期を整理します。</span></li>
+    <li><strong>課題の候補と、追加確認する記録を並べる</strong><span>該当数による診断や、上から順に改善する手順ではありません。</span></li>
+    <li><strong>時期と募集経路は仮定を明示して検討する</strong><span>必要時期から、準備、掲載・送信、連絡・面接、評価・承認、本人との入職時期の合意に必要な作業を並べます。</span></li>
+  </ul>
+</figure>
+
 ## 課題の候補と、追加確認する記録を並べる
 
 次の表は確認の観点です。該当数による診断や、上から順に改善する手順ではありません。

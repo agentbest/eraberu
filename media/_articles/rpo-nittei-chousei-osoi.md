@@ -38,6 +38,15 @@ serviceIds: ["helpyou", "neo", "caster"]
 
 直近の面接十件について、四つの段階の日数を並べます。多くの場合、一と三で、社内の予定確認と承認の往復に日数が消えています。候補者の都合（二）は、往復が一回なら数日です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日数が消える場所を数える</strong><span>日程調整の遅さは、感覚ではなく、日数で数えます。</span></li>
+    <li><strong>面接者の枠を先に空ける</strong><span>日数が消える最大の場所は、「候補日を出すために、面接者の予定を確認する」ことです。</span></li>
+    <li><strong>候補日の出し方</strong><span>枠が空いていても、候補日の出し方で往復が増えます。</span></li>
+  </ul>
+</figure>
+
 ## 面接者の枠を先に空ける
 
 日数が消える最大の場所は、「候補日を出すために、面接者の予定を確認する」ことです。都度確認するから遅い。先に空けておけば、確認は要りません。

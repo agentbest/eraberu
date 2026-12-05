@@ -20,6 +20,16 @@ related: ["scout-hinshitsu-hosho-bunmen", "scout-hinshitsu-hosho-henshin-go", "s
 
 言葉だけで探すと、これらがすべて混ざって出てきます。業界の条件で絞ればある程度は分けられますが、業界を絞りすぎると、顧客の要求が近い別の業界の経験者が漏れます。言葉と業界だけに頼らず、仕事の中身を表す経験の言葉で絞ることが大事です。ソフトウェアの品質を担う人の探し方は[QAエンジニアを探すときの検索条件とターゲティング](/media/scout-qa-engineer-kensaku/)で扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜向き合う相手ごとの経験の言葉で組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客</strong><span>顧客対応、不具合対応、再発防止、品質報告書、顧客監査 ／ 営業の担当で苦情の窓口をしてきた人</span></li>
+    <li><strong>取引先</strong><span>取引先監査、サプライヤー評価、受入品質、改善指導 ／ 購買の担当で価格や納期を中心に担ってきた人</span></li>
+    <li><strong>開発</strong><span>量産前評価、設計審査、試作評価、初期流動管理 ／ 設計の担当で試験を担ってきた人</span></li>
+    <li><strong>社内の仕組み</strong><span>内部監査、品質マニュアル、是正処置、認証の維持 ／ 総務や経営企画で認証の事務を担ってきた人</span></li>
+  </ul>
+</figure>
+
 ## 向き合う相手ごとの経験の言葉で組む
 
 条件は、自社の品質保証が向き合う相手を決めたうえで、その相手とのやり取りを表す経験の言葉で組みます。下の表は、相手ごとに使いやすい言葉と、混ざりやすい人を並べたものです。

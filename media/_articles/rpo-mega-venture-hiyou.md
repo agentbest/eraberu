@@ -69,6 +69,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 担当者を選ぶときは、社内の採用の型と記録の仕組みに合わせて動き、社内チームの一員のように振る舞える人かどうかを見てください。同じ料金でも、社内の仕組みに合わせられる担当者かどうかで、重なりによる損失と、社内に残る記録の質が変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内チームを増やす場合と比べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>向いている期間</strong><span>件数の増加が長く続く ／ 件数の増加が一時的、または新しい職種の立ち上げ</span></li>
+    <li><strong>立ち上がり</strong><span>採用担当を採るところから始まる ／ 契約後すぐに動ける</span></li>
+    <li><strong>社内に残るもの</strong><span>型と候補者とのつながりが残る ／ 記録の残し方を決めないと残りにくい</span></li>
+    <li><strong>費用のかかり方</strong><span>給与と会社負担が毎月かかる ／ 任せる範囲と料金の形による</span></li>
+  </ul>
+</figure>
+
 ## 社内チームを増やす場合と比べる
 
 代行を使うか、社内チームの人を増やすかは、採用の件数が増える期間の長さで判断します。

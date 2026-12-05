@@ -45,6 +45,16 @@ serviceProfile: "operations"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜相手への合わせ方と社内の調整を確かめる質問</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>取引の進め方</strong><span>一つの取引を最初から最後まで話してください ／ どの条件を自分で決めたか</span></li>
+    <li><strong>相手への合わせ方</strong><span>取引先の商習慣で戸惑ったことは何ですか ／ 違いを具体的に挙げられるか、どう合わせたか</span></li>
+    <li><strong>社内の調整</strong><span>取引先の要望と社内の事情がぶつかった場面は ／ 誰とどう話し、どう決着したか</span></li>
+    <li><strong>一人での判断</strong><span>上司に確かめられない場面で判断したことは ／ 判断の根拠と、後でどう報告したか</span></li>
+  </ul>
+</figure>
+
 ## 相手への合わせ方と社内の調整を確かめる質問
 
 相手への合わせ方は、「取引先の国の商習慣で、最初に戸惑ったことは何ですか。それにどう対応しましたか」と聞きます。意思決定の速さ、契約書の扱い、価格の交渉の仕方、連絡の取り方など、候補者が具体的に挙げる点から、相手の違いをどれだけ意識してきたかが分かります。

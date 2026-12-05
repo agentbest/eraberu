@@ -28,6 +28,15 @@ related: ["rpo-tekkou-rpo", "rpo-tekkou-boshuudan", "rpo-tekkou-jirei", "rpo-tek
 
 五つは重なることもありますが、中心になっている症状を一つ決めると、最初に手を付ける場所が決まります。複数の症状に同時に手を付けると、どの打ち手が効いたかが分からなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状を五つに分ける</strong><span>素材・鉄鋼業界の採用の悩みを、表に出ている症状で分けると次の五つになります。</span></li>
+    <li><strong>逆引きの手順：症状→工程→足りない情報</strong><span>症状が決まったら、その症状がどの工程で生まれているかを見ます。</span></li>
+    <li><strong>応募不足と辞退への打ち手</strong><span>応募が少ない場合は、求人を出している場所と内容を見直します。</span></li>
+  </ul>
+</figure>
+
 ## 逆引きの手順：症状→工程→足りない情報
 
 症状が決まったら、その症状がどの工程で生まれているかを見ます。応募が少ないなら応募前の工程、辞退なら応募後から内定までの工程、若手の離職なら入社後の工程です。工程が分かったら、その工程で候補者や社員に足りない情報は何かを考えます。

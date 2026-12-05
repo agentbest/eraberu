@@ -71,6 +71,16 @@ related: ["fukugyo-skill-teichaku", "fukugyo-skill-agent-brief", "fukugyo-skill-
 
 到達点は、依頼側の現場が決めます。担当者は、求人票と面接で渡したものと一致しているかを確かめ、一枚にします。到達点の数字（件数、売上など）を担当者が決めません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜確認の接点で聞くこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>到達点に対して、いまどこか</strong><span>本人が順調かを自分で言えるように</span></li>
+    <li><strong>思っていたのと違うことは何か</strong><span>「話が違う」を早く拾う。辞めるときに初めて聞かない</span></li>
+    <li><strong>誰に聞けばよいか分からないことはあるか</strong><span>放置を防ぐ</span></li>
+    <li><strong>次の一か月で、何を任されたいか</strong><span>任せる順番の調整</span></li>
+  </ul>
+</figure>
+
 ## 確認の接点で聞くこと
 
 | 問い | 何のために |

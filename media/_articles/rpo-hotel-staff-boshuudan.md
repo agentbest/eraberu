@@ -28,6 +28,15 @@ related: ["rpo-hotel-staff-rpo", "rpo-hotel-staff-scout", "rpo-hotel-staff-youke
 | 見られていない | 媒体の選び方、職種名や検索される言葉 | 原稿の細かな言い回し |
 | 応募はあるが面接に進まない | 応募後の連絡の速さと日程の選択肢 | 媒体の追加、原稿の書き直し |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜症状を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見られているが応募がない</strong><span>原稿の勤務条件と仕事内容の書き方 ／ 媒体の追加</span></li>
+    <li><strong>見られていない</strong><span>媒体の選び方、職種名や検索される言葉 ／ 原稿の細かな言い回し</span></li>
+    <li><strong>応募はあるが面接に進まない</strong><span>応募後の連絡の速さと日程の選択肢 ／ 媒体の追加、原稿の書き直し</span></li>
+  </ul>
+</figure>
+
 ## 原稿：勤務の実態を具体的に書く
 
 見られているのに応募がない場合、原稿の中で最初に見直すのは勤務の書き方です。ホテルの仕事に応募する人の多くは、仕事内容と同じくらい、いつ働くのかを気にしています。「シフト制」「夜勤あり」とだけ書かれていると、どのくらいの頻度で夜勤があるのか、土日はどのくらい入るのか、希望はどの程度聞いてもらえるのかが分からず、応募をためらいます。

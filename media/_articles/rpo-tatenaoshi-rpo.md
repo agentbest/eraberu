@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 外注を考えるときも、何でも任せて手を空けるという発想ではなく、採るべき職種を絞ったうえで、その職種の実務を必要な分だけ外に出す、という順番で考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めること：採る職種を絞り込む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>いないと現場が止まる職種</strong><span>最優先で補充する ／ 実務を外に出して早く進めたい</span></li>
+    <li><strong>立て直しの柱になる職種</strong><span>求める人を経営陣が定める ／ 下ごしらえは出せるが、見極めは社内</span></li>
+    <li><strong>業務の見直しで補えるかもしれない職種</strong><span>採る前に業務の組み替えを検討 ／ 結論が出るまで外注しない</span></li>
+    <li><strong>当面は採らない職種</strong><span>計画の見直しまで保留 ／ 外注の対象にしない</span></li>
+  </ul>
+</figure>
+
 ## 先に決めること：採る職種を絞り込む
 
 外注の前に、社内でどの職種を採り、どの職種は採らないかを決めます。立て直しの計画と照らし合わせ、その職種がいないと売上や業務が止まるのか、いなくても回る工夫ができるのかを見ていきます。退職者が出たポストを機械的に補充するのではなく、業務の見直しで補充しなくて済まないかも考えます。

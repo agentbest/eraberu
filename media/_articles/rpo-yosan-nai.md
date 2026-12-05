@@ -40,6 +40,15 @@ serviceConfirm_bsearch: "原稿のみ等の単独依頼の可否、最低契約�
 
 予算が無いことと、手を動かさないことは別です。予算が無くても動かせる工程があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>予算が無い会社で起きていること</strong><span>予算が無い会社の採用は、次の状態になっています。</span></li>
+    <li><strong>費用のかからない工程を直す</strong><span>予算がゼロで直せる工程を五つ挙げます。</span></li>
+    <li><strong>無料の経路の使い方</strong><span>費用のかからない経路には、使い方があります。</span></li>
+  </ul>
+</figure>
+
 ## 費用のかからない工程を直す
 
 予算がゼロで直せる工程を五つ挙げます。

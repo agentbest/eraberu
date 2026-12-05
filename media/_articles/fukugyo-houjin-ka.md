@@ -41,6 +41,14 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜所得税と法人税の税率の違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>個人（所得税）</strong><span>所得が増えるほど5%〜45%で上がる ／ 本業の給与と合算して税率が決まる</span></li>
+    <li><strong>法人（法人税・中小法人）</strong><span>年800万円以下の部分15%、超える部分23.2% ／ 法人の利益に対してかかり、役員報酬は別に個人の所得になる</span></li>
+  </ul>
+</figure>
+
 ## 法人にすると社会保険の適用事業所になる
 
 会社員の副業の法人化で見落とされやすいのが、社会保険です。日本年金機構の案内では、厚生年金保険の適用事業所となるのは、**株式会社などの法人の事業所（事業主のみの場合を含む）**とされています。個人事業の場合は、従業員が常時5人以上いるなど一定の条件を満たすときに適用事業所になるのとは扱いが違います。

@@ -20,6 +20,15 @@ related: ["rpo-fudosan-eigyo-rpo", "rpo-fudosan-eigyo-agent", "rpo-fudosan-eigyo
 
 種類が決まったら、入社直後に任せる仕事を書き出します。賃貸仲介なら「来店客の希望を聞き、物件を探して内見に案内する」、売買仲介なら「先輩と一緒に売却の相談に同席し、物件の調査を担う」のような粒度です。この仕事を基準に、要件の候補を一つずつ見ていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件を考える前に、営業の種類を決める</strong><span>要件を一つずつ見る前に、募集する営業の種類を決めます。</span></li>
+    <li><strong>要件の候補を一つずつ問う</strong><span>不動産営業の要件でよく並ぶ候補について、必須に置くかどうかを判断する問いと、考え方の例を表にまとめます。</span></li>
+    <li><strong>置いてはいけない条件を確かめる</strong><span>要件の候補の中には、業務と関係が無い、または法令上の扱いに注意が要るものもあります。</span></li>
+  </ul>
+</figure>
+
 ## 要件の候補を一つずつ問う
 
 不動産営業の要件でよく並ぶ候補について、必須に置くかどうかを判断する問いと、考え方の例を表にまとめます。表は結論ではなく、自社で判断するときの問いの例として使ってください。

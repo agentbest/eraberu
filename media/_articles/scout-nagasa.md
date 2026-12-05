@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「文字数で考える」ことと「全部伝えたい」ことです。基準を変えれば、決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>長さで迷う構造</strong><span>文面の長さで迷うのは、次の構造で起きます。</span></li>
+    <li><strong>長さを決める二つの基準</strong><span>文面の長さは、二つの基準で決めます。</span></li>
+    <li><strong>四段ごとの長さの目安</strong><span>四段の構成に沿った、段ごとの長さの目安です。</span></li>
+  </ul>
+</figure>
+
 ## 長さを決める二つの基準
 
 文面の長さは、二つの基準で決めます。

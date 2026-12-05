@@ -22,6 +22,15 @@ related: ["rpo-dousou-kouho", "rpo-mensetsu-kaisuu", "rpo-online-taimen", "rpo-a
 
 多くの会社で、面接そのものに使う日は全体のわずかで、残りの大半は「間」と「判断」です。選考を短くするときに面接の回数から考えがちですが、先に見るべきはこの二つです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：選考期間を分解して測る</strong><span>まず、いまの選考にどれだけの日数がかかっているかを測ります。</span></li>
+    <li><strong>原因の切り分け：どこに時間がかかっているか</strong><span>分解した日数をもとに、原因を切り分けます。</span></li>
+    <li><strong>打ち手1：面接と面接の間を縮める</strong><span>面接と面接の間を縮めるには、面接官の予定の側を先に用意します。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：どこに時間がかかっているか
 
 分解した日数をもとに、原因を切り分けます。下の表は、長くなる場所ごとに、よくある原因を並べたものです。自社の選考で日数が多い場所の行を見てください。

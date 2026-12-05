@@ -22,6 +22,16 @@ related: ["rpo-chizai-agent", "rpo-chizai-casual", "rpo-chizai-kyujin", "rpo-chi
 
 この二つの関係は、入社した本人が一から作るより、会社の側が紹介の段取りを用意しておくほうが早く築けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社前に決めておくこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究開発部門への紹介の段取り</strong><span>発明の話が知財の担当に届かない ／ 研究開発の責任者、知財の責任者</span></li>
+    <li><strong>特許事務所への紹介の段取り</strong><span>事務所とのやり取りの経緯が分からず滞る ／ 知財の責任者</span></li>
+    <li><strong>過去の出願と契約の一覧</strong><span>自社の権利の全体像が見えない ／ 知財の責任者、法務</span></li>
+    <li><strong>資料とシステムの権限</strong><span>書類を見るたびに申請が要る ／ 知財の責任者、情報システム</span></li>
+  </ul>
+</figure>
+
 ## 入社前に決めておくこと
 
 採用の段階、遅くとも内定を出した頃には、次のことを決めておきます。

@@ -22,6 +22,15 @@ related: ["rpo-data-scientist-boshuudan", "rpo-data-scientist-casual", "rpo-data
 
 求人票の最初に、自社の仕事がどの型に近いかを一文で示します。たとえば「事業部の意思決定を支える分析が中心です。機械学習の仕組みを作る仕事は一部です」のように、中心の仕事と、そうでない仕事を分けて書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が比べている三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>データの状態</strong><span>主なデータはすでに一か所に集まっている。一部は整っておらず、整える作業も仕事に含まれる ／ 入社後に「分析できる状態ではなかった」と感じられる</span></li>
+    <li><strong>分析の使われ方</strong><span>分析の結果は、事業部の定例で意思決定の材料として使われる。依頼の多くは事業部から来る ／ 分析が使われるのかが分からず、応募をためらわれる</span></li>
+    <li><strong>一緒に働く人</strong><span>分析の担当は少人数。事業部の担当者と直接やりとりする。相談できる経験者がいる ／ 一人で抱え込む環境かどうかが判断できない</span></li>
+  </ul>
+</figure>
+
 ## 候補者が比べている三つの情報
 
 データサイエンティストの候補者が求人票を比べるとき、役割の型に加えて、次の三つの情報を見ていることが多いようです。

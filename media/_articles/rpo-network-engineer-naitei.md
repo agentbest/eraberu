@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 三つのうち、一つ目と二つ目は、選考の中で確かめて伝えれば減らせます。三つ目は、比べられていることを前提に、候補者が何を比べているかを早めに知ることで対応できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の回ごとに、確かめることと伝えることを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次面接</strong><span>次に担いたい段階、今の働き方で続けたいこと・変えたいこと ／ 入社後に担う段階の見通し</span></li>
+    <li><strong>二次面接</strong><span>夜間作業や出向きへの考え、他に受けている会社の状況 ／ 夜間作業と出向きの頻度・扱い・分担</span></li>
+    <li><strong>最終面接</strong><span>決めるうえで迷っていること ／ 最初に担う仕事と、その後の道筋</span></li>
+  </ul>
+</figure>
+
 ## 選考の回ごとに、確かめることと伝えることを決める
 
 辞退の理由の三つを、選考のどの回で扱うかを決めておきます。選考の回ごとに扱う内容が決まっていないと、どの回でも聞かれず、内定の後に初めて不安が表に出ます。

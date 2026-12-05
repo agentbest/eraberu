@@ -56,6 +56,16 @@ serviceProfile: "attraction"
 
 仕様書を書いた経験や、表計算ソフトでのデータ管理の経験など、道具や手段は、必須にするか歓迎にするかを開発の現場と確かめて決めます。条件の分け方は[ゲームプランナーの採用要件の作り方](/media/rpo-game-planner-youken/)で詳しく整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書きすぎない方がよい情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>開発中のタイトルの中身</strong><span>未発表の情報が外に出る ／ ジャンルや規模感など、発表済みの範囲にとどめる</span></li>
+    <li><strong>社内の課題や体制の弱み</strong><span>候補者が不安を持ちすぎる、社内で問題になる ／ 面接で状況を説明する前提で、求人票では方向だけ書く</span></li>
+    <li><strong>将来の役職や担当の約束</strong><span>実現しなかったときに不信につながる ／ 「希望と適性に応じて」のように幅を持たせる</span></li>
+    <li><strong>細かすぎる業務の手順</strong><span>読み手の負担が増え、要点が埋もれる ／ 一日の流れや代表的な仕事にしぼる</span></li>
+  </ul>
+</figure>
+
 ## 書きすぎない方がよい情報
 
 求人票には、書かない方がよい情報もあります。書きすぎると、守秘の問題が起きたり、候補者に誤った期待を与えたりします。

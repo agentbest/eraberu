@@ -26,6 +26,16 @@ serviceProfile: "team"
 
 理由によって、紹介会社に伝える情報も変わります。経験者を探したいなら経験の段階を詳しく伝え、早く採用したいなら面接の日程を先に押さえておきます。紹介会社と採用代行の違いは[人材紹介と採用代行の違い](/media/rpo-agent-tono-chigai/)でも整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜任せたい人の像を、経験の段階で絞る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験の段階</strong><span>レセプトを作成から提出まで一人で担った経験 ／ 推薦する人の経験の深さ</span></li>
+    <li><strong>診療科</strong><span>内科と小児科の請求の経験があれば望ましい ／ 優先して探す経験</span></li>
+    <li><strong>システム</strong><span>使っている電子カルテと会計のシステムの種類 ／ 入社後の負担が小さい人を見分ける</span></li>
+    <li><strong>受け入れの幅</strong><span>他の診療科からの転職、ブランクも相談可 ／ 推薦できる候補者の幅</span></li>
+  </ul>
+</figure>
+
 ## 任せたい人の像を、経験の段階で絞る
 
 「医療事務の経験者」とだけ伝えると、受付の経験しかない人も、レセプトを一人で担ってきた人も、同じ条件として推薦の対象になります。職場が求めている経験の段階を具体的に伝えます。

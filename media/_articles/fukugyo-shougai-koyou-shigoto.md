@@ -31,6 +31,15 @@ related: ["fukugyo-shougai-koyou-fukugyo", "fukugyo-shougai-koyou-hajimekata", "
 
 止まりやすいのは、「制度の対応を急いでいるので、まず採用を」で始めるときです。任せる仕事と配慮の型が無いまま迎えると、本人が定着しません。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、労務の線は[労務実務の副業案件](/media/fukugyo-roumu-jitsumu-fukugyo/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業務の切り出し：部署への聞き取り、分解、切り出せる一覧と任せ方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務の分解（一つの業務を、手順・確認・頻度・要る道具・判断の有無で分ける）</strong><span>業務の実態の共有 ／ 業務を丸ごと「できる・できない」で見る</span></li>
+    <li><strong>任せ方（手順書、確認の方法、頻度、聞く相手、成果の見え方）</strong><span>任せ方の承認 ／ 手順書が無く口頭</span></li>
+    <li><strong>配置の決定（会社）</strong><span>どの部署で、誰の下で ／ 自分が決める</span></li>
+  </ul>
+</figure>
+
 ## 業務の切り出し：部署への聞き取り、分解、切り出せる一覧と任せ方
 
 受け入れの前に、任せる仕事を作ります。「任せられる仕事が無い」は、業務を分解していないことが多い。

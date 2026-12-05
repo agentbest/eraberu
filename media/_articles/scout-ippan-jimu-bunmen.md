@@ -21,6 +21,15 @@ serviceProfile: "scout"
 
 また、在職中の人は、今の職場で困っていることの答えになりそうな件名にも反応します。残業が多い人なら働き方、業務の範囲があいまいな人なら担当の明確さ、といった具合です。件名で何を伝えるかは、送る相手の経歴と希望の欄を読んで決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の三つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務名の型</strong><span>相手が担当してきた業務の名前 ／ 「受発注のご経験を活かせる営業事務のご相談」 ／ 特定の業務の経験が長い人</span></li>
+    <li><strong>働き方の型</strong><span>時間帯や働き方の具体的な内容 ／ 「月末以外は定時で終わる、請求書作成のお仕事」 ／ 希望の欄に働き方の希望がある人</span></li>
+    <li><strong>業界の型</strong><span>相手が働いてきた業界 ／ 「建設業界での事務のご経験を拝見してのご連絡」 ／ 業界の知識が業務に役立つ人</span></li>
+  </ul>
+</figure>
+
 ## 件名の三つの型
 
 一般事務の件名は、次の三つの型から、相手に合うものを一つ選びます。一つの件名に複数の型を詰め込むと長くなり、どれも目に入りにくくなります。

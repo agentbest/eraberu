@@ -48,6 +48,16 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜実技の課題は、入社直後の仕事から選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>鉄骨や製缶の厚い板の溶接</strong><span>同じ厚さの板の突き合わせ、立向きを含む ／ 溶け込みと層の重ね方、姿勢を変えたときの安定</span></li>
+    <li><strong>薄い板の筐体や板金</strong><span>薄いステンレスやアルミの角継手 ／ 熱の入れ方、歪みと焼けの抑え方</span></li>
+    <li><strong>配管の溶接</strong><span>管の周継手 ／ 姿勢を変えながらの運棒、裏波の出し方</span></li>
+    <li><strong>ロボットの段取りと手直し</strong><span>治具への取り付けと、ロボットの溶接後の手直し ／ 段取りの手順、手直しの判断</span></li>
+  </ul>
+</figure>
+
 ## 実技の課題は、入社直後の仕事から選ぶ
 
 溶接工の採用では、面接に実技を入れる会社が多くあります。実技は腕を直接見られる一方で、課題の選び方を誤ると、知りたいことが分かりません。

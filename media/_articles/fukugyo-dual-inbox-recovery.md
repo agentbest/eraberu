@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「似た求人案件の返信先を取り違える」状態がいつから起きたかを調べます。最終正常時点以降の記録を「依頼主ごとの連絡経路と案件ID」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>似た求人案件の返信先を取り違える</span></li>
+    <li><strong>状況の照合</strong><span>依頼主ごとの連絡経路と案件ID</span></li>
+    <li><strong>復旧した状態</strong><span>通知を開いた時点で対象の依頼主を識別できる</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「作業環境と確認用のチェック項目を依頼先ごとに分ける」を行い、処理結果を確認してから範囲を広げます。

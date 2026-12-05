@@ -28,6 +28,16 @@ related: ["rpo-chihou-kigyo-keikaku", "rpo-chihou-kigyo-rpo", "rpo-chihou-kigyo-
 
 条件ごとに、送る文面の冒頭も変えておきます。地域内に住んでいる人には通勤や生活の変わらなさを、地域の外にいる人には戻ってくる理由や移り住む際の支えを伝えるなど、条件と文面を組で用意しておくと、一通ずつ考える時間が減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二か月目：送った人の記録を残し、再送の順番を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送ったが読まれていない</strong><span>文面の冒頭や件名を変えて送る ／ 候補者が媒体に戻ってきた時期</span></li>
+    <li><strong>読まれたが返信がない</strong><span>別の切り口の文面で送る ／ 人が動きやすい時期の前</span></li>
+    <li><strong>返信があり辞退された</strong><span>辞退の理由を記録して待つ ／ 理由が変わりそうな時期</span></li>
+    <li><strong>面談後に止まった</strong><span>近況を聞く連絡をする ／ 候補者の状況が変わったと分かったとき</span></li>
+  </ul>
+</figure>
+
 ## 二か月目：送った人の記録を残し、再送の順番を決める
 
 二か月目に入ると、送る相手が少なくなってきます。ここで、送った人の記録が役に立ちます。誰に、いつ、どの文面で送り、返信があったか、なかったかを一覧にしておくと、もう一度届けるべき人が見えてきます。

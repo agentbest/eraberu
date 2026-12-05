@@ -35,6 +35,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 取り合いで負けるとき、負け方はだいたい三つです。他社が先に決まった（速さ）。他社のほうが役割が明確だった（具体性）。途中の対応で不安になった（一貫性）。年収や知名度で負けることもありますが、それは最初から分かっていることで、そこで戦う必要はありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>取り合いは前提で、例外ではない</strong><span>スカウトの対象になる候補者は、経歴が読める形で媒体に載っています。</span></li>
+    <li><strong>速さで勝つ</strong><span>条件で勝てない会社が、最も差をつけやすいのが速さです。</span></li>
+    <li><strong>役割の具体性で勝つ</strong><span>候補者が複数の会社を比べるとき、条件が近ければ、「自分が何をする役割か」がはっきりしている会社に傾きます。</span></li>
+  </ul>
+</figure>
+
 ## 速さで勝つ
 
 条件で勝てない会社が、最も差をつけやすいのが速さです。

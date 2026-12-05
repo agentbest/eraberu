@@ -20,6 +20,16 @@ related: ["fukugyo-shinsotsu-tantou-fukugyo", "fukugyo-shinsotsu-tantou-hajimeka
 
 この状態の依頼主に、業務の一覧を見せても判断の材料になりません。依頼主にとって価値があるのは、自社の今の状況から次の採用までの道筋を、短い言葉で示してもらうことです。新卒採用担当は、毎年の段取りを回してきたので、この道筋を描けます。提案の最初にその道筋を置くことが、強みを伝えるいちばんの近道です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時期から逆算して提案を組み立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒採用をするか迷っている</strong><span>採る理由と、採る人数や職種の考え方 ／ 新卒採用を始めるかの判断材料の整理</span></li>
+    <li><strong>採ると決めたが、何も準備がない</strong><span>一年の段取りと、学生に伝える内容 ／ 時期ごとの段取り表</span></li>
+    <li><strong>説明会やインターンシップを予定している</strong><span>当日の内容と、参加後の接点 ／ 構成案と参加後の連絡の計画</span></li>
+    <li><strong>内定を出したが、辞退が心配</strong><span>内定から入社までの接点 ／ 内定者への連絡の計画</span></li>
+  </ul>
+</figure>
+
 ## 時期から逆算して提案を組み立てる
 
 提案の骨組みは、時期からの逆算で作ります。今がどの段階にあたるかを示し、次の採用までにそろえるものを並べ、その中で自分が担うものを一つ選びます。

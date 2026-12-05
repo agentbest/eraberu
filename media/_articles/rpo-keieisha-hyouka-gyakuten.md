@@ -22,6 +22,16 @@ related: ["rpo-hyouka-kijun", "rpo-kijun-shiranai", "rpo-kouho-hikaku-dekinai", 
 
 両方が起きている場合は、経営者と現場の間で、判断の役割そのものが決まっていないことが多くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：ひっくり返る理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見ているものが違う</strong><span>経営者は将来の役割や会社の方向性への考えを、現場は今の仕事の力を見ている ／ 見る役割を分けて、両方を判断に使う</span></li>
+    <li><strong>同じものを違う基準で見ている</strong><span>どちらも仕事の力を見ているが、求める水準が違う ／ 水準を具体例で合わせる</span></li>
+    <li><strong>情報が届いていない</strong><span>現場の懸念や評価の根拠が経営者に伝わっていない ／ 申し送りを渡す</span></li>
+    <li><strong>判断の役割が決まっていない</strong><span>誰が何を決めるのか、経営者の判断がどこまで優先されるのかが曖昧 ／ 判断の分担を決める</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：ひっくり返る理由
 
 ひっくり返った例ごとに、経営者に理由を聞き、現場の評価と並べます。理由は、次のどこかに当てはまることが多いです。

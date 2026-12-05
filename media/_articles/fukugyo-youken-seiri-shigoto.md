@@ -31,6 +31,15 @@ related: ["fukugyo-youken-seiri-fukugyo", "fukugyo-youken-seiri-hajimekata", "fu
 
 止まりやすいのは、「まず現場の人と話してみてください」で始めるときです。「なぜ採るか」と決める人だけは、聞き取りの前に確かめます。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、見積もりの出し方は[見積もりの出し方](/media/fukugyo-mitsumori/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜聞き取り：別々に、「最初に困ること」を軸に</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者</strong><span>なぜ採るか。この先の事業でこの役割に何を期待するか。最初に困ることは何か。譲れない条件と、実は譲れる条件。条件の数字 ／ 「良い人」「即戦力」で終わる。「この先」の話だけで「最初」が出ない</span></li>
+    <li><strong>現場の責任者</strong><span>いま何が回っていないか。入った人に最初に任せることは何か。最初に困ることは何か。前に合わなかった人は何が合わなかったか ／ 「いま一緒に働いて困らない人」の話だけになる</span></li>
+    <li><strong>いまうまくやっている人</strong><span>自分の仕事のうち、入ってすぐできたことと、時間がかかったこと。前の職場との違い。何が分かっていれば楽だったか ／ 上司の前で聞く。謙遜で小さく言う</span></li>
+  </ul>
+</figure>
+
 ## 聞き取り：別々に、「最初に困ること」を軸に
 
 聞き取りは、三者に別々に行います。経営者、現場の責任者、その職種でいまうまくやっている人。一緒に聞くと、現場は経営者の前で本音を言わず、いまうまくやっている人は上司の前で自分の仕事を小さく言います。

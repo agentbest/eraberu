@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 つまり、薬事の担当者の立ち上がりは、自社の製品の手続きの履歴をどれだけ早く手に入れられるかで決まります。受け入れの準備は、この履歴を渡すことを中心に考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決めておく：引き継ぐ品目と権限を渡す順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社直後</strong><span>販売中の主力の品目 ／ 判断の案を作り、上司や専門家が確かめる</span></li>
+    <li><strong>慣れてきた時期</strong><span>主力に加え、周辺の品目 ／ 決まった種類の判断は本人が決め、記録を残す</span></li>
+    <li><strong>その後</strong><span>新しい製品の申請を含む全体 ／ 方針を本人が立て、重要な判断は経営と相談する</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく：引き継ぐ品目と権限を渡す順番
 
 採用の段階で決めておきたいのは、採用する人にどの品目を引き継ぐかと、判断の権限をどの順番で渡すかです。品目が多い会社では、入社直後からすべての品目を任せるのは難しいため、最初に担う品目と、後から広げる品目を分けておきます。

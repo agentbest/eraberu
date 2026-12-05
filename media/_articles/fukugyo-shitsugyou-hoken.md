@@ -32,6 +32,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜1日4時間を境にした扱い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1日の就労時間が4時間以上</strong><span>就労した日について、基本手当は支払われない</span></li>
+    <li><strong>1日の就労時間が4時間未満</strong><span>基本手当は支払われるが、収入額により減額される場合がある</span></li>
+    <li><strong>内職・手伝いで収入がある</strong><span>収入額に応じて基本手当が減額となる場合がある</span></li>
+    <li><strong>雇用保険の被保険者となる働き方（原則週20時間以上・31日以上の雇用見込み）</strong><span>就職状態とされ、就労していない日も含めて手当の対象外</span></li>
+  </ul>
+</figure>
+
 ## 1日4時間を境にした扱い
 
 福岡労働局（ハローワーク）のよくある質問では、受給中のアルバイトなどについて、次のように案内されています。

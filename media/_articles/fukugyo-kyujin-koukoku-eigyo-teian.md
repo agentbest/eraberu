@@ -45,6 +45,16 @@ related: ["fukugyo-kyujin-koukoku-eigyo-fukugyo", "fukugyo-kyujin-koukoku-eigyo-
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜提案書に「直す前と直した後」の見本を入れる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事内容</strong><span>社内の部署名や業務名を並べる ／ 一日の流れと、入って最初に任せる作業を書く</span></li>
+    <li><strong>求める人</strong><span>「コミュニケーション力のある方」のような誰にでも当てはまる言葉 ／ どの場面で、誰と、どんなやりとりをするかを書く</span></li>
+    <li><strong>職場の様子</strong><span>「アットホームな職場です」 ／ 何人のチームで、誰に相談でき、どんな時間の過ごし方をしているかを書く</span></li>
+    <li><strong>合わない人</strong><span>書かない ／ 合わなくて辞めた人の理由をもとに、向かないかもしれない人を正直に書く</span></li>
+  </ul>
+</figure>
+
 ## 提案書に「直す前と直した後」の見本を入れる
 
 提案書には、原稿をどう直すかの見本を入れます。依頼主の今の原稿をもとにした見本が作れれば一番伝わりますが、契約前に作り込むと無償の作業が膨らむため、一つの項目だけを直して見せるか、架空の会社の見本を使います。下の表は、原稿の項目ごとに、よくある書き方と直し方の例を並べたものです。

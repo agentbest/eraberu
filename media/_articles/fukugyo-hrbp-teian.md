@@ -47,6 +47,14 @@ HRBPとして事業の隣で働いてきた人は、人事の打ち手が要ら�
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>強みは「問いの順番」で書く</strong><span>HRBPの強みを提案書に書くときは、自分が相談を受けたときにどの順番で問いを立てるかを書くと、ほかの人事経験者との違いが伝わります。</span></li>
+    <li><strong>提案書では「相談の場の型」を見せる</strong><span>HRBPの副業は、毎月の相談の場として続くことが多い仕事です。</span></li>
+  </ul>
+</figure>
+
 ## 提案書では「相談の場の型」を見せる
 
 HRBPの副業は、毎月の相談の場として続くことが多い仕事です。提案書では、その相談の場をどう回すかの型を見せると、依頼主は続けた場合の姿を想像できます。下の表は、相談の場の型として提案書に書く項目の例です。

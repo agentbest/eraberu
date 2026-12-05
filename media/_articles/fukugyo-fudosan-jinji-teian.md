@@ -20,6 +20,16 @@ related: ["fukugyo-fudosan-jinji-hajimekata", "fukugyo-fudosan-jinji-fukugyo", "
 
 不動産業の人事の経験者は、この二つを分けて考えることに慣れています。提案では、依頼主の不安をそのまま受け止めたうえで、二つに分けて見立てを書きます。分けて見せるだけで、依頼主は自社の問題がどこにあるのかを考えやすくなります。提案の全体の考え方は[副業の提案の組み立て方](/media/fukugyo-teian/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜強みを「見極め」と「立ち上がり」に分けて書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接では良さそうだったのに、入ってみると合わない</strong><span>見極め ／ 営業職の向き不向きを面接で確かめる観点を作ってきた ／ 面接の観点と質問の一覧</span></li>
+    <li><strong>求める人の像がはっきりしない</strong><span>見極め ／ 資格の有無などで役割を分けて要件を整理してきた ／ 職種ごとの要件の整理</span></li>
+    <li><strong>入社してすぐ辞めてしまう</strong><span>立ち上がり ／ 入社後の早い時期に何をできるようにするかを決めてきた ／ 最初の期間の立ち上がりの手順</span></li>
+    <li><strong>支店や店舗によって定着に差がある</strong><span>立ち上がり ／ 責任者が新人を受け入れる体制を支えてきた ／ 責任者向けの受け入れの手引き</span></li>
+  </ul>
+</figure>
+
 ## 強みを「見極め」と「立ち上がり」に分けて書く
 
 不動産業の人事の経験を強みとして書くときは、見極めと立ち上がりのそれぞれについて、依頼主の困りごとと結びつけて書きます。

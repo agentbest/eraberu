@@ -41,6 +41,15 @@ serviceConfirm_neo: "拠点・職種別の件数、受付・調整の範囲と�
 
 **この六つのうち、四番目と六番目が代行の選び方に影響します**。管理の体制と、判断の速さの前提が変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>大企業の採用の条件</strong><span>部門ごとに要件が違い、優先順位も違う。</span></li>
+    <li><strong>噛み合う代行の条件</strong><span>部門ごとに要件が違う案件を、同時に進められる体制があるか。</span></li>
+    <li><strong>体制の組み方</strong><span>大企業の依頼では、代行側も複数人体制になることが多くなります。</span></li>
+  </ul>
+</figure>
+
 ## 噛み合う代行の条件
 
 **一.複数職種を並行して回せる**

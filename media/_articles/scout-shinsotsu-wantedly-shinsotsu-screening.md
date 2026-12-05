@@ -70,6 +70,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 **「プロフィール更新」の表示を拾います。**一度見て送らなかった学生が、その後プロフィールを更新していたら、状況が変わった可能性があります。グレーアウトのままでも更新の表示は出るので、定期的にここを見る担当を決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜判断を残す仕組みにする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ラベル</strong><span>募集との対応（◯◯職候補）、学年、志向の分類。あとで検索できる単位にする</span></li>
+    <li><strong>メモ</strong><span>「なぜこの評価なのか」を一行。一覧に表示されるので、他の人も読める</span></li>
+    <li><strong>評価（3段階）</strong><span>送る優先度。今週送る／来週以降／送らない</span></li>
+  </ul>
+</figure>
+
 ## 判断を残す仕組みにする
 
 **「気になる」リストの三つの機能。**ヘルプセンターの「スカウトの『気になる』について」は、気になるリストに追加すると次のことができるとしています。

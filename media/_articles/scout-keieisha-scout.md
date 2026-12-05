@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらの候補者には、経営者名義で、経営者が実際に関わる形で送ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者名義が効く相手</strong><span>経営者の名義が効くのは、次の候補者です。</span></li>
+    <li><strong>経営者名義が効かない相手</strong><span>一方で、経営者名義が効かない、あるいは逆効果になる候補者がいます。</span></li>
+    <li><strong>名義だけ借りる形で起きること</strong><span>経営者が実際には関わらず、名義だけを使う運用では、次のことが起きます。</span></li>
+  </ul>
+</figure>
+
 ## 経営者名義が効かない相手
 
 一方で、経営者名義が効かない、あるいは逆効果になる候補者がいます。

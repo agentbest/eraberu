@@ -28,6 +28,15 @@ related: ["rpo-biyou-gyokai-boshuudan", "rpo-biyou-gyokai-rpo", "rpo-biyou-gyoka
 
 言葉を消す必要はありませんが、初めて出てくる場所に一行の説明を添えます。とくに「歩合」と「業務委託」は、収入や働き方の判断に直接関わるため、説明がないと業界の外の人は不安を感じて応募を見送ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業界の外の人が引っかかる言葉を拾い出す</strong><span>求人票の書き直しは、業界の言葉を拾い出すことから始めます。</span></li>
+    <li><strong>雇用の形を、求人票の最初に示す</strong><span>美容業界では、正社員やパートタイムの雇用のほかに、業務委託の形で働く人もいます。</span></li>
+    <li><strong>仕事は、一人のお客様の来店から帰るまでで書く</strong><span>仕事内容を「施術、受付、カウンセリング、清掃」のように並べるだけでは、業界の外の人には、それぞれの仕事がどうつながっているのかが見えません。</span></li>
+  </ul>
+</figure>
+
 ## 雇用の形を、求人票の最初に示す
 
 美容業界では、正社員やパートタイムの雇用のほかに、業務委託の形で働く人もいます。業務委託は、雇用とは働き方の自由度、収入の仕組み、社会保険の扱いなどが異なります。業界の外の人は、この違いを知らないまま応募し、面接や契約の段階で初めて知ることがあります。

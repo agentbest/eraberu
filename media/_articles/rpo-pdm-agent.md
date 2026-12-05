@@ -22,6 +22,15 @@ related: ["rpo-pdm-casual", "rpo-pdm-hiyou", "rpo-pdm-kyujin", "rpo-pdm-mensetsu
 
 つまり、推薦のずれは、紹介会社の選び方より、会社から渡す情報の形で決まる部分が大きいと考えられます。紹介会社が候補者に「この会社のプロダクトマネージャーは、こういう仕事です」と一言で説明できる情報を渡すことが、最初の打ち手になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の前に決めておく二つの軸</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上げ</strong><span>誰の何を解くかを決め、最初の形を作る ／ 利用者への聞き取りから仕様を決めた経験、作らない判断をした経験</span></li>
+    <li><strong>伸ばす</strong><span>利用の数字を見て施策を選び、回す ／ 指標を置いて施策の優先順位を決めた経験、施策の結果の振り返り</span></li>
+    <li><strong>広げる・整える</strong><span>複数のチームや機能の方向をそろえる ／ 複数チームの計画の調整、機能の整理や廃止の判断</span></li>
+  </ul>
+</figure>
+
 ## 依頼の前に決めておく二つの軸
 
 紹介会社に渡す情報の中心は、プロダクトの段階と、プロダクトマネージャーに任せる判断の範囲の二つです。この二つが決まれば、紹介会社は候補者の経歴のどこを見ればよいかが分かります。

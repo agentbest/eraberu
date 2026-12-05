@@ -31,6 +31,15 @@ related: ["fukugyo-eigyo-kara-tanka", "fukugyo-engineer-kara-fukugyo", "fukugyo-
 
 売れるものの要点は、「採用の接点の工程は、営業の工程とほぼ同じ構造」だということです。スカウトは初回の接触、面談は関心の聞き出し、辞退は失注、紹介は紹介。営業でやってきたことを、候補者に対してやる。この置き換えができれば、人事の肩書きが無くても、依頼側にとっての価値は明確です。スカウト文面の書き方は[文章力をどう磨くか](/media/fukugyo-writing/)に、面談の設計は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)に、紹介の仕組みは[紹介につなげる](/media/fukugyo-shoukai-renkei/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜売りにくい点とその扱い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>押しの強さへの警戒</strong><span>「候補者を押して入社させるのでは」「無理に引き止めて、入社後に辞めるのでは」 ／ 「押す」ではなく「合うかを一緒に確かめる」と最初に示す。合わない候補者は無理に進めない、と線を引く。入社後の定着まで見る姿勢を示す</span></li>
+    <li><strong>候補者の判断を任せられるか</strong><span>「関心を高めるのは得意でも、合うかどうかの判断は」 ／ 判断を売らない。面談で聞き出したことを材料として渡し、判断は依頼側が持つ</span></li>
+    <li><strong>人事の工程を知らない</strong><span>「内定の出し方、条件の提示、入社の手続きを知らないのでは」 ／ 範囲を接点の工程に絞る。スカウト、面談、辞退の理由、紹介、経路。工程の運用と条件は依頼側</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点とその扱い
 
 営業の転身で売りにくい点は三つあり、扱い方があります。

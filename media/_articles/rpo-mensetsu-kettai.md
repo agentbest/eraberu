@@ -39,6 +39,15 @@ serviceConfirm_caster: "受付から面接前までの依頼工程、面接枠�
 
 四つは、全部、候補者の側ではなく、会社の側の設計です。設計を変えれば、欠席は減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>欠席が起きる四つの理由</strong><span>面接の欠席は、次の四つの理由で起きます。</span></li>
+    <li><strong>日程の設計</strong><span>欠席を減らす最初の打ち手は、日程の設計です。</span></li>
+    <li><strong>面接前の連絡の型</strong><span>日程が決まった後、面接までの連絡を型にします。</span></li>
+  </ul>
+</figure>
+
 ## 日程の設計
 
 欠席を減らす最初の打ち手は、日程の設計です。

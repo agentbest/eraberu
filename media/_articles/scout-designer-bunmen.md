@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、位置づけを「裁量が大きい」の一言で済ませるときです。デザイナーは「結局、誰が決めるのか」を見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「作るもの」と「位置づけ」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>デザイナーが決める</strong><span>「画面の構成と体験はデザイナーが決め、開発と一緒に作る」</span></li>
+    <li><strong>要望を形にする</strong><span>「事業側の要件を受けて形にする。要件の段階から入ってもらいたい」</span></li>
+    <li><strong>経営者の判断が大きい</strong><span>「最終は経営者が見る。提案の場は毎週ある」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 デザイナーが件名で見るのは、「自分の作品を見ているか」「何を作る会社か」の二つです。

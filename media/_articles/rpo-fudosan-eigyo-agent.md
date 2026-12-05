@@ -27,6 +27,16 @@ serviceProfile: "operations"
 
 この三つのうち、どれが多いかを、これまでの推薦と面接の結果から振り返っておくと、紹介会社に何を伝えればよいかが見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜営業の種類と、合わなかった人の傾向を渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業の種類と顧客の集め方</strong><span>営業の種類のずれ ／ 候補者の経験と照らし合わせて推薦を絞る</span></li>
+    <li><strong>活躍している人と合わなかった人の傾向</strong><span>営業の種類のずれ ／ 経歴の条件だけでは分からない合う・合わないを見る</span></li>
+    <li><strong>休日と一日の流れ</strong><span>働き方の理解のずれ ／ 推薦の前に候補者に説明する</span></li>
+    <li><strong>報酬の決まり方と見込みの考え方</strong><span>報酬の期待のずれ ／ 候補者に過度な期待を持たせずに説明する</span></li>
+  </ul>
+</figure>
+
 ## 営業の種類と、合わなかった人の傾向を渡す
 
 営業の種類のずれを防ぐには、自社の営業の種類を具体的に伝えます。賃貸か売買か、個人向けか法人向けか、顧客は来店や問い合わせで集まるのか自分で探すのか、一人で担当する範囲はどこまでか、扱う物件とエリアは何か、を一枚にまとめて渡します。

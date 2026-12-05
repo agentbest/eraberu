@@ -30,6 +30,16 @@ related: ["rpo-chizai-rpo", "rpo-chizai-scout", "rpo-chizai-youken", "rpo-chizai
 
 知財の採用で技術分野の条件を緩めるのは、妥協ではなく現実的な選び方だと考えます。知財の担当者は、研究者から説明を受けて発明の中身を理解する仕事が多く、隣の分野の基礎があれば、自社の技術は入社後に研究者と話しながら学べることが多いからです。どの分野までを学べる距離と見るかを、研究開発部門と一緒に決めておくことが大事です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す順番の二番目：知財経験の外側から迎えられるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究者・技術者</strong><span>技術の理解、発明の中身を読む力 ／ 特許の制度と出願の実務 ／ 発明の発掘、調査</span></li>
+    <li><strong>特許事務所の技術者</strong><span>明細書の読み書き、技術の理解 ／ 企業での研究者や事業部との調整 ／ 権利化、調査</span></li>
+    <li><strong>法務</strong><span>契約の読み書き、交渉 ／ 技術の理解、特許の実務 ／ 契約とライセンス</span></li>
+    <li><strong>調査会社</strong><span>先行技術の調査、データベースの扱い ／ 権利化や社内の調整 ／ 調査</span></li>
+  </ul>
+</figure>
+
 ## 見直す順番の二番目：知財経験の外側から迎えられるか
 
 技術分野を広げても足りないなら、知財の経験の外側から人を迎えることを考えます。知財の仕事に近い経験を持つ人は、いくつかの出身にいます。

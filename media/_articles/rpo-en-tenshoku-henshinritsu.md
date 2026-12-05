@@ -44,6 +44,15 @@ serviceConfirm_enbsearch: "配信と原稿の範囲、集計の分母・経路�
 
 三つ目の枠の消化率は、反応そのものではありませんが、後で書く一点目に関わります。最初の月は実数を残すだけにして、二か月目から先月の自社と比べる形にします。職種ごとに分けて記録すると、どの求人の文面を直せばよいかが分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜開封と応募を分けて数える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>開封率</strong><span>送った通数 ／ 件名、送る相手、送るタイミング</span></li>
+    <li><strong>応募率</strong><span>開封された通数 ／ 本文、特典、求人原稿、クチコミ</span></li>
+    <li><strong>枠の消化率</strong><span>付与された送信枠 ／ 毎日送る段取り</span></li>
+  </ul>
+</figure>
+
 ## 見直す1点目：枠を新しい登録者に使えているか
 
 解説記事によると、デイリースカウトは基本企画のB以上に付き、毎日一定数の送信枠が付与され、上位の企画ほど一日の送信数が多く、使わなかった分は翌日に繰り越せません。枠は毎日消えるので、使い切ることが前提です。そのうえで見たいのは、枠をどの相手に使っているかです。

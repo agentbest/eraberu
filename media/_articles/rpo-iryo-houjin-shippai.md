@@ -60,6 +60,16 @@ related: ["rpo-iryo-houjin-taisei", "rpo-iryo-houjin-keikaku", "rpo-iryo-houjin-
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運用中に点検する項目を決めておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断の待ち時間</strong><span>職種ごとの、面接から採否連絡までの日数 ／ 判断者を決め直す、判断の期限を決める</span></li>
+    <li><strong>求人と現場のずれ</strong><span>見学・面接後の辞退の理由 ／ 現場の責任者に求人票を確認してもらう</span></li>
+    <li><strong>確認の抜け</strong><span>資格確認の記録の有無 ／ 確認の担当と記録の場所を手順書に書く</span></li>
+    <li><strong>範囲の逸脱</strong><span>代行会社が行った連絡・提案の中身 ／ 契約の範囲を確認し直す</span></li>
+  </ul>
+</figure>
+
 ## 運用中に点検する項目を決めておく
 
 五つのパターンは、契約前の確認である程度防げますが、運用が始まってから気づくことも多くあります。月に一度程度、代行会社と法人で次の点を確かめる場を設けておくと、早い段階で手を打てます。

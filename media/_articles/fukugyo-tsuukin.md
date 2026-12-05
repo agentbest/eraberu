@@ -29,6 +29,15 @@ related: ["fukugyo-account-kanri", "fukugyo-ai-bunmen", "fukugyo-ai-katsuyou", "
 
 線の要点は、「依頼側の情報は、通勤では画面に出さない」ことです。副業の情報の事故で多いのは、覗き見と誤送信で、どちらも通勤中に起きやすいものです。依頼側は、担当者が電車で候補者の経歴を見ているとは思っていません。見ていたことが分かれば、契約の問題になります。線は、「開かない」で引きます。情報の分け方は[案件ごとの情報の分け方](/media/fukugyo-jouhou-bunri/)に、端末の管理は[パスワードとアカウントの管理](/media/fukugyo-password/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通勤で扱ってはいけない情報の線</strong><span>扱ってはいけない情報の線を、先に引きます。</span></li>
+    <li><strong>通勤に向く作業と向かない作業</strong><span>線を引いたうえで、通勤に向く作業と向かない作業を分けます。</span></li>
+    <li><strong>頭の中で済む準備の種類</strong><span>通勤で「考える」といっても、漠然と考えると何も残りません。</span></li>
+  </ul>
+</figure>
+
 ## 通勤に向く作業と向かない作業
 
 線を引いたうえで、通勤に向く作業と向かない作業を分けます。

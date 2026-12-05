@@ -83,6 +83,16 @@ serviceConfirm_officialalumni: "関係構築と再雇用の目的、対象者と
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順四：辞めた理由が直っているかを確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上司との関係</strong><span>上司が替わった／変わっていない ／ 替わっていれば可</span></li>
+    <li><strong>役割が固定</strong><span>役割を変える制度ができた／無い ／ できていれば可</span></li>
+    <li><strong>処遇</strong><span>基準が変わった／変わっていない ／ 変わっていれば可</span></li>
+    <li><strong>家庭の事情・転居</strong><span>会社側の問題ではない ／ 状況が変われば可</span></li>
+  </ul>
+</figure>
+
 ## 手順四：辞めた理由が直っているかを確かめる
 
 手順二で記録した辞めた理由を集計し、「戻ってきてほしい人」が辞めた理由が、いまの会社で直っているかを確かめます。直っていなければ、声をかける前に直します。直せないものなら、その人には声をかけません。

@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決める：受ける範囲と、受けない範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>実態の照らし合わせ</strong><span>就業規則に書いてあることと、実際の働き方の違いを洗い出す ／ 自分の範囲として受ける</span></li>
+    <li><strong>専門家への材料づくり</strong><span>会社が変えたい点、その理由、社員の声を整理する ／ 自分の範囲として受ける</span></li>
+    <li><strong>条文の作成と届出</strong><span>就業規則の条文を書く、届け出る ／ 社会保険労務士が行う</span></li>
+    <li><strong>周知の支援と運用の確認</strong><span>社員への説明の資料、質問の受け皿、運用の確認の仕組み ／ 自分の範囲として受ける</span></li>
+  </ul>
+</figure>
+
 ## 作業の時間から単価を組み立てる
 
 受ける範囲の作業は、次のように分けられます。

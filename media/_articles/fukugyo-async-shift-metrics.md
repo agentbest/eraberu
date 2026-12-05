@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 週の開始時点で扱っていた件数と、週内に新たに入った件数を分けます。「夜間に扱える作業と日中の連絡責任者」を起点とし、同じ案件が複数回更新されても案件数には一回だけ含めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜週次確認で見るポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>集計の起点</strong><span>夜間に扱える作業と日中の連絡責任者</span></li>
+    <li><strong>滞留時の対応</strong><span>緊急連絡の一次対応を依頼主に残す</span></li>
+    <li><strong>翌週も追う状態</strong><span>日中に止められない作業と夜間作業を見分けられる</span></li>
+  </ul>
+</figure>
+
 ## 滞留の内訳を読む
 
 たとえば10件のうち完了6件、期限内の処理中2件、期限超過2件なら、期限超過の2件を会議に持ち込みます。「緊急連絡の一次対応を依頼主に残す」に必要な時間と、途中で判断を待った時間を区別します。

@@ -49,6 +49,15 @@ serviceConfirm_agentbest: "対応媒体と職種、選定と文面の承認、�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送信を工程に分ける</strong><span>スカウトの送信は、次の工程に分けられます。</span></li>
+    <li><strong>料金の形の違い</strong><span>スカウトの送信を外部に頼むときの料金の形は、主に次のように分かれます。</span></li>
+    <li><strong>工数の見積もり方</strong><span>スカウトの送信の工数は、次の要素で変わります。</span></li>
+  </ul>
+</figure>
+
 ## 料金の形の違い
 
 スカウトの送信を外部に頼むときの料金の形は、主に次のように分かれます。

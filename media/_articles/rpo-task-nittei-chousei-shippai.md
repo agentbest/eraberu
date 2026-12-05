@@ -26,6 +26,15 @@ related: ["rpo-task-nittei-chousei-hikitsugi", "rpo-task-nittei-chousei-hiyou", 
 | 正確さ | 面接官の予定の重複、接続先や会場の誤り、時間の伝え間違い | 予定と連絡が別々の場所で管理されている |
 | 印象 | 定型文だけの連絡、変更の連絡が直前、問い合わせへの返事が遅い | 連絡の担当が候補者の状況を知らない |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜日程調整の失敗を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>速さ</strong><span>候補日の提示が遅い、往復が多く決まるまで日がかかる ／ 面接官の予定が押さえられていない</span></li>
+    <li><strong>正確さ</strong><span>面接官の予定の重複、接続先や会場の誤り、時間の伝え間違い ／ 予定と連絡が別々の場所で管理されている</span></li>
+    <li><strong>印象</strong><span>定型文だけの連絡、変更の連絡が直前、問い合わせへの返事が遅い ／ 連絡の担当が候補者の状況を知らない</span></li>
+  </ul>
+</figure>
+
 ## 速さの失敗：面接官の予定を後から聞いている
 
 速さの失敗の多くは、候補者に日程を提示する前に、面接官の予定を一つずつ聞いていることから起きます。面接官に予定を聞き、返事を待ち、それを候補者に伝え、候補者の都合が合わなければまた面接官に聞く。この往復が、日程が決まるまでの日数を伸ばします。

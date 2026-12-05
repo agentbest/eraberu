@@ -50,6 +50,16 @@ serviceProfile: "scout"
 
 そのうえで、相手の立場に合わせた内容を加えます。リーダーの経験がある人には任せたい役割の概要を、ほかの職種からの転向を考えている人には研修の進み方と困ったときの支えを、短く加えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談か面接か：返信の様子で選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条件の質問が具体的で、転職の時期も決まっている</strong><span>オンラインか来社での面接 ／ 条件の答えと、研修の開始日までの流れ</span></li>
+    <li><strong>興味はあるが、まだ転職するか決めていない</strong><span>オンラインでの短い面談 ／ 窓口の様子と、今の職場との違い</span></li>
+    <li><strong>リーダー候補として声をかけた人</strong><span>窓口の責任者との面談 ／ 任せたい役割と裁量、チームの様子</span></li>
+    <li><strong>電話の仕事が初めてで、不安が書かれている</strong><span>相談役や研修の担当との面談 ／ 研修の進み方と、困ったときの引き継ぎ</span></li>
+  </ul>
+</figure>
+
 ## 面談か面接か：返信の様子で選ぶ
 
 返信の後の最初の接点を何にするかは、返信の様子で選びます。

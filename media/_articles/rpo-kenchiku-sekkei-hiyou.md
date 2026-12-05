@@ -45,6 +45,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜建築士事務所の決まりも関わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一級か二級か（または木造）</strong><span>設計できる建築物の範囲が決まる</span></li>
+    <li><strong>担ってきた建築物の用途・構造・規模</strong><span>自社が扱う建築物に近いかが分かる</span></li>
+    <li><strong>管理建築士の要件を満たすか</strong><span>事務所の管理を任せられるかに関わる</span></li>
+  </ul>
+</figure>
+
 ## 建築士事務所の決まりも関わる
 
 設計を業として受ける場合は、事務所の決まりも関わります。建築士法第23条は、建築士またはこれを使用する者が、他人の求めに応じ報酬を得て設計等を業として行おうとするときは、建築士事務所を定めて都道府県知事の登録を受けなければならないと定めています。第24条は、建築士事務所ごとに、その事務所を管理する**専任の建築士（管理建築士）**を置かなければならないとし、管理建築士は、建築士として一定期間以上の業務に従事したうえで所定の講習を修了した建築士でなければならないとしています。

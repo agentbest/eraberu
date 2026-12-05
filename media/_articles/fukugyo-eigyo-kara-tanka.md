@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の関心を引き出し、口説いてきた</strong><span>スカウトの文面の作成と、返信を見た見直し ／ 職種が多い</span></li>
+    <li><strong>見込み客を絞り込んできた</strong><span>スカウトの対象の条件の設計 ／ 対象が広い、条件があいまい</span></li>
+    <li><strong>商談の進み具合を数字で追ってきた</strong><span>応募から内定までの数字の見方と、止まっている段階の改善 ／ 記録がばらばら</span></li>
+    <li><strong>失注の理由を振り返ってきた</strong><span>選考の途中の辞退の理由の聞き取りと、改善の提案 ／ 辞退が多い</span></li>
+  </ul>
+</figure>
+
 ## 人事の経験が浅い部分は範囲を絞る
 
 営業からの転身では、人事の経験が浅いことを正直に扱うことが大切です。最初は、営業の力がそのまま生きる作業に範囲を絞って受けてください。

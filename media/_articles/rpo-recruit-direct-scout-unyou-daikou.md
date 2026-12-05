@@ -50,6 +50,15 @@ serviceConfirm_caster: "媒体の受託可否と外部利用条件、求人更�
 
 公式は導入時の手続き、スカウト配信までの準備の説明、スカウト運用中の疑問点の解決などを適宜フォローするとしています。つまり進め方の相談はできる一方、日々の送信と返信は企業側の作業として残ります。ここに人手が足りないときに、代行が意味を持ちます。契約の条項として範囲を書く形は[スカウト代行として任せられる範囲](/media/scout-recruit-direct-scout-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程の持ち主を整理する</strong><span>工程を並べると、この媒体で企業が担う範囲がはっきりします。</span></li>
+    <li><strong>代行に出せる三つと、出せない二つ</strong><span>出せるのは、判断が基準で置き換えられる作業です。</span></li>
+    <li><strong>媒体側のフォローと代行の重なりを外す</strong><span>公式のフォローは、導入時の手続き、スカウト配信までの準備の説明、運用中の疑問点の解決とされています。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる三つと、出せない二つ
 
 出せるのは、判断が基準で置き換えられる作業です。

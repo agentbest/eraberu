@@ -42,6 +42,15 @@ serviceConfirm_kcareer: "対象者と実施時期、懇談会・カウンセリ�
 
 構造の大半は、「時期ごとの設計が無い」ことです。「若者の問題」にすると、設計が無いままになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒が定着しない構造</strong><span>新卒が定着しないのは、次の構造で起きます。</span></li>
+    <li><strong>辞める時期と理由の分け方</strong><span>辞める時期によって、原因と直す先が違います。</span></li>
+    <li><strong>内定から入社までの接点</strong><span>内定から入社までは、長い期間になることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 辞める時期と理由の分け方
 
 辞める時期によって、原因と直す先が違います。

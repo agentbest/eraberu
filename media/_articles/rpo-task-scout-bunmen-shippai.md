@@ -27,6 +27,16 @@ related: ["rpo-task-scout-bunmen-daikou", "rpo-task-scout-bunmen-hikitsugi", "rp
 | 本文 | 会社の紹介と求人票の転記で埋まる | 伝えたいことを全部入れようとする |
 | 最後のお願い | 何をすればよいかが曖昧、または重すぎる | 次の行動を決めていない |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者は文面をどの順番で読むか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名</strong><span>どの会社からも届きそうな言葉になっている ／ 件名を最後に急いで決める</span></li>
+    <li><strong>冒頭</strong><span>候補者の経歴を読み上げるだけで終わる ／ 「プロフィールを読んだ」証明に終始する</span></li>
+    <li><strong>本文</strong><span>会社の紹介と求人票の転記で埋まる ／ 伝えたいことを全部入れようとする</span></li>
+    <li><strong>最後のお願い</strong><span>何をすればよいかが曖昧、または重すぎる ／ 次の行動を決めていない</span></li>
+  </ul>
+</figure>
+
 ## 件名の失敗：どの会社からも届きそうな言葉
 
 件名の失敗で多いのは、「特別なご案内」「あなたの経験を活かしませんか」のような、どの会社からも届きそうな言葉です。候補者は多くのスカウトを受け取っているため、件名で自分に関係があると感じなければ開きません。

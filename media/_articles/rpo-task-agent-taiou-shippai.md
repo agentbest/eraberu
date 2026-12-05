@@ -28,6 +28,15 @@ related: ["rpo-task-agent-taiou-hikitsugi", "rpo-task-agent-taiou-daikou", "rpo-
 | 面接の日程が決まらない | 面接官の予定を押さえていない |
 | 条件の交渉で揉める | 提示できる条件の幅を決めていない |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社の担当者から見た「推薦しにくい会社」</strong><span>紹介会社の担当者は、候補者に合いそうな求人を複数並べ、その中から推薦先を選びます。</span></li>
+    <li><strong>失敗一：契約先を増やして一社ずつの関係が薄くなる</strong><span>最初の失敗は、契約先を増やしすぎることです。</span></li>
+    <li><strong>失敗二：見送りの理由を抽象的に返す</strong><span>二つ目の失敗は、見送りの理由を「総合的に判断して」「今回はご縁がなく」のように抽象的に返すことです。</span></li>
+  </ul>
+</figure>
+
 ## 失敗一：契約先を増やして一社ずつの関係が薄くなる
 
 最初の失敗は、契約先を増やしすぎることです。契約先が増えると、紹介会社ごとに求人の説明をする時間が減り、推薦への返事や見送りの理由の伝え方も雑になります。結果として、どの紹介会社からも「推薦しにくい会社」と見られ、契約先を増やしたのに推薦が減ることがあります。

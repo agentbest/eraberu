@@ -30,6 +30,16 @@ serviceProfile: "scout"
 
 表の右の列は、候補が尽きたときに広げる順番の目安になります。最初からすべてを広げると、送る相手が増えても返信の質が下がり、面談の時間が足りなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条件を組む前に、自院の仕事を四つの軸で書き出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施設の種類</strong><span>外来中心の診療所の経験 ／ 病院の外来担当の経験も含める</span></li>
+    <li><strong>担当業務</strong><span>受付と会計の両方を担当した経験 ／ レセプトは未経験でも可</span></li>
+    <li><strong>働き方</strong><span>平日の夕方まで入れる ／ 土曜は月数回で調整できる</span></li>
+    <li><strong>勤務地</strong><span>公共交通機関で通える範囲 ／ 自転車や車で通える範囲も含める</span></li>
+  </ul>
+</figure>
+
 ## 担当業務はプロフィールの書き方から読み取る
 
 スカウト媒体の検索項目には、医療事務の担当業務を細かく分ける項目が無いことが多くあります。そのため、検索ではキーワードで大まかに絞り、担当業務はプロフィールの職務経歴から読み取ることになります。

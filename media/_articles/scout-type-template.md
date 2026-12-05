@@ -108,6 +108,14 @@ typeのスカウト文面は、候補者の経験と募集職務の接点、伝�
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名と案件例は、確認できる事実で組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>メリットを入れる</strong><span>上流案件多数！PM募集*大手案件多数*プライム案件8割*月給40万円以上 ／ 案件の比率、給与の下限</span></li>
+    <li><strong>特別感を出す</strong><span>【面接確約】ITエンジニア募集/AI・IoT最先端技術/自社サービス/25期黒字経営 ／ 選考の約束、事業の形、経営の年数</span></li>
+  </ul>
+</figure>
+
 ## 件名と案件例は、確認できる事実で組む
 
 件名は開封率を左右するので、運営も具体例を出しています。「当社のITエンジニアで活躍いただけませんか？」だけでは、まだ会社を知らない人の興味は引けないとされ、メリットを入れる例と、面接確約や前給保証で特別感を出す例が示されています。二つの例を、入っている事実で分解すると次のようになります。

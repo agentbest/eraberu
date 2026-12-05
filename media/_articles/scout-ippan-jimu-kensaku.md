@@ -21,6 +21,16 @@ serviceProfile: "scout"
 
 そこで、事務の検索では、候補者を増やす工夫よりも、合う人を残す工夫が中心になります。何で絞るかを決める前に、今回の募集で担当する業務のうち、最も時間を使う業務を一つか二つ選んでおきます。その業務の経験が、絞り込みの軸になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業務の言葉で絞り込む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受発注の処理</strong><span>受発注、受注入力、発注業務 ／ 注文処理、オーダー管理、納期の調整</span></li>
+    <li><strong>請求書の作成</strong><span>請求書作成、請求業務 ／ 売上の計上、入金の確認、債権の管理</span></li>
+    <li><strong>データの集計</strong><span>集計、データ入力、表作成 ／ 月次の資料作成、売上の管理表</span></li>
+    <li><strong>来客・電話の対応</strong><span>来客対応、電話対応、受付 ／ 代表電話の取り次ぎ、来訪者の案内</span></li>
+  </ul>
+</figure>
+
 ## 業務の言葉で絞り込む
 
 求める業務が決まったら、その業務を表す言葉で経歴の文章を探します。事務の業務は、会社によって呼び方が違うため、一つの言葉だけで探すと見落としが出ます。同じ業務を表す言葉をいくつか並べて探します。

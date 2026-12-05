@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「依頼が増えて未合意の追加稼働が発生する」兆候がある場合、処理中の全案件を一律に止める前に、対象IDと影響範囲を特定します。関連案件の候補が複数あるときは「残時間と締切が近いタスク」で照合します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜例外が出たときの判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>例外の兆候</strong><span>依頼が増えて未合意の追加稼働が発生する</span></li>
+    <li><strong>判断材料</strong><span>残時間と締切が近いタスク</span></li>
+    <li><strong>再開前の確認</strong><span>追加の着手前に可否と優先順位が記録される</span></li>
+  </ul>
+</figure>
+
 ## 判断表に三つの行を置く
 
 確認済みなら担当が続行、情報不足なら不足項目の所有者へ照会、本来の判断権限を超える場合は承認者へ保留を依頼します。照会には「今月の必須作業と翌月へ回せる作業をすり合わせる」に必要な事実と回答期限を添えます。

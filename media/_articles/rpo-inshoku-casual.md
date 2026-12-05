@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 どの場面でも、面談の目的は「候補者が判断するための材料を渡すこと」です。見極めは、応募の後の面接で行います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の形を使い分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業前の店内で話す</strong><span>飲食店が初めての人、店の雰囲気を知りたい人 ／ 仕込みで忙しい時間を避け、店長が落ち着いて話せる時間にする</span></li>
+    <li><strong>お客様として来店してもらう</strong><span>正社員の候補、店の料理や接客を見たい人 ／ 費用の扱いを事前に決め、来店の後に話す時間を別に取る</span></li>
+    <li><strong>オンラインで話す</strong><span>今も別の店で働いていて時間が取りにくい人 ／ 店内の写真や動画を見せ、関心が深まったら店に来てもらう</span></li>
+  </ul>
+</figure>
+
 ## 面談の形を使い分ける
 
 飲食店のカジュアル面談には、いくつかの形があります。候補者の状況に合わせて使い分けます。

@@ -23,6 +23,16 @@ serviceProfile: "scout"
 
 返信を受けたときは、候補者がどの段階にいるかを、返信の言葉から読み取ります。読み取れない場合は、最初の返事で「まずはお話だけでも、見学だけでもかまいません」と、段階を選べることを伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の型ごとに、最初の返し方を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「興味があります」の一言</strong><span>関心はあるが、まだ迷っている ／ お礼と、話を聞く・見学する・応募するの選択肢を短く示す</span></li>
+    <li><strong>条件についての質問（夜勤、休み、給与など）</strong><span>条件が合えば進みたい ／ 質問に具体的に答え、そのうえで話す場を提案する</span></li>
+    <li><strong>「今すぐではないが」という返信</strong><span>時期を考えている ／ 時期を聞き、その時期に改めて連絡してよいかを確かめる</span></li>
+    <li><strong>応募したいという返信</strong><span>気持ちが固まっている ／ 選考の流れと必要なものを案内し、日程を出す</span></li>
+  </ul>
+</figure>
+
 ## 返信の型ごとに、最初の返し方を決める
 
 返信の型ごとに最初の返し方を決めておくと、担当者が変わっても対応がそろいます。介護職の返信でよく見られる型と、最初の返し方を整理すると次のようになります。

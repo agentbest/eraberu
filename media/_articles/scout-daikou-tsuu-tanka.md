@@ -43,6 +43,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 一通あたりの単価は、これらを揃えたうえで、同じ運用の中で月ごとの推移を見るのには使えます。会社をまたいで比べるのには向きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一通あたりの単価の出し方</strong><span>一通あたりの単価は、単純な割り算です。</span></li>
+    <li><strong>単価が下がる理由と上がる理由</strong><span>一通あたりの単価が下がるのは、次のときです。</span></li>
+    <li><strong>単価で比べると起きる誤り</strong><span>一通あたりの単価で各社を比べると、次の誤りが起きます。</span></li>
+  </ul>
+</figure>
+
 ## 単価が下がる理由と上がる理由
 
 一通あたりの単価が下がるのは、次のときです。

@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、四つ全部を一人に求めて「人事業務全般」と書くときです。一人目でも、主の役割と最初の課題は絞れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「役割を一つ」と「委ねる範囲」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用</strong><span>「採用が主。要件と経路と選考の設計を任せる。内定は経営者と」</span></li>
+    <li><strong>制度と評価</strong><span>「評価の仕組みを作る。案は任せ、決定は経営者。運用は一緒に」</span></li>
+    <li><strong>労務</strong><span>「労務が主。給与計算は外部、社内の規程と手続きを持つ」（労務の文面は別に）</span></li>
+    <li><strong>育成・組織開発</strong><span>「新しく入った人の立ち上がりと、管理職の育成の仕組みを作る」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 人事が件名で見るのは、「自分の役割と規模を見ているか」「役割が決まっている会社か」の二つです。

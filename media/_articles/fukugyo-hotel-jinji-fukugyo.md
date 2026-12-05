@@ -29,6 +29,16 @@ related: ["fukugyo-hotel-jinji-hajimekata", "fukugyo-hotel-jinji-teian", "fukugy
 
 表の右の列を見ると、観光業の外にも同じ構造の会社が多いことが分かります。業界名で自分を語るより、どの軸で役に立てるかを先に示すほうが、依頼側の想像が働きやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を「波」「受け入れ」「接客の基準」の三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>需要の波</strong><span>繁忙期から逆算した募集の開始時期、短期と長期の組み合わせ ／ 季節で忙しさが変わる小売・物流・イベントの会社</span></li>
+    <li><strong>受け入れ</strong><span>外国籍スタッフや学生の受け入れ、生活面の不安への対応 ／ 初めて外国籍の人を採る会社、学生アルバイトが多い会社</span></li>
+    <li><strong>接客の基準</strong><span>おもてなしを行動に分けた手引き、新人の立ち上がりの段取り ／ 接客の質で選ばれる飲食・美容・医療の受付など</span></li>
+    <li><strong>定着</strong><span>夜勤や連休勤務がある中での声かけ、早期離職の理由の聞き取り ／ 不規則な勤務があり、入社後すぐに辞める人が多い会社</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点：「現場の人事」と見られること
 
 ホテル・観光業の人事は、アルバイトや短期の採用が多いことから、「事務的な募集作業が中心で、設計はしていないのでは」と見られることがあります。また、在籍した施設のブランドや立地で応募が集まっていた場合、その再現性を疑われることもあります。

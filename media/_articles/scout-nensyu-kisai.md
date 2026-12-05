@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「二択」と「立場」で議論していることです。五つの軸で整理します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書くかどうかで割れる構造</strong><span>年収を書くかどうかで社内が割れるのは、次の構造で起きます。</span></li>
+    <li><strong>判断の五つの軸</strong><span>年収を書くかどうかを、五つの軸で判断します。</span></li>
+    <li><strong>書く場合の書き方と位置</strong><span>書くと決めた場合の、書き方と位置です。</span></li>
+  </ul>
+</figure>
+
 ## 判断の五つの軸
 
 年収を書くかどうかを、五つの軸で判断します。

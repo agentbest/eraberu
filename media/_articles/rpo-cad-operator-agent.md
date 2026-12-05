@@ -48,6 +48,15 @@ CADオペレーターという職種名は同じでも、仕事の中身は分�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>推薦がずれるのは、図面の違いが伝わっていないため</strong><span>CADオペレーターという職種名は同じでも、仕事の中身は分野によって大きく違います。</span></li>
+    <li><strong>作図の課題と書類の扱いを先に伝える</strong><span>選考で作図の課題を出す場合は、そのことを紹介会社に先に伝えておきます。</span></li>
+    <li><strong>見送るたびに、理由を具体的に返す</strong><span>書類や面接で見送るときは、理由を具体的に返します。</span></li>
+  </ul>
+</figure>
+
 ## 作図の課題と書類の扱いを先に伝える
 
 選考で作図の課題を出す場合は、そのことを紹介会社に先に伝えておきます。課題の中身、かかる時間の目安、自宅で行うか社内で行うか、使うソフトを会社が用意するかを伝えておけば、担当者は候補者に事前に説明でき、課題を理由にした辞退が減ります。

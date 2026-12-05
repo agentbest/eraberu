@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 複数の診療所や病院を運営する法人では、施設ごとに事務長がいて、それぞれが別々に採用を進めていることもあります。法人として採用の状況をつかみにくく、同じ地域の施設どうしで候補者が重なることもあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとに、外に出しやすさが違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>医療事務・受付</strong><span>応募が比較的集まりやすく、手順で回せる ／ 応募対応、書類の一次確認、日程調整</span></li>
+    <li><strong>看護補助</strong><span>未経験の応募も多く、定着の見極めが大切 ／ 応募対応、日程調整、見学の案内</span></li>
+    <li><strong>看護師</strong><span>探し方に工夫が要り、看護部門の見極めが中心 ／ 母集団づくりの下ごしらえ、日程調整</span></li>
+    <li><strong>検査・放射線などの技師</strong><span>人数が少なく、専門の見極めが中心 ／ 日程調整、連絡</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとに、外に出しやすさが違う
 
 医療法人の採用は職種が多いので、外注を考えるときは職種ごとに分けて見ると整理しやすくなります。応募が多く、手順の決まった職種ほど外に出しやすく、専門の見極めが中心になる職種ほど法人に残す部分が多くなります。

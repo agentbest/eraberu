@@ -49,6 +49,16 @@ related: ["rpo-backend-engineer-kyujin", "rpo-backend-engineer-mensetsu", "rpo-b
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜触ってよい範囲を段階で決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の段階</strong><span>開発環境での変更、確認用の環境での動作確認 ／ 開発の流れを一通り経験し、変更の確認を受けた</span></li>
+    <li><strong>次の段階</strong><span>影響の小さい部品の変更を本番に出す ／ 本番に出す手順を理解し、問題なく変更を出せた</span></li>
+    <li><strong>その次の段階</strong><span>重要な部品の変更、本番のデータを見る ／ 担当する部品の仕組みを説明でき、持ち主と相談できる</span></li>
+    <li><strong>独り立ち</strong><span>担当する部品の変更を自分の判断で進める ／ 相談相手と配属先の責任者が合意した</span></li>
+  </ul>
+</figure>
+
 ## 触ってよい範囲を段階で決める
 
 三つ目の問いに答えるために、新しい人が触ってよい範囲を段階で決めます。最初からすべての権限を渡すと、仕組みを十分に理解しないまま大きな変更をしてしまうおそれがあります。かといって、権限を渡すのが遅すぎると、手を動かせない時間が続きます。下の表は、段階の分け方の例です。

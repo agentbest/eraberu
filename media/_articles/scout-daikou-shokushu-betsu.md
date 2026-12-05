@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この四つが大きく違う職種を、同じ担当者が見るのは負担が大きい**。**一方、近い職種なら、同じ担当者のほうが効率的です**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種で何が違うか</strong><span>経歴のどこを見るか、どういう経験が活きるか。</span></li>
+    <li><strong>分ける利点</strong><span>その職種の採用を担当した経験がある人が入る。</span></li>
+    <li><strong>分ける論点</strong><span>それぞれに同じ説明をすることになります。</span></li>
+  </ul>
+</figure>
+
 ## 分ける利点
 
 **職種の経験を活かせる**。その職種の採用を担当した経験がある人が入る。**候補者の見方が変わります**。

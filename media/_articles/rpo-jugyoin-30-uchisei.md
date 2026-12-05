@@ -22,6 +22,16 @@ related: ["rpo-jugyoin-30-hiyou", "rpo-jugyoin-30-keikaku", "rpo-jugyoin-30-rpo"
 
 担う人を決めたら、経営者から社内に「採用はこの人が窓口になる」と伝えてもらいます。窓口がはっきりしないと、部署の責任者が経営者に直接相談し、担当者が知らないうちに話が進むことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当者に渡す権限を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原稿と媒体</strong><span>原稿の言い回しの修正、掲載の延長 ／ 新しい媒体の契約、条件の変更</span></li>
+    <li><strong>書類選考</strong><span>基準に明らかに合う・合わない人の振り分け ／ 基準の境目にいる人</span></li>
+    <li><strong>日程の調整</strong><span>面接官の枠の中での日程決定 ／ 枠の外での面接の依頼</span></li>
+    <li><strong>候補者への連絡</strong><span>型の文面での連絡、辞退の受付 ／ 条件の交渉への回答</span></li>
+  </ul>
+</figure>
+
 ## 担当者に渡す権限を決める
 
 内製化した担当者がつまずきやすいのは、作業はできても、判断の権限が無いために、何をするにも経営者や部署の責任者の確認を待つことになる場面です。代行先は契約の範囲で決められていたことも、社内の担当者には権限が無いということがあります。

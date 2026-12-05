@@ -41,6 +41,15 @@ serviceCheckedAt: "2026-11-22"
 
 採用代行の担当者が、経営企画業務そのものや専門的な能力評価まで担うとは限りません。今回の職種・職位・地域・媒体への対応、担当者の役割、専門評価者との照会を確認してください。[要件の整理](/media/rpo-keiei-kikaku-youken/)と[委託範囲の判断](/media/rpo-keiei-kikaku-rpo/)も合わせて確認できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用する人の仕事と、代行へ頼む仕事を分ける</strong><span>中期計画、予算管理、経営会議、事業企画、M&amp;A等のうち、今回の担当業務と優先順位を整理します。</span></li>
+    <li><strong>見積もりは同じ前提でそろえる</strong><span>各社へ渡す依頼条件をそろえ、作業の含まれる範囲と追加料金の発生条件を書面で確認します。</span></li>
+    <li><strong>経営者の時間を、そのまま削減額にしない</strong><span>経営者や人事の負担を検討する場合は、現在の採用実務に使う時間、委託後も残る仕事、新しく必要になる引き継ぎ・承認・照会を分けます。</span></li>
+  </ul>
+</figure>
+
 ## 見積もりは同じ前提でそろえる
 
 各社へ渡す依頼条件をそろえ、作業の含まれる範囲と追加料金の発生条件を書面で確認します。月額が同じでも、対象量や承認・修正・報告の範囲が違えば、同じ内容の比較にはなりません。

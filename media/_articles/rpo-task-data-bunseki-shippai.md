@@ -28,6 +28,16 @@ serviceProfile: "process"
 | 解釈 | 原因と結果を取り違える | 打ち手を変えても数字が動かない |
 | 活用 | 誰が何を判断するかが決まっていない | 報告書が作られるだけで、何も変わらない |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜分析の失敗が起きる四つの場面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>準備</strong><span>段階の定義や入力のルールがそろっていない ／ 月ごと・職種ごとに数字が比べられない</span></li>
+    <li><strong>集計</strong><span>数が少ないのに率で比べる ／ 月によって率が大きく上下し、何も言えない</span></li>
+    <li><strong>解釈</strong><span>原因と結果を取り違える ／ 打ち手を変えても数字が動かない</span></li>
+    <li><strong>活用</strong><span>誰が何を判断するかが決まっていない ／ 報告書が作られるだけで、何も変わらない</span></li>
+  </ul>
+</figure>
+
 ## 準備の場面でよくある失敗
 
 最も多いのは、選考の段階の定義がそろっていない失敗です。「書類通過」を書類選考で合格した時点とする担当者もいれば、面接の日程が決まった時点とする担当者もいます。職種ごとに選考の段階の数が違う場合、同じ「二次面接」でも意味が変わります。定義がそろわないまま集計すると、数字の違いが実際の違いなのか、記録の仕方の違いなのか分かりません。

@@ -29,6 +29,16 @@ related: ["scout-helpdesk-henshin-go", "scout-helpdesk-kensaku", "scout-backend-
 
 ただし、勤務の形を件名に入れるのは、事実として約束できる範囲に限ります。「在宅可」と書いて実際は出社が多いと、面談で辞退につながります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名に入れる三つの要素</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>【社内ヘルプデスク・二次対応】平日日中勤務のご相談</strong><span>相手、段階、勤務の形</span></li>
+    <li><strong>【自社製品のユーザーサポート】切り分けから解決までの担当</strong><span>相手、段階</span></li>
+    <li><strong>ヘルプデスクスタッフ募集のお知らせ</strong><span>職種だけ</span></li>
+    <li><strong>【未経験可・急募】ITのお仕事</strong><span>ほとんど伝わらない</span></li>
+  </ul>
+</figure>
+
 ## 本文を四つの部品で組む
 
 本文は、接点、担う範囲、働き方、次の一歩の四つの部品で組みます。それぞれ二〜三文程度に収めると、全体が短く、読みやすくなります。ヘルプデスクの経験者は実務的な情報を求める傾向があるため、長い会社紹介より、短く具体的な文面のほうが読まれやすいと考えます。

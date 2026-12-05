@@ -37,6 +37,16 @@ related: ["rpo-kaigai-eigyo-agent", "rpo-kaigai-eigyo-casual", "rpo-kaigai-eigyo
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す二番目：経歴の入口を広げる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>国内営業で海外の取引先がある人</strong><span>外国の顧客や仕入れ先とのやり取り ／ 海外営業としての担当範囲の広さ</span></li>
+    <li><strong>貿易事務・営業事務</strong><span>輸出入の手続き、海外の取引先との連絡 ／ 提案や交渉を自分で担う経験</span></li>
+    <li><strong>商社や物流の担当者</strong><span>海外との取引の流れ、条件の交渉 ／ 自社の商材の知識</span></li>
+    <li><strong>外国籍の営業経験者</strong><span>母国語と母国の商習慣の理解 ／ 日本の取引の進め方、日本語でのやり取り</span></li>
+  </ul>
+</figure>
+
 ## 見直す二番目：経歴の入口を広げる
 
 語学の条件を直したら、対象にする経歴の入口を広げます。海外営業の経験者だけを対象にすると、母集団は小さくなります。海外営業に近い経験を持つ人は、ほかの職種にもいます。

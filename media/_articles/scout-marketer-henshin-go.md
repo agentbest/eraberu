@@ -29,6 +29,15 @@ serviceProfile: "scout"
 
 温度を読み違えることもあります。最初の返信では短い文面しか書かない人も多いため、面談で話してみて温度が違ったと分かれば、その後の進め方を変えれば足ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の温度を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>具体的な関心がある</strong><span>「御社の顧客向け施策について詳しく聞きたい」 ／ スカウトの内容を読み、特定の点に関心を持っている</span></li>
+    <li><strong>情報を集めている</strong><span>「まずは話を聞いてみたい」 ／ 転職を考え始めたところで、比較の材料を集めている</span></li>
+    <li><strong>様子を見ている</strong><span>「今すぐではないが、情報があれば」 ／ 転職の時期は先で、関係をつくる段階</span></li>
+  </ul>
+</figure>
+
 ## 最初の返信で送る内容
 
 返信を受けたら、できるだけ早く最初の返事を送ります。返事の中身は、お礼、面談の目的、出る人、日程の候補の四つです。情報を集めている人への返事であれば、次のような形になります。

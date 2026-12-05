@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 消えている場所を、担当者に出してもらいます。返信の日付、社内に候補日を求めた日付、候補日が返った日付、確定した日付、面談の日付。この五つの日付が並べば、どこで消えているかは一目で分かります。多くの場合、消えているのは二番目です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日数が消える場所</strong><span>返信から面談までの日数を分解すると、消えている場所が見えます。</span></li>
+    <li><strong>「都度探す」から「先に空ける」へ</strong><span>二番目で消えるのは、面談者の予定を「候補者が進んでから探す」からです。</span></li>
+    <li><strong>候補日の出し方</strong><span>枠が空いていても、候補日の出し方で往復が増えることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 「都度探す」から「先に空ける」へ
 
 二番目で消えるのは、面談者の予定を「候補者が進んでから探す」からです。探す時点で、面談者の予定はすでに埋まっています。空いているのは、二週間先です。

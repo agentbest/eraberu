@@ -41,6 +41,15 @@ serviceCheckedAt: "2026-11-22"
 
 将来の役割を示す場合は、確定している内容と検討中の案を分けます。昇進や権限拡大を採用のために作った約束へしないことが大切です。「右腕」「裁量」という言葉だけで、仕事内容や意思決定の分担を置き換えないようにします。[採用要件の整理](/media/rpo-keiei-kikaku-youken/)も確認してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割が未確定なら、整理支援と決定を分ける</strong><span>中期計画、予算管理、経営会議、事業企画、M&amp;Aや上場準備など、今回担当する業務、優先順位、関係部門を整理します。</span></li>
+    <li><strong>工程ごとに、何を実行してもらうかを決める</strong><span>外部へ相談できる作業でも、実際の対応は今回の契約・体制・権限によって変わります。</span></li>
+    <li><strong>評価・条件説明・採否承認の担当を選ぶ</strong><span>経営者が評価や説明へ関わる場面はありますが、すべての面接を経営者だけが担うとは限りません。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、何を実行してもらうかを決める
 
 以下は契約を検討するための整理例です。外部へ相談できる作業でも、実際の対応は今回の契約・体制・権限によって変わります。

@@ -48,6 +48,16 @@ related: ["rpo-kikai-sekkei-agent", "rpo-kikai-sekkei-casual", "rpo-kikai-sekkei
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の数か月の進め方：現物から入る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現物と図面を見比べる</strong><span>製品の構造と、今の形になった理由を知る ／ 主な部品の役割と、過去の不具合の対策を説明できるか</span></li>
+    <li><strong>既存図面を直す</strong><span>図面の約束事と標準部品に慣れる ／ 直した図面が差し戻しなく加工に回るか</span></li>
+    <li><strong>一部の機構を設計する</strong><span>社内の設計審査の流れを経験する ／ 審査での指摘の意味を理解し、次の設計に反映できるか</span></li>
+    <li><strong>製品や装置の一つを担う</strong><span>構想から検証までを通して担う ／ 他部門との調整を一人で進められるか</span></li>
+  </ul>
+</figure>
+
 ## 最初の数か月の進め方：現物から入る
 
 最初の数か月は、現物を見るところから始め、少しずつ設計の範囲を広げていきます。段階を決めておくと、本人も受け入れる側も、今どこにいるかが分かりやすくなります。下の表は、段階ごとの目的と、次の段階に進んでよいかを確かめる方法の例です。期間は本人の経験によって変わるため、順番を大事にします。

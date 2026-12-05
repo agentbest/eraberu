@@ -42,6 +42,15 @@ serviceConfirm_recruitexec: "役職・業界、雇用元と候補者の所在地
 
 構造の大半は、「役割を経営者が決めていない」ことと、「経営者が前に出ていない」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>幹部・管理職が採れない構造</strong><span>幹部・管理職が採れないのは、次の構造で起きます。</span></li>
+    <li><strong>役割の決め方</strong><span>幹部・管理職の役割は、経営者が決めます。</span></li>
+    <li><strong>経営者が担う工程</strong><span>幹部・管理職の採用は、経営者が前に出る工程があります。</span></li>
+  </ul>
+</figure>
+
 ## 役割の決め方
 
 幹部・管理職の役割は、経営者が決めます。人事や現場には決められません。

@@ -100,6 +100,16 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜安定所の充足率で、苦戦が自社固有かを切り分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>拠点の需給</strong><span>拠点が属する安定所と、その所の倍率・充足率 ／ 所の数字と自社の実績を比べて報告できるか</span></li>
+    <li><strong>募集の形態</strong><span>正社員／常用／常用的パート／臨時的パートの別と本数 ／ 形態ごとに求人票を分けて作るか</span></li>
+    <li><strong>選考の速さ</strong><span>応募から面談、提示までの現状の日数 ／ 連絡と日程調整を何日以内で回す想定か</span></li>
+    <li><strong>条件の比較範囲</strong><span>県内だけか、県外の同職種を含むか ／ 県外の水準をどう調べて示すか</span></li>
+  </ul>
+</figure>
+
 ## 安定所の充足率で、苦戦が自社固有かを切り分ける
 
 労働市場月報には、山形、米沢、酒田、鶴岡、新庄、長井、村山、寒河江の安定所別の表があります。新規求職申込件数、月間有効求職者数、新規求人数、有効求人数、新規・有効の求人倍率、紹介件数、就職件数に加えて、就職率（％）と充足率（％）まで並んでいます。倍率だけでなく、求人が埋まったかどうかまで安定所ごとに分かる作りで、諸比率の算出方法も資料に明記されています。

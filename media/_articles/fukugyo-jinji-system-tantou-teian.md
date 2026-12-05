@@ -22,6 +22,15 @@ related: ["fukugyo-jinji-system-tantou-fukugyo", "fukugyo-jinji-system-tantou-ha
 
 提案では、この見立てを依頼主の言葉で示します。「製品を替える前に、どの情報をどこで管理し、誰が入力するかを決めると、入力の重なりが減ります」という見立てです。この一文があると、依頼主は自分の困りごとの原因を新しい角度から理解できます。最初の打ち合わせの進め方は[初回打ち合わせの進め方](/media/fukugyo-shodan/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主の困りごとは、システムの外で起きている</strong><span>人事システムのことで外部の人を探す依頼主の困りごとは、多くの場合、システムの中ではなく、システムの外の業務で起きています。</span></li>
+    <li><strong>システムの言葉を、業務の言葉に書き換える</strong><span>人事システムの担当の経験を、提案に書く言葉に書き換える例を並べます。</span></li>
+    <li><strong>提案書の組み立て方：中立の立場を最初に書く</strong><span>人事システムの副業の提案書は、次の順番で組み立てます。</span></li>
+  </ul>
+</figure>
+
 ## システムの言葉を、業務の言葉に書き換える
 
 人事システムの担当の経験を、提案に書く言葉に書き換える例を並べます。左が本業でよく使う書き方、右が依頼主に伝わる書き方です。

@@ -68,6 +68,16 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-engagement", "fukugyo-skill-exit-
 
 順番は依頼側の状況で変わりますが、「記録が先、判断の多い工程が後」は共通です。運用の型は[送信運用を回す](/media/fukugyo-skill-soushin-unyou/)と[ATSの運用ルールを作る](/media/fukugyo-skill-ats-unyou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内の担当を一人決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>誰が</strong><span>採用を主に担う人。兼務でもよいが、一人に決める</span></li>
+    <li><strong>週の時間</strong><span>内製化の後に、その人が採用に使える時間。無理のない数</span></li>
+    <li><strong>育て方</strong><span>四段の「一緒にやる」の中で。型で回し、記録で振り返り、判断の場面で問われる</span></li>
+    <li><strong>経営者の関わり</strong><span>判断（要件、条件、合否）は経営者か決める人。担当に押しつけない</span></li>
+  </ul>
+</figure>
+
 ## 社内の担当を一人決める
 
 | 決めること | 中身 |

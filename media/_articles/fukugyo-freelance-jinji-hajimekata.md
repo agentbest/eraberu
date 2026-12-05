@@ -22,6 +22,16 @@ related: ["fukugyo-freelance-jinji-teian", "fukugyo-freelance-jinji-fukugyo", "f
 
 秘密を守る条項がない場合でも、取引先で知った採用の状況、候補者の情報、社内の事情は、新しい相手との場では使いません。人事の仕事は、扱う情報の多くが人に関わるものです。いまの取引先の事例を、新しい相手への提案の材料にしないことも含めて、守秘の考え方は[守秘義務の考え方](/media/fukugyo-himitsu-hoji/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順2：稼働の空きを、週ではなく月で見積もる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>既存の取引先の繁忙期</strong><span>過去の稼働の記録から、稼働が増えた時期を拾う ／ 繁忙期に締め切りが来ない仕事を選ぶ</span></li>
+    <li><strong>定例の打ち合わせの時間</strong><span>曜日と時間帯を書き出す ／ 新しい相手の定例は重ならない時間に置く</span></li>
+    <li><strong>急な依頼への対応</strong><span>取引先からの急ぎの依頼がどれくらいあるか振り返る ／ 急ぎの対応を求められる仕事は最初は避ける</span></li>
+    <li><strong>契約の更新時期</strong><span>既存の契約の期間と更新の時期を確かめる ／ 更新の前後に新しい仕事の山を重ねない</span></li>
+  </ul>
+</figure>
+
 ## 手順2：稼働の空きを、週ではなく月で見積もる
 
 フリーランスの人事は、取引先の採用の繁忙期に合わせて稼働が増えることがあります。週ごとの平均で空きを見積もると、繁忙期に新しい仕事が重なり、どちらの品質も下がることがあります。空きは、月ごと、季節ごとに見積もります。

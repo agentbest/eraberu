@@ -27,6 +27,16 @@ related: ["rpo-juku-jirei", "rpo-juku-kadai", "rpo-juku-boshuudan", "rpo-juku-ky
 
 講師の採用では、応募から勤務開始までの短さと、時期の集中が特徴です。季節講習の前に多くの講師が必要になる一方で、学生の講師は卒業とともに辞めていくため、毎年一定の入れ替わりを前提に採用を考える必要があります。教育業界全体の採用の考え方は[教育業界の採用代行](/media/rpo-kyoiku-rpo/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一年の流れで見る詰まり方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年度の切り替わり</strong><span>学生講師の卒業、新学年の生徒の入塾 ／ 卒業する講師の後任の募集が遅れる</span></li>
+    <li><strong>夏の講習の前</strong><span>授業のコマが増える ／ 講習の直前に募集し、研修が間に合わない</span></li>
+    <li><strong>秋から受験期</strong><span>受験生の授業が増え、教室が最も忙しい ／ 教室長が授業と面談で手一杯になり、応募者への連絡が止まる</span></li>
+    <li><strong>冬の講習と受験の直前</strong><span>授業のコマがさらに増える ／ 新しい講師に受験生を任せにくく、採っても配置できない</span></li>
+  </ul>
+</figure>
+
 ## 一年の流れで見る詰まり方
 
 学習塾の採用でよく見られる詰まり方は、一年の流れのどこかで募集が遅れ、授業のコマに講師が足りない状態になることです。一年を時期ごとに分けて、起きやすい詰まり方を並べます。

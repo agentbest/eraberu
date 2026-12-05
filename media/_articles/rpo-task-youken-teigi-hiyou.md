@@ -49,6 +49,15 @@ serviceConfirm_caster: "要件整理だけの依頼可否、現場との打ち�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件定義を工程に分ける</strong><span>採用要件の定義は、次の工程に分けられます。</span></li>
+    <li><strong>料金の形ごとの考え方</strong><span>要件定義を外部に頼むときの料金の形は、主に次のように分かれます。</span></li>
+    <li><strong>工数の見積もり方</strong><span>要件定義の工数は、職種の難しさや関係者の数によって変わります。</span></li>
+  </ul>
+</figure>
+
 ## 料金の形ごとの考え方
 
 要件定義を外部に頼むときの料金の形は、主に次のように分かれます。

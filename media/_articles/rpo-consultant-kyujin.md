@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 この順番に合わせて、求人票の冒頭に案件の領域と顧客を置き、続けて配属と評価、その後に働き方と条件を書く並びにすると、候補者は自分に合うかを判断しやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜案件の領域と顧客を、具体的に書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>案件の領域</strong><span>経営課題の解決 ／ 製造業の調達と物流の見直しが中心。構想から実行の支援まで</span></li>
+    <li><strong>顧客</strong><span>大手企業を中心に ／ 国内の製造業と小売業。経営企画や事業部門が窓口</span></li>
+    <li><strong>チーム</strong><span>少数精鋭 ／ 案件ごとに少人数のチーム。若手も顧客との会議で説明を担う</span></li>
+    <li><strong>関わり方</strong><span>上流から下流まで ／ 現状の調べから施策の提案、実行の支援まで同じチームで担う</span></li>
+  </ul>
+</figure>
+
 ## 案件の領域と顧客を、具体的に書く
 
 「幅広い業界の経営課題に取り組みます」と書くだけでは、候補者は何をするのか想像できません。案件の領域と顧客は、守秘の範囲で、できるだけ具体的に書きます。顧客の名前は書けなくても、業界、会社の規模、案件のテーマ、案件の期間とチームの規模感は書けることが多くあります。

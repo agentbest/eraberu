@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 受付、確認、判断、記録の順で誰が担当するかを書きます。確認役には「作業依頼と必要な入力資料」を見られる担当者を置き、案件に対する最終判断者は一人に決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当と承認の分担</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>確認役が見る資料</strong><span>作業依頼と必要な入力資料</span></li>
+    <li><strong>実務担当の行動</strong><span>週初に受付一覧を確定し、遅れて来た依頼の扱いを決める</span></li>
+    <li><strong>承認後の確認</strong><span>納品予定と依頼一覧を週末に照合できる</span></li>
+  </ul>
+</figure>
+
 ## 不在時に代理できる範囲を決める
 
 「週初に受付一覧を確定し、遅れて来た依頼の扱いを決める」のうち準備作業と確定行為を分けます。代理者が確認まで進められる場合も、承認の代行が必要ならその人をあらかじめ指名します。兼任する場合は、どの役割として判断したかを記録します。

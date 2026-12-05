@@ -22,6 +22,16 @@ related: ["rpo-building-maintenance-boshuudan", "rpo-building-maintenance-jirei"
 
 また、現場で一緒に働く責任者や先輩との相性が、定着に大きく影響します。小さな現場では数人の体制で仕事をするため、人間関係が合わないと逃げ場がありません。面接で、どの現場の誰と働くかを具体的に伝えられるかが、入社後のずれを減らす鍵になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜契約で決まる人数と資格が採用を縛る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>清掃</strong><span>早朝・日中・夜間の時間帯勤務、短時間勤務が多い ／ 建物と時間帯、作業の範囲、交通の便</span></li>
+    <li><strong>設備管理</strong><span>常駐での日勤・当直、巡回 ／ 必要な資格と経験、当直の有無と回数</span></li>
+    <li><strong>常駐警備</strong><span>日勤・夜勤の交代制 ／ 法令上の確認と教育、勤務の組み方</span></li>
+    <li><strong>受付・管理事務</strong><span>日中の常駐 ／ 対応する相手と業務の範囲、身だしなみの基準</span></li>
+  </ul>
+</figure>
+
 ## 契約で決まる人数と資格が採用を縛る
 
 ビルメンテナンスの採用でもう一つ特徴的なのは、客先との契約で、配置する人数や勤務時間、場合によっては必要な資格が決まっていることです。設備管理では、建物によって電気や空調、ボイラーなどに関わる資格を持つ人の配置が求められることがあります。欠員が出ると、契約上の体制を保つために、急いで後任を探す必要が生じます。

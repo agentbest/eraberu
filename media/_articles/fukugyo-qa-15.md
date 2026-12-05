@@ -70,6 +70,15 @@ related: ["fukugyo-qa-5", "fukugyo-qa-1", "fukugyo-qa-10", "fukugyo-qa-11"]
 
 窓口経由の要点は、「依頼側との条件の変更は窓口を通す」ことです。窓口が依頼側と契約している案件で、担当者が依頼側と直接条件の話をすると、窓口の契約と食い違います。範囲や単価を変えたいときは、窓口に伝え、窓口が依頼側と話す形にします。窓口によって取り決めが違うので、登録の時点で確認します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜どちらでも自分で決めておく三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受ける範囲</strong><span>どの工程を受け、どの工程を受けないか ／ 契約書の範囲の条項が曖昧になり、範囲外の依頼が来る。受ける範囲の決め方</span></li>
+    <li><strong>締め日と支払日</strong><span>依頼側（または窓口）の締め日、支払日、請求書が届く必要のある日 ／ 請求が締めに間に合わず、支払いが一か月ずれる。請求のタイミング</span></li>
+    <li><strong>振込先の口座</strong><span>副業専用の本人名義の口座 ／ 本業の給与と混ざり、年の終わりに集計できない。決済・振込先の準備</span></li>
+  </ul>
+</figure>
+
 ## どちらでも自分で決めておく三つ
 
 直接契約でも窓口経由でも、自分で決めておかないと事務が回らないものが三つあります。

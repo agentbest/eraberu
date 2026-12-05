@@ -22,6 +22,16 @@ related: ["rpo-shokibo-scout", "rpo-shokibo-hiyou", "rpo-shokibo-rpo", "rpo-shok
 
 足りない時間帯が分かると、正社員を一人採るのか、短い時間のパートを複数採るのか、という採り方も見えてきます。特定の時間帯だけが足りないなら、その時間帯に働ける人を探すほうが、条件を合わせやすく、応募も集まりやすくなることがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一年の忙しさの波を、一枚に書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一年じゅう足りない</strong><span>長く働ける人を採る ／ 落ち着いている月に採り、繁忙期までに慣れてもらう ／ 営業時間や仕事の進め方の見直し</span></li>
+    <li><strong>繁忙期だけ足りない</strong><span>期間を決めて働ける人を採る ／ 繁忙期の少し前に ／ 家族・知人の手伝い、外部への依頼</span></li>
+    <li><strong>特定の曜日だけ足りない</strong><span>その曜日に働ける人を採る ／ 落ち着いている月に ／ 今いる人の勤務の組み替え</span></li>
+    <li><strong>事業主の手が空かない仕事がある</strong><span>その仕事を任せられる人を採る ／ 事業主が教える時間を取れる時期に ／ 仕事の一部を外部に任せる</span></li>
+  </ul>
+</figure>
+
 ## 一年の忙しさの波を、一枚に書く
 
 次に、一年の忙しさの波を書きます。月ごとに、忙しい月と落ち着いている月を並べ、それぞれの月に足りない時間帯がどう変わるかを書きます。季節の行事、年末年始、決算期の取引先の動きなど、事業によって波の形は違います。

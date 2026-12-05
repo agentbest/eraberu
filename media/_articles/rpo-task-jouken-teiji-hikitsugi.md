@@ -20,6 +20,16 @@ related: ["rpo-task-jouken-teiji-daikou", "rpo-task-jouken-teiji-shippai", "rpo-
 
 もう一つ困るのは、候補者に何を伝えたかが分からなくなることです。オファー面談では、評価の理由、入社後の期待、条件の細部について、書面に書いていないことも話します。その内容を新しい担当が知らないと、候補者の質問に違う答えを返してしまうおそれがあります。この二つの困りごとを防ぐことが、引き継ぎ資料の役割です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜資料一：提示の範囲と承認の経路</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>提示の範囲</strong><span>外部が知る必要のある範囲だけを渡す ／ 運用中に範囲を変えた職種が無いかを確かめる</span></li>
+    <li><strong>範囲の中で決める人</strong><span>外部は決める人に含めないことを明記する ／ 外部が実際に決めていた場面が無いかを確かめる</span></li>
+    <li><strong>範囲を超える場合の判断者</strong><span>外部からの相談の窓口を一人に決める ／ 判断の記録が残っているかを確かめる</span></li>
+    <li><strong>答えてよいこと・答えないこと</strong><span>候補者からの質問のうち、外部が答えてよいものを書く ／ 外部が答えてきた質問の一覧を受け取る</span></li>
+  </ul>
+</figure>
+
 ## 資料一：提示の範囲と承認の経路
 
 一つ目の資料は、提示の範囲と承認の経路をまとめたものです。職種や等級ごとに、提示できる範囲、範囲の中で決められる人、範囲を超える場合に判断する人、判断までにかかる目安の流れを書きます。

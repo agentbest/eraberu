@@ -22,6 +22,16 @@ related: ["rpo-seizou-operator-rpo", "rpo-seizou-operator-kyujin", "rpo-seizou-o
 
 この四つが求人の題名と冒頭で分かるかどうかで、詳しく読んでもらえるかが決まります。応募者は、分からない求人を詳しく調べるより、分かる求人に応募することが多いからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>題名と冒頭で四つが見えるか ／ 自社の求人を近くの求人と並べて見比べる ／ 書き直しだけで済む</span></li>
+    <li><strong>二</strong><span>応募の手間 ／ 自分で応募してみて、項目の数と時間を確かめる ／ 設定の変更で済むことが多い</span></li>
+    <li><strong>三</strong><span>届ける経路 ／ 応募がどの経路から来ているかを数える ／ 経路を足すと費用がかかる</span></li>
+    <li><strong>四</strong><span>応募後の速さと見学 ／ 応募から最初の連絡、面接までの日数を数える ／ 人手か外部の費用がかかる</span></li>
+  </ul>
+</figure>
+
 ## 見直す順番
 
 応募が集まらないときに見直す順番を、確かめ方とあわせて並べます。表にしたのは、順番ごとに見る場所と、費用のかかり方が違うためです。

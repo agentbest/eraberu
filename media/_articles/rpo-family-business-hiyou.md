@@ -62,6 +62,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務と権限、採用が止まる箇所を確認する</strong><span>担当する仕事と必要技能、役割と支援、勤務条件と必要時期をそろえます。</span></li>
+    <li><strong>経営者と各担当の時間、欠員の影響を分けて扱う</strong><span>書類確認、面接、原稿や条件の承認、連絡日程、引き継ぎ等に使う時間を記録します。</span></li>
+    <li><strong>採用実務の支出と、入社後の予算を区別する</strong><span>経路の比較に使う費用と、総予算のための支出を分け、含める期間も合わせます。</span></li>
+  </ul>
+</figure>
+
 ## 経営者と各担当の時間、欠員の影響を分けて扱う
 
 書類確認、面接、原稿や条件の承認、連絡日程、引き継ぎ等に使う時間を記録します。外注後に減る作業と残る判断、新しく必要な準備・管理を両方見ます。時間の換算額がそのまま現金支出の削減になるとは扱いません。

@@ -44,6 +44,15 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜金融の知識は入社後に学べる道筋を示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社直後</strong><span>自社の事業の仕組み、お金のやり取りの基本 ／ 社内の研修、先輩による事業の説明</span></li>
+    <li><strong>配属後の数か月</strong><span>担当する業務に関わる金融の知識、関わる法令や決まりの概要 ／ 先輩について仕事を覚える、社内の勉強会</span></li>
+    <li><strong>一年目以降</strong><span>担当の領域の専門の知識 ／ 仕事の中での経験、外部の講座や資格の学習</span></li>
+  </ul>
+</figure>
+
 ## 金融の知識は入社後に学べる道筋を示す
 
 金融への苦手意識を和らげるには、金融の知識は入社後に学べることを、具体的な道筋で示します。入社後にどんな研修があり、どんな順番で知識を身につけ、仕事の中でどう覚えていくのかを伝えます。

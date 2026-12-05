@@ -26,6 +26,15 @@ related: ["fukugyo-kensyu-koushi-fukugyo", "fukugyo-kensyu-koushi-shigoto", "fuk
 
 いちばん差がつくのは三つ目です。「面接官研修を〇回実施しました」ではなく、「研修のあと、面接の記録に事実と所感が分かれて書かれる率を上司に見てもらい、変わらなかった項目の演習を次の回で増やした」と、確かめたことと直したことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：設計・演習・現場</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>設計</strong><span>「翌週、受講者が何をしていれば成功か」をどう決め、教える順番をどう絞ったか。何を削ったか ／ 話す内容からではなく、できるようになることから設計できるか</span></li>
+    <li><strong>演習</strong><span>どういう架空の例で、受講者に何を書かせ、どう見せ合わせたか。講師が話す時間と演習の時間の配分 ／ 講義ではなく、受講者に答えさせる研修を作れるか</span></li>
+    <li><strong>現場</strong><span>翌週から一か月の現場で、受講者の行動がどう変わったかを、上司の観察や記録でどう確かめ、次の回で何を直したか ／ 当日の満足度ではなく、現場の変化で仕事をしているか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：できるようになることの型・進行表・演習の素材・受講者の一枚・確認の型
 
 研修講師は、当日を見せられないので、設計の文書を見本にします。五つを、会社と受講者が特定できない形で、演習の例は架空で作ります。

@@ -21,6 +21,15 @@ serviceProfile: "scout"
 
 自施設の文面を読み返して、候補者の転職理由のどれに答えているかを確かめます。答えている理由が一つも無い場合は、訴求の中身から作り直す必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信が来ないときに、まず訴求の中身を疑う</strong><span>スカウトの返信が少ないとき、送る数や時間帯を変える前に、訴求の中身を見直します。</span></li>
+    <li><strong>刺さりやすい訴求と外れやすい訴求</strong><span>管理栄養士に向けた訴求を、刺さりやすいものと外れやすいものに分けて並べます。</span></li>
+    <li><strong>候補者の層ごとに、厚くする訴求を変える</strong><span>管理栄養士の候補者には、いくつかの層があり、層ごとに響く訴求が違います。</span></li>
+  </ul>
+</figure>
+
 ## 刺さりやすい訴求と外れやすい訴求
 
 管理栄養士に向けた訴求を、刺さりやすいものと外れやすいものに分けて並べます。どちらも、使う言葉の違いではなく、中身を確かめられるかどうかの違いです。

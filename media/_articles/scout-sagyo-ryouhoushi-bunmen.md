@@ -20,6 +20,16 @@ related: ["scout-sagyo-ryouhoushi-henshin-go", "scout-sagyo-ryouhoushi-kensaku",
 
 件名に入れる言葉は二つまでに絞ります。分野、作業療法の具体、勤務地、働き方のうち、相手の経歴や希望に合うものを選びます。多くを詰め込むと、どれも読まれにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種＋分野</strong><span>作業療法士の方へ｜精神科病院での作業療法のご案内 ／ 同じ分野で続けたい人</span></li>
+    <li><strong>職種＋作業療法の具体</strong><span>退院前の自宅訪問まで関わる作業療法士を募集しています ／ 生活への関わりを重視する人</span></li>
+    <li><strong>職種＋仲間</strong><span>作業療法士が複数在籍する〇〇病院のリハビリ部門です ／ 少数の職場で働いてきた人</span></li>
+    <li><strong>職種＋希望の働き方</strong><span>作業療法士の方へ｜訪問で暮らしの場に関わる〇〇ステーション ／ 分野を移りたい人</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 下の表は、件名の型と、それぞれが向く相手を並べたものです。どの型でも、「作業療法士」という言葉を入れることを共通にしています。

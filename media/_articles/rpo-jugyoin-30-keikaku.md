@@ -30,6 +30,16 @@ related: ["rpo-jugyoin-30-hiyou", "rpo-jugyoin-30-rpo", "rpo-jugyoin-30-scout", 
 
 要望を集める時期は、年度の計画を立てる時期に合わせます。年度の途中で出てくる急な欠員は別に扱い、年度の計画とは分けて受け付けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経営と優先順位を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業への影響</strong><span>採れなかったときに何が止まるか ／ 売上や取引先との約束に関わる</span></li>
+    <li><strong>時期の縛り</strong><span>いつまでに入社が必要か ／ 事業の開始日や退職日が決まっている</span></li>
+    <li><strong>採りやすさ</strong><span>過去に同じ職種で採れたか ／ 採りにくい職種は早めに動く</span></li>
+    <li><strong>代わりの手段</strong><span>社内の異動や外部への委託で埋まるか ／ 代わりが無い</span></li>
+  </ul>
+</figure>
+
 ## 経営と優先順位を決める
 
 集めた要望を並べ、経営者と採用担当者で優先順位を決めます。部署の責任者も同席すると、なぜ順位が決まったかを納得してもらいやすくなります。

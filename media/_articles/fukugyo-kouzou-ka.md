@@ -29,6 +29,16 @@ related: ["fukugyo-data-skill", "fukugyo-ats-skill", "fukugyo-fasiritation", "fu
 
 理由の要点は、「構造が無いと、原因ではなく思いつきで動く」ことです。思いつきで動いた施策は、効いても偶然で、効かなくても理由が分かりません。構造にして、止まっている場所と原因を特定してから動けば、施策は「その場所に効くもの」になり、効かなかったときも「原因の見立てが違った」と分かります。思いつきの提案が通らない理由は[提案が通らなかったとき](/media/fukugyo-hantai-sareta/)にも書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四段の手順</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、工程で分ける</strong><span>採用を、母集団→反応→書類→日程→面接→内定→承諾の工程に分ける。依頼側の実際の流れに合わせる ／ 工程の一覧</span></li>
+    <li><strong>二、止まっている場所を記録で特定する</strong><span>各工程の出口の数字を、依頼側の記録から見て、どの工程で数字が落ちているかを見つける ／ 止まっている工程（一つか二つ）</span></li>
+    <li><strong>三、原因を範囲で分ける</strong><span>止まっている工程の原因の候補を挙げ、それぞれが依頼側の範囲か自分の範囲かを分ける ／ 原因の候補と、誰の範囲か</span></li>
+    <li><strong>四、一つに絞る</strong><span>自分の範囲で動かせて、記録で結果が見え、数週間で試せる原因を一つ選ぶ ／ 取り組む課題（一つ）</span></li>
+  </ul>
+</figure>
+
 ## 四段の手順
 
 課題を構造にする四段です。順番を守ると、依頼側の課題は動ける形になります。

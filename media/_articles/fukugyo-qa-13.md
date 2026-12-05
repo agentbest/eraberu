@@ -32,6 +32,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>実績がなくても単価を出せる理由</strong><span>依頼先が単価を見て知りたいのは、「この人に頼むと、何を、どれくらいの時間で、どの質で受け取れるか」です。</span></li>
+    <li><strong>作業の時間から単価を組み立てる</strong><span>実績がない状態でも、単価は次の手順で組み立てられます。</span></li>
+    <li><strong>本業の経験を実績として示す</strong><span>本業の経験を実績として示すときは、次の点を押さえます。</span></li>
+  </ul>
+</figure>
+
 ## 作業の時間から単価を組み立てる
 
 実績がない状態でも、単価は次の手順で組み立てられます。

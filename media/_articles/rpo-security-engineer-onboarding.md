@@ -24,6 +24,15 @@ related: ["rpo-security-engineer-agent", "rpo-security-engineer-casual", "rpo-se
 
 三つ目は、社内の信頼関係がまだないことです。セキュリティの担当者は、他の部署に設定の変更や運用の見直しをお願いする立場です。入社直後で顔も知られていないうちにお願いをしても、受け入れられにくいことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上がりが遅れる三つの理由</strong><span>セキュリティエンジニアの立ち上がりが遅れる理由は、大きく三つあります。</span></li>
+    <li><strong>採用の段階で「最初の期間の成果」を決める</strong><span>三つの理由のうち、とくに影響が大きいのは、周りが期待する成果と本人がやるべき仕事のずれです。</span></li>
+    <li><strong>入社前に用意しておく資料と予定</strong><span>現状の把握を早く進めるために、入社前に用意できるものは用意しておきます。</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で「最初の期間の成果」を決める
 
 三つの理由のうち、とくに影響が大きいのは、周りが期待する成果と本人がやるべき仕事のずれです。これを防ぐには、採用の段階で、入社後の最初の期間に何を成果とするかを決め、社内で共有しておきます。

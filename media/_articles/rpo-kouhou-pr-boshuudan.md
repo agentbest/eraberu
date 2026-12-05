@@ -41,6 +41,16 @@ related: ["rpo-kouhou-pr-kyujin", "rpo-kouhou-pr-agent", "rpo-kouhou-pr-casual",
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つ目に見直す：任せる範囲と決められること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の一年の重心</strong><span>報道機関への情報提供の仕組みを作る ／ 何から手を付けるのか</span></li>
+    <li><strong>任せる範囲</strong><span>報道対応と自社の発信の運営。社内広報は総務と分担 ／ どこまでが自分の仕事か</span></li>
+    <li><strong>決められること</strong><span>発信の企画と時期は広報が決め、重要な発表は経営者が確認 ／ 提案が通る会社か</span></li>
+    <li><strong>体制</strong><span>広報は一人目。経営者と管理部門の責任者が相談相手 ／ 一人で抱え込まないか</span></li>
+  </ul>
+</figure>
+
 ## 二つ目に見直す：任せる範囲と決められること
 
 次に、任せる範囲と決められることを見直します。次の表は、求人で書きたい項目と、書き方の例、書けていないときに候補者が抱きやすい疑問を並べたものです。

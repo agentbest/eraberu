@@ -31,6 +31,16 @@ serviceProfile: "engineer"
 
 検索条件は、媒体ごとに入れられる項目や表記が違います。同じ考え方で組んでも、媒体によって結果の出方が変わるため、媒体ごとに条件を保存し、結果の人数を記録しておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜多すぎるとき・少なすぎるときの分岐</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>多すぎて読み切れない</strong><span>最終ログインの時期、転職の意向、アプリケーション開発に関わる語句 ／ 一度に複数を足さず、一つずつ足して人数の変化を見る</span></li>
+    <li><strong>ほどよい</strong><span>条件を保存し、プロフィールを読み始める ／ 読んだ結果、型が合わない人が多ければ語句の条件を見直す</span></li>
+    <li><strong>少なすぎる</strong><span>技術の分類を広げる、勤務地や勤務の形の条件を緩める ／ 緩めた条件で来る人を受け入れられるか、現場と確認する</span></li>
+    <li><strong>ほとんどいない</strong><span>求める型そのものや、媒体の選び方を見直す ／ 隣接する職種（Web制作、フルスタック）も対象に入れられるか考える</span></li>
+  </ul>
+</figure>
+
 ## 多すぎるとき・少なすぎるときの分岐
 
 最初の検索の結果を見て、人数が多すぎるか少なすぎるかで、次の手を分けます。

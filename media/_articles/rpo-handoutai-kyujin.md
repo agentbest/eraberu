@@ -50,6 +50,15 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜働く環境をありのままに書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>クリーンルーム</strong><span>服装、中にいる時間、休憩の取り方 ／ 見学や入社後に戸惑い、早期に辞める</span></li>
+    <li><strong>交替勤務</strong><span>交替の周期の決まり方、夜勤の有無、休日 ／ 内定後に生活が合わないと辞退される</span></li>
+    <li><strong>勤務地</strong><span>通勤の手段、転居の支援 ／ 遠方の候補者が判断できず応募しない</span></li>
+  </ul>
+</figure>
+
 ## 働く環境をありのままに書く
 
 半導体の工場で働くことは、業界の外の人にとって想像しにくいものです。クリーンルームでの作業、防塵服の着用、交替勤務、工場の場所など、働く環境に関わる情報を具体的に書くことで、入社後のずれを減らせます。

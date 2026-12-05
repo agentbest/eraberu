@@ -20,6 +20,16 @@ related: ["scout-security-engineer-henshin-go", "scout-security-engineer-kensaku
 
 もう一つ、セキュリティの仕事は類型が多いことも件名を難しくしています。診断、監視と対応、設計段階の確認、社内の管理体制づくりなど、同じ「セキュリティエンジニア」でも中身が大きく違います。件名で類型が分からないと、候補者は自分の経験と合うかを判断できず、開かずに流してしまいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型：類型ごとに書き分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>設計段階の確認</strong><span>「開発チームと設計段階で確認する役割」「認証の設計のご経験を拝見し」 ／ 「セキュアな開発を推進」</span></li>
+    <li><strong>監視と対応</strong><span>「監視の手順づくりから担う役割」「ログの運用のご経験を拝見し」 ／ 「SOC担当募集」だけ</span></li>
+    <li><strong>診断</strong><span>「自社サービスの診断を内製化する役割」 ／ 「脆弱性診断エンジニア急募」</span></li>
+    <li><strong>社内の管理体制</strong><span>「規程と運用の両方をつくる役割」「認証取得の実務のご経験」 ／ 「情報セキュリティ全般」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型：類型ごとに書き分ける
 
 件名は、「候補者の経験のどこを見たか」と「どの類型の仕事か」の二つを入れて組み立てます。類型ごとに、入れる言葉の例を並べます。表の右の列は、同じ類型で開かれにくい件名の書き方です。

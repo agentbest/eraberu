@@ -20,6 +20,16 @@ related: ["rpo-seisan-kanri-casual", "rpo-seisan-kanri-kyujin", "rpo-seisan-kanr
 
 ところが、経歴書に同じ言葉が書かれていても、仕事の中身は大きく違います。見込みの量産の生産管理と、個別受注の生産管理では、計画の立て方も、日々の仕事の配分も違います。生産計画の立案を担っていた人と、工程の進捗を追いかけていた人では、得意なことが違います。紹介会社の担当者がこの違いを知らないと、経歴書の言葉だけで推薦することになり、ずれが生まれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜紹介会社に渡す一枚のメモ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>生産の形態</strong><span>個別受注の産業機械、一台の製作に数か月かかる</span></li>
+    <li><strong>担当範囲</strong><span>案件ごとの工程の組み立てと進捗、部材の手配は購買と分担</span></li>
+    <li><strong>やり取りする相手</strong><span>設計と製造が中心、外注先との納期の調整もある</span></li>
+    <li><strong>通したい人・見送りたい人</strong><span>案件ごとに工程を組んだ経験がある人は通す、量産の在庫管理だけの人は見送る</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に渡す一枚のメモ
 
 求人票とは別に、紹介会社に渡す一枚のメモを作ります。求人票は候補者に向けた文章ですが、メモは紹介会社の担当者が候補者を探すときに使う道具です。書く項目は次の四つに絞ります。

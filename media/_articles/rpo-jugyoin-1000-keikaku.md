@@ -22,6 +22,16 @@ related: ["rpo-jugyoin-1000-rpo", "rpo-jugyoin-1000-scout", "rpo-jugyoin-1000-sh
 
 退職の見込みは、過去の退職の動きを事業部や職種ごとに記録から拾うと、おおよその幅がつかめます。見込みを入れずに計画を立てると、年度の途中で欠員が積み上がり、計画が実態と合わなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜事業部と拠点の二つの軸で整理する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業部</strong><span>事業計画上の優先度、求める職種と経験 ／ 優先度の高い事業部の採用を早く動かす</span></li>
+    <li><strong>拠点</strong><span>地域の候補者の多さ、通勤圏、競合 ／ 拠点ごとに募集の経路と期間を変える</span></li>
+    <li><strong>雇用形態</strong><span>新卒・中途・契約・パートなど ／ 雇用形態ごとに担当と時期を分ける</span></li>
+    <li><strong>職種の難しさ</strong><span>市場に経験者が多いか少ないか ／ 難しい職種は期間を長くとり、経路を増やす</span></li>
+  </ul>
+</figure>
+
 ## 事業部と拠点の二つの軸で整理する
 
 採用で埋める数が出たら、事業部と拠点の二つの軸で整理します。同じ事業部でも、拠点によって採用のしやすさが大きく違うことがあるからです。都市部の拠点では候補者が多い一方で競合も多く、地方の拠点では候補者そのものが少ないことがあります。

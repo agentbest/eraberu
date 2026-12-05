@@ -30,6 +30,15 @@ related: ["fukugyo-koushou", "fukugyo-daikigyo-keiken", "fukugyo-honnngyou-hikak
 
 相場の数字は、これらが混ざった幅です。自分の案件が幅のどこに当たるかは、相場からは分かりません。だから、相場ではなく、自分の案件の中身から価格を作ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相場から決められない理由</strong><span>「人事副業の相場」を調べると、幅が広く、一つの数字になりません。</span></li>
+    <li><strong>手順：工程に分けて時間を見積もる</strong><span>最初の一件の価格は、次の手順で作ります。</span></li>
+    <li><strong>自分の時給の置き方</strong><span>工程の時間に掛ける「自分の時給」は、次の順で置きます。</span></li>
+  </ul>
+</figure>
+
 ## 手順：工程に分けて時間を見積もる
 
 最初の一件の価格は、次の手順で作ります。

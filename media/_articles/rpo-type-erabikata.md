@@ -45,6 +45,15 @@ typeの運用代行会社を選ぶとき、見積もりの額だけで比べる�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>費用は二つに分けて受け取る</strong><span>見積もりは、typeに払う掲載料金と、代行会社に払う代行費の二つに分けて受け取ってください。</span></li>
+    <li><strong>見積もりで確認する項目</strong><span>見積もりでは、次の項目を確かめてください。</span></li>
+    <li><strong>現場の判断を、どう挟むかを確かめる</strong><span>運営によるスカウトメール運用の手引きは、運用の役割分担として、送る相手を大まかに抽出するのは人事担当者、メールでアプローチするかの判断は現場の責任者やマネージャーが行う、といった分け方を勧めています。</span></li>
+  </ul>
+</figure>
+
 ## 見積もりで確認する項目
 
 見積もりでは、次の項目を確かめてください。

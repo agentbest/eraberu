@@ -30,6 +30,16 @@ related: ["rpo-jugyoin-300-scout", "rpo-jugyoin-300-hiyou", "rpo-jugyoin-300-rpo
 
 様式を出してもらう時期は、全社の予算を決める時期より前に置きます。人事は集めた要員計画を合計し、事業部ごとの人数と全社の人数を経営に示します。要員計画と採用計画のつなげ方は[要員計画と採用計画がつながっていない](/media/rpo-jinin-keikaku/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内の異動・公募と外部採用の線引き</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内に同じ経験を持つ人がいる</strong><span>社内公募や異動を先に検討する ／ 異動元の事業部の了解、異動の時期</span></li>
+    <li><strong>社内で育てられる</strong><span>若手の配置と育成で埋める ／ 育成にかかる期間と、その間の手当て</span></li>
+    <li><strong>社内に無い専門性が要る</strong><span>外部から採る ／ 採りにくさと、募集の時期</span></li>
+    <li><strong>欠員の補充で急ぐ</strong><span>外部採用と社内公募を並行する ／ どちらを優先するかの決め方</span></li>
+  </ul>
+</figure>
+
 ## 社内の異動・公募と外部採用の線引き
 
 集めた要員計画のポジションごとに、社内で埋めるか、外部から採るかを決めます。この線引きを先にしておかないと、外部採用を始めたあとで社内から手が挙がり、候補者への対応が宙に浮くことがあります。

@@ -60,6 +60,14 @@ LinkedIn Recruiterでスカウトを回すとき、国内媒体との違いが�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜契約前の2週間で、150通が足りるかを見積もる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人掲載</strong><span>採用チームを置かずに採用活動を行う企業 ／ 契約不要、1日の予算。変動型と成果型がある ／ 応募を待つ経路が加わる。スカウトの枠は増えない</span></li>
+    <li><strong>Recruiterと求人枠</strong><span>採用チームが年間複数ポジションの採用を行う企業 ／ 問い合わせ ／ 掲載求人の基準とRecruiterのアクティビティに基づくおすすめの候補者、専任のカスタマーサクセスマネージャーのサポートが付く</span></li>
+  </ul>
+</figure>
+
 ## 1か月目：保存済み検索を作り、週の枠を二つに割る
 
 導入した月は、送ることより、探す作業を減らす仕組みを作ることに時間を使います。Recruiterのページは「求人ごとに検索をやり直すよりも、保存済み検索や転職機会にオープンな候補者を知らせるアラートを活用しましょう」と勧めています。一度作った条件を保存しておき、そこに新しく入ってきた人を毎週見る運用です。条件の組み方そのものは[LinkedInの検索条件の組み方](/media/scout-linkedin-kensaku-jouken/)に譲り、ここでは週の回し方に絞ります。

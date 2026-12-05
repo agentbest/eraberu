@@ -42,6 +42,16 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-henshin-go"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜質問付きの返信に文章で答える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>法務の体制</strong><span>法務の専任は入社する人が初めて。管理部門の責任者が兼任してきた ／ 人数だけでなく、報告の相手も書く</span></li>
+    <li><strong>外部の弁護士との分担</strong><span>顧問の弁護士がいて、新しい種類の取引は相談している ／ 相談の判断を誰がするかも書く</span></li>
+    <li><strong>扱う契約の種類</strong><span>取引先との業務委託と、利用者向けの規約が中心 ／ 守秘に触れない範囲で種類だけを書く</span></li>
+    <li><strong>資格の扱い</strong><span>資格は問わない。弁護士の登録の扱いは選考の中で相談できる ／ 決まっていない点は、決まっていないと書く</span></li>
+  </ul>
+</figure>
+
 ## 面談には法務の位置づけを話せる人を出す
 
 面談には、法務の位置づけと相談の入り方を話せる人を出します。法務の責任者がいれば責任者、法務の専任がいなければ、法務の業務を兼任してきた管理部門の責任者が出ます。法務の候補者は、面談で、法務の意見が会社の中でどう扱われるのかを知りたいと考えているからです。

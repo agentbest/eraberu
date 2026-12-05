@@ -22,6 +22,15 @@ related: ["fukugyo-gakko-jimu-fukugyo", "fukugyo-gakko-jimu-hajimekata", "fukugy
 
 打ち合わせでは、依頼主の採用が一年のどの時期に集中しているか、どの段階でいつも遅れるかを聞きます。聞いた内容を、提案書の最初の段落にそのまま使います。最初の打ち合わせの進め方は[初回打ち合わせの進め方](/media/fukugyo-shodan/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主の困りごとは「時期」に出る</strong><span>提案を書く前に、依頼主の困りごとを時期の目で見直します。</span></li>
+    <li><strong>学校の言葉を、依頼主に伝わる言葉に書き換える</strong><span>学校法人の事務の経験を、依頼主に伝わる言葉に書き換える例を並べます。</span></li>
+    <li><strong>提案書の組み立て方：日程表を中心にする</strong><span>学校法人の事務の経験を生かす提案書は、文章より日程表を中心に組み立てると、依頼主が判断しやすくなります。</span></li>
+  </ul>
+</figure>
+
 ## 学校の言葉を、依頼主に伝わる言葉に書き換える
 
 学校法人の事務の経験を、依頼主に伝わる言葉に書き換える例を並べます。左が学校の中でよく使う書き方、右が提案に書く書き方です。

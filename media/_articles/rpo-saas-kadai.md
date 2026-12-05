@@ -81,6 +81,16 @@ SaaS業界で最も多い詰まりは「優先順位」です。資金の調達�
 
 優先順位は、費用がかからず、今日から変えられる課題です。枠の預かり方は[面接の日程調整の進め方](/media/rpo-task-nittei-chousei-susumekata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条件と速さの課題：比較が速い業界</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条件の幅を面接まで出さない</strong><span>スカウトの文面か初回の連絡で幅を。額は面談で</span></li>
+    <li><strong>日程の確定が数日</strong><span>枠を先に預かり、候補を三つ以上、確定を即日</span></li>
+    <li><strong>内定の判断が遅い</strong><span>決める人を一人に</span></li>
+    <li><strong>内定後に静か</strong><span>接点を先に設計</span></li>
+  </ul>
+</figure>
+
 ## 条件と速さの課題：比較が速い業界
 
 | 遅れる場所 | 直し方 |

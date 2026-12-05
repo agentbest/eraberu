@@ -30,6 +30,15 @@ related: ["fukugyo-mitsumori", "fukugyo-scope-creep", "fukugyo-yasuuke", "fukugy
 
 「一式」は、依頼側にとって便利で、受ける側にとって危険な言葉です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「一式」で契約すると起きること</strong><span>業務範囲が「一式」や「支援業務」の一行だと、次のことが起きます。</span></li>
+    <li><strong>書面の作り方：六つの要素</strong><span>業務範囲の書面には、次の六つを入れます。</span></li>
+    <li><strong>書面の型</strong><span>六つの要素を、次の型で一枚にします。</span></li>
+  </ul>
+</figure>
+
 ## 書面の作り方：六つの要素
 
 業務範囲の書面には、次の六つを入れます。

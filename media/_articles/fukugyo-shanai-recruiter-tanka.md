@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトの媒体で候補者を探してきた</strong><span>スカウトの対象の条件の設計と、送信と追客の運用 ／ 職種が多い、送信の数が多い</span></li>
+    <li><strong>候補者に響く文面を書いてきた</strong><span>職種ごとのスカウトの文面と、返信率を見た見直し ／ 文面の種類が多い</span></li>
+    <li><strong>カジュアル面談で会社の魅力を伝えてきた</strong><span>カジュアル面談の進め方と、社内の誰が話すかの設計 ／ 面談に出る社員が多い</span></li>
+    <li><strong>社員の紹介を広げてきた</strong><span>社員紹介の仕組み（声のかけ方、紹介の流れ） ／ 紹介の仕組みが何もない</span></li>
+  </ul>
+</figure>
+
 ## 立ち上げと運用を分けて組み立てる
 
 単価は、仕組みをつくる立ち上げと、動かす運用に分けて組み立てます。

@@ -20,6 +20,15 @@ related: ["rpo-keshohin-kadai", "rpo-keshohin-rpo", "rpo-keshohin-boshuudan", "r
 
 想定例Aは、応募が多い商品企画の一次対応を外部に任せるケースです。想定例Bは、店舗ごとに条件が違う販売職の募集を外部に任せるケースです。どちらも、社内の採用担当者が少人数で、多くの職種を抱えている状態を前提にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>想定例について</strong><span>ここで使うのは、自社ブランドを持ち、本社で商品企画を、全国の店舗で販売職を募集している化粧品の会社を想定した、一般化した例です。</span></li>
+    <li><strong>想定例A：商品企画の一次対応を任せる</strong><span>この想定例では、商品企画の求人に応募が多く集まり、社内の担当者が書類の確認と連絡に追われています。</span></li>
+    <li><strong>想定例B：店舗ごとに条件が違う販売職を任せる</strong><span>この想定例では、百貨店、ドラッグストア、直営店に店舗があり、販売職の応募の数や在籍の長さが店舗によって大きく違います。</span></li>
+  </ul>
+</figure>
+
 ## 想定例A：商品企画の一次対応を任せる
 
 この想定例では、商品企画の求人に応募が多く集まり、社内の担当者が書類の確認と連絡に追われています。外部には、書類の一次整理、応募者への連絡、面接の日程調整、不採用の連絡を任せる進め方を考えます。

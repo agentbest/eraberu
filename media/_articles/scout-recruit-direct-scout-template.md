@@ -74,6 +74,14 @@ serviceConfirm_caster: "媒体対応と求人材料・文案の分担、経歴�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜例文2：情報交換から始める文面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考前提（例文1）</strong><span>ポジション名と、根拠になる経験 ／ 一次面接として60分 ／ 要件がはっきりしていて、面接官の枠が取れている</span></li>
+    <li><strong>情報交換（例文2）</strong><span>相談したいテーマ ／ 選考ではない場として30分 ／ 在職中で慎重な層に、まず接点を作りたい</span></li>
+  </ul>
+</figure>
+
 ## 例文2：情報交換から始める文面
 
 二つ目の例は、選考の前に情報交換の場を置く文面です。求職者向けサイト側でも、スカウトに返信したあとは企業担当者またはエージェントとの面談を受けられると案内されているので、この場合も面談の設定が前提になります。例文1と同じ候補者に、別の入り方で送る場合を想定しています。

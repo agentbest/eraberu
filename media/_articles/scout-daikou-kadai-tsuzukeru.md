@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三つとも、人として自然な思考です。だからこそ、判断のときには意識して外します。外したうえで、次の三つの問いに答えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断を曇らせる三つの思考</strong><span>決めきれないとき、頭の中にあるのは、たいてい次の三つです。</span></li>
+    <li><strong>問い一：目的に近づいているか</strong><span>「この職種を、この時期までに、何名採る」。</span></li>
+    <li><strong>問い二：原因は特定できているか</strong><span>目的に近づいていないなら、なぜかが分かっているかを問います。</span></li>
+  </ul>
+</figure>
+
 ## 問い一：目的に近づいているか
 
 始めたときの目的に戻ります。「この職種を、この時期までに、何名採る」。それに対して、いまどこにいるかを見ます。

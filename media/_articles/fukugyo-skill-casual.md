@@ -26,6 +26,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 カジュアル面談の目的は、候補者が「この会社を受けるかどうか」を判断するための情報を得ることです。会社が候補者を見極める場ではありません。ここが逆になると、選考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜設計で決める四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>目的</strong><span>候補者が知りたいことに答える。見極めはしない ／ 面接になる</span></li>
+    <li><strong>担当</strong><span>誰が出るか。役割の実態を語れる人（現場の責任者、いまうまくやっている人）。人事だけにしない ／ 実態が語れず、候補者の疑問が解けない</span></li>
+    <li><strong>流れ</strong><span>下の型。所要時間と、各段の目安 ／ 経歴の確認に時間が消える</span></li>
+    <li><strong>その後</strong><span>選考に進むかを候補者に決めてもらう。進む場合の次の一歩。進まない場合の扱い ／ 「話を聞いただけ」で終わる</span></li>
+  </ul>
+</figure>
+
 ## 設計で決める四つ
 
 | 決めること | 中身 | 決めないと起きること |

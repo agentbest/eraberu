@@ -30,6 +30,15 @@ related: ["fukugyo-tekisei", "fukugyo-chokusetsu", "fukugyo-hajimekata", "fukugy
 
 構造の大半は、「状態を資質と取り違えている」ことです。五つの状態を分けて見れば、直せるものと、今は始めないほうがよいものが分かれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>向いていないと決めつける構造</strong><span>「向いていない」と自分で決めてしまうのは、次の構造で起きます。</span></li>
+    <li><strong>向いていない五つの状態</strong><span>人事の副業が続かない、五つの状態です。</span></li>
+    <li><strong>状態ごとの理由と直し方</strong><span>五つの状態それぞれの、続かない理由と、直し方です。</span></li>
+  </ul>
+</figure>
+
 ## 向いていない五つの状態
 
 人事の副業が続かない、五つの状態です。それぞれ、なぜ続かないか、何が起きるかを示します。

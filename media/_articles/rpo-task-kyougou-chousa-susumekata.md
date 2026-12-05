@@ -27,6 +27,15 @@ serviceProfile: "attraction"
 
 一つ目を飛ばすと、調べる範囲が広がり続け、終わりが見えなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手順の全体</strong><span>自社で調査を進める手順は、次の五つです。</span></li>
+    <li><strong>手順一：何を直すための調査かを決める</strong><span>調査の目的を、自社の困りごとから決めます。</span></li>
+    <li><strong>手順二：比べる相手を決める</strong><span>比べる相手は、同じ職種を募集しているすべての会社ではなく、候補者が実際に自社と比べている会社に絞ります。</span></li>
+  </ul>
+</figure>
+
 ## 手順一：何を直すための調査かを決める
 
 調査の目的を、自社の困りごとから決めます。応募が少ないなら、求人の見え方や条件を直すための調査です。応募はあるのに内定を辞退されるなら、条件や働き方の比べられ方を知るための調査です。求める経験の水準が高すぎるのでは、と感じているなら、要件の書き方を比べるための調査です。

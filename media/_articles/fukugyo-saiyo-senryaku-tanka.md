@@ -34,6 +34,16 @@ related: ["fukugyo-saiyo-senryaku-fukugyo", "fukugyo-saiyo-senryaku-hajimekata",
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜打ち合わせの時間だけで考えない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事前の準備</strong><span>依頼先の採用の数字や資料を読み、論点を整理する ／ 依頼先の状況の複雑さで変わる</span></li>
+    <li><strong>打ち合わせ</strong><span>依頼先と話し、判断の材料や視点を提供する ／ 打ち合わせの長さで決まる</span></li>
+    <li><strong>事後のまとめ</strong><span>話した内容と、次に何をするかをまとめて送る ／ まとめの深さで変わる</span></li>
+    <li><strong>合間の相談</strong><span>打ち合わせ以外の時間に、短い相談に答える ／ 依頼先とのやりとりの頻度で変わる</span></li>
+  </ul>
+</figure>
+
 ## 時間単価・月額の顧問・テーマごとの成果物
 
 採用戦略の壁打ちを受けるときの料金の形は、主に次の三つです。

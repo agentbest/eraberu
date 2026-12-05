@@ -33,6 +33,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 見るだけにする場合は、範囲を広く取れます。採用人数、辞退率、定着まで含めて共有し、そこから会話を作る形です。報酬に連動していないので、数字が悪いことを隠す動機が生まれません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報酬に連動させるか、見るだけにするか</strong><span>同じ数字でも、扱い方で意味がまったく変わります。</span></li>
+    <li><strong>制御できる指標とできない指標</strong><span>指標を選ぶとき、代行が影響を与えられるかどうかで分けます。</span></li>
+    <li><strong>見るだけの指標をどう使うか</strong><span>報酬に連動させない指標は、定例会の材料として使います。</span></li>
+  </ul>
+</figure>
+
 ## 制御できる指標とできない指標
 
 指標を選ぶとき、代行が影響を与えられるかどうかで分けます。

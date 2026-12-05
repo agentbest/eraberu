@@ -52,6 +52,16 @@ serviceConfirm_caster: "媒体・機能別の受託可否、経路別ひな形�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜相手の画面で、スカウトはどう見えるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>希望マッチ</strong><span>希望職種とマッチした求人のメッセージ</span></li>
+    <li><strong>経験マッチ</strong><span>経験職種とマッチした求人のメッセージ</span></li>
+    <li><strong>条件マッチ</strong><span>企業の求める条件と合致したメッセージ</span></li>
+    <li><strong>転職エージェント</strong><span>転職エージェントからのメッセージ</span></li>
+  </ul>
+</figure>
+
 ## 経路ごとに、文面の役割を分ける
 
 マイナビ転職の法人向け公式ページによれば、企業は、求職者をセグメントして配信できる「スカウトメール」や「DM」、レコメンドエンジンが1日最大20名のスカウト会員を自動推薦する「コンタクトメール」を使え、求職者が「気になる」を押すとすぐに応募依頼か面接依頼の連絡ができるとされています。経路によって、相手との距離が違うため、文面の役割も変わります。

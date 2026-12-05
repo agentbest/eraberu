@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 業界の外から人を呼ぶことは、経験者の採用をやめることではありません。経験者の採用と並べて、もう一本の採用の柱をつくることだと捉えると、事業所の中でも合意が得やすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>介護業界の採用が、業界の中で回りやすい理由</strong><span>介護業界の採用は、資格や経験を求める求人が中心です。</span></li>
+    <li><strong>業界の外の人が最初に担える仕事を切り出す</strong><span>業界の外から人を呼ぶには、まず未経験の人が最初に担える仕事を切り出します。</span></li>
+    <li><strong>候補者の層ごとに、届け方を変える</strong><span>業界の外にいる候補者は、一つの層ではありません。</span></li>
+  </ul>
+</figure>
+
 ## 業界の外の人が最初に担える仕事を切り出す
 
 業界の外から人を呼ぶには、まず未経験の人が最初に担える仕事を切り出します。介護の現場の仕事を書き出し、資格や経験がなくても担える仕事、教われば担える仕事、資格や経験が必要な仕事に分けます。

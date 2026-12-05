@@ -49,6 +49,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜リテールの営業と専門職で物差しを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>リテールの営業</strong><span>応募は集まりやすいが、数字の負担で早く辞める人が出やすい ／ 採用・登録までの期間・早期退職を足した費用で見る</span></li>
+    <li><strong>審査・与信</strong><span>業界の経験が要件になりやすい ／ 同業や隣接する業界から探す費用と、育成の期間を比べる</span></li>
+    <li><strong>運用・リスク管理</strong><span>専門性が高く、対象の人が限られる ／ 少人数に絞り、紹介やスカウトに費用を寄せる</span></li>
+    <li><strong>システム・データ</strong><span>IT業界と同じ人を取り合う ／ IT業界の会社と同じ土俵で費用と選考の速さを考える</span></li>
+  </ul>
+</figure>
+
 ## リテールの営業と専門職で物差しを分ける
 
 金融業界の採用は、リテールの営業と、審査・運用・リスク管理・システムなどの専門職で、費用のかかり方が違います。

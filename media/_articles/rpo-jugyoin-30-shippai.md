@@ -42,6 +42,16 @@ serviceCheckedAt: "2026-11-16"
 
 30名なら専任人事がいない、年間数名を断続的に採る、という前提には置きません。半日の準備や週一回の確認で失敗の大半を回避できるという保証もありません。この記事では、確認の待ち、窓口の負担、手順、評価、終了・再開の五つを点検します。[任せる業務の選び方](/media/rpo-jugyoin-30-rpo/)と[採用体制](/media/rpo-jugyoin-30-taisei/)も参照してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜確認が止まるときは、誰が何を待っているかを見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募受付と案内</strong><span>未着手、受付漏れ、回答範囲不明 ／ 実行担当、手順、対応時間</span></li>
+    <li><strong>質問・照会と回答</strong><span>情報不足、不在、権限不足、重複 ／ 確認先、参照資料、回答予定</span></li>
+    <li><strong>面接の希望日と確定</strong><span>枠不足、評価者不足、往復の未処理 ／ 本人希望、評価者の能力と予定</span></li>
+    <li><strong>評価・承認と通知</strong><span>根拠不足、未提出、承認待ち ／ 追加確認、承認者、通知担当</span></li>
+  </ul>
+</figure>
+
 ## 確認が止まるときは、誰が何を待っているかを見る
 
 代行から質問が多い場合は、内容、送付先、社内回答、回答後の実行を確認します。必要な承認と、既存資料を参照すれば済む確認は分けます。情報不足、照会先の不在、権限不足、支援側の理解や反映の不足では、見直す作業が違います。

@@ -55,6 +55,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の採用構造：得意先の変動で人数が動く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>総合広告会社</strong><span>営業、プランナー ／ 得意先との関係を担う人は社員で長く置く</span></li>
+    <li><strong>デジタル専業</strong><span>運用、分析 ／ 運用の量に合わせて人数が動くため、一部を外に頼む組み合わせを考える</span></li>
+    <li><strong>制作会社</strong><span>デザイナー、ディレクター、コピーライター ／ 中心になる人は社員、量が要る作業はフリーランスに頼む</span></li>
+  </ul>
+</figure>
+
 ## 稼働の実態を費用と採用の両方で見る
 
 広告業界は、締め切りが重なる時期に働く時間が長くなりやすい業界です。働く時間には上限の決まりがあります。労働基準法第36条は、時間外労働の限度時間を一箇月について四十五時間、一年について三百六十時間とし、臨時的に限度時間を超えて働かせる必要がある場合でも、時間外労働と休日労働を合わせて一箇月について百時間未満、時間外労働は一年について七百二十時間を超えない範囲とすることなどを定めています。

@@ -20,6 +20,15 @@ related: ["rpo-naibu-kansa-boshuudan", "rpo-naibu-kansa-rpo", "rpo-naibu-kansa-s
 
 もう一つの理由は、資格と経験の役割が整理されていないことです。資格は監査の考え方を体系的に学んだ証になりますが、事業会社の監査を回した経験とは別物です。監査法人での経験も、財務諸表の監査と業務監査では見る点が違います。これらを区別せずに並べると、要件の一つ一つが何を確かめたいのかが分からなくなります。要件が膨らむ一般的な原因は[採用要件が高すぎるときの見直し方](/media/rpo-youken-takasugi/)でも扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内部監査で要件が膨らむ理由</strong><span>内部監査の要件が膨らみやすいのは、監査の仕事が会社の業務全体に関わるからです。</span></li>
+    <li><strong>監査の範囲から逆算して必須を絞る手順</strong><span>必須を絞るときは、まず入社後一年で任せる監査を書き出します。</span></li>
+    <li><strong>要件表の例</strong><span>ここでは、上場準備中の会社が、監査室の担当者を一人採る場合の要件表の例を示します。</span></li>
+  </ul>
+</figure>
+
 ## 監査の範囲から逆算して必須を絞る手順
 
 必須を絞るときは、まず入社後一年で任せる監査を書き出します。次の順で進めると、要件と仕事がつながったまま整理できます。

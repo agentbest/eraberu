@@ -42,6 +42,15 @@ serviceConfirm_leggenda: "開催形式と告知・集客の範囲、受付と当
 
 構造の大半は、「誰に、何のために、何を持ち帰ってもらうか」が無いことです。三つを決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜目的と対象の決め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>誰に来てほしいか</strong><span>役割、経験、状況。「求職者全般」ではなく、像で ／ 「〇〇の経験があり、転職を考え始めた人」「△△を学んでいる学生」「業界を変えたい人」</span></li>
+    <li><strong>何のために開くか</strong><span>会社を知ってもらう、仕事を体験してもらう、社員と話してもらう、特定の役割の応募を増やす ／ 「〇〇の役割を、業界の外の人に知ってもらう」</span></li>
+    <li><strong>何を持ち帰ってもらうか</strong><span>参加者が、イベントの後に「得たもの」。会社の説明ではなく、参加者にとっての価値 ／ 「〇〇の仕事の実態が分かった」「この業界の働き方が分かった」「自分に合うかの判断材料」</span></li>
+  </ul>
+</figure>
+
 ## 目的と対象の決め方
 
 イベントの前に、三つを決めます。

@@ -36,6 +36,16 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種とコースを並べて見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種</strong><span>どんな仕事があり、どの場面に関わるか ／ 事故や病気の場面のどこに登場するかで並べる</span></li>
+    <li><strong>コース</strong><span>転勤の有無、担当する仕事の範囲 ／ コースごとに、最初の数年の仕事の例を添える</span></li>
+    <li><strong>配属の決まり方</strong><span>希望は聞かれるか、いつ決まるか ／ 決まるまでの流れと、希望が通らない場合を話す</span></li>
+    <li><strong>育成</strong><span>保険の知識をどこで学ぶか ／ 入社後の研修、登録の試験、先輩との仕事の進め方</span></li>
+  </ul>
+</figure>
+
 ## 職種とコースを並べて見せる
 
 保険業界の新卒採用では、職種や働き方のコースが複数あることが多く、学生には違いが分かりにくい部分です。職種とコースは、言葉で順に説明するより、並べて見せるほうが比べやすくなります。次の表は、学生に見せるときの並べ方の例です。中身は自社の実際に合わせて作ってください。

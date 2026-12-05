@@ -23,6 +23,16 @@ serviceProfile: "scout"
 
 候補者のプロフィールに「技術を磨きたい」と書かれているなら研修や担当メニューが、「長く働ける環境」と書かれているなら勤務の形や定着の状況が、訴求の中心になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜層ごとに刺さりやすい訴求と外しやすい訴求</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験者（他サロンから移る人）</strong><span>担当できるメニューの幅、販売の比重、歩合の仕組みの分かりやすさ ／ 「未経験から丁寧に指導」</span></li>
+    <li><strong>美容の別職種からの転向</strong><span>接客経験を活かせる場面、施術を学ぶ順番 ／ 「即戦力として活躍」</span></li>
+    <li><strong>美容業界が未経験の人</strong><span>研修の内容と期間、教える人、最初の期間の働き方 ／ 「高収入が目指せる」</span></li>
+    <li><strong>ブランクのある人</strong><span>勤務日数の相談、技術を思い出す期間 ／ 「フルタイムで活躍できる方」</span></li>
+  </ul>
+</figure>
+
 ## 層ごとに刺さりやすい訴求と外しやすい訴求
 
 次の表は、候補者の層ごとに、刺さりやすい訴求と外しやすい訴求を整理したものです。外しやすい訴求は、それ自体が悪いのではなく、その層が求めていることとずれていることが多いものです。

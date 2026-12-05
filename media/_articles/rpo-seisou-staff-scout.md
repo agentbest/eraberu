@@ -41,6 +41,16 @@ related: ["rpo-seisou-staff-agent", "rpo-seisou-staff-boshuudan", "rpo-seisou-st
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴ごとに訴求を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>定期清掃・機械の経験者</strong><span>扱う機械や作業の種類、技術の扱われ方 ／ 「未経験歓迎」「簡単な作業」だけの説明</span></li>
+    <li><strong>日常清掃の経験が長い人</strong><span>現場と勤務の安定、リーダーへの道 ／ 現場が日ごとに変わることを伏せた案内</span></li>
+    <li><strong>ホテル客室清掃のリーダー</strong><span>まとめる人数と任せる範囲、教え方の工夫を活かせること ／ 一般のスタッフと同じ前提の説明</span></li>
+    <li><strong>複数の現場を回って指導してきた人</strong><span>立ち上げや指導の役割、本社の支え方 ／ 一つの現場の作業だけの説明</span></li>
+  </ul>
+</figure>
+
 ## 経歴ごとに訴求を選ぶ
 
 訴求は、相手の経歴ごとに選びます。下の表は、経歴ごとに響きやすい訴求と外れやすい訴求を並べたものです。

@@ -30,6 +30,15 @@ related: ["rpo-jinji-hitori-keikaku", "rpo-jinji-hitori-uchisei", "rpo-jinji-hit
 
 一つの媒体と一つの役割で回せるようになったら、次の役割や媒体を足すかを考えます。足すときも、使える時間の中で回せるかを確かめてからにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一日の決まった時間で回す流れ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>朝の短い時間</strong><span>返信の確認と一次の回答 ／ 回答集の部品を使い、その場で返す</span></li>
+    <li><strong>昼の前後の短い時間</strong><span>新しい候補者の確認と送信 ／ 保存した検索条件を開き、新しく登録された人だけを見る</span></li>
+    <li><strong>夕方の短い時間</strong><span>日程調整と記録の更新 ／ 現場の空き枠から候補者に日程を案内する</span></li>
+  </ul>
+</figure>
+
 ## 一日の決まった時間で回す流れ
 
 スカウトを続けるには、一日の決まった時間だけで回せる流れをつくります。決まった時間に決まった作業をする形にすると、ほかの業務が入っても、スカウトの時間だけは守りやすくなります。

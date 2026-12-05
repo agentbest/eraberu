@@ -22,6 +22,16 @@ related: ["rpo-kagaku-kenkyu-boshuudan", "rpo-kagaku-kenkyu-scout", "rpo-kagaku-
 
 そして、研究者としての力量の評価です。研究の進め方、失敗の扱い方、結果の解釈の確かさは、面接で研究の話を深く聞かないと分かりません。ここは外部が代わりに判断する工程ではなく、研究所の管理職や現場の研究者が担う工程です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「分野」と「段階」で募集を分けてから判断する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>探索研究</strong><span>テーマの自由度、発表や特許の扱い、失敗の許され方 ／ 経歴の分類、日程、連絡 ／ テーマの説明、研究の進め方の評価</span></li>
+    <li><strong>製品開発</strong><span>顧客や事業部との距離、製品になる手応え ／ 求人票の言語化、スカウトの送信 ／ 事業部との関係の説明、技術の評価</span></li>
+    <li><strong>プロセス開発</strong><span>工場との関わり、安全と品質の責任の範囲 ／ 勤務地や働き方の整理、応募者対応 ／ 安全と品質の考え方の説明、技術の評価</span></li>
+    <li><strong>分析・評価</strong><span>担当する装置と手法、依頼元との関係 ／ 装置名での検索、文面の個別化 ／ 測定と解釈の力量の評価</span></li>
+  </ul>
+</figure>
+
 ## 「分野」と「段階」で募集を分けてから判断する
 
 代行に出すかどうかを考える前に、募集を分野と段階で分けてみると、外に出しやすい募集と出しにくい募集が見えてきます。下の表は、研究の段階ごとに、候補者が何に関心を持ちやすく、外部がどこまで担えるかを並べたものです。

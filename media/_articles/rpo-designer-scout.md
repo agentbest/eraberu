@@ -48,6 +48,16 @@ serviceCheckedAt: "2026-11-15"
 
 候補が少ないときは、必要業務と教育・分担、検索条件を見直します。対象をさらに絞れば減るのは返信しない人だけ、とは言えません。[要件定義の記事](/media/rpo-designer-youken/)と条件の根拠・版をそろえ、変更の承認を取ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜公開経験と、今回任せる業務を照合する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>制作物・作品</strong><span>対象、課題と工程、記載された担当 ／ チームの成果を本人一人が担ったか</span></li>
+    <li><strong>経歴と役割</strong><span>どの作業・判断に関わったか ／ 肩書だけで必要技能を満たすか</span></li>
+    <li><strong>ツールや環境</strong><span>今回の作業へどう関係するか ／ 同じツールなら同じ水準で制作できるか</span></li>
+    <li><strong>出身企業・就業形態</strong><span>経験の背景として確認する事項 ／ 制作会社なら事業を育てたい等の希望</span></li>
+  </ul>
+</figure>
+
 ## 文面には接点・実際の役割と次の案内を載せる
 
 構成は媒体の表示や文字数、参照できる求人情報に合わせます。会社紹介は三行以内、作品の話を最初にする、と固定せず、次の内容が伝わるかを確認します。

@@ -33,6 +33,15 @@ sources:
 
 **構造はこうです。**本体は「指揮監督下の労働」と「報酬の労務対償性」の二つ。これで決まらない限界的な事例で、「事業者性」「専属性」などの補強要素を足して総合判断する。会社に説明するときも、この二層構造から入ると伝わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>出発点は二つの基準</strong><span>報告は、まず条文の読み方から始めています。</span></li>
+    <li><strong>指揮監督下の労働を見る四つの目</strong><span>報告は「指揮監督下の労働」の判断基準を、次のように整理しています。</span></li>
+    <li><strong>補強要素と、会社に渡す点検表</strong><span>報告は、限界的事例で使う補強要素として、次を挙げています。</span></li>
+  </ul>
+</figure>
+
 ## 指揮監督下の労働を見る四つの目
 
 報告は「指揮監督下の労働」の判断基準を、次のように整理しています。

@@ -49,6 +49,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内SEの役割を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ヘルプデスク・端末管理</strong><span>社員からの問い合わせ対応、パソコンやアカウントの管理 ／ 対応してきた社員の規模、使ってきた管理の道具</span></li>
+    <li><strong>基盤・ネットワーク・セキュリティ</strong><span>サーバーやクラウド、ネットワークの運用、情報セキュリティの対策 ／ 扱ってきた基盤の種類と規模、セキュリティ対策の経験</span></li>
+    <li><strong>システム企画・導入</strong><span>業務の課題を整理し、システムを選んで導入する。ベンダーとの調整 ／ 導入したシステムの種類、業務部門やベンダーとの調整の経験</span></li>
+  </ul>
+</figure>
+
 ## 外部ベンダーへの費用から逆算する
 
 社内SEが足りない会社では、多くの場合、外部のベンダーに仕事を頼んでいます。払える額の手がかりは、そこにかかっている費用です。

@@ -39,6 +39,15 @@ serviceConfirm_caster: "対象媒体と工程、原稿・手順の形式、承�
 
 **そして、この文書は代行会社が替わっても使えます**。担当者が交代したときにも渡せる。一度作れば、何度も使える資産になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>渡すと変わる四つの文書</strong><span>必須と歓迎を分け、落とす理由を三つ書いた一枚。</span></li>
+    <li><strong>契約前に渡すもの</strong><span>選定の段階では、機密性の低い情報に絞ります。</span></li>
+    <li><strong>契約後に渡すもの</strong><span>このうち、六番目と七番目は見落とされやすい。</span></li>
+  </ul>
+</figure>
+
 ## 契約前に渡すもの
 
 **選定の段階では、機密性の低い情報に絞ります**。

@@ -40,6 +40,15 @@ serviceConfirm_leggenda: "接点設計と実務の範囲、入社までの体制
 
 手順の要点は、一から三が「会社の人との接点」で、四と五が「人事の段取り」であることです。多くの会社は四と五だけをやっていて、一から三がありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：内定から入社までの期間を区切って接点を設計する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定の翌週まで</strong><span>配属先の上司と面談 ／ 一緒に働く人の顔が見える。入社後の仕事の話</span></li>
+    <li><strong>中間</strong><span>同僚との懇親、職場の見学 ／ 職場の空気を知る。質問しやすい相手ができる</span></li>
+    <li><strong>入社前月</strong><span>上司と入社後の最初の一か月の話 ／ 入社日の不安を減らす。準備することを伝える</span></li>
+  </ul>
+</figure>
+
 ## 手順一：内定から入社までの期間を区切って接点を設計する
 
 内定から入社までの期間を、「内定の直後」「中間」「入社前月」の三つ程度に区切り、それぞれに会社の人との接点を一つ以上置きます。期間の長さで区切りの数は変わります。

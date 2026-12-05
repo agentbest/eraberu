@@ -22,6 +22,16 @@ related: ["rpo-startup-seed-hiyou", "rpo-startup-seed-rpo", "rpo-startup-seed-sc
 
 節目を決めるときは、投資家や共同創業者と話している事業計画を土台にします。採用計画だけを別に作ると、事業計画が変わったときに採用計画が取り残されます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人数より先に「誰がいないと節目に届かないか」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品の中核を作るエンジニア</strong><span>大きい（いないと製品が出ない） ／ 業務委託で一部は可能だが中核は難しい ／ 最優先。時期も最も早く置く</span></li>
+    <li><strong>顧客開拓を担う人</strong><span>大きいが、創業者が当面担える ／ 創業者が兼ねられる ／ 創業者の時間が尽きる時期に合わせる</span></li>
+    <li><strong>経理・労務などの管理業務</strong><span>小さい（滞ると後で困る） ／ 外部の専門家に任せやすい ／ 採用より外部委託を先に検討する</span></li>
+    <li><strong>採用の実務</strong><span>間接的 ／ 外部の代行で補いやすい ／ 採る人数が増える前に外部で補う</span></li>
+  </ul>
+</figure>
+
 ## 人数より先に「誰がいないと節目に届かないか」を決める
 
 シード期の採用は、人数を決めてから職種を割り振るのではなく、節目に届かない理由になっている役割を一つずつ特定するところから始めます。人数は、その結果として決まるものです。

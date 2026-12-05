@@ -29,6 +29,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 種類の要点は、「受けたい業務と同じテーマの場が、最も相性がよい」ことです。人事全般の場で「何でもできます」と言うより、スカウトの場で「文面の型はこうしている」と言うほうが、覚えられます。参加する場を選ぶ基準は、人の多さではなく、受けたい業務との近さです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>コミュニティの種類と、それぞれで起きること</strong><span>人事のコミュニティと呼ばれるものは、性質がいくつかに分かれます。</span></li>
+    <li><strong>案件が回ってくる構造</strong><span>コミュニティから案件が来るのは、次の流れが成り立ったときです。</span></li>
+    <li><strong>参加の手順</strong><span>案件が回ってくる関係を育てる手順を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 案件が回ってくる構造
 
 コミュニティから案件が来るのは、次の流れが成り立ったときです。案件を探しに行っても、この流れは作れません。

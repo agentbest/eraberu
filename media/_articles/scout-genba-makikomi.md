@@ -41,6 +41,15 @@ serviceConfirm_caster: "利用媒体と管理環境、準備・調整する範�
 
 一方で、現場の人には本業があり、文面を書く時間も、経歴を読む時間も、返信に対応する時間もありません。効くことと、続くことは別です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場が書いた文面が効く理由</strong><span>一緒に働く人の言葉が文面に入ると、次の点で違いが出ます。</span></li>
+    <li><strong>現場に頼む範囲</strong><span>現場に頼むのは、次の三つに絞ります。</span></li>
+    <li><strong>頼み方と負担の設計</strong><span>現場に頼むときは、負担を小さくし、頼み方を具体的にします。</span></li>
+  </ul>
+</figure>
+
 ## 現場に頼む範囲
 
 現場に頼むのは、次の三つに絞ります。

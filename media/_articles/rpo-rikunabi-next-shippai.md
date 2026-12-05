@@ -51,6 +51,15 @@ serviceConfirm_caster: "利用ATSと受託可否、広告担当と既存代理�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜公開の段階：載る場所と審査を確かめずに待つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>投稿すればすぐ公開される</strong><span>審査に通過した場合のみ公開される ／ 審査の状況と、通らなかった場合の理由</span></li>
+    <li><strong>投稿すればリクナビNEXTに載る</strong><span>相応しいと判断された連携求人サイトへ自動掲載され、単一のサイトだけの場合がある ／ 実際の掲載先</span></li>
+    <li><strong>オプションは全求人で同じ</strong><span>有料オプションを設定でき、求人ごとに予算設定が可能 ／ 求人ごとの予算とオプションの設定</span></li>
+  </ul>
+</figure>
+
 ## 公開の段階：載る場所と審査を確かめずに待つ
 
 求人を投稿した後に起きやすいのが、「出したのに見られていない」という失敗です。公式の注記によると、投稿した求人は、Indeedが求人の内容や閲覧・応募の状況に照らして最も相応しいと判断した連携求人サイトへ自動で掲載され、リクナビNEXTに載るとは限りません。さらに、求人は審査に通過した場合のみ公開されるとされています。

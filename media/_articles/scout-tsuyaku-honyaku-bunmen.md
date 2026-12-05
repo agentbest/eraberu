@@ -20,6 +20,16 @@ related: ["scout-tsuyaku-honyaku-kensaku", "scout-tsuyaku-honyaku-henshin-go", "
 
 三つ目は、訳す場面の具体例を一つ選ぶことです。「海外工場との週次の品質会議」「投資家向け資料の英訳」のように、入社後に最初に担う場面を一つ決めておくと、件名にも本文にも使えます。この三つが決まっていないと、文面は「語学を生かした業務」のような一般的な言葉に戻ってしまいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>言語＋場面＋役割</strong><span>英日・日英｜海外工場との品質会議の通訳をお任せしたい方へ ／ 会議通訳が中心で、場面がはっきりしている</span></li>
+    <li><strong>分野＋文書＋役割</strong><span>医療機器の技術文書の英訳を社内で担う翻訳担当を募集しています ／ 文書翻訳が中心で、分野が決まっている</span></li>
+    <li><strong>経歴への言及＋役割</strong><span>製造業での通訳のご経験を拝見し、社内の言語担当のご相談です ／ 候補者の経歴と仕事が近い</span></li>
+    <li><strong>整えたいこと＋役割</strong><span>用語集と訳文の確認の流れを一緒に整える翻訳担当を探しています ／ 仕組みづくりを任せたい</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 件名は、候補者が一覧で目にしたときに、自分の専門に合うかを判断できる言葉を入れます。基本の型は「言語の組み合わせ＋訳す場面＋役割」です。

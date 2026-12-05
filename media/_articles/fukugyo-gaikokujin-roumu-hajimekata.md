@@ -87,6 +87,15 @@ related: ["fukugyo-gaikokujin-roumu-fukugyo", "fukugyo-gaikokujin-roumu-shigoto"
 
 最も通るのは、いちばん上の入口です。外国人採用の運用で信頼ができている会社は、「判断と手続きは専門家、仕組みはこの人」の線を受け入れやすい。案件の探し方は[案件の探し方](/media/fukugyo-anken-sagashi/)に、紹介の頼み方は[紹介を頼む](/media/fukugyo-shoukai-tanomu/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜小さく受ける：一覧と確認の型だけ・受け入れの型だけ・専門家との窓口の整理だけ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一覧と確認の型だけ</strong><span>入社前から退職までの一覧を作り、確認が要る点に印を付け、期日と要件は専門家の確認を経て記入し、質問の型を渡す ／ 一覧と質問の型。担当者と専門家が使える状態 ／ 「受け入れの型も作ります」→受け入れへ</span></li>
+    <li><strong>受け入れの型だけ</strong><span>条件と決まりと仕事の中身の伝え方、本人の言葉での言い直し、生活の面の確認、上司との面談、窓口の取り次ぎの型を作る ／ 型と、言い直しの欄の埋まり方 ／ 「入社ごとに回っているかを確認します」→伴走へ</span></li>
+    <li><strong>専門家との窓口の整理だけ</strong><span>会社が専門家（行政書士・社会保険労務士など）と公的な窓口に聞く質問の型、渡すものの一覧、回答の記録の型を作り、往復を減らす ／ 往復の減り方と、記録 ／ 「確認が要る点を毎月見つけて整えます」→伴走へ</span></li>
+  </ul>
+</figure>
+
 ## 小さく受ける：一覧と確認の型だけ・受け入れの型だけ・専門家との窓口の整理だけ
 
 最初の1件は、伴走を含む一式ではなく、判断にも手続きにも在留の情報にも触れにくい範囲で受けます。

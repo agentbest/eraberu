@@ -54,6 +54,16 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜推薦への返し方：早く、理由をつけて</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格の要件</strong><span>要件を満たさない ／ 経歴から任用資格の要件を満たすことが確認できないため（確認に必要な書類が無い）</span></li>
+    <li><strong>働き方</strong><span>条件が合わない ／ 希望する勤務の時間帯が、平日の夕方の活動の時間と重ならないため</span></li>
+    <li><strong>送迎</strong><span>業務が合わない ／ 送迎の運転を担ってもらう必要があるが、運転を希望されていないため</span></li>
+    <li><strong>支援の考え方</strong><span>方針が合わない ／ 面接で伺った子どもへの関わり方が、事業所の重視する点と違ったため</span></li>
+  </ul>
+</figure>
+
 ## 推薦への返し方：早く、理由をつけて
 
 推薦を受けたら、書類の判断を早く返します。児童指導員の候補者は複数の事業所に推薦されていることが多く、返事が遅いと他の事業所の選考が先に進みます。事業所の中で書類を見る人と期限を決め、紹介会社にも伝えておきます。

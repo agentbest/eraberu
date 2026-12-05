@@ -25,6 +25,16 @@ related: ["fukugyo-skill-koho-kikaku", "fukugyo-skill-saiyo-site", "fukugyo-skil
 
 問いが抽象なら、答えも抽象です。場面を聞けば、答えは実態になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜答える迷いを先に一つ決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「裁量は本当にあるのか」</strong><span>自分で決めて進めた場面 ／ 入社二〜三年目で、案件を一人で持っている人</span></li>
+    <li><strong>「小さい会社に移って次の転職で不利にならないか」</strong><span>前の会社と違うこと、ここで得た経験 ／ 大手から移ってきた人</span></li>
+    <li><strong>「入ってすぐ何をするのか」</strong><span>最初の三か月 ／ 入社一年以内の人</span></li>
+    <li><strong>「一緒に働く人はどんな人か」</strong><span>一日の時間、誰と何をしているか ／ 現場の中心の人</span></li>
+  </ul>
+</figure>
+
 ## 答える迷いを先に一つ決める
 
 | 候補者の迷い（ターゲット像から） | この記事で答えること | 聞く相手 |

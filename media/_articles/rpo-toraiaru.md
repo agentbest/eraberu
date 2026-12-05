@@ -45,6 +45,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 「トライアルで採用が決まるか見たい」という設計にすると、期間が足りずに判断できません。工程が一巡する前に終わってしまうためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>トライアルで見られるもの、見られないもの</strong><span>期間が短いと、見られるものは限られます。</span></li>
+    <li><strong>期間の決め方</strong><span>期間は、見たいものが一度は現れる長さにします。</span></li>
+    <li><strong>範囲の切り出し方</strong><span>トライアルで任せる業務は、次の条件を満たすものを選びます。</span></li>
+  </ul>
+</figure>
+
 ## 期間の決め方
 
 期間は、**見たいものが一度は現れる長さ**にします。

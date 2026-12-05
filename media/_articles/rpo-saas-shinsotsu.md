@@ -29,6 +29,16 @@ SaaS業界の会社が新卒採用を始めるとき、中途採用とは違う�
 
 この順番で考えると、新卒採用の規模が会社の体力に合ったものになります。定着の考え方は[新卒の定着を採用側から支える方法](/media/rpo-shinsotsu-teichaku/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採る前に、受け入れの体制から逆算する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1 教える人</strong><span>誰が、どのくらいの時間を使って教えるか ／ 入社後に教える人がいない状態になる</span></li>
+    <li><strong>2 覚えること</strong><span>最初の数か月で覚えてもらう内容 ／ 配属先ごとに教える内容がばらばらになる</span></li>
+    <li><strong>3 受け入れる人数</strong><span>教える人の時間で受け入れられる人数 ／ 採りすぎて一人ひとりを見られなくなる</span></li>
+    <li><strong>4 接点の数</strong><span>その人数を採るために必要な説明会や面談の数 ／ 説明会を開きすぎて社員の時間が足りなくなる</span></li>
+  </ul>
+</figure>
+
 ## 「使い続けてもらう商売」を学生に伝える
 
 学生に伝えたいのは、SaaSが「売って終わり」ではなく、「使い続けてもらって成り立つ」商売だということです。この仕組みが分かると、営業、導入後の支援、開発、企画のそれぞれが、なぜ必要なのかが見えてきます。

@@ -37,6 +37,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜1回の面接にかかる時間を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>準備</strong><span>候補者の書類を読み、面接で確かめることを決める ／ 書類の量と職種で変わる</span></li>
+    <li><strong>面接</strong><span>候補者と話し、経験や考え方を聞く ／ 面接の長さで決まる</span></li>
+    <li><strong>評価の記録</strong><span>評価の基準に沿って、評価と理由を書く ／ 記録の深さで変わる</span></li>
+    <li><strong>報告</strong><span>依頼先に評価を伝え、質問に答える ／ 依頼先とのやりとりの量で変わる</span></li>
+  </ul>
+</figure>
+
 ## 平日の日中の対応と単価
 
 面接代行で気をつけたいのが、**面接の時間帯**です。候補者の多くは在職中で、平日の夜や週末の面接を望むこともありますが、依頼先の都合で平日の日中に面接が入ることもあります。副業で受ける場合、本業の時間と重なる平日の日中の面接は、受けられないか、受けられても調整の負担が大きくなります。

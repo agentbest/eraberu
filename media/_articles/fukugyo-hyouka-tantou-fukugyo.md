@@ -58,6 +58,16 @@ related: ["fukugyo-hyouka-tantou-hajimekata", "fukugyo-hyouka-tantou-teian", "fu
 
 探すときは、副業の案件を扱う登録型のサービスや知人の紹介で、「評価制度の運用の改善」「評価者の研修と面談の進め方」と、運用の言葉で仕事の中身を書きます。評価制度の仕事の中身は[評価制度の副業](/media/fukugyo-hyouka-seido-fukugyo/)に、評価シートの作り方は[評価シートの作り方](/media/fukugyo-skill-hyouka-sheet/)に、面談の支援は[1on1の副業](/media/fukugyo-one-on-one-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の決まり方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>期の初め</strong><span>目標の書き方の手引き、目標の確認の支援 ／ 手引きは一式、確認の支援は件数か時間</span></li>
+    <li><strong>期末の前</strong><span>評価者の研修、よくある誤りの一覧 ／ 研修の回数と準備の時間</span></li>
+    <li><strong>期末</strong><span>すり合わせの場の資料と進行、面談の台本 ／ 場の回数と準備の時間</span></li>
+    <li><strong>通年</strong><span>一年の流れの表と催促の段取り、運用の振り返り ／ 月の時間で伴走</span></li>
+  </ul>
+</figure>
+
 ## 単価の決まり方
 
 単価は、具体的な金額ではなく、何を単位に値付けするかで考えます。評価制度の運用の仕事は、一年の流れの中で時期が決まっているため、時期ごとに仕事を区切ると見積もりの根拠を説明しやすくなります。

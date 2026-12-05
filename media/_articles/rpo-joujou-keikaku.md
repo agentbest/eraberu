@@ -22,6 +22,15 @@ related: ["rpo-joujou-scout", "rpo-joujou-hiyou", "rpo-joujou-rpo", "rpo-joujou-
 
 候補者も、会社が社外に示している方針を読んでから応募を考えることがあります。面接で聞いた話と、会社が示している方針が違えば、候補者は会社に不信感を持ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜中期経営計画から採用人数を逆算する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>中期の人材の必要数</strong><span>事業ごとに要る人材の種類と規模 ／ 経営、経営企画、事業の責任者、人事</span></li>
+    <li><strong>年度への割り振り</strong><span>どの年度にどのくらい採るか ／ 経営企画、人事</span></li>
+    <li><strong>年度の採用計画</strong><span>職種ごとの人数、時期、手段、予算 ／ 人事、事業の責任者</span></li>
+  </ul>
+</figure>
+
 ## 中期経営計画から採用人数を逆算する
 
 年度の採用計画は、中期経営計画から逆算して作ります。中期経営計画で示した事業の目標を達成するには、どの事業に、どんな人材が、いつまでに、どのくらい要るのかを、経営企画と人事で具体にします。

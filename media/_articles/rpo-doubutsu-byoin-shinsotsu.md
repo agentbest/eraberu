@@ -22,6 +22,15 @@ related: ["rpo-doubutsu-byoin-boshuudan", "rpo-doubutsu-byoin-kyujin", "rpo-doub
 
 それぞれの学生に向けて、伝える中心を変えます。病院の採用に割ける時間が限られるなら、どの学生を主な対象にするかを先に決め、その学生に合わせた接点を厚くするほうが成果につながりやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒の学生は、どこから来るのか</strong><span>動物病院に新卒で入る人は、主に三つの経路から来ます。</span></li>
+    <li><strong>学校との関係は、実習の受け入れから始まる</strong><span>動物に関わる学校の学生にとって、実習先の病院は就職先を考えるうえで大きな意味を持ちます。</span></li>
+    <li><strong>見学では「人に向き合う時間」も見せる</strong><span>病院の見学や説明の場では、学生は動物に触れる場面に目が向きがちです。</span></li>
+  </ul>
+</figure>
+
 ## 学校との関係は、実習の受け入れから始まる
 
 動物に関わる学校の学生にとって、実習先の病院は就職先を考えるうえで大きな意味を持ちます。実習で病院の雰囲気やスタッフの接し方を知った学生は、その病院を就職先の候補として考えやすくなります。学校との関係を深めたい場合は、まず実習の受け入れを検討します。

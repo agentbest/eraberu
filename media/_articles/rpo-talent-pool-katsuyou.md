@@ -42,6 +42,15 @@ serviceConfirm_hrmos: "対象の採用区分と提供プラン、過去データ
 
 構造の大半は、「記録」と「同意」と「運用」が無いことです。三つがあれば、動かせます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>活かせていない構造</strong><span>過去の応募者を活かせていないのは、次の構造で起きます。</span></li>
+    <li><strong>活かす前に整理すること</strong><span>過去の応募者を動かす前に、整理します。</span></li>
+    <li><strong>個人情報の扱いと同意</strong><span>過去の応募者の情報は、個人情報です。</span></li>
+  </ul>
+</figure>
+
 ## 活かす前に整理すること
 
 過去の応募者を動かす前に、整理します。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 週の開始時点で扱っていた件数と、週内に新たに入った件数を分けます。「未確認の評価項目と判断担当者」を起点とし、同じ案件が複数回更新されても案件数には一回だけ含めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜週次確認で見るポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>集計の起点</strong><span>未確認の評価項目と判断担当者</span></li>
+    <li><strong>滞留時の対応</strong><span>追加確認の期限と次に判断する人を記録する</span></li>
+    <li><strong>翌週も追う状態</strong><span>期限で未決案件を抽出できる</span></li>
+  </ul>
+</figure>
+
 ## 滞留の内訳を読む
 
 たとえば10件のうち完了6件、期限内の処理中2件、期限超過2件なら、期限超過の2件を会議に持ち込みます。「追加確認の期限と次に判断する人を記録する」に必要な時間と、途中で判断を待った時間を区別します。

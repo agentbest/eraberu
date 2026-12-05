@@ -26,6 +26,15 @@ related: ["fukugyo-genjou-haaku", "fukugyo-kadai-teigi", "fukugyo-1nenme", "fuku
 
 位置づけの要点は、「ヒアリングで聞いたことは、依頼側の認識であって、実態ではない」ことです。「応募が来ない」と言われても、実際には来ているが一次返信が遅れて離脱している、ということがあります。ヒアリングは、認識を聞く作業として位置づけ、実態は次の段階で見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ヒアリングの位置づけ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ヒアリング</strong><span>担当の口から、採用の状況と困りごとを聞く ／ 担当、判断する人 ／ 依頼側の認識</span></li>
+    <li><strong>現状把握</strong><span>実物（文面、数、表、媒体の画面）を見る ／ 依頼側の環境 ／ 実態</span></li>
+    <li><strong>課題の言語化</strong><span>認識と実態のずれから、自分の範囲で直すことを決める ／ 担当と合意 ／ 一枚の整理</span></li>
+  </ul>
+</figure>
+
 ## 七つの領域と、聞き方の例
 
 聞く領域を七つに分け、それぞれ聞き方の例を示します。順番は、上から順に聞くと話がつながります。

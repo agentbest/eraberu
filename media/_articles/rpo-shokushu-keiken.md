@@ -39,6 +39,15 @@ serviceConfirm_caster: "対象媒体・職種と担当経験、条件・文面�
 
 **だから、「職種の経験がありますか」ではなく、三つのどれを持っているかを聞くほうが正確です**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種経験の中身は三つに分かれる</strong><span>「その職種の経験がある」という言葉には、性質の違う三つが含まれます。</span></li>
+    <li><strong>工程ごとに必要な経験が違う</strong><span>下の三つには、職種の経験はほとんど要りません。</span></li>
+    <li><strong>経験がない場合の補い方</strong><span>職種の経験がない担当者に依頼する場合、次で補えます。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに必要な経験が違う
 
 | 工程 | 効く経験 |

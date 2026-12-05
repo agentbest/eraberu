@@ -60,6 +60,15 @@ related: ["scout-data-engineer-bunmen", "scout-data-engineer-kensaku", "scout-cl
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の後、候補者の状態で案内を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考に進みたい</strong><span>選考の回数と形式、技術面接の中身を伝え、日程を決める ／ 人事</span></li>
+    <li><strong>もう少し知りたい</strong><span>利用者や別のエンジニアと話す場を設ける ／ 人事と配属先</span></li>
+    <li><strong>今は動かない</strong><span>情報を送ってよいかを確かめ、間をおいて連絡する ／ 人事または代行</span></li>
+  </ul>
+</figure>
+
 ## 面談の後、候補者の状態で案内を分ける
 
 面談の最後に、候補者の今の状態を確かめ、それに合わせて次の案内を分けます。状態ごとの案内と担当を整理すると次のとおりです。

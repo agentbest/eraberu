@@ -40,6 +40,14 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事内容を「頼まれ、作り、渡す」の形で書き直す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業界の言葉を並べた書き方</strong><span>車載ECUのソフトウェア開発。要求仕様の分析、設計、実装、単体・結合試験。OEMとの仕様調整あり。</span></li>
+    <li><strong>流れで書き直した書き方</strong><span>自動車メーカーの担当者から「こういう動きをする車にしたい」という要望を受け、車の中でエンジンやブレーキを制御する小さなコンピューターのプログラムを作ります。要望を整理し、設計し、プログラムを書き、思い通りに動くかを試験して、メーカーに渡します。</span></li>
+  </ul>
+</figure>
+
 ## 仕事内容を「頼まれ、作り、渡す」の形で書き直す
 
 仕事内容は、「誰から何を頼まれ、何を作って、誰に渡すのか」の形で書くと、外の人にも流れが伝わります。業界の言葉を並べた書き方と、流れで書き直した書き方を比べると、違いが分かりやすくなります。

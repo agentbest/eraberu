@@ -30,6 +30,16 @@ serviceProfile: "process"
 
 表は、経歴の言葉を、面接で聞くことと、実技やロールプレイで確かめることに分けたものです。経歴の言葉をそのまま受け取らず、中身を一つずつ聞いていくと、サロンが求める力と候補者の経験が合うかが見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴と資格から分かること、分からないこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当メニュー</strong><span>施術の内容を自分で組み立てていたか、決まった手順か ／ 手順の説明、手の動かし方</span></li>
+    <li><strong>カウンセリング経験</strong><span>初回だけか、提案と契約まで担っていたか ／ お客様役との会話、悩みの聞き方</span></li>
+    <li><strong>売上や指名の実績</strong><span>どういう工夫で実績を作ったか ／ 提案の言葉の選び方</span></li>
+    <li><strong>資格</strong><span>資格で学んだことを施術にどう活かしてきたか ／ 肌や体の状態についての説明</span></li>
+  </ul>
+</figure>
+
 ## 施術は、手順の説明と実技で確かめる
 
 施術の技術は、話を聞くだけでは分かりにくい部分です。手の圧のかけ方、お客様の体の状態への気づき、施術中の声のかけ方に、経験の差が出ます。面接に加えて、短い実技の時間を設けると、言葉では伝わらない部分が見えてきます。

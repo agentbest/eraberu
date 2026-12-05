@@ -27,6 +27,16 @@ related: ["fukugyo-freelance-jinji-hajimekata", "fukugyo-freelance-jinji-teian",
 
 表から読み取ってほしいのは、どれも「継続して関わる月額の仕事」ではない点です。フリーランスの人事の主な収入は、継続して関わる契約であることが多く、同じ形の仕事を増やすと時間の取り合いになります。短い期間で完結する診断や、型の提供や、講座のように、時間の使い方が違う仕事を足すと、主な契約に影響を出さずに柱を増やせます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜フリーランスの人事が売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>複数社の採用の流れを見てきた</strong><span>採用の流れの診断を短い期間で行い、改善点を一覧で渡す ／ 自社のやり方が普通なのか分からない</span></li>
+    <li><strong>立ち上げから関わることが多い</strong><span>採用を始める会社向けの、最初の型一式の作成 ／ 何から手をつければよいか分からない</span></li>
+    <li><strong>自分で営業し、契約をまとめてきた</strong><span>人事の副業を始めたい人向けの勉強会や講座 ／ 副業の始め方を経験者から聞きたい</span></li>
+    <li><strong>型や資料を整えてきた</strong><span>求人原稿や評価表のひな形の提供 ／ 一から作る時間がない</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 フリーランスの人事が別の柱を足すときに売りにくいのは、単価を下げて仕事を取ると主な契約の単価の根拠が崩れること、時間が足りなくなって主な契約の質が下がること、得意分野を広げすぎて何の専門家か分からなくなることです。

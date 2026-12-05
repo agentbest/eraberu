@@ -22,6 +22,16 @@ related: ["rpo-kouhou-pr-agent", "rpo-kouhou-pr-boshuudan", "rpo-kouhou-pr-casua
 
 三つ目は、成果の測りにくさです。広報の成果は、記事に取り上げられた数のような分かりやすい数字だけでは測れません。候補者の実績を評価するときも、どんな狙いで、誰と、何をしたかを聞かないと、実績の中身が分かりません。この評価は、広報の仕事を理解している人でないと深めにくい部分です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採る広報の範囲を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報道対応</strong><span>報道機関への情報提供、取材の受け付けと調整 ／ 報道機関とのやり取りの経験、発表の準備</span></li>
+    <li><strong>社内広報</strong><span>社内報、経営の方針の共有、社内の行事 ／ 社内の関係者を巻き込んで発信した経験</span></li>
+    <li><strong>発信の運営</strong><span>自社の発信の場（ウェブ、交流サイト）の運営 ／ 発信の方針を決め、続けてきた経験</span></li>
+    <li><strong>危機対応</strong><span>問題が起きたときの対外的な説明の準備 ／ 対応の手順づくり、経営との連携の経験</span></li>
+  </ul>
+</figure>
+
 ## 採る広報の範囲を決める
 
 代行に出す前に、採る人に任せる広報の範囲を決めます。広報の仕事は幅が広く、範囲によって求める経験がまったく違うためです。次の表は、よくある範囲と、中心になる仕事、経験で重く見たいことを並べたものです。

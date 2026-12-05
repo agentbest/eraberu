@@ -48,6 +48,16 @@ serviceProfile: "operations"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の後半：候補者の質問に現場が答える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一日にどのくらい電話をかけますか</strong><span>現場の担当者 ／ 時期や役割で変わる場合は、その理由も話す</span></li>
+    <li><strong>営業との関係はどうですか</strong><span>現場の担当者か責任者 ／ うまくいっていない部分も正直に話す</span></li>
+    <li><strong>この仕事の先にどんな道がありますか</strong><span>責任者 ／ 実際に移った人の例を、特定されない形で話す</span></li>
+    <li><strong>未経験でもできますか</strong><span>責任者 ／ 教え方の流れを具体的に話す</span></li>
+  </ul>
+</figure>
+
 ## 面談の後半：候補者の質問に現場が答える
 
 面談の後半は、候補者の質問に答える時間にします。質問の内容によって、答えるのに適した人が違います。人事だけで面談に出ていると答えられない質問も多いため、可能であれば現場の担当者か責任者が同席します。

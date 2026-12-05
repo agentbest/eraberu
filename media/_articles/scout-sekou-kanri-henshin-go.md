@@ -27,6 +27,16 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-henshin-go"
 
 四つのうち、施工管理で特に止まりやすいのは、日程の決定です。日中に候補者と連絡がつかないまま、日程の候補を出し直すやり取りが何度も続くと、その間に関心が薄れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の後に流れが止まる四つの箇所</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の連絡</strong><span>連絡が日中に届き、現場で見られないまま埋もれる ／ 候補者が見る時間帯に合わせ、一度で用件が済む連絡にする</span></li>
+    <li><strong>日程の決定</strong><span>日中の候補しか出さず、往復が続く ／ 朝や夜、休日の候補を出し、予約の手段を用意する</span></li>
+    <li><strong>面談の中身</strong><span>会社の説明が長く、現場の話ができない ／ 現場の実態を先に話し、現場を知る人が出る</span></li>
+    <li><strong>選考への移り方</strong><span>書類の準備や来社の負担で止まる ／ 書類の扱いを軽くし、オンラインで次の回に進む</span></li>
+  </ul>
+</figure>
+
 ## 最初の連絡の組み直し
 
 返信を受けたら、できるだけ早く最初の連絡を返します。そのうえで、候補者が連絡を見る時間帯を考えます。返信が夜に届いたなら、候補者は夜に連絡を見る人である可能性が高いため、翌朝の早い時間か、その日の夜のうちに返すと、候補者の目に留まりやすくなります。

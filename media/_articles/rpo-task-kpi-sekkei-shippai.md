@@ -29,6 +29,15 @@ serviceProfile: "process"
 | 運用の仕方 | 数字を見る場と変える人が決まっていない | 報告だけが続き、何も変わらない |
 | 運用の仕方 | 数字を評価に直結させすぎる | 数字を良く見せる動きが生まれる |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗の三つの型</strong><span>採用KPIの失敗は、大きく三つの型に分けられます。</span></li>
+    <li><strong>目標の置き方の失敗</strong><span>最も多いのは、採用人数だけを最終の目標にする失敗です。</span></li>
+    <li><strong>指標の選び方の失敗</strong><span>途中の段階に置く指標の失敗で多いのは、自分たちで動かせない数字を置くことです。</span></li>
+  </ul>
+</figure>
+
 ## 目標の置き方の失敗
 
 最も多いのは、採用人数だけを最終の目標にする失敗です。人数の目標は分かりやすい反面、合う人かどうかは測りません。人数に追われると、要件を下げてでも採用しようとする力が働き、入社後の定着に問題が出ることがあります。

@@ -32,6 +32,15 @@ related: ["fukugyo-agent-keiken", "fukugyo-daikigyo-keiken", "fukugyo-jisseki-sh
 
 これらは、大企業の「整った仕組みの中で、専門の領域を深く」という経験とは、別のものです。優劣ではなく、種類の違いです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スタートアップ人事の経験の中身</strong><span>スタートアップの人事は、大企業の人事と、経験の中身が違います。</span></li>
+    <li><strong>評価される依頼側</strong><span>スタートアップ人事の経験が評価されるのは、次の依頼側です。</span></li>
+    <li><strong>評価されにくい依頼側</strong><span>一方で、次の依頼側には、評価されにくい。</span></li>
+  </ul>
+</figure>
+
 ## 評価される依頼側
 
 スタートアップ人事の経験が評価されるのは、次の依頼側です。

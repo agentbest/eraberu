@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 三つ目は採用の業務から外れているように見えますが、採用の担当がまとめて管理していることが多く、引き継ぎで抜けやすい部分です。誰が期限を管理するかを引き継ぎの際に確かめておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜引き継ぎ資料に書く項目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考中の人</strong><span>選考の段階、任せたい仕事と在留資格の確かめの状況、言語の水準 ／ 仕事の内容の確かめが専門家に済んでいるか</span></li>
+    <li><strong>手続き中の人</strong><span>準備している書類、担当、本人との連絡の方法、入社日の見込み ／ 次に誰が何をする予定か</span></li>
+    <li><strong>在籍している人</strong><span>在留資格の種類、期限、更新の手続きを始める時期 ／ 期限が近い人がいないか</span></li>
+    <li><strong>共通</strong><span>相談している専門家、連絡の窓口、相談の記録 ／ 専門家に担当の変更を伝えたか</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぎ資料に書く項目
 
 三つの一覧に共通する項目と、それぞれに固有の項目を並べます。表の右の列は、受け取った側が最初に確かめるべき点です。

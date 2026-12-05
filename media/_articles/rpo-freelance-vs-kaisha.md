@@ -41,6 +41,15 @@ serviceConfirm_caster: "実務責任者と分担、品質確認、稼働が止�
 
 **だから、判断は「自社に確認できる人がいるか」で分かれます**。成果物を見て良し悪しを判断できる人がいれば個人でも成立し、いなければ品質が下がっても気づきません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>四つの観点で比べる</strong><span>担当者が替わらないのは大きな利点ですが、その人が動けなくなったときの代替がありません。</span></li>
+    <li><strong>個人が噛み合う場面</strong><span>スカウトの送信、日程調整、文面の作成。</span></li>
+    <li><strong>会社が噛み合う場面</strong><span>複数の工程を任せる、複数職種を並行して回す。</span></li>
+  </ul>
+</figure>
+
 ## 個人が噛み合う場面
 
 **範囲が狭い**。スカウトの送信、日程調整、文面の作成。**手順が決まっていて、成果が件数で見える業務**なら成立します。

@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらの役割が、文面と返信のやり取りで代替できるなら、面談を飛ばせます。代替できないなら、飛ばせません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>カジュアル面談の役割</strong><span>カジュアル面談には、いくつかの役割があります。</span></li>
+    <li><strong>飛ばしてよい条件</strong><span>カジュアル面談を飛ばして選考に進めてよいのは、次の条件が揃った候補者です。</span></li>
+    <li><strong>飛ばしてはいけない条件</strong><span>経歴に「関わった」「支援した」の記述が多い。</span></li>
+  </ul>
+</figure>
+
 ## 飛ばしてよい条件
 
 カジュアル面談を飛ばして選考に進めてよいのは、次の条件が揃った候補者です。

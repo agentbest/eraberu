@@ -47,6 +47,15 @@ related: ["rpo-jinji-casual", "rpo-jinji-hiyou", "rpo-jinji-kyujin", "rpo-jinji-
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社の中で人事の求人が誤解されやすい点</strong><span>紹介会社の担当者が人事の求人を受け取ったとき、誤解が生まれやすい点は三つあります。</span></li>
+    <li><strong>推薦の書類で確かめたい点を先に示す</strong><span>人事の候補者の書類は、担当した業務の名前が並んでいるだけで、その中で何を自分で決めてきたのかが分かりにくいことがあります。</span></li>
+    <li><strong>見送りの理由を業務の比重に沿って返す</strong><span>推薦された候補者を見送るときは、理由を紹介会社に返します。</span></li>
+  </ul>
+</figure>
+
 ## 推薦の書類で確かめたい点を先に示す
 
 人事の候補者の書類は、担当した業務の名前が並んでいるだけで、その中で何を自分で決めてきたのかが分かりにくいことがあります。採用を担当していたと書かれていても、媒体の選定から面接の設計まで担っていたのか、日程の調整だけを担っていたのかで、経験の意味は大きく違います。

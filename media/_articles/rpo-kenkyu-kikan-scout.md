@@ -22,6 +22,16 @@ related: ["rpo-kenkyu-kikan-uchisei", "rpo-kenkyu-kikan-keikaku", "rpo-kenkyu-ki
 
 一方、技術職員や研究支援者、事務職員のように、公募を経ずに選考で採用する職であれば、一般企業と同じようにスカウトを採用の手段として使いやすくなります。扱いに迷う場合は、機関の規程を確かめ、人事や法務の担当部署に相談してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種群ごとにスカウトの役割を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究者</strong><span>公募への応募を促す声かけ ／ 研究者の情報を集めたデータベース、学会でのつながり</span></li>
+    <li><strong>技術職員</strong><span>採用の主な手段の一つ ／ 一般の転職媒体、技術者向けの媒体</span></li>
+    <li><strong>研究支援者</strong><span>採用の手段の一つ ／ 一般の転職媒体、研究支援の経験者が登録する媒体</span></li>
+    <li><strong>事務職員（研究の事務）</strong><span>応募が足りないときの補助 ／ 一般の転職媒体</span></li>
+  </ul>
+</figure>
+
 ## 職種群ごとにスカウトの役割を決める
 
 公募との関係を整理したら、職種群ごとにスカウトの役割を決めます。

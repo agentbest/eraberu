@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 次に、やめる理由を整理します。担当者の問題なのか、会社の仕組みの問題なのか、手法そのものが合わないのか。理由によって、次の手が変わります。担当者の問題なら、会社を替えずに担当者だけを替える選択肢があります。それで済むなら、引き継ぎの手間は大きく減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>解約を伝える前に確認すること</strong><span>通知の前に、契約書の出口の条項を読み直します。</span></li>
+    <li><strong>持ち帰るものの一覧</strong><span>解約を伝える前に、受け取るものを一覧にします。</span></li>
+    <li><strong>解約の伝え方</strong><span>伝え方で、引き継ぎの協力の度合いが変わります。</span></li>
+  </ul>
+</figure>
+
 ## 持ち帰るものの一覧
 
 解約を伝える前に、受け取るものを一覧にします。契約書に帰属の条項があればそれに沿い、無ければ交渉になります。

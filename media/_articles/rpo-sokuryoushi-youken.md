@@ -22,6 +22,15 @@ related: ["rpo-sokuryoushi-boshuudan", "rpo-sokuryoushi-rpo", "rpo-sokuryoushi-a
 
 三つ目は、外業の人と内業の人のどちらが要るのかが曖昧なことです。外業も内業もできる人を求めると、どちらかに強い人を取りこぼします。どちらで人が足りないかを先に決めることが、要件を絞る出発点になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>測量士の要件が膨らむ理由</strong><span>測量士の要件が膨らむ理由の一つは、会社が受ける仕事の幅をそのまま要件にすることです。</span></li>
+    <li><strong>要件を五つに分ける</strong><span>要件を五つに分け、それぞれについて必須か歓迎かを判断します。</span></li>
+    <li><strong>資格の扱いを決める</strong><span>測量士の資格の扱いは、要件の中で最も慎重に決める部分です。</span></li>
+  </ul>
+</figure>
+
 ## 要件を五つに分ける
 
 要件を五つに分け、それぞれについて必須か歓迎かを判断します。

@@ -32,6 +32,16 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜技術系と事務系で、伝え方を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>学生が知りたいこと</strong><span>学んだ専門がどう生きるか、どんな設備に関わるか ／ 技術の会社で事務系が何をするのか</span></li>
+    <li><strong>見せる仕事</strong><span>設備の運転・保守・工事の管理、新しい技術の導入 ／ 事業の計画、法人や家庭への販売、地域との調整、管理部門</span></li>
+    <li><strong>伝える働き方</strong><span>交代勤務や呼び出し、現場での作業、資格の取得 ／ 異動の範囲、地域の事業所での経験、技術系との協働</span></li>
+    <li><strong>起きやすいずれ</strong><span>研究の延長だと思っていたら現場の仕事だった ／ 本社での企画を想像していたら地域の事業所の配属だった</span></li>
+  </ul>
+</figure>
+
 ## 技術系と事務系で、伝え方を分ける
 
 エネルギー業界の新卒採用では、技術系と事務系で求める学生も、伝えるべき内容も違います。技術系は設備に関わる仕事が中心で、事務系は事業の企画、営業、管理の仕事が中心です。同じ説明会で同じ話をすると、どちらにも十分に伝わりません。

@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「貼る場所」と「添える一言」と「枠」を考えていないことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>予約リンクで迷う構造</strong><span>予約リンクを貼るかどうかで迷うのは、次の構造で起きます。</span></li>
+    <li><strong>予約リンクの役割と限界</strong><span>予約リンクの役割と、限界を整理します。</span></li>
+    <li><strong>最初の一通に貼る場合と返信の後に貼る場合</strong><span>最初の一通は、「まず一言の返信」を求め、返信が来たら、当日にリンク（または候補の提示）を送ります。</span></li>
+  </ul>
+</figure>
+
 ## 予約リンクの役割と限界
 
 予約リンクの役割と、限界を整理します。

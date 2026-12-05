@@ -30,6 +30,16 @@ serviceProfile: "team"
 
 どちらか一方に決めるより、役割ごとにどちらに置くかを決めるほうが、法人の実情に合いやすいでしょう。判断に関わる役割と、施設の事情に関わる役割を分けて考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜施設任せと本部集約、どちらに寄せるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施設の事情の伝わり方</strong><span>伝わりやすい ／ 伝わりにくいことがある</span></li>
+    <li><strong>法人としての状況の把握</strong><span>つかみにくい ／ つかみやすい</span></li>
+    <li><strong>施設長の負担</strong><span>重くなりやすい ／ 軽くなる</span></li>
+    <li><strong>進め方のそろい方</strong><span>施設ごとにばらつく ／ そろえやすい</span></li>
+  </ul>
+</figure>
+
 ## 法人本部に置く役割
 
 法人本部に置くのは、採用の計画、処遇の決まり、資格と配置の確認、外部との窓口です。採用の計画は、施設ごとの欠員の見通しを集め、法人として何人をいつまでに採るかを決めるものです。施設ごとに別々に募集していると、近くの施設どうしで同じ候補者を取り合うこともあります。本部が全体を見て、どの施設の採用を急ぐかを決めます。

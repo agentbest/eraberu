@@ -28,6 +28,15 @@ related: ["rpo-kankyo-jirei", "rpo-kankyo-boshuudan", "rpo-kankyo-kyujin", "rpo-
 
 表を見ると、一番目と三番目は「求人に書いていないこと」、二番目と四番目は「要件の決め方」、五番目は「受け入れの仕組み」の課題です。性質が違うので、同じ打ち手では直りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「人が採れない」に混ざっている五つの課題</strong><span>環境・リサイクル業界の採用の悩みを聞いていくと、多くは次の五つのどれか、または組み合わせに分けられます。</span></li>
+    <li><strong>分解の順番：職種→工程→条件</strong><span>原因を探す順番は、まず職種で分けることです。</span></li>
+    <li><strong>見え方の課題：仕事の中身が求人に無い</strong><span>環境・リサイクル業界の仕事は、業界の外の人には中身が見えにくい仕事です。</span></li>
+  </ul>
+</figure>
+
 ## 分解の順番：職種→工程→条件
 
 原因を探す順番は、まず職種で分けることです。収集運搬、選別や破砕などの処理作業、施設の運転管理、営業、分析や技術の職種では、候補者がいる場所も、気にする点も違います。職種ごとに、応募数・面接に進んだ数・内定・入社・一定期間後の在籍を並べます。

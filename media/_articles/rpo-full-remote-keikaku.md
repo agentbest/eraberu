@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 フルリモートの採用で決まらない理由については[フルリモート前提の採用がうまくいかないとき](/media/rpo-remote-saiyo/)でも整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜チームごとの受け入れ枠を出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>教える役を担えるメンバー</strong><span>仕事の進め方をよく知り、伴走の時間を取れる人がいるか ／ 教える役の人数が、同じ時期に受け入れられる人数の目安になる</span></li>
+    <li><strong>教える役の時間</strong><span>自分の仕事と並行して、どれだけ時間を取れるか ／ 時間が少ないなら、入社の間隔を空ける</span></li>
+    <li><strong>チームの繁忙期</strong><span>仕事が集中する時期はいつか ／ 繁忙期の直前と最中の入社は避ける</span></li>
+    <li><strong>前回の受け入れの様子</strong><span>前に入った人の立ち上げに、どれだけかかったか ／ 時間がかかったなら、枠を控えめにする</span></li>
+  </ul>
+</figure>
+
 ## チームごとの受け入れ枠を出す
 
 受け入れられる人数は、会社全体ではなく、チームごとに出します。教える役を担えるメンバーの数、そのメンバーが教えることに使える時間、チームの仕事の繁忙期を確かめます。

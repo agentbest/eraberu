@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「候補者ごとの今と次が無い」ことです。送信ログは「送った記録」で、CRMは「候補者の状態」です。役割が違います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜CRMの目的</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>止まっている候補者を拾う</strong><span>段階が進まないまま期日を過ぎた候補者を、毎日見つけて動かす ／ 段階、次の行動と期日、担当</span></li>
+    <li><strong>候補者ごとの文脈を引き継ぐ</strong><span>前回のやり取り、相手の希望、時期、懸念を、次の連絡で使う ／ 履歴、備考</span></li>
+    <li><strong>状態を集計する</strong><span>段階ごとに何人いるか、どの段階で止まっているか ／ 段階、日付</span></li>
+  </ul>
+</figure>
+
 ## CRMの目的
 
 何のために候補者CRMを持つかで、列と運用が決まります。目的は三つです。

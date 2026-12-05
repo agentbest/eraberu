@@ -25,6 +25,15 @@ serviceProfile: "engineer"
 
 これらの不安は、候補者から自分で言い出しにくいものです。選考の中で会社側から確かめないと、不安を抱えたまま内定の時点を迎え、条件の比較で他社を選ぶことになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の中で不安を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運用の負担</strong><span>今の職場の当番や夜間対応は、どのような形ですか ／ 当番の頻度、呼び出しの実態、対応後の休みの取り方</span></li>
+    <li><strong>担う工程</strong><span>次の職場では、どの工程に関わりたいですか ／ 入社後に担う工程と、設計・構築に関われる時期の見通し</span></li>
+    <li><strong>働く場所</strong><span>働く場所について、希望や避けたいことはありますか ／ 自社か常駐か、出社が必要な場面、リモートの運用</span></li>
+  </ul>
+</figure>
+
 ## 選考の中で不安を確かめる
 
 不安を確かめるには、転職の理由と、次の職場に求めることを、選考の早い段階で聞きます。インフラエンジニアの場合、転職の理由に運用の負担や担う工程、働く場所が含まれていることが多く、それが不安の手がかりになります。

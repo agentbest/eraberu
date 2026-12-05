@@ -22,6 +22,15 @@ related: ["rpo-naibu-kansa-boshuudan", "rpo-naibu-kansa-casual", "rpo-naibu-kans
 
 三つ目は、専門性の評価です。内部監査の経験には、業務の手順を確かめる監査、会計に関わる監査、情報システムに関わる監査など、いくつもの領域があります。候補者の経験がどの領域で、どの深さかを見極めるには、監査の仕事を理解している人の目が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採る人の役割を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>監査の仕組みを立ち上げる</strong><span>監査の計画と手順をつくり、最初の監査を回す ／ 監査の計画から報告までを一通り担った経験、規程づくり</span></li>
+    <li><strong>既存の監査部門に加わる</strong><span>決まった計画に沿って監査を担当する ／ 監査の実施と記録の経験、指摘をまとめる力</span></li>
+    <li><strong>特定の領域を担う</strong><span>情報システムや海外拠点など、領域を絞った監査 ／ その領域の業務と監査の知識</span></li>
+  </ul>
+</figure>
+
 ## 採る人の役割を決める
 
 代行に出す前に、採る人の役割を決めます。次の表は、よくある役割と、中心になる仕事、経験で重く見たいことを並べたものです。

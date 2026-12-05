@@ -57,6 +57,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜到達・応募・選考を、同じ期間の記録で見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人が届いているか</strong><span>掲載、表示・閲覧、対象と検索条件 ／ 到達不足は媒体だけが原因</span></li>
+    <li><strong>応募につながるか</strong><span>閲覧と応募、問い合わせ、確認できた理由 ／ 原稿を長くすれば応募が増える</span></li>
+    <li><strong>スカウトが次へ進むか</strong><span>対象、送信と返信、面談への進行 ／ 一行目を変えれば返信が増える</span></li>
+    <li><strong>応募後に滞留するか</strong><span>連絡、書類確認、面接・承認の日付 ／ 一週間を超えれば辞退の原因が確定する</span></li>
+  </ul>
+</figure>
+
 ## 求人には、実際の技術環境と役割を反映する
 
 使用する技術、担当工程、チームと意思決定、開発・運用の進め方、現在の課題等を整理します。これらは確認する項目の例で、五項目を書けば十分という基準ではありません。勤務条件、報酬や教育、選考の内容も合わせて点検します。

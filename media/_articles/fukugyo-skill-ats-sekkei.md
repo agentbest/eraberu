@@ -26,6 +26,15 @@ related: ["fukugyo-skill-ats-unyou", "fukugyo-skill-dashboard", "fukugyo-skill-s
 
 ATSが使われるかどうかは、「毎日使う三つの画面（候補者の一覧、一人の詳細、次にやること）」が、更新する人にとって楽かどうかで決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選定の三つの軸</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考の段階と一致するか</strong><span>依頼側の段階（応募→書類→一次→二次→最終→内定→入社）を、そのまま設定できるか。段階の名前を変えられるか ／ 依頼側の段階を先に一枚にしてから、各ATSで再現できるかを見る</span></li>
+    <li><strong>毎日使う三つの画面</strong><span>一覧で「いま誰がどの段階か」が一目で分かるか。一人の詳細で記録が書けるか。「次にやること」が出るか ／ 無料の試用があれば、依頼側の更新する人に触ってもらう</span></li>
+    <li><strong>誰が更新するかに合うか</strong><span>更新する人（人事、現場の面接官、副業の担当者）が、それぞれ自分の画面だけで済むか。権限を分けられるか ／ 更新する人の一覧と、各人が触る画面を先に決める</span></li>
+  </ul>
+</figure>
+
 ## 選定の三つの軸
 
 | 軸 | 確かめること | 確かめ方 |

@@ -29,6 +29,16 @@ related: ["fukugyo-burnout", "fukugyo-chiimu", "fukugyo-choki", "fukugyo-fukusuu
 
 もう一つの理由は、屋号を付けると、決めなければならないことが増えることです。請求書の名義、口座の名義、名刺、プロフィールの表記を、屋号に合わせて揃える必要が出ます。揃っていないと、依頼側の経理が「請求書の名前と振込先の名前が違う」と確認に来て、支払いが遅れることがあります。屋号が無ければ、すべて本人の名前で揃うので、確認の往復が起きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初は屋号が要らない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仲介サービス経由</strong><span>サービス上のプロフィールと稼働条件 ／ 表示されないか、されても判断に使われない</span></li>
+    <li><strong>登録型の窓口</strong><span>窓口が整えた経歴と担当できる範囲 ／ 窓口が提示するので、屋号は出てこない</span></li>
+    <li><strong>知人の紹介</strong><span>紹介者の言葉と面談 ／ 紹介者の信用のほうが大きい</span></li>
+    <li><strong>企業から直接</strong><span>検索結果、発信、経歴のページ ／ 経歴と範囲が先。屋号は「個人か法人か」の確認に使われる程度</span></li>
+  </ul>
+</figure>
+
 ## 屋号が便利になる場面
 
 屋号が効き始めるのは、企業から直接の契約が複数になり、依頼側の経理や法務が「契約の相手は誰か」を書面で確認する場面が増えてからです。

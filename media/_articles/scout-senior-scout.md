@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらは、年齢と相関しますが、年齢そのものではありません。経歴の記述で判断でき、若い人でも該当すれば対象になります。担当者には、年齢ではなくこの記述で抽出してもらいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年齢ではなく、経験の中身で選ぶ</strong><span>「シニア層」という括りで対象を選ぶことは、年齢を基準にすることです。</span></li>
+    <li><strong>シニア層に届く文面</strong><span>長い経験を持つ人への文面は、通常のスカウトと、一段落目の書き方が少し違います。</span></li>
+    <li><strong>役割と待遇の設計</strong><span>経験豊富な人を迎えるなら、役割と待遇を、その人の経験に合わせて設計します。</span></li>
+  </ul>
+</figure>
+
 ## シニア層に届く文面
 
 長い経験を持つ人への文面は、通常のスカウトと、一段落目の書き方が少し違います。

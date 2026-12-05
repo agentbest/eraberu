@@ -42,6 +42,15 @@ serviceConfirm_caster: "対象の管理環境、連絡・入力の範囲、結�
 
 不合格の連絡が出ないのは、「意地悪」ではなく、「重い」からです。重さを、型で軽くします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>不合格連絡が遅れる・出ない構造</strong><span>不合格の連絡が遅れる、または出ないのは、次の構造で起きます。</span></li>
+    <li><strong>出さないことの損失</strong><span>不合格の連絡を出さない、遅らせることの損失です。</span></li>
+    <li><strong>期限の決め方</strong><span>期限の要点は、「面接の最後に、候補者に期限を伝える」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 出さないことの損失
 
 不合格の連絡を出さない、遅らせることの損失です。

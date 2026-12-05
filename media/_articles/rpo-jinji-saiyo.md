@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "切り出す採用事務、手順を承認する人、�
 
 構造の大半は、「人事の役割を分けていない」ことです。分ければ、探す相手が明確になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事が採れない構造</strong><span>人事担当が採れないのは、次の構造で起きます。</span></li>
+    <li><strong>自社の人事の役割の分け方</strong><span>分けると、「外に出せる役割」と「社内に残る役割」が見えます。</span></li>
+    <li><strong>最初の一人に求めるもの</strong><span>役割を分けたら、最初の一人に何を求めるかを決めます。</span></li>
+  </ul>
+</figure>
+
 ## 自社の人事の役割の分け方
 
 人事の仕事を、役割に分けます。

@@ -29,6 +29,15 @@ serviceProfile: "scout"
 
 返信の型が分からない場合は、無理に分けずに、カジュアル面談を提案する形にします。面談で話を聞けば、どの段階にいるかが分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の中身を三つに読み分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>すぐに動きたい</strong><span>転職を考えていて、選考に進みたい ／ 面接の日程を早めに決める</span></li>
+    <li><strong>話を聞いてみたい</strong><span>今すぐではないが、話を聞いてみたい ／ カジュアル面談を設ける</span></li>
+    <li><strong>質問がある</strong><span>どのタイトルの担当か、在宅はできるかなど ／ 質問に答えたうえで次を提案する</span></li>
+  </ul>
+</figure>
+
 ## 最初の返事に書くこと
 
 最初の返事は、返信を受けてからできるだけ早く送ります。プランナーは複数の会社からスカウトを受けていることが多く、返事が遅れると、ほかの会社との話が先に進みます。

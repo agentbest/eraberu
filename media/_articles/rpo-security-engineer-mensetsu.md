@@ -22,6 +22,16 @@ related: ["rpo-security-engineer-agent", "rpo-security-engineer-casual", "rpo-se
 
 面接の冒頭でこの前提を共有しておくと、候補者は話してよい範囲を自分で判断する負担が減り、判断の流れを落ち着いて話せます。話せる範囲を自分で線引きできるかどうかも、セキュリティエンジニアとしての素養を見る材料になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜役割の型を最初に確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>診断・検査</strong><span>診断した対象の種類、使った手法 ／ 見つけた弱点の重さをどう判断し、どう報告したか</span></li>
+    <li><strong>監視・運用</strong><span>監視の仕組み、扱ったアラートの種類 ／ 誤検知と本物をどう見分け、どこで人を呼んだか</span></li>
+    <li><strong>設計・構築</strong><span>導入した仕組み、関わった設計 ／ 使いやすさと守りの強さをどう折り合わせたか</span></li>
+    <li><strong>規程・管理</strong><span>作った規程、関わった認証の取得 ／ 規程を現場に守ってもらうために何をしたか</span></li>
+  </ul>
+</figure>
+
 ## 役割の型を最初に確かめる
 
 セキュリティエンジニアと一口に言っても、経験してきた役割は人によって大きく違います。最初の数分で候補者の役割の型を確かめ、自社が求める役割と重なる部分を中心に聞くと、限られた時間で要点を押さえられます。下の表は、よく見られる四つの型と、経歴から見えやすいこと、面接で確かめたいことを並べたものです。

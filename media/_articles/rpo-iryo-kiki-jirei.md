@@ -20,6 +20,15 @@ related: ["rpo-iryo-kiki-kadai", "rpo-iryo-kiki-rpo", "rpo-iryo-kiki-boshuudan",
 
 この想定例では、人事の担当者は少人数で、営業とサービスエンジニアの責任者がそれぞれ面接を担い、外部には原稿の作成、媒体の運用とスカウト、応募者との連絡と日程の調整、記録の集計を任せる進め方を考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>想定例について</strong><span>ここで使うのは、病院向けの機器を扱い、営業とサービスエンジニアを募集している医療機器の会社を想定した、一般化した例です。</span></li>
+    <li><strong>打ち合わせで決める五つの問い</strong><span>依頼前の打ち合わせで、次の五つの問いに答えを出しておくと、外部の作業が社内の判断に近づきます。</span></li>
+    <li><strong>流れの決め方：医療の現場から迎えるかどうか</strong><span>想定例の営業職では、医療の現場の経験者を迎えるかどうかで、外部の作業が大きく変わります。</span></li>
+  </ul>
+</figure>
+
 ## 打ち合わせで決める五つの問い
 
 依頼前の打ち合わせで、次の五つの問いに答えを出しておくと、外部の作業が社内の判断に近づきます。表の中央の列が機能しやすい答え、右の列が機能しにくい答えです。

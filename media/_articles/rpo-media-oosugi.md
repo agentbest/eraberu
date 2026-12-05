@@ -41,6 +41,15 @@ serviceConfirm_bsearch: "既存契約のままの依頼可否、対象媒体、�
 
 媒体を足すのは簡単で、減らすのは決断が要ります。足すたびに、管理の手間が積み上がっています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体が増えすぎた会社で起きていること</strong><span>媒体が多すぎる会社では、次のことが起きています。</span></li>
+    <li><strong>棚卸しの手順</strong><span>減らす前に、何があるかを把握します。</span></li>
+    <li><strong>減らす基準</strong><span>棚卸しの表を見て、減らす媒体を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 棚卸しの手順
 
 減らす前に、何があるかを把握します。

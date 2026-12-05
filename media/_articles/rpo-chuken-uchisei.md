@@ -22,6 +22,16 @@ related: ["rpo-chuken-taisei", "rpo-chuken-keikaku", "rpo-chuken-rpo", "rpo-chuk
 
 目的が複数ある場合も、最初の一年で何を優先するかを一つ決めておきます。すべてを同時に進めると、人事の負担が増えるわりに、どれも成果が見えにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部の費用と社内の費用を同じ単位で比べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者を集める費用</strong><span>紹介手数料、代行の費用に含まれる ／ 求人媒体やスカウト媒体の利用料、採用サイトの運営</span></li>
+    <li><strong>人の時間</strong><span>外部との調整の時間 ／ 採用担当の人件費、面接官の時間の増加</span></li>
+    <li><strong>仕組みの費用</strong><span>外部の仕組みを使う ／ 応募者を管理する仕組みの利用料</span></li>
+    <li><strong>立ち上げの費用</strong><span>ほとんどかからない ／ 手順の整備、担当者の育成の時間</span></li>
+  </ul>
+</figure>
+
 ## 外部の費用と社内の費用を同じ単位で比べる
 
 内製化の判断では、外部に払っている費用と、内製化した場合にかかる社内の費用を比べます。このとき、外部の費用だけを見て「これだけ減らせる」と考えると、社内でかかる費用を見落とします。

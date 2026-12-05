@@ -41,6 +41,15 @@ serviceConfirm_bsearch: "求人・媒体ごとの指標、応募と面接の記�
 
 KPIは、「置く」ことより「見て動かす」ことが目的です。動かせない数字、見ない数字は、KPIになりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>KPIが決められない構造</strong><span>採用KPIが決められないのは、次の構造で起きます。</span></li>
+    <li><strong>KPIに置く数字の条件</strong><span>KPIに置く数字は、四つの条件を満たすものです。</span></li>
+    <li><strong>最初に置く三つ</strong><span>自社の詰まりに合わせて、三つを選びます。</span></li>
+  </ul>
+</figure>
+
 ## KPIに置く数字の条件
 
 KPIに置く数字は、四つの条件を満たすものです。

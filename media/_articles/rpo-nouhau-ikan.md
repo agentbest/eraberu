@@ -37,6 +37,15 @@ serviceConfirm_caster: "対象媒体と工程、成果物・変更履歴の共�
 
 **多くの移管は、一番目で終わっています**。だから、資料を受け取っても再現できない。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>移すものを三つに分ける</strong><span>どういう候補者を通すか、どの条件を外すか。</span></li>
+    <li><strong>四つの方法</strong><span>成果物、判断の基準、うまくいかなかった記録。</span></li>
+    <li><strong>並走とレビューの進め方</strong><span>1. 同じ職種について、代行と社内が別々に検索条件を作る</span></li>
+  </ul>
+</figure>
+
 ## 四つの方法
 
 **一.資料で受け取る**。成果物、判断の基準、うまくいかなかった記録。**基本の形です**。

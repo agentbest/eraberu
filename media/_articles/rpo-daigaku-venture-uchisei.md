@@ -22,6 +22,15 @@ related: ["rpo-daigaku-venture-keikaku", "rpo-daigaku-venture-rpo", "rpo-daigaku
 
 研究のつながりの採用を記録に残すことに、創業者が抵抗を感じることもあります。記録の目的は、創業者の人脈を管理することではなく、採用を創業者一人に頼らない形にすることだと共有しておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜研究者でない社員も使える選考の基準を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究職</strong><span>専門性、事業化の段階で研究を進める姿勢、説明する力 ／ 創業者、研究の責任者</span></li>
+    <li><strong>技術職（量産や実用化）</strong><span>製品にする経験、研究者との協働の経験 ／ 研究の責任者、事業化の責任者</span></li>
+    <li><strong>ビジネス職</strong><span>事業を立ち上げた経験、技術への関心 ／ 事業化の責任者、経営陣</span></li>
+  </ul>
+</figure>
+
 ## 研究者でない社員も使える選考の基準を作る
 
 大学発ベンチャーの選考は、創業者が「この人なら研究を進められる」と判断することで決まってきたことが多く、基準が言葉になっていないことがあります。内製化して、創業者以外の社員が面接に出るようになると、基準が言葉になっていないことが選考のばらつきにつながります。

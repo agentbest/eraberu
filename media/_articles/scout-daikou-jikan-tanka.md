@@ -53,6 +53,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **そして、移動時間があるなら、それも決めてください**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>稼働に数える範囲</strong><span>三十分の定例を週に一度やれば、月に二時間。</span></li>
+    <li><strong>上限を置く</strong><span>時間単価型で最も大事なのが上限です。</span></li>
+    <li><strong>内訳を報告してもらう</strong><span>時間単価では、何にどれだけ使ったかが費用の根拠です。</span></li>
+  </ul>
+</figure>
+
 ## 上限を置く
 
 **時間単価型で最も大事なのが上限です**。

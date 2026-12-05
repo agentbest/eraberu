@@ -42,6 +42,15 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜学部ごとに入口を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>薬学部</strong><span>薬の働きや法令の基礎、病院や薬局の実習 ／ 臨床開発や薬事、品質の社員との座談会</span></li>
+    <li><strong>薬学部以外の理系</strong><span>実験の進め方、分析や合成、データの扱い ／ 研究所や工場の見学、品質や製造の仕事の紹介</span></li>
+    <li><strong>文系</strong><span>医療や製薬への関心が中心で、仕事の中身は知らない ／ 道のりの説明と、MRや管理部門の社員の話</span></li>
+  </ul>
+</figure>
+
 ## 学部ごとに入口を分ける
 
 医薬品業界の新卒採用では、薬学部、薬学部以外の理系、文系の学生を同時に採ることが多くあります。学部によって、知っていることも、関心を持ちやすい職種も違うため、入口を分けます。

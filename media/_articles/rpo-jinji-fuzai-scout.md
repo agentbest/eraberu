@@ -22,6 +22,15 @@ related: ["rpo-jinji-fuzai-keikaku", "rpo-jinji-fuzai-uchisei", "rpo-jinji-fuzai
 
 どこで止まっているかが分かれば、そこを誰が担うかを決めることで流れをつなげられます。すでにスカウトを試したことがある会社は、過去にどこで止まったかを振り返ると、分担を決める手がかりになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの分担の形から選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者が中心</strong><span>経営者 ／ 経営者 ／ 経営者 ／ 採る人数が少なく、経営者が毎日少し時間を取れる</span></li>
+    <li><strong>兼務者が中心</strong><span>管理部門などの兼務者 ／ 兼務者 ／ 経営者や部門の責任者 ／ 兼務者が採用に使える時間を確保できる</span></li>
+    <li><strong>外部が中心</strong><span>外部 ／ 外部が一次対応し、社内に引き継ぐ ／ 経営者や部門の責任者 ／ 社内に送る・答える時間が取れない</span></li>
+  </ul>
+</figure>
+
 ## 三つの分担の形から選ぶ
 
 専任の人事がいない会社のスカウトの分担には、大きく三つの形があります。どれがよいかは、経営者や兼務者の時間と、外部にかけられる費用で決まります。

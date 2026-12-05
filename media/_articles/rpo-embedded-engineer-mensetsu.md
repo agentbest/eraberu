@@ -22,6 +22,16 @@ related: ["rpo-embedded-engineer-casual", "rpo-embedded-engineer-kyujin", "rpo-e
 
 面接の冒頭で、守秘に触れない範囲で話してよいことを伝えておくと、候補者は答え方に迷わずに済みます。製品名や取引先は伏せてよいこと、聞きたいのは本人が何をどう判断したかであることを先に伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担った層を先に確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ハードに近い層</strong><span>動かす前に何を読み、どう確かめたか ／ 回路図や部品の資料を読み、測定の道具で確かめた話が出るか</span></li>
+    <li><strong>基盤・中間の層</strong><span>他の人が使う部品として何を作ったか ／ 使う側の困りごとを聞いて作り直した話が出るか</span></li>
+    <li><strong>機能・アプリの層</strong><span>製品の仕様から何を作ったか ／ 仕様のあいまいさをどう詰めたかが話せるか</span></li>
+    <li><strong>検証・評価</strong><span>何を基準に問題ありと判断したか ／ 再現の手順や条件を自分で絞り込んだ話が出るか</span></li>
+  </ul>
+</figure>
+
 ## 担った層を先に確かめる
 
 組み込みの経歴を読み解く最初の手がかりは、本人がどの層を担ってきたかです。層が分かれば、その後に聞く質問の深さを合わせられます。下の表は、層ごとに確かめる点を並べたものです。面接官が組み込みに詳しくなくても、この順に聞けば、候補者の立ち位置がおおまかに分かります。

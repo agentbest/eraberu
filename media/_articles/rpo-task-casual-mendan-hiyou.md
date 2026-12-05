@@ -52,6 +52,16 @@ serviceConfirm_caster: "対象の管理環境、日程と連絡・入力の範�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜目的によって分担が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社の基本的な説明</strong><span>事業、組織、求人の概要、選考の流れを伝える ／ 外部が担える</span></li>
+    <li><strong>候補者の関心の確認</strong><span>転職の考え、関心のある仕事、希望の条件を聞く ／ 外部が担える</span></li>
+    <li><strong>仕事の中身の説明</strong><span>実際の仕事、チームの雰囲気、やりがいや大変さを伝える ／ 社員が担うほうが伝わる</span></li>
+    <li><strong>候補者の見極め</strong><span>選考に進めるかの判断材料を集める ／ 社員が担う。判断は社内</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの工数
 
 カジュアル面談の工数は、次の工程に分けて見積もってください。

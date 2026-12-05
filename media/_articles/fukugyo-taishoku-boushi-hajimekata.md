@@ -28,6 +28,15 @@ related: ["fukugyo-taishoku-boushi-fukugyo", "fukugyo-taishoku-boushi-shigoto", 
 
 この五つを、プロフィールと提案の最初に書きます。理由は[退職や解雇の場面への関わり方](/media/fukugyo-taishoku-kanyo/)に書いています。個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：分ける力・段階の見分け・記録で見る効果</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分ける力</strong><span>離職の記録を、時期（一か月・三か月・半年・一年・それ以上）と理由（役割・仕事・人・条件・方向・本人の事情）でどう分け、何が見えたか ／ 離職率の一つの数字を、手を打てる形に分解できるか</span></li>
+    <li><strong>段階の見分け</strong><span>理由の言葉から、要件・募集・選考・内定後・受け入れ・上司・役割・処遇のどこの問題かをどう見分け、「入る前のずれ」をどう見つけたか ／ 入社後の施策だけでなく、採用の側に戻せるか</span></li>
+    <li><strong>記録で見る効果</strong><span>施策の後、同じ時期と理由の離職をどう見て、何を直したか。何か月かけて見たか ／ 三か月で判断せず、記録で見られるか</span></li>
+  </ul>
+</figure>
+
 ## 経験を棚卸しする：分ける力・段階の見分け・記録で見る効果
 
 依頼側が読むのは、「離職に詳しいか」ではなく、「辞める理由を減らす施策を、段階に当てて設計し、離職の記録で効果を見られるか」です。社内の経験を三つに分けて書き出します。

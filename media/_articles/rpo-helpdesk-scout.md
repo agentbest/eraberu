@@ -47,6 +47,15 @@ related: ["rpo-helpdesk-agent", "rpo-helpdesk-boshuudan", "rpo-helpdesk-casual",
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験の段階ごとに訴求を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次対応が中心</strong><span>調べて解決するところまで担う経験 ／ 二次対応や切り分けを任せる範囲</span></li>
+    <li><strong>二次対応まで経験</strong><span>運用や仕組みの改善に関わる経験 ／ アカウント管理や手順の見直しの担当</span></li>
+    <li><strong>チームのまとめ役を経験</strong><span>体制づくりや外部との調整 ／ 対応の仕組み全体の見直し、委託先との調整</span></li>
+  </ul>
+</figure>
+
 ## 経験の段階ごとに訴求を変える
 
 ヘルプデスクの経験者といっても、経験の段階によって次に求めるものが違います。同じ募集でも、段階ごとに訴求の軸を変えると、文面の具体性が上がります。

@@ -25,6 +25,16 @@ serviceProfile: "team"
 
 三つ目は、承認の流れです。誰が構成を確かめ、誰が完成した動画を承認し、誰が公開の手続きをするのか。流れが分からないと、完成した動画が止まったままになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜内定から入社日まで：文書と機材をそろえる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>表現の決まりごと</strong><span>ロゴや色、書体、言葉づかい、避ける表現、良い見本の動画 ／ 発信の責任者</span></li>
+    <li><strong>素材と音源の扱い</strong><span>素材の置き場所、契約している提供元、使ってよい範囲 ／ 発信の担当者と法務の担当</span></li>
+    <li><strong>承認の流れ</strong><span>構成の確認、完成の承認、公開の手続きの担当者 ／ 発信の責任者</span></li>
+    <li><strong>機材と環境</strong><span>編集用のパソコン、ソフト、撮影の機材、素材の保存先 ／ 情報システムの担当と人事</span></li>
+  </ul>
+</figure>
+
 ## 内定から入社日まで：文書と機材をそろえる
 
 内定から入社日までの間に、三つの場所についての文書をそろえます。完全なものでなくてかまいません。今ある決まりごとを書き出し、足りない部分は入社後に一緒に埋める、という形でも、何もないよりはるかに役立ちます。

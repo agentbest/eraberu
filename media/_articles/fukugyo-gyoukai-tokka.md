@@ -29,6 +29,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 理由の要点は、「業界の外の人事が困ることを、業界の中の人事は当たり前に知っている」ことです。この差は、業界の外から見ると見えにくく、依頼側（同じ業界の会社）から見ると、最初の会話で分かります。業界の言葉で話せることが、信用になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業界特化が売りになる理由</strong><span>同じ人事の業務でも、業界が変わると、採用の型と候補者の像が変わります。</span></li>
+    <li><strong>業界特化が効く条件</strong><span>業界特化は、いつでも効くわけではありません。</span></li>
+    <li><strong>本業と同じ業界で受けるときの線</strong><span>業界特化で避けて通れないのが、本業との競業と情報の扱いです。</span></li>
+  </ul>
+</figure>
+
 ## 業界特化が効く条件
 
 業界特化は、いつでも効くわけではありません。効く条件を整理します。

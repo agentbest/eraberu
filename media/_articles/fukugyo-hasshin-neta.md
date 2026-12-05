@@ -53,6 +53,15 @@ related: ["fukugyo-hasshin-hindo", "fukugyo-hasshin-nglines", "fukugyo-honmyou-h
 
 そこから一つずつ聞いていくと、十を超える判断が出てきます。それを経歴に書くと、依頼側の反応が変わります。発信のネタも同じ場所にあります。当たり前だと思っていることを、一つずつ書き出すと、それがネタの一覧になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ネタの三つの源泉</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>迷った場面</strong><span>迷ったときに、何を基準に決めたか ／ 「受けるか断るか迷った案件で、自分は固定できる時間があるかで決めた」</span></li>
+    <li><strong>直した型</strong><span>最初の型が合わず、途中でどう直したか ／ 「スカウトの文面の冒頭を、役割の説明から会社の状況の説明に変えたら、返信の質が変わった」</span></li>
+    <li><strong>聞かれた質問</strong><span>依頼側や候補者、同じ立場の人から、何を聞かれたか ／ 「依頼側に『媒体を増やすべきか』と聞かれたとき、自分はこう答えている」</span></li>
+  </ul>
+</figure>
+
 ## ネタの三つの源泉
 
 判断からネタを取るとき、案件の中の三つの場面を見ておくと、取りやすくなります。

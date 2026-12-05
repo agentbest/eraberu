@@ -22,6 +22,15 @@ related: ["rpo-setsubi-hozen-boshuudan", "rpo-setsubi-hozen-rpo", "rpo-setsubi-h
 
 最後に、自分の判断がどこまで生かせるかを見ます。点検の周期を見直せるか、設備の改良を提案できるか、部品の予算をどこまで持てるか。直すだけでなく、止まらない設備にしていくことに関われるかを気にする人もいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>保全の経験者がスカウトで探していること</strong><span>設備保全の経験者がスカウトを読むとき、まず探すのは、どんな設備を見るのかです。</span></li>
+    <li><strong>刺さる訴求と、外す訴求</strong><span>設備保全向けのスカウトでよく使われる訴求を、外す書き方と刺さる書き方に分けて並べます。</span></li>
+    <li><strong>転職の動機の型ごとに、前に出す事実を変える</strong><span>保全の経験者が転職を考える動機は、人によって違います。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と、外す訴求
 
 設備保全向けのスカウトでよく使われる訴求を、外す書き方と刺さる書き方に分けて並べます。

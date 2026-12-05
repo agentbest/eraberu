@@ -26,6 +26,15 @@ related: ["fukugyo-chuui-kigyou", "fukugyo-kankyou", "fukugyo-kojin-jouhou", "fu
 
 区分の要点は、「副業の連絡の入口を一つにする」ことです。副業用のメールアドレスを一つ作り、登録先・依頼側・紹介者との連絡をそこに集める。依頼側のチャットは依頼側の環境で使うので別ですが、それ以外は一つの入口にすると、枠の中で見る場所が一か所になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜連絡先を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本業</strong><span>本業のメール、本業の電話、本業のチャット ／ 使わない。副業の連絡が本業に届くと、規定に触れ、本業中に見てしまう</span></li>
+    <li><strong>私用</strong><span>家族や友人との連絡、私用のメッセージアプリ、私用の電話番号 ／ 原則使わない。候補者や依頼側に私用の番号が渡ると、副業を終えても連絡が来る</span></li>
+    <li><strong>副業</strong><span>副業用のメールアドレス、副業用の番号（あれば）、依頼側のチャット ／ ここに集める。枠の中でだけ見る</span></li>
+  </ul>
+</figure>
+
 ## 相手ごとの経路
 
 副業の中でも、相手によって使う経路が違います。相手ごとに整理します。

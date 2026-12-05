@@ -55,6 +55,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜委託するか、紹介に任せるかを先に決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社運用</strong><span>掲載料とオプション ／ 運用の経験が社内に残る ／ なし</span></li>
+    <li><strong>外部に委託</strong><span>掲載料と委託費 ／ 記録を残せば経験は残る ／ 業務範囲・報告・終了時の引き継ぎ</span></li>
+    <li><strong>マイナビ新卒紹介</strong><span>完全成功報酬型 ／ 手間は減るが運用の経験は残りにくい ／ 委託先との役割の重なりの整理</span></li>
+  </ul>
+</figure>
+
 ## 業務範囲の条項は、営業担当と採用管理システムを差し引いて書く
 
 委託すると決めたら、業務範囲を書きます。ここで差し引くのは、マイナビの営業担当の支援と、採用管理システムでまかなえる作業です。よくある質問は、専属の営業担当が掲載内容の改善提案など運用中も丁寧に支援するとし、ご利用の流れでも、掲載開始後に担当営業が定期的なフォローアップを行うとしています。原稿作成については、オプションで取材・撮影も承っており、取材で企業の魅力を引き出し、効果的な広告を掲載するための原稿作成をフォローするとしています。

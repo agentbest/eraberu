@@ -56,6 +56,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「勝手に送られる」への対処：最初の二週間は全通見る</strong><span>送信前の承認を、最初の二週間だけ全通行います。</span></li>
+    <li><strong>「何を任せてよいか」への対処：判断は社内、作業は代行</strong><span>対象の条件（どんな経験の人に送るか）、求人票の役割の記述（何を決める役割か）、通す基準（面談で何を確認し、どうなら通すか）。</span></li>
+    <li><strong>「費用に見合うか」への対処：期限と見る数字を決めて始める</strong><span>費用への不安は、「いつ、何を見て判断するか」を決めれば小さくなります。</span></li>
+  </ul>
+</figure>
+
 ## 「何を任せてよいか」への対処：判断は社内、作業は代行
 
 線の引き方は、一つです。判断は社内、作業は代行。

@@ -47,6 +47,16 @@ related: ["fukugyo-kyujin-media-unei-fukugyo", "fukugyo-kyujin-media-unei-teian"
 4. **当たる相手を決める。** 自社で求人を出しているが、原稿を何年も変えていない会社や、応募はあるのに面接につながらない会社を候補にします。
 5. **点検一回分で受ける。** 原稿数本と応募後の流れの点検、直す順番の提案までを一つの範囲にします。直した原稿の作成や運用は、次の段階として分けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴を依頼側の言葉に置き換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原稿の審査や校正をしてきた</strong><span>求人原稿を、応募者が判断しやすい形に直す順番を示す ／ 原稿の点検結果と直す順番の一覧</span></li>
+    <li><strong>掲載企業の問い合わせに答えてきた</strong><span>媒体の管理画面でつまずきやすい設定を一緒に確かめる ／ 設定の確認項目の一枚</span></li>
+    <li><strong>応募の動きを数字で追ってきた</strong><span>閲覧から応募、応募から面接までのどこで減っているかを見る ／ 段階ごとの数字の見方のメモ</span></li>
+    <li><strong>媒体の使い分けを説明してきた</strong><span>職種と地域に合わせて、出し方の考え方を整理する ／ 媒体を選ぶときの観点の一覧</span></li>
+  </ul>
+</figure>
+
 ## 経歴を依頼側の言葉に置き換える
 
 求人メディアの運営経験は、そのまま書くと「媒体の中の人」に見えます。依頼側に伝わるように、経験を工程と成果物の言葉に置き換えます。

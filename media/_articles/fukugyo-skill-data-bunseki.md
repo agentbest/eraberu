@@ -47,6 +47,15 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜副業の件数では「傾向」より「一件ずつ」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「一次の通過率が下がった」</strong><span>「一次で見送りになった三人は、全員が観点〇〇で通さないだった」</span></li>
+    <li><strong>「スカウト経由は辞退が多い」</strong><span>「辞退した二人は、どちらもスカウト経由で、理由は速さだった」</span></li>
+    <li><strong>「タイトルの変更で応募が増えた」</strong><span>「変更後の応募は四件で、うち三件が変更で足した言葉に触れていた」</span></li>
+  </ul>
+</figure>
+
 ## 副業の件数では「傾向」より「一件ずつ」
 
 副業の稼働で扱う候補者の数は、統計的な傾向を語れる数ではないことがほとんどです。それでも分析はできます。「傾向」ではなく、「一件ずつの事実」を並べる形にします。

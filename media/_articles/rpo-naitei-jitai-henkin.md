@@ -25,6 +25,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 この整理は、月額型でも時間単価型でも同じです。稼働は発生しており、その稼働に対して払っている。辞退は残念な結果ですが、稼働がなかったことにはなりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>なぜ原則として戻らないのか</strong><span>採用代行は、業務の遂行を約束する形で結ばれることが一般的です。</span></li>
+    <li><strong>成果報酬型では取り決め次第</strong><span>成果報酬型を採っている場合は、話が変わります。</span></li>
+    <li><strong>返金以外の補填の形</strong><span>返金がない前提でも、契約や運用の中で置ける取り決めはあります。</span></li>
+  </ul>
+</figure>
+
 ## 成果報酬型では取り決め次第
 
 成果報酬型を採っている場合は、話が変わります。**何を成果としているか**によって、内定辞退の影響が及ぶ範囲が決まります。

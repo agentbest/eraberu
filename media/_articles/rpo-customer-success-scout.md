@@ -100,6 +100,16 @@ serviceCheckedAt: "2026-11-14"
 
 顧客の状態や分担を正確に説明することは判断材料になりますが、悪い状態を示せば挑戦したい人が来る、返信が減っても面談後の辞退は減るという保証はありません。反応を成果だけに読み替えず、どの情報を伝え、どこで何が確認できたかを残すことが次の見直しにつながります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部支援は対象・文案から返信後まで分けて相談する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>初期整理</strong><span>現場ヒアリング、要件や対象・文案の提案 ／ 業務実態、募集条件と公開範囲</span></li>
+    <li><strong>検索・配信</strong><span>承認した条件で候補一覧化・送信 ／ 対象と文案、除外と再送停止</span></li>
+    <li><strong>返信と日程</strong><span>承認済み案内、連絡記録と日程調整 ／ 例外回答、説明・評価担当と条件変更</span></li>
+    <li><strong>検証</strong><span>集計と未確認事項、改善案 ／ 比較条件、変更と継続の判断</span></li>
+  </ul>
+</figure>
+
 ## 外部支援は対象・文案から返信後まで分けて相談する
 
 | 工程 | 相談を検討する支援 | 社内の確認・承認 |

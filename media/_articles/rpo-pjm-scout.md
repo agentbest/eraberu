@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この四つから、文面の型が決まります。型と規模、権限、現状、その後。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プロジェクトマネージャーがスカウトを読まない理由</strong><span>他の職種と共通する理由（定型文は読まれない）に加えて、プロジェクトマネージャーに特有の理由があります。</span></li>
+    <li><strong>先に決めるのは対象：型と規模で分ける</strong><span>プロジェクトマネージャーでは、「型（受託か社内か）と規模」の決定が対象の絞り込みの中心です。</span></li>
+    <li><strong>文面の型：一行目は候補者のプロジェクト、二行目は自社のプロジェクト</strong><span>型の要点は、「三の権限と四の現状を、会社の紹介より前に書く」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 先に決めるのは対象：型と規模で分ける
 
 文面の前に、誰に送るかを決めます。プロジェクトマネージャーでは、「型（受託か社内か）と規模」の決定が対象の絞り込みの中心です。

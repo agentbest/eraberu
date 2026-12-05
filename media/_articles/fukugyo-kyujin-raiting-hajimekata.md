@@ -26,6 +26,15 @@ related: ["fukugyo-kyujin-raiting-fukugyo", "fukugyo-kyujin-raiting-shigoto", "f
 
 いちばん差がつくのは「直した経験」です。「応募が増えました」ではなく、「会社の理念から始まっていた原稿を、開発の進め方と評価の仕組みから始める構成に変えたら、要件と合う応募が増えた」と、変えたことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：職種・聞き取り・直した経験</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種</strong><span>原稿を書いた職種と、その応募者が最初に見る項目を言えるか ／ 自社の職種で、応募者が読む順に書けるか</span></li>
+    <li><strong>聞き取り</strong><span>現場や経営者から、なぜ採るか・中身の割合・現場の言葉を聞いて原稿にした経験 ／ 「良い人が欲しい」を材料に変えられるか</span></li>
+    <li><strong>直した経験</strong><span>応募の反応を見て、何を変えて、応募や面接の反応がどう変わったか ／ 納品して終わりではなく、直せるか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：直す前と後を並べる
 
 求人原稿の案件は、他の人事の副業と違って「見本」を求められます。見本は、会社が特定できない形で、「直す前」と「直した後」と「何を変えたか」の三つを一組にして作ります。

@@ -22,6 +22,16 @@ related: ["rpo-busho-yuusen", "rpo-najimenai", "rpo-saiyo-ikusei-bundan", "rpo-s
 
 三つのどれが足りなかったかによって、受け入れの上限の見積もり方が変わります。多くの場合、最も早く足りなくなるのは教える人の時間です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜずれるのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用計画に受け入れの視点が無い</strong><span>事業の計画から必要な人数だけを出し、受け入れの力を考えていない ／ 受け入れの上限を見積もって計画に書く</span></li>
+    <li><strong>入社の時期が集中している</strong><span>期の初めなど、特定の時期に入社が集まる ／ 入社の時期を分散させる</span></li>
+    <li><strong>受け入れの準備が後回し</strong><span>採用が決まってから受け入れの準備を始める ／ 採用と並行して受け入れの準備を進める</span></li>
+    <li><strong>受け入れの力を増やす手が打たれていない</strong><span>教える人も仕事の準備も、今の体制のまま ／ 教える仕組みや資料を整え、受け入れの力を増やす</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜずれるのか
 
 採用したい人数と受け入れられる人数がずれる理由は、次のようなものが多くあります。

@@ -54,6 +54,15 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の採用構造：型と季節で人数と働き方が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>露地の栽培</strong><span>季節で作業量が大きく変わる、屋外の体力仕事 ／ 繁忙期の人数を季節の雇用で補う</span></li>
+    <li><strong>施設の栽培</strong><span>通年で作業がある、設備の管理がある ／ 通年の雇用が中心で、設備を扱える人を育てる</span></li>
+    <li><strong>畜産</strong><span>毎日の世話があり、休みの組み方に工夫が要る ／ 交代で休める人数をそろえる</span></li>
+  </ul>
+</figure>
+
 ## 通年と季節の雇用を分けて予算を組む
 
 通年の雇用と季節の雇用では、採用の費用の考え方が違います。

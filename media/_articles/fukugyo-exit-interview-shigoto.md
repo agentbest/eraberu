@@ -29,6 +29,15 @@ related: ["fukugyo-exit-interview-fukugyo", "fukugyo-exit-interview-hajimekata",
 
 会社からの連絡の仕方は見落とされやすい項目です。退職の意思が伝わってから何日以内に、退職者の部署、入社時期、面談の希望の有無を受け取るかを決めておかないと、面談の時期を逃します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前の取り決め</strong><span>退職面談は、辞める人という立場の弱い相手と話す仕事です。</span></li>
+    <li><strong>型づくりと過去の記録の読み込み</strong><span>最初の数週間は、面談をする前に型を作ります。</span></li>
+    <li><strong>退職者一人あたりの流れ</strong><span>面談の期間に入ったら、退職者が出るたびに同じ流れを回します。</span></li>
+  </ul>
+</figure>
+
 ## 型づくりと過去の記録の読み込み
 
 最初の数週間は、面談をする前に型を作ります。目的に合わせて理由の分類の軸を決め、問いと記録の型をその軸に合わせて作ります。本人への依頼の文面も、この期間に会社の承認を得ておきます。

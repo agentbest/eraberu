@@ -47,6 +47,15 @@ serviceConfirm_leggenda: "接点設計と実務の範囲、入社までの体制
 
 八つのうち、一の決定、二、四の話す部分、七の判断、八は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「設計して回す」と「関係を作る」を分ける</strong><span>内定者フォローを工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「面談・懇親」で話すのが会社の人であることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、内定を出した後の連絡が途切れていて、内定者からの質問への返事が遅れているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

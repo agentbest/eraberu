@@ -40,6 +40,15 @@ serviceConfirm_caster: "対象媒体と求人、任せる募集・連絡の範�
 
 手数料が高いかどうかは、額だけでは決まりません。並べる相手が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「手数料が高い」と感じる状態</strong><span>手数料が高いと感じる状態は、いくつかに分かれます。</span></li>
+    <li><strong>手数料を全体の費用の中で見る</strong><span>一人採るのにかかる費用を、経路ごとに全体で見ます。</span></li>
+    <li><strong>紹介以外の経路と比べる</strong><span>紹介が高いかどうかは、他の経路で採れるかどうかで変わります。</span></li>
+  </ul>
+</figure>
+
 ## 手数料を全体の費用の中で見る
 
 一人採るのにかかる費用を、経路ごとに全体で見ます。

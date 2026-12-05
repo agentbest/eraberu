@@ -74,6 +74,16 @@ related: ["rpo-annai-mail", "rpo-gyaku-mensetsu", "rpo-mensetsukan-taido", "rpo-
 
 面接の終わりに、候補者の質問の時間を十分に取ること、次の選考で何を話すのか、いつ連絡が来るのかを伝えることが、途絶えを減らす基本です。面接官ごとに伝え方がばらつくなら、面接の最後に伝える項目を一覧にしておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注する場合の範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>連絡までの日数の決め事</strong><span>決定、面接官の評価をそろえる ／ 期限の管理と催促</span></li>
+    <li><strong>連絡の文面</strong><span>承認 ／ 段階ごとの文面の作成</span></li>
+    <li><strong>連絡の送信と確認</strong><span>合否の判断 ／ 送信、未返信の確認の連絡、記録</span></li>
+    <li><strong>途絶えの集計</strong><span>改善の方針の判断 ／ 段階ごとの集計と報告</span></li>
+  </ul>
+</figure>
+
 ## 外注する場合の範囲
 
 候補者への連絡は、外部に任せやすい業務です。日程の案内、確認の連絡、次の選考の案内などは、決まった流れがあれば外部の担当者が担えます。

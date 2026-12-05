@@ -45,6 +45,15 @@ sources:
 
 現支援先での改善、社内の再分担、別の支援先や終了を比較します。どれが早いかは準備・承認、契約変更と引き継ぎの条件によるため、原因名だけで継続又は交代を決めません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約条件の確認と並行して、滞留を記録から整理する</strong><span>目的と契約範囲、職務・条件や期間、実際の応募選考と連絡・承認記録を照合します。</span></li>
+    <li><strong>解約の前に検討できること</strong><span>改善相談を終えてからでないと通知できないという順序ではありません。</span></li>
+    <li><strong>通知・引き継ぎで確認する事項</strong><span>実際の契約と経緯に応じて並行して進めます。</span></li>
+  </ul>
+</figure>
+
 ## 解約の前に検討できること
 
 次は比較する選択肢です。改善相談を終えてからでないと通知できないという順序ではありません。契約の期限・手続きと並行して検討し、対応範囲や条件変更を記録します。

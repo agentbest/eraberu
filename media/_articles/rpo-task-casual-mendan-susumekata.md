@@ -40,6 +40,16 @@ serviceConfirm_caster: "対象の管理環境、日程と連絡・入力の範�
 
 手順の要点は、一が「選考ではない」と決めることから始まることです。ここが曖昧なまま二以降を進めると、出る人が経歴を聞き始め、記録が評価になり、候補者は「選考だった」と感じます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：目的を「選考ではない」と決め、何を話す場かを定める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談で候補者に聞くこと</strong><span>関心と知りたいこと。経歴の深掘りはしない</span></li>
+    <li><strong>面談の記録の使い方</strong><span>候補者の関心の記録。評価には使わない</span></li>
+    <li><strong>面談の相手</strong><span>現場の人。面接官とは分ける</span></li>
+    <li><strong>面談の後</strong><span>応募するかどうかは候補者が決める</span></li>
+  </ul>
+</figure>
+
 ## 手順一：目的を「選考ではない」と決め、何を話す場かを定める
 
 カジュアル面談を、「候補者が会社を知る場」と「会社が候補者を見極める場」のどちらにするかを決めます。前者なら、面談で聞いたことを評価に使わない、面談の相手を面接官にしない、と決めます。後者なら、それは面談ではなく一次面接なので、面接として設計します。

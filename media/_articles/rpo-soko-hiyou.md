@@ -53,6 +53,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜繁閑の波と、人手のまかない方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>直接雇用の常勤スタッフ</strong><span>1年を通じて必要な基本の人数 ／ 採用費と人件費。定着すれば採用の回数が減る</span></li>
+    <li><strong>直接雇用の短時間・期間雇用</strong><span>繁忙期や時間帯ごとの増員 ／ 採用の回数が多くなりやすい</span></li>
+    <li><strong>派遣</strong><span>急な物量の増加、短期間の増員 ／ 時間あたりの費用は高めでも、採用の手間がかからない</span></li>
+  </ul>
+</figure>
+
 ## フォークリフトの運転と資格
 
 倉庫の仕事でよく求められるのが、フォークリフトの運転です。労働安全衛生法第61条は、政令で定める業務について、免許を受けた者や技能講習を修了した者などでなければ、その業務に就かせてはならないと定めています。そして労働安全衛生法施行令第20条は、その業務の一つとして、**最大荷重が一トン以上のフォークリフトの運転（道路上を走行させる運転を除く）**を挙げています。

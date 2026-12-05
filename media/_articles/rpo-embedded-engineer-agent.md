@@ -22,6 +22,16 @@ related: ["rpo-embedded-engineer-casual", "rpo-embedded-engineer-kyujin", "rpo-e
 
 この三つの迷いは、会社が情報を渡せば減らせます。逆に、何も渡さなければ、担当者は経歴書の言葉に頼るしかなく、推薦の的が外れ続けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の前に、隣の層をどこまで受け入れるかを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ層・別の分野</strong><span>受け入れる ／ 分野の違いを前向きに受け止めている</span></li>
+    <li><strong>隣の層・同じ分野</strong><span>受け入れる ／ 担ってほしい層に関心がある</span></li>
+    <li><strong>電気設計・制御から</strong><span>状況による ／ ソフトを書いた経験が業務か個人の開発である</span></li>
+    <li><strong>ウェブ・アプリの開発から</strong><span>今回は見送る、または別の枠で検討 ／ 育てる前提の採用枠がある場合のみ</span></li>
+  </ul>
+</figure>
+
 ## 依頼の前に、隣の層をどこまで受け入れるかを決める
 
 組み込みエンジニアは候補者の数がそもそも限られているため、同じ分野・同じ層の経験者だけを求めると、推薦の数がほとんど集まりません。そこで依頼の前に、隣の層や領域の人をどこまで受け入れるかを社内で決めておきます。下の表は、候補者の経歴ごとに受け入れの方針を整理する例です。

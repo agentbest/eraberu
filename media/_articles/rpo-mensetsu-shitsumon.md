@@ -41,6 +41,15 @@ serviceConfirm_neo: "質問・評価シートだけの依頼可否、社内面�
 
 質問が無いのは、質問の問題ではなく、観点と基準の問題です。観点から作ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>聞くことが無い構造</strong><span>面接で聞くことが無いのは、次の構造で起きます。</span></li>
+    <li><strong>質問の前に決める観点</strong><span>質問の前に、「何を確認するか」を決めます。</span></li>
+    <li><strong>過去の場面を聞く型</strong><span> 「〇〇（観点に関わること）をした場面を、一つ教えてください。</span></li>
+  </ul>
+</figure>
+
 ## 質問の前に決める観点
 
 質問の前に、「何を確認するか」を決めます。

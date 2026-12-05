@@ -22,6 +22,15 @@ related: ["rpo-yousetsu-rpo", "rpo-yousetsu-agent", "rpo-yousetsu-boshuudan", "r
 
 三つ目は、溶接工という言葉の幅の広さです。建築鉄骨の溶接と、薄板の板金の溶接と、配管の溶接では、求められる腕が違います。自社の溶接がどれに当たるかを言葉にしないまま要件を書くと、「溶接全般ができる人」という、実在しにくい人物像になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>溶接工の要件が膨らむ理由</strong><span>溶接工の要件が膨らむ一番の理由は、前任者を基準に要件を書くことです。</span></li>
+    <li><strong>要件を五つに分けて考える</strong><span>要件を考えるときは、まず五つに分けます。</span></li>
+    <li><strong>資格をどう扱うか</strong><span>溶接の資格には、作業に就くための教育と、腕を示すための評価試験があります。</span></li>
+  </ul>
+</figure>
+
 ## 要件を五つに分けて考える
 
 要件を考えるときは、まず五つに分けます。分けることで、それぞれについて「入社した日から要るか」を一つずつ判断できるようになります。

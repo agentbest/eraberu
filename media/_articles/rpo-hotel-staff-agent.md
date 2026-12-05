@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 通年で採用を続ける部門があれば、紹介会社に通年の依頼として伝えておくと、候補者が現れたときに推薦してもらえます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜部門ごとに依頼の書面を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の範囲</strong><span>フロント業務全般 ／ チェックインと会計、予約の確認、館内の案内。宴会の受付は別の部門</span></li>
+    <li><strong>語学</strong><span>英語ができる方 ／ 海外のお客様のチェックインと館内の案内を英語で行う。込み入った苦情は上司が対応</span></li>
+    <li><strong>勤務の形</strong><span>シフト制 ／ 早番と遅番、夜勤があり、夜勤の後は休みが入る。夜勤専任ではない</span></li>
+    <li><strong>経験</strong><span>ホテル経験者歓迎 ／ 規模の大小は問わない。予約や会計のシステムを使った経験があれば早く立ち上がれる</span></li>
+  </ul>
+</figure>
+
 ## 部門ごとに依頼の書面を分ける
 
 「ホテルスタッフ募集」として一つの依頼にまとめると、紹介会社の担当者は、どの部門の経験者を探せばよいか分かりません。部門ごとに依頼の書面を分け、それぞれに仕事の範囲、求める経験、勤務の形を書きます。

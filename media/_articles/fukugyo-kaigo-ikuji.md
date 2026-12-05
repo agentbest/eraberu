@@ -32,6 +32,15 @@ related: ["fukugyo-kadou-jikan", "fukugyo-fukugyo-kinshi", "fukugyo-fukusuu-anke
 
 これらは、業務の種類と契約の形で、多くが避けられます。避けられないものは、依頼側に前提として伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>両立で起きる問題</strong><span>育児や介護をしながらの副業で、起きやすい問題です。</span></li>
+    <li><strong>向く業務と向かない業務</strong><span>育児・介護との両立で、向く業務と向かない業務があります。</span></li>
+    <li><strong>契約の形の選び方</strong><span> 「求人票一件」「面接の設計一式」で、期限を決めて納品。</span></li>
+  </ul>
+</figure>
+
 ## 向く業務と向かない業務
 
 育児・介護との両立で、向く業務と向かない業務があります。

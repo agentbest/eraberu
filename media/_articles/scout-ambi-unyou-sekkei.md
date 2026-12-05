@@ -60,6 +60,16 @@ AMBIの運用は、企業からスカウトを送る仕事に加えて、候補�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜導入前の2週間｜返す仕事の担当と基準を先に決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>導入前の2週間</strong><span>担当・確認頻度・判定基準を文書にする ／ まだ送らない ／ 1週間を超えそうなときの扱い</span></li>
+    <li><strong>1か月目</strong><span>毎日の作業として回す ／ 少数で試す ／ ◎◯△の基準が機能しているか</span></li>
+    <li><strong>2か月目</strong><span>基準を微調整する ／ 通常スカウトとプラチナスカウトを使い分ける ／ 送る相手の優先順位</span></li>
+    <li><strong>3か月目</strong><span>判定までの日数を点検する ／ 反応の差を見て配分を変える ／ 返す／送るの工数配分</span></li>
+  </ul>
+</figure>
+
 ## 1か月目｜「興味あり」への返信を毎日の作業にする
 
 1か月目は、返す仕事を回せる形にすることに集中します。判定の3段階には、ヘルプで候補者向けの定義が示されています。企業側の基準は、この定義から逆算して作るとずれにくくなります。

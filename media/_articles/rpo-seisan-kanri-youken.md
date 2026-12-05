@@ -20,6 +20,15 @@ related: ["rpo-seisan-kanri-boshuudan", "rpo-seisan-kanri-rpo", "rpo-seisan-kanr
 
 もう一つの理由は、前任者を基準にすることです。長く勤めた前任者は、会社の生産方式にも仕組みにも慣れていて、社内の人とも関係ができています。前任者と同じことを入社直後からできる人を探すと、要件は自然と高くなります。高すぎる要件の直し方は[採用要件が高すぎるとき](/media/rpo-youken-takasugi/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>生産管理で要件が膨らみやすい理由</strong><span>生産管理の要件が膨らみやすいのは、関わる人が多く、それぞれが違うものを求めるからです。</span></li>
+    <li><strong>要件を三つに分ける</strong><span>挙がった要件を、入社した日から要るもの、入社後に身につけられるもの、あれば助かるものの三つに分けます。</span></li>
+    <li><strong>必須を絞る手順</strong><span>1. 関わる人（工場の責任者、営業、生産管理の責任者）に、欲しい要件を挙げてもらう</span></li>
+  </ul>
+</figure>
+
 ## 要件を三つに分ける
 
 挙がった要件を、入社した日から要るもの、入社後に身につけられるもの、あれば助かるものの三つに分けます。表は、生産管理でよく挙がる要件を、分け方の一例とともに並べたものです。会社の事情によって分け方は変わるので、理由の列を手がかりに自社で判断してください。

@@ -22,6 +22,15 @@ related: ["rpo-kenchiku-sekkei-casual", "rpo-kenchiku-sekkei-hiyou", "rpo-kenchi
 
 これらは、求人票を渡すだけでは伝わりにくい情報です。紹介会社との打ち合わせや、補足の資料で伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に伝える情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>用途と規模</strong><span>多い用途、規模、新築と改修の割合 ／ 経歴書の用途の欄を読んで候補者を選べる</span></li>
+    <li><strong>関わる段階</strong><span>基本設計、実施設計、監理のどこから関わるか ／ 段階の経験が合う候補者を選べる</span></li>
+    <li><strong>入社後の立場</strong><span>主任の下の担当から始めるのか、案件を任せるのか ／ 経験の水準を年数ではなく立場で読める</span></li>
+  </ul>
+</figure>
+
 ## 先に伝える情報
 
 紹介会社に伝える情報は、資格とソフトより先に、次の三つを伝えます。

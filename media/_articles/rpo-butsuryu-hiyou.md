@@ -50,6 +50,16 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜拠点と時間帯ごとに費用のかかり方を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種・業務</strong><span>ドライバー、倉庫、運行管理等の仕事内容と資格 ／ 同じ工程・件数・期間で比較する</span></li>
+    <li><strong>勤務地</strong><span>拠点、通勤・転居の希望と実際の応募経路 ／ 媒体費・実務費と社内時間を分ける</span></li>
+    <li><strong>時間帯</strong><span>勤務・休日、提示する手当等の条件 ／ 採用活動費と入社後の費用を区別する</span></li>
+    <li><strong>教育・取得支援</strong><span>担当可能業務、教育担当と期間・費用 ／ 採用実務と入社後の支援を別に見積もる</span></li>
+  </ul>
+</figure>
+
 ## 拠点と時間帯ごとに費用のかかり方を分ける
 
 同じ会社でも、職種・資格、勤務地や勤務時間、給与・教育、利用媒体によって応募・選考の状況は異なります。都市部なら集まりやすい、地域だけで費用が何倍になるとは決めず、自社の同条件の実績を確認します。

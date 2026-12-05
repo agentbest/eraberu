@@ -129,6 +129,15 @@ serviceConfirm_marugoto: "面接前の情報・資料準備、社内承認、候
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接官の役割分担</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見る人</strong><span>観点を確認する面接官 ／ 観点ごとの質問と深掘り。記録</span></li>
+    <li><strong>伝える人</strong><span>一緒に働く人、または責任者 ／ 最後の五分で、候補者に合わせて役割と一緒に働く人の話</span></li>
+    <li><strong>進行する人</strong><span>人事か担当者 ／ 流れの説明、時間の管理、候補者の質問の受付、次の段階の案内</span></li>
+  </ul>
+</figure>
+
 ## 面接官の役割分担
 
 一回の面接に複数の面接官が出る場合、役割を分けます。

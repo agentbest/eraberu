@@ -26,6 +26,15 @@ related: ["rpo-hoken-eigyo-agent", "rpo-hoken-eigyo-boshuudan", "rpo-hoken-eigyo
 
 複数の形の募集をしている会社は、募集を分けてから外部に渡します。一つの募集にまとめていると、外部の担当者は候補者の質問にどの形の前提で答えればよいか分からなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜まず「どこの保険営業か」を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>保険会社の営業職員</strong><span>自社商品の提案、担当地域や職域での活動 ／ 給与の変動、知人への営業、目標の決まり方</span></li>
+    <li><strong>乗合代理店の営業</strong><span>複数社の商品の比較・提案、法人や個人の開拓 ／ 見込み客の集め方、報酬の仕組み、扱う商品</span></li>
+    <li><strong>来店型店舗の担当</strong><span>来店客の相談、比較と提案 ／ 来店の集め方、勤務時間と休日、目標の扱い</span></li>
+  </ul>
+</figure>
+
 ## 代行に出すかを決める四つの問い
 
 所属と形が決まったら、次の四つを問います。当てはまるものが多いほど、外部に出す意味は大きいと考えられます。

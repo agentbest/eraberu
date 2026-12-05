@@ -40,6 +40,15 @@ serviceConfirm_caster: "利用媒体と管理環境、準備・調整する範�
 
 現場は合理的に動いています。負担が大きく、見返りが無く、評価にも入らないなら、協力しないのが合理的です。構造を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>協力が得られない構造</strong><span>現場が採用に協力しないのは、次の構造で起きます。</span></li>
+    <li><strong>現場の負担を減らす</strong><span> 十件を回して「見てください」ではなく、人事が三件に絞り、「この三件で、〇〇の経験の深さだけ見てください」と観点を一つに絞って渡します。</span></li>
+    <li><strong>現場に見返りを戻す</strong><span>協力した結果が現場に戻れば、次も協力します。</span></li>
+  </ul>
+</figure>
+
 ## 現場の負担を減らす
 
 最初に変えるのは、協力の負担です。

@@ -39,6 +39,15 @@ serviceConfirm_marugoto: "実務責任者と担当メンバー、対象職種の
 
 **問題になるのは、提案の内容が実務に伝わらないとき**です。商談で聞いた進め方と、実際の運用が違う。この状態は、引き継ぎの仕組みがないと起きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>なぜ分かれるのか</strong><span>提案は、自社の課題を聞いて解決の形を描く仕事です。</span></li>
+    <li><strong>分かれていることで起きうること</strong><span>商談で話した課題の理解や、進め方の方針が実務者に伝わらない。</span></li>
+    <li><strong>引き継ぎの仕組みを確認する</strong><span>提案の内容は、実務の担当者にどう引き継がれますか</span></li>
+  </ul>
+</figure>
+
 ## 分かれていることで起きうること
 
 **提案の内容が引き継がれない**。商談で話した課題の理解や、進め方の方針が実務者に伝わらない。**要件のヒアリングをもう一度やり直すことになります**。

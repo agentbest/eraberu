@@ -29,6 +29,16 @@ related: ["fukugyo-teinen-jinji-hajimekata", "fukugyo-teinen-jinji-teian", "fuku
 
 表の下の行の「手段の経験」を前に出すと、依頼側には古く見えやすくなります。上の行の「判断」と「関わり」の経験を中心に語ると、長い経歴がそのまま強みとして伝わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜長い経歴の棚卸し：時代に左右されないものを選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断の経験</strong><span>採用で迷ったときの見極めの順番、配置で考えること ／ 売る中心。相談役として示す</span></li>
+    <li><strong>人との関わりの経験</strong><span>現場の管理者や社員との話し方、もめごとを大きくしない進め方 ／ 売る中心。若い担当者の育成に生かす</span></li>
+    <li><strong>仕組みを作った経験</strong><span>人事の仕組みを一から作った、制度を改めた ／ 段取りの経験として示す。規程の作成は専門家に</span></li>
+    <li><strong>手段の経験</strong><span>求人の出し方、採用の道具、法令の細部 ／ 最新の情報を確かめてから使う</span></li>
+  </ul>
+</figure>
+
 ## 売れる型：若い人事の「相談相手」と、仕組みの立ち上げ
 
 定年退職した人事の経験が最も生きるのは、若い人事の担当者が一人で迷っている場面です。中小企業やベンチャーでは、人事の経験の浅い人が、採用から労務、評価まで一人で任されていることがあります。その人には、相談できる先輩がいません。長い経験を持つ人が、月に数回の相談の場で判断の順番を示すだけでも、担当者の迷いは小さくなります。

@@ -22,6 +22,16 @@ related: ["rpo-juku-kyujin", "rpo-juku-shinsotsu", "rpo-juku-rpo", "rpo-juku-jir
 
 分けて書くときは、職種ごとの割合の目安を言葉で示します。「授業は週に数コマで、残りは生徒・保護者との面談と教室の運営です」「授業が中心で、運営は教室長が担います」のように、入ってからの一週間の姿が分かるようにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の外の経験が、教室のどこにつながるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>販売・接客</strong><span>保護者からの問い合わせ対応、入塾の相談 ／ 相手の不安を聞き取り、合う提案をする力が生きる</span></li>
+    <li><strong>法人営業・個人営業</strong><span>生徒募集の企画、地域の学校や家庭への案内 ／ 数字を見て打ち手を考える経験が生きる</span></li>
+    <li><strong>店舗の管理</strong><span>講師のシフト管理、教室の数字の管理、人の育成 ／ 少人数の組織を回す経験が生きる</span></li>
+    <li><strong>教員を目指していた人</strong><span>授業、生徒との面談、学習の計画づくり ／ 教える仕事に、運営の視点も加わる</span></li>
+  </ul>
+</figure>
+
 ## 業界の外の経験が、教室のどこにつながるか
 
 運営の仕事には、業界の外の経験が生きる場面が多くあります。どの経験の人を主に呼ぶかを決め、その人に向けて、前の経験がどこにつながるかを示します。

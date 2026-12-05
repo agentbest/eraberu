@@ -22,6 +22,16 @@ related: ["rpo-denki-koujishi-agent", "rpo-denki-koujishi-casual", "rpo-denki-ko
 
 もう一つ分からないのは、関わる人の幅です。施主や元請けの担当者とどのくらい直接やり取りしてきたか、他の業種の職人と工程を調整してきたかは、現場を任せるときに大きな差になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最近の現場を一つ選んで順に聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>段取り</strong><span>その現場で、材料の手配や職人の手配は誰がしましたか ／ 図面から必要なものを拾えるか、段取りを組んだ経験があるか</span></li>
+    <li><strong>施工</strong><span>図面どおりに進まなかったところはありましたか。どうしましたか ／ 現場で判断した経験と、誰に相談したか</span></li>
+    <li><strong>他の業種との調整</strong><span>設備や内装の職人と、作業の順番でぶつかったことはありますか ／ 工程を調整した経験と、その伝え方</span></li>
+    <li><strong>検査と引き渡し</strong><span>試験や検査は誰が行い、記録はどう残しましたか ／ 検査の手順を理解しているか、書類を扱った経験</span></li>
+  </ul>
+</figure>
+
 ## 最近の現場を一つ選んで順に聞く
 
 経験を確かめるには、最近担当した現場を一つ選んでもらい、その現場について順番に聞く方法が向いています。「どんな工事をしてきましたか」と広く聞くと、経歴書を読み上げるような答えになりがちです。一つの現場に絞ると、その人がどこまで自分で決めていたかが見えてきます。

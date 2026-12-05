@@ -20,6 +20,15 @@ related: ["rpo-shoudaku-go-jitai", "rpo-annai-mail", "rpo-baitai-katayori", "rpo
 
 直近の採用で、承諾の日から入社日が決まるまでにかかった日数を並べてみると、決まらない期間がどの程度か、特定の職種や層に偏っているかが分かります。管理職や専門職のように引き継ぎに時間がかかる人で長くなっているなら、候補者の事情が中心かもしれません。どの層でも長いなら、会社の側の決め方に原因がある可能性があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：三つの事情</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者の退職の事情</strong><span>退職を伝えられていない、引き継ぎの終わりが見えない、引き留めにあっている ／ 退職の話がどこまで進んでいるか、困っていることは何か</span></li>
+    <li><strong>会社の受け入れの事情</strong><span>配属先が決まっていない、受け入れの準備が整わない、入社日を月初に限っている ／ 会社の側で入社日を決める条件が整っているか</span></li>
+    <li><strong>双方の希望のずれ</strong><span>会社は早い入社を、候補者は有給休暇の消化や休養を望んでいる ／ 双方の希望を確かめ、合わせられる幅があるか</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：三つの事情
 
 入社日が決まらない原因は、次の三つに分けて考えます。

@@ -22,6 +22,15 @@ related: ["rpo-kagaku-rpo", "rpo-kagaku-jirei", "rpo-kagaku-boshuudan", "rpo-kag
 
 数字が取れていなければ、直近の応募者や退職者を一人ずつ振り返り、どこで止まったか、本人が何を伝えたかを書き出します。推測と本人の言葉は分けて記録します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：五つの問いを順に確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究所</strong><span>一つ目と三つ目（分野の言葉、スカウトの対象） ／ 応募者の分野、スカウトの返信、書類の通過の理由</span></li>
+    <li><strong>工場</strong><span>四つ目（交代勤務・保安・所在地の説明） ／ 辞退と退職の時期、本人が伝えた理由</span></li>
+    <li><strong>本社の営業部門</strong><span>二つ目（経験の組み合わせが広すぎる） ／ 必須条件に当てはまる応募者の数、書類で落とした理由</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：五つの問いを順に確かめる
 
 拠点ごとの症状が分かったら、次の五つの問いを上から順に確かめます。上の問いに問題があると、下の問いをいくら直しても効果が見えにくいためです。

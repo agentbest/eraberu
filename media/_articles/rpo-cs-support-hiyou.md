@@ -68,6 +68,15 @@ serviceCheckedAt: "2026-11-14"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜顧客対応業務の外注と比較する場合</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社で運営</strong><span>採用費、人件費と教育、設備・ツール、管理と代替</span></li>
+    <li><strong>顧客対応を委託</strong><span>初期移行と実務、追加・最低料金、社内管理と品質確認</span></li>
+    <li><strong>組み合わせ</strong><span>両者の費用、連携・二重作業とエスカレーション</span></li>
+  </ul>
+</figure>
+
 ## 顧客対応業務の外注と比較する場合
 
 採用代行は採用実務を補う契約で、顧客の問い合わせ処理を引き受ける契約とは異なります。人を雇用して運営する方法、業務委託や両者の組み合わせを比較するなら、同じ業務範囲と期間、対応時間と品質、需要変動への条件をそろえます。

@@ -58,6 +58,14 @@ serviceConfirm_caster: "現行の媒体対応と要件整理の範囲、現場�
 | レコメンドの顔ぶれが合わない | 求人票の語が古いままではないか | 求人票のキーワード |
 | 広げても尽きた | 新規の流入をどう待つか | 送る間隔と媒体の組み合わせ |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出発点：検索とAIレコメンド、二つの入口の違いを知る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社の検索</strong><span>企業が当てる検索条件 ／ 検索条件の変更 ／ 週次で回せる</span></li>
+    <li><strong>AIレコメンド</strong><span>求人票のキーワード、送信の履歴、求職者側の情報 ／ 求人票の語の見直し ／ 運営との往復があるので月次</span></li>
+  </ul>
+</figure>
+
 ## ヒットが多すぎるときは、必須と優先を分け直す
 
 ヒットが多い状態は、一見よい知らせに見えます。ただしこの媒体では、スカウト通数・求人掲載数ともに制限はないとされる一方で、送信後は面談もしくは採用面接を実施する必要があります。返信が入った分だけ面談の負荷がかかるので、条件設計の基準は「何人に送れるか」ではなく、返信が入ったときに会える人かどうかになります。この考え方の詳細は[リクルートダイレクトスカウトのスカウト運用設計](/media/scout-recruit-direct-scout-unyou-sekkei/)に書いています。

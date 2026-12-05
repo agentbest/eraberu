@@ -22,6 +22,14 @@ related: ["rpo-nenshu-sagaru", "rpo-nyushabi-kimaranai", "rpo-offer-setsumei", "
 
 承諾の直後の辞退が多い場合は、承諾の時点で迷いが残っていた可能性が高くなります。入社の直前の辞退が多い場合は、承諾から入社までの間に何かが起きている可能性が高くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：迷いが残っていたか、変化が起きたか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>承諾の時点で残っていた迷い</strong><span>他社の選考の結果待ち、現職の引き留めへの迷い、家族の反対、条件への小さな不満 ／ 承諾の前に、迷いや他社の状況を聞いていたか</span></li>
+    <li><strong>承諾から入社までの間の変化</strong><span>現職の強い引き留め、他社からの好条件の提示、入社後の不安の高まり ／ 承諾から入社までの間に、会社からの連絡があったか</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：迷いが残っていたか、変化が起きたか
 
 承諾後の辞退の原因を、次の二つに分けて考えます。

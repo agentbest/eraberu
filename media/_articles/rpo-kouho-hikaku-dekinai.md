@@ -20,6 +20,16 @@ related: ["rpo-keieisha-hyouka-gyakuten", "rpo-kijun-shiranai", "rpo-annai-mail"
 
 直近の選考について、最終面接から合否の連絡までにかかった日数と、その間に辞退した候補者がいたかを確かめます。先送りした理由が「他の候補者と比べたい」だった件がどれだけあるかも見ます。あわせて、先月の候補者の評価が記録としてどれだけ残っているかを確かめます。記録が「良かった」「悪くない」といった一言しかなければ、時期の違う候補者を比べられないのは当然です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ比べられないのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>評価の記録が残っていない</strong><span>面接官の記憶に頼り、時間がたつと印象しか残らない ／ 観点ごとの評価と根拠の事実を記録する</span></li>
+    <li><strong>観点が回ごと・面接官ごとに違う</strong><span>先月の候補者と今月の候補者を、違う観点で見ている ／ 観点と評価の段階をそろえる</span></li>
+    <li><strong>合格の線が決まっていない</strong><span>「もっと良い人がいるかも」と考え、判断できない ／ 採る基準を先に決める</span></li>
+    <li><strong>決める期限が無い</strong><span>比べるために待つことが許され、先送りが続く ／ 最終面接から決めるまでの期限を決める</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ比べられないのか
 
 比べられない理由は、評価の記録の問題と、判断の決め方の問題に分かれます。

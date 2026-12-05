@@ -86,6 +86,16 @@ serviceCheckedAt: "2026-11-09"
 
 内定後も、本人の意思と確認できた事情、手続きや予定に合わせて連絡方法・頻度を合意します。現職の引き止めや他社内定、案件の区切りがあるとは推定せず、月一回の連絡を全員へ固定しません。不要な接触や再送を止める条件と担当も決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜委託する工程と費用・情報管理を確認する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>対象・文案</strong><span>条件案と経歴確認、文案作成 ／ 職務の接点と事実確認、送信承認</span></li>
+    <li><strong>送信・返信</strong><span>送信と記録、承認済み案内 ／ 媒体権限と停止、例外回答の戻し先</span></li>
+    <li><strong>面談・選考</strong><span>日程と資料、記録 ／ 専門対応の可否、方法と採否の承認</span></li>
+    <li><strong>報告・改善</strong><span>人数通数と集計、変更案 ／ 対象定義と条件差、品質と費用</span></li>
+  </ul>
+</figure>
+
 ## 委託する工程と費用・情報管理を確認する
 
 | 工程 | 相談する実務の例 | 社内で確認すること |

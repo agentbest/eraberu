@@ -20,6 +20,15 @@ related: ["rpo-seizou-operator-kyujin", "rpo-seizou-operator-agent", "rpo-seizou
 
 カジュアル面談は、こうした人の受け皿になります。面接のように選ばれる場ではなく、職場を知る場として用意すると、応募をためらっていた人も気軽に足を運べます。職場を見て、働く人と話してから応募した人は、働き方を理解したうえで応募しているため、入社後の食い違いも起きにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの形を使い分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>電話・オンラインの短い面談</strong><span>まず手軽に話を聞きたい人、いまの仕事が忙しい人 ／ 仕事の中身と勤務の時間帯を短く伝える資料</span></li>
+    <li><strong>見学つきの面談</strong><span>未経験で工場の様子を知りたい人 ／ 見学の経路、案内する人、話してくれる働き手</span></li>
+    <li><strong>少人数の説明会</strong><span>一人では気が引ける人、比べたい人 ／ 説明の資料、見学の段取り、日時の告知</span></li>
+  </ul>
+</figure>
+
 ## 三つの形を使い分ける
 
 製造オペレーターのカジュアル面談には、いくつかの形があります。それぞれ向く人が違うため、使い分けます。

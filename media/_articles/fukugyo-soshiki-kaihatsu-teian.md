@@ -20,6 +20,15 @@ related: ["fukugyo-soshiki-kaihatsu-fukugyo", "fukugyo-soshiki-kaihatsu-hajimeka
 
 一つ目の不安は、専門の言葉が多いほど大きくなります。二つ目の不安は、対話の場や研修の回数が多い提案ほど大きくなります。三つ目の不安は、提案に社員の声の扱いが書かれていないと大きくなります。組織開発の提案は、この三つの不安に順に答える形で書くと、読み手に届きやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主は組織開発の提案をどう読むか</strong><span>組織開発の提案を受け取った経営者が気にすることは、主に三つです。</span></li>
+    <li><strong>専門の言葉を、依頼主の職場の場面に置き換える</strong><span>一つ目の不安に答えるには、専門の言葉を、依頼主の職場で起きている場面に置き換えます。</span></li>
+    <li><strong>段階で区切り、一段ごとに判断できる形にする</strong><span>二つ目の不安、社員の時間をどれだけ使うかに答えるには、提案を段階で区切ります。</span></li>
+  </ul>
+</figure>
+
 ## 専門の言葉を、依頼主の職場の場面に置き換える
 
 一つ目の不安に答えるには、専門の言葉を、依頼主の職場で起きている場面に置き換えます。下の表は、組織開発でよく使う言葉と、提案に書く場面の例です。場面は、打ち合わせで依頼主から聞いた話をもとに書きます。

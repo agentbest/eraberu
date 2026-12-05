@@ -47,6 +47,16 @@ SNSは、開設は一日でできますが、続けるには設計が要りま�
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜媒体は一つだけ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ターゲット像の「情報の取り方」</strong><span>その層が、どの媒体で採用の情報を見ているか。依頼側の直近の応募者に「どこで知ったか」を聞いた記録があればそれ</span></li>
+    <li><strong>一つに絞る</strong><span>複数を同時に始めると、材料が分散し、全部が薄くなる</span></li>
+    <li><strong>依頼側の既存のアカウント</strong><span>会社の公式があれば、採用の投稿をそこに載せる案も。別に作るかは依頼側の判断</span></li>
+    <li><strong>媒体の仕様と規約</strong><span>変わる。投稿の形式、企業アカウントの条件は、媒体の規約を依頼側が確認</span></li>
+  </ul>
+</figure>
+
 ## 媒体は一つだけ
 
 | 決め方 | 考え方 |

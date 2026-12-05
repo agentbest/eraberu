@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 三つ目は、最初の仕事の選び方です。大きすぎる仕事を任されると、全体を理解する前に判断を迫られます。小さすぎる仕事ばかりだと、本人の経験が生かされず、意欲が下がります。最初の仕事の大きさは、採用の段階から考えておく必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事の型に合わせて、最初の仕事を一つ決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>移行</strong><span>移行が済んだシステムの運用の手順を見直す ／ いきなり主要なシステムの移行の設計を一人で担わせる</span></li>
+    <li><strong>新しい基盤づくり</strong><span>検証用の環境を、決まりに沿ってコードで作る ／ 方針が決まる前の構成を一人で決めさせる</span></li>
+    <li><strong>運用の改善</strong><span>費用の内訳を調べ、使われていない仕組みを洗い出す ／ 説明なしに当番に入れる</span></li>
+  </ul>
+</figure>
+
 ## 仕事の型に合わせて、最初の仕事を一つ決める
 
 最初の仕事は、自社の仕事の型と、本人の経験に合わせて決めます。仕事の型ごとに、最初に任せやすい仕事と、避けたい任せ方を整理すると次のとおりです。

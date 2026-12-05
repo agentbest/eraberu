@@ -43,6 +43,16 @@ related: ["rpo-boueki-jimu-agent", "rpo-boueki-jimu-casual", "rpo-boueki-jimu-ky
 
 書き直すときは、英語を使う場面と頻度を書きます。「取引先とのやり取りは英語のメールが中心で、定型の表現が多い。電話や会議は月に数回で、先輩が同席する」のように書くと、候補者は自分にできるかを判断しやすくなります。英語の資格の点数を書く場合は、目安であることを添え、点数がなくても実務でメールを書いてきた人を歓迎することを書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す三番目：経験者以外の入口を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業事務・受発注の担当</strong><span>受注から出荷までの流れ、取引先との連絡 ／ 輸出入の書類と手続き</span></li>
+    <li><strong>物流会社の事務・倉庫の事務</strong><span>出荷や輸送の手配、物流の用語 ／ 取引条件と海外とのやり取り</span></li>
+    <li><strong>英語を使う一般事務</strong><span>英語のメールや書類の読み書き ／ 取引の流れと書類の種類</span></li>
+    <li><strong>派遣で貿易事務を経験した人</strong><span>書類作成などの実務の一部 ／ 担当範囲の広がりと判断の部分</span></li>
+  </ul>
+</figure>
+
 ## 見直す三番目：経験者以外の入口を決める
 
 経験者だけで応募が足りないときは、経験者以外のどの入口を対象にするかを決めます。入口によって、貿易事務に活かせる経験と、入社後に覚えることが違います。

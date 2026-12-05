@@ -42,6 +42,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 これらは月々の運用とは性質が違います。時間がまとまってかかり、しかも一度きりです。**この工数を初期費用として分けるか、月額に薄く乗せるか**が、会社ごとの設計の違いになります。どちらが良いという話ではありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>初期費用は何の対価か</strong><span>採用代行は、契約した翌日から通常運転になるわけではありません。</span></li>
+    <li><strong>初期費用が無料のとき、何が起きているか</strong><span>初期費用がゼロと書かれている見積もりを見たら、立ち上げ工数がどこに行っているかを考えます。</span></li>
+    <li><strong>払う価値があるかの見分け方</strong><span>初期費用に価値があるかどうかは、成果物が自社に残るかで判断できます。</span></li>
+  </ul>
+</figure>
+
 ## 初期費用が無料のとき、何が起きているか
 
 初期費用がゼロと書かれている見積もりを見たら、立ち上げ工数がどこに行っているかを考えます。可能性は三つです。

@@ -47,6 +47,16 @@ Liigaの運用代行を検討するとき、最初に確かめるのは代行会
 
 答えを聞いてから、代行会社の提案で重なる項目を外します。重なりを外した結果、代行費の対象が絞られることもあります。契約の条項として範囲を書く形は[スカウト代行として任せられる範囲](/media/scout-liiga-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜重ならない仕事はどこか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>絞り込み条件の設計</strong><span>専門的な職種・業種での抽出条件を作り、入れ替える ／ 条件セットの数と入れ替えの頻度</span></li>
+    <li><strong>文面の量産と入れ替え</strong><span>件名と一行目のパターンを走らせる ／ 走らせている本数と入れ替えの間隔</span></li>
+    <li><strong>返信の一次対応</strong><span>返信への返事、日程の提示 ／ 返信から提示までの時間</span></li>
+    <li><strong>レポートの読み込み</strong><span>開封率の集計を読み、文面と送付タイミングを直す ／ 読む間隔（二週間か月次か）</span></li>
+  </ul>
+</figure>
+
 ## 重ならない仕事はどこか
 
 媒体側の支援を外したあとに残るのは、日々の判断と手数が混ざった作業です。次の表は、残る四つの作業と、量の測り方を並べたものです。

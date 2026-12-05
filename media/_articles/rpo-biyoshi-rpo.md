@@ -40,6 +40,15 @@ serviceCheckedAt: "2026-11-09"
 
 これらを基に、必要な実務と社内の承認・判断、委託先の対応条件を整理します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>サロン側で整理する職務・条件と体制</strong><span>募集する役割と具体的な業務、必要な資格・技能、入社後に教育できる内容を整理します。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>線の要点は、「スタイリストかアシスタントかとサロンのスタイル、歩合と指名と練習の方針、教育とデビューまでの方針、雇用の形が、募集の前に社内で決まっているか」です。</span></li>
+    <li><strong>代行に出す前に社内で確認すること</strong><span>代行に出す前に、五つを社内で確認します。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 外部に相談する内容 | サロン側で決めること |

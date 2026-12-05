@@ -37,6 +37,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜この仕事の成果物は「経路別の採用単価表」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>全体の採用単価</strong><span>期間中の採用費用の合計 ÷ 採用人数 ／ 前の期間と比べる、予算を立てる</span></li>
+    <li><strong>経路別の採用単価</strong><span>求人広告・人材紹介・スカウト・紹介などの経路ごと ／ 経路の配分を見直す</span></li>
+    <li><strong>職種別の採用単価</strong><span>職種ごとの費用と人数 ／ 採りにくい職種に予算を寄せる</span></li>
+    <li><strong>前提と注意書き</strong><span>期間、費用に入れたもの・入れなかったもの ／ 数字を誤って読まないようにする</span></li>
+  </ul>
+</figure>
+
 ## 手順1：費用を外部費用と内部費用に分けて集める
 
 最初に、採用にかかった費用を集めます。費用は、社外に払ったお金（外部費用）と、社内の人が使った時間などのお金（内部費用）に分けて集めてください。

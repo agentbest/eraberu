@@ -36,6 +36,15 @@ serviceConfirm_caster: "担当する役割と稼働の内訳、範囲外の業�
 
 **経歴の提示だけで、稼働管理の品質まで判断することはできません**。「契約後に決めます」が続くなら、契約後も個別交渉が続くと考えておくほうが実態に近くなります。扱いは[担当者を指名できるか](/media/rpo-tantousha-shimei/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一.誰が担当するか</strong><span>採用の実務は、媒体の癖を知っているか、現場と話がつくか、候補者の返信に何を返すかといった個人の手つきに寄ります。</span></li>
+    <li><strong>二.範囲を変えられるか</strong><span>職種が増える、募集が止まる、社内に担当者が入る。</span></li>
+    <li><strong>三.稼働が見えるか</strong><span>何が行われているかが見えないと、判断も改善もできません。</span></li>
+  </ul>
+</figure>
+
 ## 二.範囲を変えられるか
 
 採用は状況が変わります。職種が増える、募集が止まる、社内に担当者が入る。**契約の途中で範囲や稼働量を変えられるかどうかが、実務では効きます**。

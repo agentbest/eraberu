@@ -41,6 +41,15 @@ serviceConfirm_neo: "質問・評価シートだけの依頼可否、社内面�
 
 入らない理由の大半は、「大きく見えている」ことです。小さくすれば、入ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>構造化面接が入らない理由</strong><span>「入れたい」のに入らないのは、次の理由です。</span></li>
+    <li><strong>最小の構造化の三つ</strong><span> 見る観点を三〜四つに絞り、観点ごとに質問を二〜三個。</span></li>
+    <li><strong>一枚の作り方</strong><span>役割の記述から、観点を三〜四つ取る。</span></li>
+  </ul>
+</figure>
+
 ## 最小の構造化の三つ
 
 構造化面接の最小の形は、三つです。

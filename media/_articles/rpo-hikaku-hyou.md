@@ -70,6 +70,15 @@ serviceConfirm_helpyou: "対象作業と手順、最低利用時間・期間、�
 
 **この構成にすると、金額の差がどこから来ているかが見えます**。範囲が狭いのか、稼働が少ないのか、掛け持ちが多いのか。差の分解は[同じ条件で見積もりに差が出る理由](/media/rpo-mitsumori-sa/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>表の行に置くもの</strong><span>比較表の行には、次の項目を置きます。</span></li>
+    <li><strong>単位をそろえる計算</strong><span>書かれている数字のままでは並びません。</span></li>
+    <li><strong>そろわない項目の扱い</strong><span>すべてが同じ条件になるとは限りません。</span></li>
+  </ul>
+</figure>
+
 ## 単位をそろえる計算
 
 書かれている数字のままでは並びません。次を計算し直します。

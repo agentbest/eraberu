@@ -29,6 +29,16 @@ related: ["rpo-task-agent-kaitaku-daikou", "rpo-task-agent-kaitaku-susumekata", 
 
 表の上から下へ進むにつれて、失敗の原因は開拓の作業そのものから離れ、社内の受け入れ体制に移っていきます。開拓を外注しても推薦が増えない場合、原因は表の下のほうにあることが多いものです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜開拓の失敗は、契約の後に表れる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種や地域に合わない紹介会社と契約する</strong><span>契約の直後から推薦が来ない ／ 紹介会社が得意とする職種と候補者層</span></li>
+    <li><strong>求人の説明が伝わっていない</strong><span>最初の推薦が要件から外れる ／ 求人票以外に渡した情報、説明の場の有無</span></li>
+    <li><strong>推薦への返答が遅い・理由がない</strong><span>数件の推薦の後で途絶える ／ 書類の判断までの日数、見送りの理由の伝え方</span></li>
+    <li><strong>担当者との関係が続かない</strong><span>数か月たって推薦が減る ／ 定期的な情報の共有、求人の更新の連絡</span></li>
+  </ul>
+</figure>
+
 ## 合わない紹介会社と契約する失敗
 
 開拓の最初の失敗は、相手を選ばずに契約を広げることです。紹介会社には、得意な職種、業界、地域、年代があります。エンジニアの採用を進めたいのに、営業職の紹介が中心の会社と契約しても、推薦はなかなか来ません。

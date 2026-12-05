@@ -29,6 +29,15 @@ related: ["fukugyo-choka-kadou", "fukugyo-honmyo", "fukugyo-jouken-suriawase", "
 
 どちらにも利点と弱点があります。「最初は短く、合えば長く」が、両方の利点を取る形です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>期間の長さで、何が変わるか</strong><span>「最初は短く、合えば長く」が、両方の利点を取る形です。</span></li>
+    <li><strong>業務の種類ごとの期間の考え方</strong><span>業務の種類によって、合う期間が違います。</span></li>
+    <li><strong>最初の契約は三か月で始める理由</strong><span>最初の契約を三か月にするのは、次の理由です。</span></li>
+  </ul>
+</figure>
+
 ## 業務の種類ごとの期間の考え方
 
 業務の種類によって、合う期間が違います。

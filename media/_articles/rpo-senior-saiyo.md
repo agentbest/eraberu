@@ -44,6 +44,15 @@ serviceCheckedAt: "2026-11-09"
 
 採用や入社後の不一致を、役割の不足という一つの原因で説明しません。職務・処遇と本人の希望、選考時の説明、配属後の支援や評価を分けて記録し、確認できた工程を見直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>シニア採用で起きていること</strong><span>シニア人材の採用を考える会社では、次のことが起きています。</span></li>
+    <li><strong>シニアに任せる役割の見つけ方</strong><span>必要な仕事から確認すべき経験・能力を整理します。</span></li>
+    <li><strong>見極めの観点</strong><span>経験の長い人を、何で見極めるかです。</span></li>
+  </ul>
+</figure>
+
 ## シニアに任せる役割の見つけ方
 
 必要な仕事から確認すべき経験・能力を整理します。次の項目を年齢の高い人だけが持つ能力とは扱わず、候補者ごとの実績と担当範囲、今回の仕事に使えるかを確認します。

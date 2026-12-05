@@ -42,6 +42,16 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜当日の流れは、候補者の質問から始める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>データ基盤はどんな作りか</strong><span>配属先のデータエンジニア ／ 見取り図</span></li>
+    <li><strong>依頼はどこから来て、誰が優先順位を決めるか</strong><span>配属先の責任者 ／ 依頼の受け方の説明</span></li>
+    <li><strong>処理が失敗したときは誰が対応するか</strong><span>配属先のデータエンジニア ／ 対応の体制の説明</span></li>
+    <li><strong>道具や設計をどこまで自分で決められるか</strong><span>配属先の責任者 ／ 最近決めたことの例</span></li>
+  </ul>
+</figure>
+
 ## 当日の流れは、候補者の質問から始める
 
 当日は、短い自己紹介の後、候補者に「今日聞きたいこと」を先に挙げてもらいます。質問を先に聞いておけば、時間内に答えるべきことが分かり、会社の説明に時間を使いすぎることがなくなります。よく出る質問と、答える人、用意しておく材料を整理すると次のとおりです。

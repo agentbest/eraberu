@@ -22,6 +22,15 @@ related: ["scout-cloud-engineer-bunmen", "scout-cloud-engineer-kensaku", "scout-
 
 二つ目は、候補者が返信や日程調整のやりとりの中で書いたことです。「移行の経験を生かしたい」「当番の頻度が気になる」といった一言は、面談で触れるべき話題の手がかりです。三つ目は、面談で候補者が話したことです。選考を判断する人がこれを知らないと、面談で盛り上がった話が判断に生かされません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜場面ごとに、引き継ぐ情報を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信を受けたとき</strong><span>送ったスカウトの文面、候補者の経歴の要点 ／ 返信に対応する人</span></li>
+    <li><strong>面談の前</strong><span>スカウトの文面、返信とやりとりで候補者が書いたこと ／ 面談に出る人</span></li>
+    <li><strong>面談の後</strong><span>候補者の関心、聞かれた質問、答えられなかった質問 ／ 選考を判断する人</span></li>
+  </ul>
+</figure>
+
 ## 場面ごとに、引き継ぐ情報を決める
 
 担当者が替わる場面ごとに、何を引き継ぐかを決めておきます。決めておけば、担当者が忙しくても、最低限の情報は渡ります。場面ごとに引き継ぐ情報と、受け取る人を整理すると次のとおりです。

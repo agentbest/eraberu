@@ -22,6 +22,15 @@ related: ["rpo-seisan-kanri-boshuudan", "rpo-seisan-kanri-youken", "rpo-seisan-k
 
 候補者の側も、この違いをよく知っています。経験者ほど「どの方式の生産管理か」「誰との板挟みになるか」を確かめようとします。外部の担当者がこの問いに答えられないと、候補者は会社への関心を失います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>生産管理の採用が外部に任せにくい理由</strong><span>生産管理の採用が外部に任せにくいのは、仕事の中身が会社の生産の仕組みと深く結びついているからです。</span></li>
+    <li><strong>工程を三つに分けて考える</strong><span>採用の工程を、外に出しやすいもの、社内と一緒に進めるもの、社内に残すものの三つに分けます。</span></li>
+    <li><strong>代行に渡す前に作る「仕事の一枚」</strong><span>代行に渡す説明は、次の項目を一枚にまとめると使いやすくなります。</span></li>
+  </ul>
+</figure>
+
 ## 工程を三つに分けて考える
 
 採用の工程を、外に出しやすいもの、社内と一緒に進めるもの、社内に残すものの三つに分けます。表にしたのは、工程ごとに外部が担える範囲と、社内が持つ判断の両方を見比べるためです。

@@ -27,6 +27,15 @@ related: ["rpo-juku-koushi-kyujin", "rpo-juku-koushi-agent", "rpo-juku-koushi-ca
 
 それぞれの工程で、何を確かめ、どう直すかを順に見ていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見直す順番を先に決めておく理由</strong><span>母集団づくりの工程は、前の工程の結果が次の工程に引き継がれます。</span></li>
+    <li><strong>一番目：募集の中身を教室・科目・時間帯まで絞る</strong><span>「講師募集（全科目）」のような募集は、多くの候補者に向けているようでいて、誰にも向いていない募集になりがちです。</span></li>
+    <li><strong>二番目：原稿に候補者が比べる情報を書く</strong><span>募集の中身が決まったら、原稿を確かめます。</span></li>
+  </ul>
+</figure>
+
 ## 一番目：募集の中身を教室・科目・時間帯まで絞る
 
 「講師募集（全科目）」のような募集は、多くの候補者に向けているようでいて、誰にも向いていない募集になりがちです。候補者は、自分が担当できる科目と、通える曜日と時間帯で塾を選んでいます。募集の中身がそこまで決まっていないと、原稿にも書けません。

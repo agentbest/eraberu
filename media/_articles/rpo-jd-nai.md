@@ -41,6 +41,15 @@ serviceConfirm_marugoto: "現場への聞き取り、求人と選考の準備、
 
 役割の記述は、採用だけでなく、評価と育成と組織の土台です。無いと、全部がその場の感覚になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ジョブディスクリプションが無い会社で起きていること</strong><span>役割の記述が無い会社では、次のことが起きています。</span></li>
+    <li><strong>最初の一枚に書く六項目</strong><span>完璧な文書ではなく、一枚に六項目を書きます。</span></li>
+    <li><strong>書く手順</strong><span>人事や経営者が想像で書かず、現場の責任者の言葉で書きます。</span></li>
+  </ul>
+</figure>
+
 ## 最初の一枚に書く六項目
 
 完璧な文書ではなく、一枚に六項目を書きます。

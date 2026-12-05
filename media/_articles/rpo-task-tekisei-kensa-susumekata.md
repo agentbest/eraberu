@@ -40,6 +40,15 @@ serviceConfirm_manpower: "対象の検査・ATS、案内と未受検者対応、
 
 手順の要点は、検査を選ぶ工程が一から三の後にあることです。多くの会社は検査を先に選び、使い方を後から考えています。目的と段階と使い方が決まってから選ぶと、選ぶ基準が明確になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：何のために使うかを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接で見えにくい傾向を参考にする</strong><span>一次面接の前 ／ 参考。面接官に確かめる点を渡す</span></li>
+    <li><strong>応募が多いので面接に進む人を絞る</strong><span>書類の後 ／ 足切り。基準を決める</span></li>
+    <li><strong>入社後に続かない人の傾向を知る</strong><span>最終の前か内定後 ／ 参考。配属や受け入れの材料</span></li>
+  </ul>
+</figure>
+
 ## 手順一：何のために使うかを決める
 
 適性検査を入れる目的を、一つに決めます。「面接で見えにくい傾向を、面接の参考にする」「応募が多いので、能力の基準で面接に進む人を絞る」「入社後に続かない人の傾向を、事前に知る」のどれか。目的が違えば、置く段階も使い方も違います。

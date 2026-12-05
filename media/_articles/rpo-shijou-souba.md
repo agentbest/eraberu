@@ -48,6 +48,14 @@ serviceConfirm_bsearch: "対象職種・地域と媒体、提案の情報源、�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜公的統計で分かること・分からないこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>賃金構造基本統計調査</strong><span>主要産業に雇用される労働者の賃金の実態を、雇用形態、就業形態、職種、性、年齢、学歴、勤続年数、経験年数別等に明らかにするもの ／ すでに雇われている人の賃金。採用時に提示する年収とは違う</span></li>
+    <li><strong>一般職業紹介状況（職業安定業務統計）</strong><span>公共職業安定所における求人、求職、就職の状況（新規学卒者を除く）を取りまとめ、求人倍率等の指標を作成するもの ／ ハローワークを通じた求人・求職の状況。民間の媒体や紹介会社の動きは含まれない</span></li>
+  </ul>
+</figure>
+
 ## 公的統計で分かること・分からないこと
 
 年収の水準と採りやすさについては、厚生労働省の統計が手がかりになります。それぞれが何を表しているかを、統計の説明に沿って整理します。

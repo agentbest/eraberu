@@ -43,6 +43,15 @@ serviceConfirm_leggenda: "設計・分析のテーマ、助言のみの依頼可
 
 そして、**自社の関与はフル代行でもゼロにはなりません**。合否の判断、面接、条件の提示は自社が持ちます。ここは形にかかわらず変わりません。切り分けは[採用代行とは](/media/rpo-toha/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの形</strong><span>この三つは、費用の大小ではなく「実行を誰がやるか」で分かれています。</span></li>
+    <li><strong>フル代行が向く状況</strong><span>要件の整理、媒体の選定と運用、スカウト、応募者対応、日程調整、書類の一次仕分け、レポート。</span></li>
+    <li><strong>部分代行が向く状況</strong><span>スカウトの送信だけ、日程調整だけ、応募者対応だけ。</span></li>
+  </ul>
+</figure>
+
 ## フル代行が向く状況
 
 **採用の工程を広く任せる形**です。要件の整理、媒体の選定と運用、スカウト、応募者対応、日程調整、書類の一次仕分け、レポート。

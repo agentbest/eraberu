@@ -21,6 +21,16 @@ serviceProfile: "team"
 
 求人票に「休日：シフト制」「勤務時間：店舗による」としか書かれていないと、紹介会社の担当者は候補者の質問に答えられません。答えられない求人は、後回しになります。推薦が少ないときは、紹介会社の探し方よりも、渡している情報が足りていないことを先に疑います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜休日と勤務時間を「仕組み」で伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>休日</strong><span>月ごとに希望を出して決まるのか、連休を取れる仕組みがあるか、店長と休みが重ならないようにする決まり</span></li>
+    <li><strong>勤務時間</strong><span>開店前と閉店後の作業の担当の分け方、早番と遅番の組み方、休憩の取り方</span></li>
+    <li><strong>繁忙期</strong><span>繁忙期の時期と、その間の人の増やし方、繁忙期の後の休みの取り方</span></li>
+    <li><strong>店舗間の異動</strong><span>異動の有無と範囲、本人の希望をどう聞くか</span></li>
+  </ul>
+</figure>
+
 ## 休日と勤務時間を「仕組み」で伝える
 
 働き方を伝えるときは、実態を言葉で示すとともに、どういう仕組みで決まっているかを伝えます。仕組みが分かれば、紹介会社の担当者は候補者の質問に具体的に答えられます。

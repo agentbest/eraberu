@@ -27,6 +27,16 @@ related: ["rpo-task-ichiji-mensetsu-hikitsugi", "rpo-task-ichiji-mensetsu-daikou
 | 接し方 | 候補者が「圧迫的だった」「一方的だった」と感じる | 一次面接で候補者に何を持ち帰ってほしいか |
 | 速さ | 結果の連絡が遅れ、候補者が他社を選ぶ | 判断の期限と、判断する人 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの失敗の手前にあるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>評価</strong><span>印象で判断し、二次面接で要件に届かないと分かる ／ 一次面接で確かめる観点</span></li>
+    <li><strong>記録</strong><span>「良い」「普通」だけが残り、二次面接で同じ質問をする ／ 記録に残す項目と書き方</span></li>
+    <li><strong>接し方</strong><span>候補者が「圧迫的だった」「一方的だった」と感じる ／ 一次面接で候補者に何を持ち帰ってほしいか</span></li>
+    <li><strong>速さ</strong><span>結果の連絡が遅れ、候補者が他社を選ぶ ／ 判断の期限と、判断する人</span></li>
+  </ul>
+</figure>
+
 ## 評価の失敗：印象で判断している
 
 評価の失敗で最も多いのは、確かめる観点が決まっておらず、面接官が印象で判断してしまうことです。話し方がはきはきしている、受け答えが感じ良い、といった印象は判断に影響しやすいものですが、それが要件と結びついているとは限りません。印象で通した候補者が二次面接で要件に届かないと分かり、二次面接の面接官の時間が使われます。

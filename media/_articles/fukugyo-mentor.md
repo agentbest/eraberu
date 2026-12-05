@@ -29,6 +29,15 @@ related: ["fukugyo-kazoku", "fukugyo-nakama", "fukugyo-account-kanri", "fukugyo-
 
 理由の要点は、「判断の振れ幅を小さくする」ことです。副業の判断（単価、断り方、範囲、依頼側とのやり取り）は、本業の経験だけでは足りない部分があり、一人で判断すると、依頼側の言い分に寄りすぎたり、警戒しすぎたりします。同じ立場の人に「自分ならこうする」と聞けば、振れ幅が小さくなります。判断の場面の整理は[続かない人の共通点](/media/fukugyo-tsuzukanai/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相談相手が要る理由</strong><span>副業では、本業と違って、相談の相手が最初からいません。</span></li>
+    <li><strong>相手に向く人と向かない人</strong><span>相談相手として、向く人と向かない人がいます。</span></li>
+    <li><strong>相談してよいことと持ち込めないこと</strong><span>線を越えると、相談が情報の漏れになります。</span></li>
+  </ul>
+</figure>
+
 ## 相手に向く人と向かない人
 
 相談相手として、向く人と向かない人がいます。向かない人に相談すると、判断が歪むか、情報の線を越えます。

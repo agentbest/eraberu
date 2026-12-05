@@ -44,6 +44,14 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「一般論を当てはめている」ことと「記録が無い」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時間帯が効く理由と効かない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>他社のスカウトが少ない時間帯なら、埋もれにくい</strong><span>媒体の通知の仕組み（送信の時刻ではなく、候補者が開いた時刻に通知）によっては、送信の時刻の意味が薄い</span></li>
+    <li><strong>候補者が「考える余裕がある時間」（週末、就寝前）に届けば、返信を書く時間がある</strong><span>送信の時刻と、候補者が読む時刻は違う。送信の時刻の最適化には限界がある</span></li>
+  </ul>
+</figure>
+
 ## 時間帯が効く理由と効かない理由
 
 時間帯は、効く場合と効かない場合があります。

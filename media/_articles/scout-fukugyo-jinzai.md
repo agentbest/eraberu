@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 正社員が採れないから副業で、という理由だけでは、候補者の層も動機も違うので、うまくいきません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>副業人材でスカウトが効く場面</strong><span>副業で受けてくれる人を探すのにスカウトが効くのは、次の場面です。</span></li>
+    <li><strong>先に決めること</strong><span>副業人材を探す前に、社内で決めておくことがあります。</span></li>
+    <li><strong>文面で示す稼働と期待値</strong><span>副業人材への文面は、稼働の期待値を最初に示します。</span></li>
+  </ul>
+</figure>
+
 ## 先に決めること
 
 副業人材を探す前に、社内で決めておくことがあります。

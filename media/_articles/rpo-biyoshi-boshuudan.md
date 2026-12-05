@@ -106,6 +106,16 @@ serviceCheckedAt: "2026-11-09"
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原稿</strong><span>職務・給与・勤務・教育の事実と承認 ／ 聞き取り、原稿下書きと情報の整合確認</span></li>
+    <li><strong>募集経路</strong><span>予算・契約・対象と社内体制 ／ 現行の媒体機能や学校等の条件を踏まえた提案・運用</span></li>
+    <li><strong>スカウト</strong><span>対象職務と選定・文面の承認 ／ 媒体が認める権限での検索・文面・送信・記録</span></li>
+    <li><strong>応募後</strong><span>条件回答と評価・採否、現地体制 ／ 連絡と日程調整、記録。見学・技術確認やモデル手配は対応可否と責任を別途確認</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | サロン側で決めること | 外部に相談する内容 |

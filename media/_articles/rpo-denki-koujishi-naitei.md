@@ -22,6 +22,15 @@ related: ["rpo-denki-koujishi-casual", "rpo-denki-koujishi-kyujin", "rpo-denki-k
 
 三つ目は、条件の受け止め方のずれです。電気工事士の給与は、基本給に資格手当や現場の手当、残業代などが加わる形が多く、提示された金額が今の給与と比べて高いのか低いのか、すぐに分からないことがあります。社用車の使い方や道具の負担なども含めて比べると、提示された条件が思っていたほど良くないと感じることもあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>電気工事士が内定の後に迷う理由</strong><span>一つ目の理由は、今の職場との関係です。</span></li>
+    <li><strong>選考の段階ごとに確かめること</strong><span>内定の後の迷いは、選考の途中で話していることの中に芽が出ています。</span></li>
+    <li><strong>一緒に働く職長と会う場を設ける</strong><span>電気工事士にとって、転職先で誰の下で働くかは大きな関心事です。</span></li>
+  </ul>
+</figure>
+
 ## 選考の段階ごとに確かめること
 
 内定の後の迷いは、選考の途中で話していることの中に芽が出ています。選考の段階ごとに、次のことを確かめておきます。

@@ -85,6 +85,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 枠の預かり方は[面接の日程調整の進め方](/media/rpo-task-nittei-chousei-susumekata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜資格の課題：登録と配置が要件に無い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「営業募集」だけで、資格と登録の要件が無い</strong><span>会社と専門家で、資格と登録と配置の関係を整理し、「必須・入社後に取得・歓迎」の区分に</span></li>
+    <li><strong>採ってから登録の要件で配置できないと分かる</strong><span>書類の一次確認で資格と登録を照合</span></li>
+    <li><strong>入社後に取得の支援の中身が無い</strong><span>支援の中身（期間、費用の扱い、取れなかった場合）を決め、求人票に</span></li>
+  </ul>
+</figure>
+
 ## 資格の課題：登録と配置が要件に無い
 
 | 状態 | 直し方 |

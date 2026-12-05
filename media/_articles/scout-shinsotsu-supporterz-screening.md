@@ -71,6 +71,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 **志向性が効きます。**同じ技術力でも、作りたいものが違えば合いません。プロダクトを作りたいのか、基盤を作りたいのか、データを扱いたいのか。**技術条件だけで絞ると、返信は来ても面談が噛み合わない**ことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜絞り込みの軸は三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プログラミング経験</strong><span>「有無（授業での経験からリリース経験）」 ／ 段階として捉える。どこから上を対象にするか</span></li>
+    <li><strong>使用言語</strong><span>ー ／ 自社の技術スタックとの距離を測る</span></li>
+    <li><strong>志向性</strong><span>「志向性等」 ／ 作りたいものの方向。技術力だけでは測れない部分</span></li>
+  </ul>
+</figure>
+
 ## 母集団の性質を知っておく
 
 **登録学生について。**公式サイトのよくある質問は「どのような学生がサポーターズに登録していますか？」に対して、次のように答えています。

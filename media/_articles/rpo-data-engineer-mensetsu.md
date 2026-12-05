@@ -42,6 +42,16 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜データの利用者とのやりとりを確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景の聞き方</strong><span>依頼を受けて、その背景を聞き直したことはありますか ／ 依頼の言葉の裏にある目的を確かめたか</span></li>
+    <li><strong>依頼への応え方</strong><span>依頼どおりに作らなかったことはありますか ／ 理由を説明し、相手と合意して進めたか</span></li>
+    <li><strong>定義の食い違い</strong><span>同じ言葉の数字が部署で違っていた経験はありますか ／ 食い違いをどう見つけ、どうそろえたか</span></li>
+    <li><strong>優先の付け方</strong><span>依頼が重なったとき、どう順番を決めましたか ／ 判断の基準を持ち、相手に伝えたか</span></li>
+  </ul>
+</figure>
+
 ## データの利用者とのやりとりを確かめる
 
 データエンジニアは、分析の担当や事業の担当、機械学習の担当など、データを使う人から依頼を受けて仕事をすることが多い職種です。依頼をそのまま形にするだけでなく、背景を聞き、より良い形を提案できるかが、仕事の質を左右します。やりとりを確かめる質問を表にまとめます。

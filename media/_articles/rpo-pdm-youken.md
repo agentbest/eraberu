@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 膨らんだ要件をそのまま出すと、応募は減り、来た応募も「全部はできません」と自己判断で見送られます。要件は、書くことより削ることに時間を使います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件が膨らむ理由</strong><span>この職種の要件が膨らむのには、構造的な理由があります。</span></li>
+    <li><strong>必須と歓迎を分ける基準</strong><span>入社後すぐに担う範囲で、それが無いと仕事が始まらないか。</span></li>
+    <li><strong>必須に残す数</strong><span>必須は、多くても三つから四つに絞ります。</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 分ける基準は一つです。**入社後すぐに担う範囲で、それが無いと仕事が始まらないか**。

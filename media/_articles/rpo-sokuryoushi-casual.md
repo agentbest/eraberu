@@ -21,6 +21,15 @@ serviceProfile: "process"
 
 これらは、人事が資料を読み上げても伝わりにくい情報です。候補者は、同じ立場で働く測量士の言葉で聞きたいと考えています。面談の前に、候補者が確かめたいことを一つか二つ聞いておくと、面談に出る人が準備でき、話の中身が濃くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談に出る人と場を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事のみ</strong><span>会社の制度、選考の流れ ／ 現場の様子に答えにくい</span></li>
+    <li><strong>人事と現場の測量士</strong><span>現場の様子、働き方、制度 ／ 測量士の時間を確保する</span></li>
+    <li><strong>人事と班長か責任者</strong><span>班の組み方、任せる範囲 ／ 評価の場と受け取られやすい</span></li>
+  </ul>
+</figure>
+
 ## 面談に出る人と場を選ぶ
 
 カジュアル面談に誰が出るかで、伝わる情報は大きく変わります。次の表は、面談に出る人の組み合わせと、それぞれで伝わりやすいことの例です。

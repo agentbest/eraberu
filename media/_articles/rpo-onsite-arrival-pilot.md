@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 問題なく進む例、情報が欠けた例、直前に変更が入った例を一件ずつ用意します。「入口・受付担当者・当日連絡先」はテスト用に作り、実在の候補者や依頼先に通知が飛ばない経路で試します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜試行から本番までの流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>テスト用に用意</strong><span>入口・受付担当者・当日連絡先</span></li>
+    <li><strong>試行で実施</strong><span>受付の動線と入館方法を担当者と確認する</span></li>
+    <li><strong>本番前の確認</strong><span>初めて来る人が案内だけで受付に着ける</span></li>
+  </ol>
+</figure>
+
 ## 試行の記録を残す
 
 各ケースで「受付の動線と入館方法を担当者と確認する」を実施し、期待した結果と実際の結果を並べます。手順を聞かなければ進めなかった箇所も未合格とし、記録した担当者以外にもう一度試してもらいます。

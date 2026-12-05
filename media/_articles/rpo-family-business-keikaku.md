@@ -22,6 +22,15 @@ related: ["rpo-family-business-rpo", "rpo-family-business-scout", "rpo-family-bu
 
 聞いた内容は一枚にまとめ、オーナーに見せて確かめます。書いたものを見せると、オーナー自身が考えを整理し直すことも多く、話していたときとは違う優先順位が出てくることもあります。この一枚が、計画の土台になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人数は「欠員の補充」と「事業のための増員」に分けて数える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>欠員の補充</strong><span>定年・退職の見込みを部門ごとに数える ／ 抜ける人の仕事を、同じ形で埋めるのか、形を変えるのか</span></li>
+    <li><strong>事業のための増員</strong><span>伸ばす事業・新しい事業に必要な役割を数える ／ いつまでに、どの規模で始めたいか</span></li>
+    <li><strong>後継・幹部の候補</strong><span>次の世代の幹部になる人の数を数える ／ 社内から育てるのか、外から迎えるのか</span></li>
+  </ul>
+</figure>
+
 ## 人数は「欠員の補充」と「事業のための増員」に分けて数える
 
 人数を決めるときは、辞める人を埋める採用と、事業を伸ばすための採用を分けて数えます。同族・オーナー企業では、長く勤めた社員が多い一方で、定年や家庭の事情で抜ける時期が重なることがあります。欠員の補充を見込まずに計画を立てると、年の途中で計画にない採用が次々に出てきます。

@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「新規事業の経験者」で中身と予算を決めないときと、「黒字化の実績」で絞って対象を狭めるときです。決め方は[事業開発の採用要件の作り方](/media/rpo-jigyo-kaihatsu-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「中身」「テーマの有無」「予算と権限」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>中身</strong><span>新しい商品を作るのと、提携や代理店を開拓するのは違う経験。「事業開発」の肩書だけでは区別できない</span></li>
+    <li><strong>テーマの有無</strong><span>決まっているなら中身に近い経験者。一緒に決めるなら、テーマを見つけて検証した経験者</span></li>
+    <li><strong>予算と権限</strong><span>予算の付いた大企業の新規事業と、予算の無いスタートアップの立ち上げは、動き方が違う。自社の範囲に近い環境で動いた人</span></li>
+  </ul>
+</figure>
+
 ## 看板ではなく経験で組む
 
 条件に入れるのは、看板ではなく、要件の必須に当たる経験です。黒字化の実績、起業経験、提携の実績、業界、ファーム出身、MBA、年数は歓迎にします。肩書は「または」で複数（事業開発、新規事業、事業企画、BizDev、アライアンス、営業企画、起業）を入れるか、入れずにプロフィールの言葉で読みます。

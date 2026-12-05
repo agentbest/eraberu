@@ -20,6 +20,16 @@ related: ["fukugyo-inshoku-jinji-fukugyo", "fukugyo-inshoku-jinji-hajimekata", "
 
 提案は、依頼主が営業の合間に読める長さにします。困りごとを依頼主の言葉で書き、渡すものと進め方を短く示し、詳しいことは打ち合わせで話す、という形にすると、読まれやすくなります。提案の全体の考え方は[副業の提案の組み立て方](/media/fukugyo-teian/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜強みの言い換え：人事の言葉を店の言葉に</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接の評価基準を標準化する</strong><span>店長が面接で何を聞けばよいかを一枚にする ／ 面接の仕方が店長によって違う</span></li>
+    <li><strong>応募者の歩留まりを改善する</strong><span>応募してくれた人が、面接に来てくれるように連絡の仕方を変える ／ 応募はあるのに面接に来ない</span></li>
+    <li><strong>オンボーディングを設計する</strong><span>新人の最初の数回の勤務で、誰が何を教えるかを決める ／ 入ってもすぐ辞める</span></li>
+    <li><strong>キャリアパスを可視化する</strong><span>アルバイトから社員になる道を、アルバイトに分かる形で示す ／ 社員になってくれる人がいない</span></li>
+  </ul>
+</figure>
+
 ## 強みの言い換え：人事の言葉を店の言葉に
 
 飲食業の人事の経験は、本部の言葉で書くと依頼主に届きません。次の表は、人事の言葉を、店主や店長に伝わる言葉に言い換えるときの対応です。

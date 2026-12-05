@@ -20,6 +20,15 @@ related: ["rpo-chizai-boshuudan", "rpo-chizai-rpo", "rpo-chizai-youken", "rpo-bi
 
 三つ目は、研究者との距離です。研究者と直接話せる環境か、窓口を通じてしか話せない環境かで、仕事の手応えが変わります。四つ目は、知財の位置づけです。知財が事業や経営の判断に関わる部署として扱われているのか、手続きを担う部署として扱われているのかです。スカウトでこの四つのどれかに触れられると、候補者は自分の関心と照らし合わせて判断できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知財の候補者が転職で求めるもの</strong><span>知財の候補者が転職を考えるとき、よく挙がる関心は四つあります。</span></li>
+    <li><strong>刺さる訴求：段階と手触りを具体的に書く</strong><span>知財の候補者に刺さりやすいのは、関われる段階と、技術の手触りが具体的に分かる訴求です。</span></li>
+    <li><strong>外す訴求：見慣れた言葉と、数を誇る書き方</strong><span>一方で、知財の候補者に響きにくい訴求もあります。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求：段階と手触りを具体的に書く
 
 知財の候補者に刺さりやすいのは、関われる段階と、技術の手触りが具体的に分かる訴求です。たとえば次のような書き方があります。

@@ -53,6 +53,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜薬局の管理者の決まりと、欠員の影響</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>管理薬剤師</strong><span>薬局の管理者を置く必要があり、影響が大きい ／ 管理の経験を求めるため候補者は限られる</span></li>
+    <li><strong>一般の薬剤師</strong><span>調剤の体制や待ち時間に影響する ／ 経験や勤務条件の幅が広く、比較的候補者が多い</span></li>
+    <li><strong>パート・短時間の薬剤師</strong><span>時間帯ごとの体制に影響する ／ 勤務時間の条件が合うかが採用を左右する</span></li>
+  </ul>
+</figure>
+
 ## 紹介手数料の実績は公開情報で確かめられる
 
 薬剤師の採用では、紹介会社を使う会社が多くあります。紹介手数料の相場を知りたいときは、公開されている実績を確かめる方法があります。厚生労働省と都道府県労働局のリーフレットでは、厚生労働省の「人材サービス総合サイト」で、国内の職業紹介事業者について、**あっせんした就職者数とそのうち6か月以内の離職者数、紹介手数料の実績、返戻金制度の有無・内容**などを確認できると案内されています。

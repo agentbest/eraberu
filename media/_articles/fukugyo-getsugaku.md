@@ -36,6 +36,16 @@ sources:
 
 月額固定型は、依頼側にとって「予算が読める」形です。受ける側にとっては収入が安定しますが、量が増えても額が変わらないため、**増えたときの扱いを決めていないと、実質の時給だけが下がります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜月額固定型が向く仕事、向かない仕事</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>毎月ほぼ同じ量が続く（定例の運用、スカウトの継続、日程の運用）</strong><span>量が月ごとに大きく動く</span></li>
+    <li><strong>依頼側が予算を固定したい</strong><span>初回で作業量が読めない</span></li>
+    <li><strong>三か月以上続く見込みがある</strong><span>単発、短期</span></li>
+    <li><strong>稼働の記録を毎月出せる</strong><span>記録を取らずに受けたい</span></li>
+  </ul>
+</figure>
+
 ## 月額をどう決めるか
 
 外の相場から選ぶのではなく、直近の実績から出します。

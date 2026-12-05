@@ -29,6 +29,16 @@ related: ["rpo-kouhou-pr-boshuudan", "rpo-kouhou-pr-agent", "rpo-kouhou-pr-casua
 
 表の中で、とくに差がつくのは経営者の関わり方です。広報は経営者と近くで働く職種のため、経営者が広報をどう考えているかを、候補者は最も知りたがります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜広報の候補者が求人票で見比べていること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の一年の重心</strong><span>業務の一覧を並べるだけ ／ 最初の一年で最も重く置く仕事を一つ書く</span></li>
+    <li><strong>経営者の関わり方</strong><span>記載なし ／ 経営者と話す頻度、発信の内容を誰と決めるかを書く</span></li>
+    <li><strong>決めてよい範囲</strong><span>「裁量大」 ／ 本人が決めてよいことと、経営者の承認が要ることを分けて書く</span></li>
+    <li><strong>社内の協力</strong><span>「全社で広報に協力」 ／ 情報を集める窓口や、社内の決まりがあるかを書く</span></li>
+  </ul>
+</figure>
+
 ## 最初の一年の重心を書く
 
 業務の一覧は、すべてを任せたいという気持ちから長くなりがちです。しかし、すべてを同時に立ち上げられる人はまれで、一覧が長いほど、候補者は「何から手をつければよいのか」と迷います。最初の一年で最も重く置く仕事を一つ書くと、候補者は自分の経験が合うかを判断できます。

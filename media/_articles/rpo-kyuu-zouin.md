@@ -41,6 +41,15 @@ serviceConfirm_caster: "使う媒体、開始に必要な準備、受付・連�
 
 急な増員は、「急ぎだから普段と違うことをする」のではなく、「普段の型を、急ぎ用に絞る」ことで対応します。普段の型が無いと、絞れません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>急な増員に対応できない構造</strong><span>急な増員要請に対応できないのは、次の構造で起きます。</span></li>
+    <li><strong>最初の三日でやること</strong><span>急な増員要請が来たら、最初の三日でやることです。</span></li>
+    <li><strong>省いてよい工程と省いてはいけない工程</strong><span>急ぎで、省いてよいものと、省いてはいけないものを分けます。</span></li>
+  </ul>
+</figure>
+
 ## 最初の三日でやること
 
 急な増員要請が来たら、最初の三日でやることです。

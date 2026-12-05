@@ -22,6 +22,15 @@ related: ["rpo-daikigyo-hiyou", "rpo-daikigyo-keikaku", "rpo-daikigyo-rpo", "rpo
 
 三つ目は、どう切り替えるのかです。委託先との契約、データ、手順、社内の関係部署との連携を、採用を止めずに切り替える段取りが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜内製化の範囲を事業部単位で試す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一つの事業部</strong><span>事業部の責任者が内製化に前向き ／ 事業部の採用の量が多すぎないか</span></li>
+    <li><strong>一つの職種群</strong><span>職種の専門性が高く、社内で見極めたい ／ 職種をまたぐ候補者の扱い</span></li>
+    <li><strong>中途採用だけ</strong><span>新卒は委託先の仕組みに依存が大きい ／ 新卒との連携の窓口</span></li>
+  </ul>
+</figure>
+
 ## 内製化の範囲を事業部単位で試す
 
 大企業の内製化は、一度に全社で行うのではなく、範囲を絞って試すことから始めます。試す範囲は、一つの事業部、一つの職種群、一つの拠点など、採用の手順が比較的まとまっている単位を選びます。

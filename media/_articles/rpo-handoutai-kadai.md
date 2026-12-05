@@ -65,6 +65,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務と期間をそろえて、実施と結果を記録する</strong><span>設計、プロセス、装置、品質、製造等の職務を区別し、担当する作業と技術範囲、必要技能、勤務地と勤務条件、人数と時期を整理します。</span></li>
+    <li><strong>技術要件は、担当作業と確認方法に分解する</strong><span>「装置に詳しい」「品質の経験がある」等の表現は、今回の仕事で何を担当するかに分けます。</span></li>
+    <li><strong>条件と仕事の説明は、実態と本人の希望を照合する</strong><span>勤務地、勤務日と時間、賃金、担当業務、異動、教育、転居支援等の条件をそろえます。</span></li>
+  </ul>
+</figure>
+
 ## 技術要件は、担当作業と確認方法に分解する
 
 「装置に詳しい」「品質の経験がある」等の表現は、今回の仕事で何を担当するかに分けます。たとえば装置の立ち上げ、保全、改善では確認する経験も異なります。使った技術や役割、本人が判断した範囲、未経験の作業を具体化します。

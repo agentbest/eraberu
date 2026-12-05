@@ -31,6 +31,14 @@ related: ["fukugyo-one-on-one-fukugyo", "fukugyo-one-on-one-hajimekata", "fukugy
 
 止まりやすいのは、「まず来月から、対象の三人と話し始めてください」で始めるときです。守秘の範囲と専門の窓口と本人の同意が無いまま始めた場は、最初の深刻な話で止まります。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、見積もりの出し方は[見積もりの出し方](/media/fukugyo-mitsumori/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜始める前：本人への案内と同意、場の型、記録の型、上司の1on1との関係</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本人の同意（案内を読んで、本人が受けるかを選ぶ。受けない選択を尊重）</strong><span>同意の記録（会社の管理する場所に） ／ 業務命令にする</span></li>
+    <li><strong>初回の日程（本人が選べる枠。業務時間内か外かは会社の方針）</strong><span>枠の確保 ／ 本人の都合を聞かずに入れる</span></li>
+  </ul>
+</figure>
+
 ## 始める前：本人への案内と同意、場の型、記録の型、上司の1on1との関係
 
 | やること | 依頼側に持ってもらうこと | 落とし穴 |

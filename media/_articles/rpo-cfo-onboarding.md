@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 受け入れの準備は、採用の段階で決めておきます。面接で確かめた本人の経験の中身（体制を作った経験か、部門を率いた経験か）によって、用意する入口も変わります。面接での確かめ方は[CFOの面接で見る点](/media/rpo-cfo-mensetsu/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社前に用意する三つの入口</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>数字への入口</strong><span>会計のデータ、月次の資料、予算、資金繰りの表、契約書の置き場所と閲覧の権限 ／ 管理部門の担当者か、外部の会計事務所</span></li>
+    <li><strong>社外の関係者</strong><span>取引のある金融機関、監査法人、顧問の税理士や弁護士、主な株主の担当者の一覧と紹介の段取り ／ 経営者</span></li>
+    <li><strong>経営会議での位置づけ</strong><span>経営会議での役割、決めてよい範囲、報告の流れ ／ 経営者</span></li>
+  </ul>
+</figure>
+
 ## 入社前に用意する三つの入口
 
 CFOが入社してすぐに必要になる入口を、三つに分けて次の表にまとめました。

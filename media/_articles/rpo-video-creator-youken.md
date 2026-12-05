@@ -22,6 +22,15 @@ related: ["rpo-video-creator-boshuudan", "rpo-video-creator-rpo", "rpo-video-cre
 
 用途が複数ある場合は、最も本数が多い用途、または最も急いでいる用途を中心に置きます。ほかの用途は、入社後に少しずつ担ってもらう範囲として、歓迎の側に回します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>動画の用途から逆算する</strong><span>要件を作る最初の一歩は、入社した人が作る動画の用途を決めることです。</span></li>
+    <li><strong>工程ごとに必要な力を分ける</strong><span>動画の制作を工程に分けると、工程ごとに求める力が見えてきます。</span></li>
+    <li><strong>必須と歓迎の線の引き方</strong><span>必須と歓迎を分ける基準は、「入社直後から一人で担う工程に欠かせない力か」です。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに必要な力を分ける
 
 動画の制作を工程に分けると、工程ごとに求める力が見えてきます。

@@ -51,6 +51,15 @@ serviceConfirm_caster: "対象媒体の制作範囲、聞き取りと修正の�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人原稿を工程に分ける</strong><span>求人原稿の作成は、次の工程に分けられます。</span></li>
+    <li><strong>媒体ごとの書き分けが工数を増やす</strong><span>求人原稿の工数を大きく左右するのが、どの媒体に出すかです。</span></li>
+    <li><strong>料金の形ごとの考え方</strong><span>求人原稿の作成を外部に頼むときの料金の形は、主に次のように分かれます。</span></li>
+  </ul>
+</figure>
+
 ## 媒体ごとの書き分けが工数を増やす
 
 求人原稿の工数を大きく左右するのが、**どの媒体に出すか**です。求人媒体によって、原稿の項目や文字数の上限、読まれ方が違います。同じ求人を複数の媒体に出す場合、媒体ごとに書き分ける必要があり、その分の工数が増えます。

@@ -42,6 +42,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業ごとに値付けする</strong><span>採用担当の副業は、作業ごとに切り出しやすいのが特徴です。</span></li>
+    <li><strong>作業の量で見積もる</strong><span>採用担当の副業は、多くの場合、月に一定の量の作業を受ける形になります。</span></li>
+    <li><strong>募集に関わる決まりを確かめて受ける</strong><span>採用担当の副業は、依頼先の募集そのものに関わります。</span></li>
+  </ul>
+</figure>
+
 ## 作業の量で見積もる
 
 採用担当の副業は、多くの場合、月に一定の量の作業を受ける形になります。単価は次の手順で組み立てます。

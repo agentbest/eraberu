@@ -40,6 +40,16 @@ SREにスカウトを送る前の検索で、「SRE」という肩書で条件�
 
 止まりやすいのは、定義を決めずに「SRE」で探すときです。一覧が混ざり、文面も混ざります。定義の作り方は[SREの採用要件の作り方](/media/rpo-sre-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「自社でのSREの定義」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>指標を置いて改善する</strong><span>指標を定義し、水準を上げた経験 ／ 「可用性」「遅延」「指標」「目標」「改善」</span></li>
+    <li><strong>障害対応と運用の改善</strong><span>障害の再発を減らした経験、当番の負荷を下げた経験 ／ 「障害対応」「再発防止」「当番」「自動化」</span></li>
+    <li><strong>開発チームに入って信頼性を組み込む</strong><span>リリースや設計に関わった経験 ／ 「開発チームと」「リリース」「設計レビュー」</span></li>
+    <li><strong>一人目として定義から作る</strong><span>少人数で仕組みを立ち上げた経験 ／ 「立ち上げ」「導入」「一人で」「ゼロから」</span></li>
+  </ul>
+</figure>
+
 ## 肩書ではなく経験で組む
 
 条件に入れるのは、肩書ではなく、要件の必須に当たる経験です。肩書は「または」で複数（SRE、インフラエンジニア、バックエンドエンジニア、運用エンジニア）を入れるか、入れずにプロフィールの言葉で読みます。

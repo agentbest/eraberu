@@ -28,6 +28,15 @@ related: ["fukugyo-houkoku", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-
 
 構造の要点は、「依頼側の期待は、言わなくても分かると思われている」ことです。依頼側は、自分の期待を当然のことだと思っていて、口にしません。自分も、範囲を書面にしたことで伝わったと思っています。どちらも言葉にしていない期待が、段階ごとにずれていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ずれが生まれる構造</strong><span>期待のずれは、双方が黙っているところで育ちます。</span></li>
+    <li><strong>五つの期待と、合わせ方</strong><span>期待を五つに分け、それぞれ依頼側が持ちやすい期待と、合わせるための言葉を整理します。</span></li>
+    <li><strong>三回で合わせ直す手順</strong><span>期待は、面談・初回打ち合わせ・区切りの三回で合わせ直します。</span></li>
+  </ul>
+</figure>
+
 ## 五つの期待と、合わせ方
 
 期待を五つに分け、それぞれ依頼側が持ちやすい期待と、合わせるための言葉を整理します。

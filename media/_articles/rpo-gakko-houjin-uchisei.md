@@ -22,6 +22,16 @@ related: ["rpo-gakko-houjin-taisei", "rpo-gakko-houjin-keikaku", "rpo-gakko-houj
 
 一巡見ることで、法人が引き取ったときに最も負担が大きくなる時期が分かります。その時期に向けて担当者を増やすか、その時期の作業だけは外部に残すかを、事前に決められるようになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜教員採用と職員採用で引き取り方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>主な判断者</strong><span>校長・教頭・教科の主任 ／ 事務長・法人本部・配属先の責任者</span></li>
+    <li><strong>法人に戻しやすい作業</strong><span>応募書類の受付と整理、模擬授業の日程調整 ／ 求人の作成、応募の受付、面接の日程調整</span></li>
+    <li><strong>外部に残す検討が要る作業</strong><span>特定教科の候補者探し、教員向け経路への掲載の管理 ／ 専門職の候補者探し</span></li>
+    <li><strong>引き取る時期の目安</strong><span>年度の採用が一段落した後 ／ 学校が比較的落ち着いている時期</span></li>
+  </ul>
+</figure>
+
 ## 教員採用と職員採用で引き取り方を変える
 
 教員と職員では、内製化で引き取る作業も、判断する人も違います。同じ手順で引き取ろうとすると、どちらかに無理が出ます。

@@ -43,6 +43,15 @@ serviceConfirm_leggenda: "開催形式と対象者、説明会代行の工程、
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：何が「合っていない」のか</strong><span>「合同説明会は費用対効果が合わない」という感覚には、いくつかの違う症状が混ざっています。</span></li>
+    <li><strong>原因の切り分け：段階ごとの数字を取る</strong><span>切り分けには、段階ごとの人数が必要です。</span></li>
+    <li><strong>打ち手：見直す順番</strong><span>段階ごとの数字が取れたら、減り方が大きい段階から手を打ちます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：段階ごとの数字を取る
 
 切り分けには、段階ごとの人数が必要です。合同説明会1回ごとに、次の人数を記録してください。

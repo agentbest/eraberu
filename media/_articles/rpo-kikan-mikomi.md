@@ -43,6 +43,15 @@ serviceConfirm_caster: "原稿・権限などの開始準備、対象工程と�
 
 **この六つを足すと、全体の期間が出ます**。そして、**一番目と四番目が自社の動きで変わる部分**です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程を積み上げて見立てる</strong><span>期間は、次を足し合わせたものになります。</span></li>
+    <li><strong>自社の動きで変わる部分</strong><span>要件が固まっていれば短く、これから詰めるなら長くなります。</span></li>
+    <li><strong>職種による違い</strong><span>条件に合う候補者が少なく、返信も限られる。</span></li>
+  </ul>
+</figure>
+
 ## 自社の動きで変わる部分
 
 **立ち上げの期間**。要件が固まっていれば短く、これから詰めるなら長くなります。

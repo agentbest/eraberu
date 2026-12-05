@@ -49,6 +49,15 @@ serviceConfirm_neo: "募集区分・媒体と職種への対応、広告・送�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経路ごとに工数のかかり方が違う</strong><span>母集団形成の経路は、主に次のように分かれます。</span></li>
+    <li><strong>成果を「合う人の数」で決める</strong><span>母集団形成を外部に頼むときは、成果の定義を最初に決めてください。</span></li>
+    <li><strong>料金の形ごとの考え方</strong><span>母集団形成を外部に頼むときの料金の形は、主に次のように分かれます。</span></li>
+  </ul>
+</figure>
+
 ## 成果を「合う人の数」で決める
 
 母集団形成を外部に頼むときは、成果の定義を最初に決めてください。

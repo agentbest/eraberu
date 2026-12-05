@@ -20,6 +20,15 @@ related: ["scout-hoken-eigyo-bunmen", "scout-hoken-eigyo-henshin-go", "scout-bac
 
 さらに、他業界の営業や、銀行の窓口、店舗の販売などの経験者は、そもそも保険とは関係の無い項目を選んでいます。この人たちを職種の項目で探すことはできません。そこで、プロフィールの自由記述に書かれやすい言葉を使って探します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜層ごとの検索語の一覧を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同業の経験者</strong><span>保険営業、個人営業、金融営業 ／ 生命保険、損害保険、代理店、ライフプラン、保障の見直し</span></li>
+    <li><strong>他業界の営業</strong><span>個人営業、法人営業 ／ 住宅、自動車、ご家族への提案、長期の検討、既存顧客のフォロー</span></li>
+    <li><strong>金融・接客の経験者</strong><span>金融事務、販売・接客 ／ 窓口、資産運用の相談、ご相談対応、来店のお客様</span></li>
+  </ul>
+</figure>
+
 ## 層ごとの検索語の一覧を作る
 
 候補者がプロフィールに書きやすい言葉を、層ごとに一覧にします。次の表は、その例です。媒体によって検索の仕組みが違うため、使える形に置き換えてください。

@@ -22,6 +22,15 @@ related: ["rpo-cloud-engineer-agent", "rpo-cloud-engineer-boshuudan", "rpo-cloud
 
 二つ目と三つ目のどちらにも当てはまらない項目は、あると助かるが、無くても止まらず、教える必要もない項目です。こうした項目は歓迎の欄に置くか、要件から外します。三つの質問に答える場には、クラウドの担当者と、一緒に働く近い職種の担当者にも入ってもらうと、答えが偏りにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事の型によって必須が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>移行</strong><span>サーバーや既存の環境を理解し、移行を計画して進めた経験 ／ コードで環境を管理した経験</span></li>
+    <li><strong>新しい基盤の構築</strong><span>クラウドで構成を設計し、コードで環境を管理した経験 ／ 移行の経験、コンテナの経験</span></li>
+    <li><strong>運用の改善</strong><span>動いている環境の費用や権限、監視を見直した経験 ／ 構成の設計の経験</span></li>
+  </ul>
+</figure>
+
 ## 仕事の型によって必須が変わる
 
 一つ目の質問の答え、つまり最初に任せる仕事の型によって、必須に置く項目は変わります。下の表は、三つの型ごとに、必須と歓迎の候補を並べたものです。自社の仕事に合わせて調整してください。

@@ -41,6 +41,15 @@ CxOクラスが、求人では探せない理由です。
 
 CxOの採用は、「募集」ではなく「探して、会って、口説く」工程です。求人票を出して待つ形は、最初から合いません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>CxOが求人で探せない理由</strong><span>CxOクラスが、求人では探せない理由です。</span></li>
+    <li><strong>探す前に経営者が決めること</strong><span>CxOを探す前に、経営者が決めることがあります。</span></li>
+    <li><strong>届く経路</strong><span>CxOクラスに届く経路は、限られています。</span></li>
+  </ul>
+</figure>
+
 ## 探す前に経営者が決めること
 
 CxOを探す前に、経営者が決めることがあります。決めていないと、探しても会えず、会っても決まりません。

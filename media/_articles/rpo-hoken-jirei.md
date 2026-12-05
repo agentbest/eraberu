@@ -59,6 +59,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜架空例一：応募後の連絡と確認待ちを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募の受領</strong><span>確認する窓口と対応時間 ／ 受領連絡、重複確認、管理表の更新</span></li>
+    <li><strong>質問への回答</strong><span>承認済みの回答と個別確認の区別 ／ 質問の整理、確認依頼、回答後の連絡</span></li>
+    <li><strong>日程の調整</strong><span>面接目的、担当者と本人の希望 ／ 候補日の照合、確定連絡、変更対応</span></li>
+    <li><strong>面接後</strong><span>評価と決定、通知の担当 ／ 記録の回収、承認待ちの確認、通知</span></li>
+  </ul>
+</figure>
+
 ## 架空例二：営業職の説明内容と受入を照合する
 
 別の架空例として、営業職の求人に「収入は成果による」と記載し、報酬の計算条件や入職後の担当業務が未整理の状況を置きます。ここで、候補者は警戒している、知人への提案を嫌っている、入社しても続かないと推測して結論を出さないようにします。先に、確認できる仕事内容と条件、未決事項を整理します。

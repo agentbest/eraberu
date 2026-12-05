@@ -24,6 +24,15 @@ related: ["rpo-designer-agent", "rpo-designer-boshuudan", "rpo-designer-casual",
 
 三つ目は、制約の中で何を選んだかです。実際の仕事には、期限、予算、技術の制約、関係者の要望といった条件があります。ポートフォリオに載っている作品は、そうした制約の中で選んだ結果です。何を優先し、何を諦めたかに、その人の仕事の進め方が表れます。求める人物像の整理は[デザイナーの採用要件の作り方](/media/rpo-designer-youken/)で扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ポートフォリオに載っていない三つのこと</strong><span>ポートフォリオは、デザイナーの仕事の結果を見せるものです。</span></li>
+    <li><strong>作品を一つ選んでもらい、深く聞く</strong><span>面接では、ポートフォリオの全部を順に見ていくより、候補者に一つの作品を選んでもらい、その作品について深く聞くほうが、三つのことを確かめやすくなります。</span></li>
+    <li><strong>判断の理由と制約を聞く質問</strong><span>時系列の話を聞きながら、判断の理由と制約について質問を重ねます。</span></li>
+  </ul>
+</figure>
+
 ## 作品を一つ選んでもらい、深く聞く
 
 面接では、ポートフォリオの全部を順に見ていくより、候補者に一つの作品を選んでもらい、その作品について深く聞くほうが、三つのことを確かめやすくなります。多くの作品を浅く見ると、見た目の印象の比べ合いになりがちです。

@@ -20,6 +20,16 @@ related: ["fukugyo-kyouiku-jinji-hajimekata", "fukugyo-kyouiku-jinji-fukugyo", "
 
 提案を書く前に、依頼主の話から、つまずいている場所を一つに絞ります。経営者は「講師が集まらない」と言うことが多いのですが、話を聞くと、集まらないのではなく募集の開始が遅いだけ、という場合もあります。次の開講日や繁忙期がいつか、その何週間前に募集を始めているかを聞くと、つまずきの場所の見当がつきます。聞き取りの型は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を、提案に書ける型と書かない情報に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年度に合わせて採用してきた</strong><span>開講日から逆算して募集・選考・研修の時期を決める手順 ／ 勤め先の採用の計画や人数</span></li>
+    <li><strong>模擬授業で選考してきた</strong><span>短い実演で教える力を見る課題と見る点の作り方 ／ 勤め先の課題そのもの、評価の記録</span></li>
+    <li><strong>非常勤講師を確保してきた</strong><span>学期の切れ目に講師が離れないよう、早めに意向を聞く流れ ／ 勤め先の講師の名簿や連絡先</span></li>
+    <li><strong>新任の研修を組んできた</strong><span>教室に立つ前に、最低限そろえることを決める型 ／ 勤め先の研修資料</span></li>
+  </ul>
+</figure>
+
 ## 経験を、提案に書ける型と書かない情報に分ける
 
 つまずきの場所が見えたら、自分の経験から使えるものを選び、提案に書ける型と、勤め先に属する情報に分けます。

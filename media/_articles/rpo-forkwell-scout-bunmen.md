@@ -45,6 +45,16 @@ Forkwell Jobsの文面は、一通ずつ単独で読まれる前提では設計�
 
 中段が比較の材料になります。公式は、求人票作成システムで「現場で使う技術」と「採用後に使う技術」を別々に記載できるとしています。文面でもこの二つに触れると、技術的な変化が伝わります。並んだ他社の文面が条件だけを並べているなら、ここで差がつきます。文面の型は[スカウトテンプレートの作り方](/media/scout-forkwell-template/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜並べて読まれる前提で一通の構成を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名</strong><span>開く理由 ／ 職種と、任せたい技術領域</span></li>
+    <li><strong>一行目</strong><span>自分向けだと分かる根拠 ／ ポートフォリオのどこを読んだか</span></li>
+    <li><strong>中段</strong><span>比較の材料 ／ 現場で使う技術と、採用後に使う技術</span></li>
+    <li><strong>締め</strong><span>次の一歩 ／ 軽い形の面談と、話したい内容</span></li>
+  </ul>
+</figure>
+
 ## チェックボックスの理由と文面を一致させる
 
 企業側の仕組みとして、エンジニアのプロフィールを見ながら文面作成できるUIと、スカウトする理由をチェックボックスで明確化できることが挙げられています。この二つは順番を決めて使います。

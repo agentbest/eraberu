@@ -62,6 +62,15 @@ related: ["fukugyo-fudosan-jinji-hajimekata", "fukugyo-fudosan-jinji-teian", "fu
 
 プロフィールには「個人向け営業職の見極めと立ち上がりの設計」と、仕事の中身で書きます。探し方は[副業案件の探し方](/media/fukugyo-anken-sagashi/)に、面接の設計の考え方は[面接設計の基本](/media/fukugyo-skill-mensetsu-sekkei/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の決まり方：見極めの基準と、立ち上がりの伴走</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>基準を作る</strong><span>営業職の面接の質問と評価表、条件の伝え方の台本 ／ 職種の数と修正の回数を決めて一式で</span></li>
+    <li><strong>面接に関わる</strong><span>面接官への説明、面接への同席と振り返り ／ 回数と時間で見積もる</span></li>
+    <li><strong>立ち上がりに伴走する</strong><span>入社後の面談の段取りづくり、振り返りの場の進行 ／ 月の稼働時間で見積もる</span></li>
+  </ul>
+</figure>
+
 ## 単価の決まり方：見極めの基準と、立ち上がりの伴走
 
 単価は金額ではなく、何を単位に値付けするかで考えます。不動産業の人事の経験で受ける仕事は、見極めの基準を作る仕事と、入社後の立ち上がりに伴走する仕事に分かれます。

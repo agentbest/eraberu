@@ -26,6 +26,15 @@ related: ["fukugyo-soshiki-survey-fukugyo", "fukugyo-soshiki-survey-shigoto", "f
 
 いちばん差がつくのは三つ目です。「サーベイを実施しました」ではなく、「案内に結果を返す日を書き、返した場で会社が一つ決めて伝えたら、次の回の回答率と自由記述の量が上がった」と、返したことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：決めること・匿名性・返す工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決めること</strong><span>「結果を見て何を決めるか」をどう会社に決めてもらい、設問を何問から何問に絞ったか。何を聞かなかったか ／ 聞きたいことではなく、決めることから設計できるか</span></li>
+    <li><strong>匿名性</strong><span>集計の単位と出さない単位をどう決め、案内にどう書き、会社に求められても出さなかった場面。自由記述をどう扱ったか ／ 匿名性を仕組みで守れるか</span></li>
+    <li><strong>返す工程</strong><span>結果をいつどう返し、会社が何を一つ決めて伝え、次の回で何が変わったか。回答率と本音の変化 ／ サーベイを「返す」設計にできるか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：設問の対比・単位の決まり・案内の一枚・返し方の型・決める場の型
 
 サーベイは、実物の結果を見せられません（社員の本音です）。見本は、型だけを、架空の会社で作ります。

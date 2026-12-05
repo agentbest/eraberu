@@ -45,6 +45,15 @@ serviceConfirm_caster: "対象媒体の制作範囲、聞き取りと修正の�
 
 七つのうち、一と六は会社にしかできず、二から五と七は外に出せます。「代行に出せるか」の答えは、この分け方で決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「材料」と「書く」を分ける</strong><span>求人原稿の作成を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「実態との一致の確認」が会社に残ることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、社内に書く人がいないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

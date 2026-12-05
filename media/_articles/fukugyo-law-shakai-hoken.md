@@ -31,6 +31,15 @@ sources:
 
 **依頼先で確かめること。**法人なら強制適用なので、ここで迷うことはほとんどありません。個人事業の依頼先では、従業員の数と業種を確かめます。士業の事務所を支援している場合は、令和4年10月からの扱いを確かめます。該当性の個別の判断は、年金事務所にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜被保険者：常用的使用関係と、70歳未満</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>労働時間</strong><span>週の所定労働時間が20時間以上</span></li>
+    <li><strong>賃金</strong><span>所定内賃金が月額8.8万円以上</span></li>
+    <li><strong>学生</strong><span>学生でないこと</span></li>
+  </ul>
+</figure>
+
 ## 被保険者：常用的使用関係と、70歳未満
 
 **基本の要件。**日本年金機構の案内では、厚生年金保険に加入している適用事業所に常用的に使用される70歳未満の方は、国籍や性別、年金の受給の有無にかかわらず、厚生年金保険の被保険者となる、とされています。

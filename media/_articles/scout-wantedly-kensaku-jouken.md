@@ -71,6 +71,16 @@ Wantedlyで検索条件を組むとき、最初に知っておきたい仕様が
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人数が足りないとき：どこから緩めるかの分岐</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最終ログイン</strong><span>1週間以内 ／ 1ヶ月以内に広げる ／ 触れない</span></li>
+    <li><strong>転職・副業意欲</strong><span>探している ／ 「いい仕事があれば」も含める ／ 触れない</span></li>
+    <li><strong>意欲の更新時期</strong><span>1ヶ月以内に更新 ／ チェックを外す ／ 触れない</span></li>
+    <li><strong>職種・地域</strong><span>求める経験や地域を設定 ／ 設定を外し、フリーワードで検索 ／ 触れ始める</span></li>
+  </ul>
+</figure>
+
 ## 人数が足りないとき：どこから緩めるかの分岐
 
 最初の検索で人数が足りないとき、どの条件から緩めるかで、要件を守れるかどうかが変わります。ヘルプには、対象者が尽きたときの緩め方が具体的に書かれています。これを「要件に触れるかどうか」の軸で並べ直すと、緩める順番の理由が見えてきます。

@@ -74,6 +74,16 @@ serviceCheckedAt: "2026-11-09"
 
 初期整理から頼む場合は、契約前に確定する事項と支援中に決める事項、素材提供・承認の時間を分けます。パートナーが実態を語ることや特定の準備時間だけを前提にしません。[要件づくり](/media/rpo-consultant-youken/)も参照できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出身区分だけで委託範囲を決めない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経歴・能力</strong><span>本人の担当経験と今回の必要業務</span></li>
+    <li><strong>採用区分</strong><span>新卒・中途等、教育と条件の設計</span></li>
+    <li><strong>募集経路</strong><span>媒体紹介等と到達・応募選考の記録</span></li>
+    <li><strong>希望</strong><span>本人が確認できる条件や動機、未確認事項</span></li>
+  </ul>
+</figure>
+
 ## 出身区分だけで委託範囲を決めない
 
 | 分けて確認するもの | 確認する内容 |

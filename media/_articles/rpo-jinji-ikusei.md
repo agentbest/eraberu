@@ -39,6 +39,15 @@ serviceConfirm_marugoto: "社内に残す判断、共有する手順・記録、
 
 **逆に、要件の言語化から始めると難しい**。現場との対話には、採用の実務を知っていることが前提になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>身につけてもらう四つ</strong><span>現場の話を聞いて、必須と歓迎を分け、落とす理由を書く。</span></li>
+    <li><strong>順番と期間</strong><span>日程調整、応募者への連絡、データの入力</span></li>
+    <li><strong>代行を使いながら育てる</strong><span>代行が作ったものを、社内の担当者が確認する。</span></li>
+  </ul>
+</figure>
+
 ## 順番と期間
 
 **第一段階：運用を回す**

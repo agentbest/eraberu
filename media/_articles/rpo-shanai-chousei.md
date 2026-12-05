@@ -40,6 +40,15 @@ serviceConfirm_helpyou: "対象作業と手順、閲覧・更新権限、情報�
 
 **そして、運用が始まってから困るのはこの二つです**。現場が納得していないと要件の擦り合わせが進まず、人事の中で役割が整理されていないと窓口が混乱します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>関係者と懸念</strong><span>この六つのうち、二番目と六番目が抜けやすい。</span></li>
+    <li><strong>経営への説明</strong><span>採用に使っている時間を、時間あたり人件費で計算します。</span></li>
+    <li><strong>現場への説明</strong><span>外部が決めるわけではないことを明確にします。</span></li>
+  </ul>
+</figure>
+
 ## 経営への説明
 
 **社内の時間を金額に換算する**。採用に使っている時間を、時間あたり人件費で計算します。**この数字が判断の起点になります**。

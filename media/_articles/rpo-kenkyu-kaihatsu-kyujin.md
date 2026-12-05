@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 求人票には、仕事の位置を一文ではっきり書きます。「製品化を前提とした応用研究が中心で、成果は数年以内の製品に組み込まれることを目指します」「事業部門からの依頼を受けて、製品の性能向上のための開発を行います」のように書くと、候補者は自分の志向と照らし合わせられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が比べる四つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>テーマの決め方</strong><span>自由な研究風土 ／ テーマは研究者の提案と事業部門の依頼の両方から決まる</span></li>
+    <li><strong>発表の扱い</strong><span>学会発表も可能 ／ 特許出願の後、学会発表や論文投稿ができる</span></li>
+    <li><strong>研究の環境</strong><span>充実した設備 ／ 材料の合成から評価までを社内で一貫して行える</span></li>
+    <li><strong>評価のされ方</strong><span>成果に応じて評価 ／ 成果だけでなく、研究の進め方と次の提案を評価する</span></li>
+  </ul>
+</figure>
+
 ## 候補者が比べる四つの情報
 
 研究開発の候補者が求人票で比べるのは、仕事の位置のほかに、大きく四つの情報です。

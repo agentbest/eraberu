@@ -45,6 +45,15 @@ serviceConfirm_caster: "要件整理だけの依頼可否、現場との打ち�
 
 七つのうち、一つ目と四つ目は会社にしかできず、二・三・五・六・七は外に出せます。「代行に出せるか」の答えは、この分け方で決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決める」と「形にする」を分ける</strong><span>採用要件の定義を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「決める」の二つ以外は外に出せることと、「食い違いを整理する」は外の人がやったほうが進むことです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、経営者と現場の意見が食い違っていて、社内の人事が間に立てないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

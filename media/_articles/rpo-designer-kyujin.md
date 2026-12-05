@@ -22,6 +22,16 @@ related: ["rpo-designer-boshuudan", "rpo-designer-agent", "rpo-designer-casual",
 
 ずれた応募が多いと、選考に時間がかかり、合う候補者への対応が遅れます。求人票の冒頭で領域をはっきりさせることが、ずれを減らす最初の手です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜冒頭で示す三つ：領域・制作物・関わる人</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域</strong><span>自社サービスのデザイン全般 ／ 自社の業務用アプリの画面と操作の流れの設計</span></li>
+    <li><strong>制作物</strong><span>各種デザイン制作 ／ 新機能の画面設計、既存画面の改善、画面の部品の整理</span></li>
+    <li><strong>関わる人</strong><span>社内外の関係者 ／ 企画の担当者、エンジニア、営業から上がる利用者の声</span></li>
+    <li><strong>今の状態</strong><span>デザイン組織の立ち上げ ／ デザイナーは一名。画面の部品の整理がまだ手つかず</span></li>
+  </ul>
+</figure>
+
 ## 冒頭で示す三つ：領域・制作物・関わる人
 
 求人票の冒頭、仕事内容の最初の数行で、領域・制作物・関わる人の三つを示します。

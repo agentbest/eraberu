@@ -30,6 +30,15 @@ related: ["fukugyo-genba-chousei", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-
 
 原則の要点は、「判断・窓口・即応・型の所有は担当、実行は副業の人」ということです。副業の人が判断や窓口を持つと、担当の仕事を奪う形になります。実行に徹すると、担当は「手が空いた」と感じ、協力します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分担の原則</strong><span>担当と副業の人の分担を、原則として整理します。</span></li>
+    <li><strong>業務ごとの分け方</strong><span>同じ業務の中でも、担当と副業の人で分ける部分があります。</span></li>
+    <li><strong>担当の立場を守る動き方</strong><span>分担を決めたあと、日々の動きで担当の立場を守る型を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 業務ごとの分け方
 
 同じ業務の中でも、担当と副業の人で分ける部分があります。業務ごとに示します。

@@ -71,6 +71,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜成果の数え方と、返信期限の条項</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>エントリーへの初回返信までの時間</strong><span>応募の入口で取りこぼしていないか ／ 「平日の受付分は当日中、休日の受付分は翌営業日の午前中まで」のように時刻で書く</span></li>
+    <li><strong>説明会・面談の設定件数</strong><span>受け皿が動いているか ／ 月次報告の必須項目にする</span></li>
+    <li><strong>原稿の見直しの回数と中身</strong><span>掲載が放置されていないか ／ 修正案の提出回数を月単位で書く</span></li>
+    <li><strong>個別のアプローチの本数と反応</strong><span>手間と結果が見合っているか ／ 機能がある場合に限り、条件別に報告する</span></li>
+  </ul>
+</figure>
+
 ## 成果の数え方と、返信期限の条項
 
 掲載型では、スカウト型の媒体のように「月に何通送ったか」で成果を数えられません。何を数えるかを契約で決めておかないと、報告書には作業の量だけが並び、代行が効いているのかどうかを判断できません。数える項目は、代行会社の作業と、その結果の両方が見えるものに絞ります。個別送信の機能がない場合は、下の表の四つ目を外して三つで運用します。

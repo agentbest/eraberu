@@ -46,6 +46,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **依頼の内容を一枚にまとめて、全社に同じものを渡してください**。**口頭で説明すると、会社ごとに解釈が変わります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>比較の前に揃える条件</strong><span>同じ条件で見積もってもらってください。</span></li>
+    <li><strong>共通の単位に揃える</strong><span>体系が違っても、次の三つに換算すれば並びます。</span></li>
+    <li><strong>体系ごとの読み替え</strong><span>月額 ÷ 想定稼働時間 = 実質の時間単価。</span></li>
+  </ul>
+</figure>
+
 ## 共通の単位に揃える
 
 **体系が違っても、次の三つに換算すれば並びます**。

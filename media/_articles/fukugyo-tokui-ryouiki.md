@@ -28,6 +28,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 違いの要点は、「副業での得意は、依頼側の側から決まる」ことです。自分がどう思っているかより、依頼側が「この人にこれを頼める」と判断できるかで決まります。判断できる材料は、数と型の変化です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「得意」の意味が、本業と副業で違う</strong><span>本業での得意と、副業での得意は、決め方が違います。</span></li>
+    <li><strong>経験の棚卸しを数と変化で行う</strong><span>得意領域を決める最初の作業は、経験の棚卸しです。</span></li>
+    <li><strong>三つの観点で一つに絞る手順</strong><span>棚卸しで候補が複数残ったら、三つの観点で一つに絞ります。</span></li>
+  </ul>
+</figure>
+
 ## 経験の棚卸しを数と変化で行う
 
 得意領域を決める最初の作業は、経験の棚卸しです。担当の羅列ではなく、業務ごとに数と変化を書き出します。

@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 四つ目の選考の層は、応募数の問題ではないように見えますが、面談や選考に進む人数が少ないという意味で、母集団の問題として扱います。応募が来ても選考で離れていくなら、実質的な母集団は小さくなっているためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜層ごとに見る記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>認知</strong><span>求人の閲覧の数、スカウトの開封の数 ／ 閲覧や開封そのものが少ない</span></li>
+    <li><strong>求人の中身</strong><span>閲覧に対する応募の割合、スカウトの開封に対する返信の割合 ／ 見られているのに応募や返信が少ない</span></li>
+    <li><strong>条件</strong><span>見送りや辞退の理由、面談での質問 ／ 言語・勤務の形・年収を理由にした見送りが多い</span></li>
+    <li><strong>選考</strong><span>段階ごとの人数、辞退の時期と理由 ／ 特定の段階で人数が大きく減る</span></li>
+  </ul>
+</figure>
+
 ## 層ごとに見る記録
 
 どの層で止まっているかは、記録を見て確かめます。層ごとに見る記録は次のとおりです。

@@ -30,6 +30,15 @@ related: ["scout-network-engineer-kensaku", "scout-network-engineer-henshin-go",
 
 本文の流れは、候補者の経験への言及、自社の設備と担ってもらう仕事、一つ先の段階に進む道筋、働き方の条件の一文、面談で話せること、の順にします。全体を長くしすぎないよう、各部分は一文から三文に収めます。候補者の段階によって、二つ目と三つ目の部分の中身を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本文は「いまの段階から一つ先」で組む</strong><span>ネットワークエンジニアの多くは、いまの段階から一つ先の仕事に進みたいと考えています。</span></li>
+    <li><strong>段階ごとの三つのひな形</strong><span>本文は、候補者の段階に合わせて三つのひな形を用意しておきます。</span></li>
+    <li><strong>働き方の条件を一文で添える</strong><span>夜間の作業や現場への出向きは、本文で触れるかどうか迷われることが多い項目です。</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとの三つのひな形
 
 本文は、候補者の段階に合わせて三つのひな形を用意しておきます。運用の経験が中心の人には、構築の仕事に進む道筋を中心に書きます。構築の経験が中心の人には、設計に関わる場面を中心に書きます。設計の経験がある人には、設備の中身と、構成を決める権限の範囲を中心に書きます。

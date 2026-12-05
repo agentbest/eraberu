@@ -22,6 +22,15 @@ related: ["rpo-jugyoin-100-hiyou", "rpo-jugyoin-100-keikaku", "rpo-jugyoin-100-r
 
 きっかけをはっきりさせずに内製化を始めると、何から戻すかの順番が決まらず、社内の担当者が手当たり次第に作業を引き受けることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内製化を考えるきっかけを確かめる</strong><span>内製化を考え始めるきっかけは会社によって違います。</span></li>
+    <li><strong>どの機能から内製にするか</strong><span>採用の仕事を、機能ごとに分けて考えます。</span></li>
+    <li><strong>採用チームの役割を分ける</strong><span>機能を社内に持つには、採用を担う人を決めます。</span></li>
+  </ul>
+</figure>
+
 ## どの機能から内製にするか
 
 採用の仕事を、機能ごとに分けて考えます。工程を一つずつ並べるより、機能でまとめると、採用チームの役割を決めやすくなります。

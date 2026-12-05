@@ -22,6 +22,15 @@ related: ["scout-video-creator-kensaku", "scout-video-creator-henshin-go", "scou
 
 避けたいのは、「急募」「高待遇」「未経験歓迎」のような言葉だけで目を引く件名です。開かれる数は増えても、中身と合わない人が開いて閉じるだけで、返信にはつながりにくくなります。件名は、開いてほしい人に開いてもらうための絞り込みだと考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文は三つの問いに順に答える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>冒頭</strong><span>なぜ自分に送ってきたのか ／ 見た作品と、目を留めた点</span></li>
+    <li><strong>中盤</strong><span>何を作ることになるのか ／ 用途・尺・担う工程・体制</span></li>
+    <li><strong>結び</strong><span>次に何をすればよいのか ／ 面談の形式と、話したいこと</span></li>
+  </ul>
+</figure>
+
 ## 本文は三つの問いに順に答える
 
 本文は、候補者が読みながら抱く三つの問いに、順に答える形で組みます。一つ目は「なぜ自分に送ってきたのか」、二つ目は「何を作ることになるのか」、三つ目は「次に何をすればよいのか」です。この順に答えると、読む側は迷わずに最後まで読めます。

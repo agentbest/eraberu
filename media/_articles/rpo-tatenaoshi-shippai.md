@@ -29,6 +29,15 @@ serviceProfile: "process"
 
 どの出どころの失敗かによって、直す人も変わります。費用の失敗は契約を結ぶ経営陣と人事、伝え方の失敗は候補者や社員に話す人、計画の変化の失敗は依頼先との窓口が中心になって直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗の出どころを三つに分ける</strong><span>立て直し期の採用代行の失敗を、出どころで分けると次のようになります。</span></li>
+    <li><strong>費用から生まれる失敗</strong><span>立て直し期には、見積もりの金額の安さが選ぶ理由になりがちです。</span></li>
+    <li><strong>伝え方から生まれる失敗</strong><span>業績が厳しいことを候補者に伝えると応募が減るのではないか、と心配して、会社の状況を伏せたまま採用を進めることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 費用から生まれる失敗
 
 ### 安さで選び、頼める範囲が狭すぎる

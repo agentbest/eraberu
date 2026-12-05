@@ -38,6 +38,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1件の時間は往復で積み上がる</strong><span>日程調整の1件にかかる時間は、次のように積み上がります。</span></li>
+    <li><strong>返信の速さが価値になる</strong><span>日程調整の代行で依頼先が最も重視するのは、返信の速さです。</span></li>
+    <li><strong>件数ごとか月額か</strong><span>日程調整の代行の料金の形は、主に件数ごとと月額があります。</span></li>
+  </ul>
+</figure>
+
 ## 返信の速さが価値になる
 
 日程調整の代行で依頼先が最も重視するのは、**返信の速さ**です。候補者は複数の会社の選考を同時に進めていることが多く、日程の返信が遅れると、他の会社の面接を先に入れてしまいます。日程調整の遅れは、候補者を他社に取られる原因になります。

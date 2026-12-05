@@ -29,6 +29,16 @@ serviceProfile: "team"
 
 あわせて、最初の数回は教える人と同じ時間帯に入れます。シフトを組むのは店長ですが、内定の時点で「最初の何回かは誰と一緒に入るか」を決めておくと、入社してから慌てずに済みます。本人にも、最初のシフトの予定と一緒に入る人を伝えておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決めること2：覚える順番を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初</strong><span>品出し、売り場の整頓、商品の置き場所 ／ 聞かれた商品の場所を案内できる</span></li>
+    <li><strong>次</strong><span>レジの操作、包装 ／ 一人でレジを担当できる</span></li>
+    <li><strong>その次</strong><span>接客の声かけ、よくある質問への答え方 ／ お客様の質問に答えるか、先輩につなげる</span></li>
+    <li><strong>慣れてから</strong><span>商品の提案、目標にかかわる接客 ／ 自分から商品をすすめられる</span></li>
+  </ul>
+</figure>
+
 ## 決めること2：覚える順番を決める
 
 販売の仕事を、覚える順番に並べます。一度に全部を教えるのではなく、一つできるようになってから次に進みます。順番は店によって変わりますが、一例として次のように考えられます。

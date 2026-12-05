@@ -26,6 +26,15 @@ related: ["fukugyo-kitai-chousei", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-
 
 三層の要点は、「稼働ごとの一行は担当に、区切りごとの数は判断する人に」という宛先の違いです。担当は日々の動きを知りたく、判断する人は結果を知りたい。宛先を分けると、それぞれが自分に要る情報だけを受け取ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜報告の三層</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>稼働ごとの一行</strong><span>稼働の終わり（火木の夜、土曜午前など） ／ 翌朝に動くものと、判断待ちを渡す。動いていることを示す ／ 数行。一分で読める ／ 担当</span></li>
+    <li><strong>週ごとの一枚</strong><span>週の終わり（木曜の夜か土曜） ／ 一週間の数、進んだこと、止まったこと、翌週の予定 ／ 一枚。五分で読める ／ 担当と判断する人</span></li>
+    <li><strong>区切りごとの数</strong><span>月末か契約の区切り ／ 開始時点と現在の数、変わった理由、次の提案 ／ 一枚＋提案の一枚 ／ 判断する人と担当</span></li>
+  </ul>
+</figure>
+
 ## 稼働ごとの一行
 
 稼働の終わりに送る、最も短い報告です。型を示します。

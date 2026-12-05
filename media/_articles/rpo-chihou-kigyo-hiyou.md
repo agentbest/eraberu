@@ -46,6 +46,14 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜地元で採る採用とUIJターンの採用を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通勤圏の候補者へ届ける</strong><span>ハローワーク、地域・全国媒体、紹介、スカウト等 ／ 媒体・実務と社内工数。返信の速さだけで成否は決まらない</span></li>
+    <li><strong>転居を伴う候補者へ届ける</strong><span>地域・全国媒体、紹介、スカウト、移住相談等 ／ 同じ採用費用に加え、会社が負担すると合意した支援と交通等</span></li>
+  </ul>
+</figure>
+
 ## 地元で採る採用とUIJターンの採用を分ける
 
 転居の有無による支出は分けて確認できますが、採用経路を二つに固定する必要はありません。

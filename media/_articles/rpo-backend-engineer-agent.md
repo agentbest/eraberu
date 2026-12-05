@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 つまり、推薦がずれるのは担当者の力量だけの問題ではなく、**判断に使える情報が言語の名前しか渡っていない**ことが大きいと言えます。渡す情報を変えれば、推薦の中身も変わる余地があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社がバックエンドの推薦を外しやすい理由</strong><span>推薦がずれる理由を、紹介会社の側から見てみます。</span></li>
+    <li><strong>求人票とは別に渡す「推薦の手がかり」</strong><span>求人票は候補者に向けた文章なので、紹介会社の担当者が推薦の判断に使うには情報が足りません。</span></li>
+    <li><strong>経歴書のどこを見て推薦してほしいか</strong><span>推薦の手がかりと合わせて、経歴書のどこを見てほしいかも伝えます。</span></li>
+  </ul>
+</figure>
+
 ## 求人票とは別に渡す「推薦の手がかり」
 
 求人票は候補者に向けた文章なので、紹介会社の担当者が推薦の判断に使うには情報が足りません。そこで、担当者向けに推薦の手がかりを一枚にまとめて渡します。項目と書く内容の例を表にします。

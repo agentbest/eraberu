@@ -65,6 +65,16 @@ related: ["rpo-task-kyujin-genko-daikou", "rpo-task-kyujin-genko-shippai", "rpo-
 
 受け取る資料の形式も、契約終了の前に確認します。代行が独自の管理ツールで原稿を管理している場合、契約が終わるとそのツールを見られなくなることがあります。受け取る形式（文書ファイル、表計算ファイルなど）と時期を、終了の通知と同時に取り決めておくと安心です。契約全体の引き継ぎについては[採用代行の引き継ぎ](/media/rpo-hikitsugi/)と[引き継ぎ資料に含める内容](/media/rpo-hikitsugi-shiryou/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜引き継ぎの段取りと並行期間</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>正の版を決める</strong><span>媒体の管理画面と社内の承認版を突き合わせる ／ 掲載中の版と承認版のずれ</span></li>
+    <li><strong>資料を受け渡す</strong><span>材料、履歴、審査の指摘をまとめて渡す ／ 内容を保証する人の確認</span></li>
+    <li><strong>並行して書き直す</strong><span>新しい担当が一本書き、前の担当が読む ／ 判断の癖や避けた言葉の共有</span></li>
+    <li><strong>権限を切り替える</strong><span>管理画面の担当者と通知先を変更する ／ 応募通知の受け取り漏れ</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぎの段取りと並行期間
 
 原稿の引き継ぎは、資料の受け渡しだけでなく、短い並行期間を設けると安定します。並行期間には、新しい担当者が一本の原稿を書き直し、前の担当者がそれを読んで意見を返します。資料だけでは伝わらない判断の癖や、現場とのやり取りの温度感は、この一往復で伝わることが多くあります。

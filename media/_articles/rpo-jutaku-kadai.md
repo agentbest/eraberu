@@ -30,6 +30,16 @@ serviceProfile: "attraction"
 
 この表は、確かめる順番の見取り図です。自社で辞めた人の理由を集めると、右の二列に書いたことのどれかに近いものが出てくることが多いと考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜逆にたどる理由：入口を広げても、出口から漏れていく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社後</strong><span>辞めた人の理由と時期 ／ 成果が出るまでの期間の苦しさ、休日の働き方 ／ 担当する件数と移動の負担、分担のあいまいさ</span></li>
+    <li><strong>内定</strong><span>承諾した理由と辞退した理由 ／ 給与の決まり方の理解の差 ／ 件数や範囲の説明の不足</span></li>
+    <li><strong>面接</strong><span>面接で何を説明しているか ／ 集客の方法と担う範囲の説明不足 ／ 一日の流れと分担の説明不足</span></li>
+    <li><strong>応募の前</strong><span>求人で何を伝えているか ／ 「住宅営業」の一言のみ ／ 資格の要件だけが目立つ</span></li>
+  </ul>
+</figure>
+
 ## 入社後：辞めた人の理由と時期を集める
 
 最初に、過去に辞めた人の理由と、入社からどれくらいで辞めたかを集めます。退職のときの面談の記録、配属先の上司への聞き取り、在籍している同期への聞き取りなどから拾います。理由がはっきりしない場合も、辞めた時期だけで傾向が見えることがあります。

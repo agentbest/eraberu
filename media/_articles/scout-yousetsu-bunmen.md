@@ -59,6 +59,16 @@ related: ["scout-yousetsu-henshin-go", "scout-yousetsu-kensaku", "scout-backend-
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜前の職場の種類ごとに、書き出しを変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>鉄骨・橋梁の工場</strong><span>大物の溶接、検査の厳しさ ／ 製品の大きさと検査への関わり方</span></li>
+    <li><strong>板金・薄板の工場</strong><span>歪みの少なさ、見た目の仕上げ ／ 板厚と仕上げをどこまで任せるか</span></li>
+    <li><strong>配管・プラントの現場</strong><span>出張や現地の溶接の多さ ／ 工場内か現地か、出張の有無</span></li>
+    <li><strong>ロボット溶接のライン</strong><span>段取りや手直しの腕 ／ 手溶接の比率と、ロボットとの関わり方</span></li>
+  </ul>
+</figure>
+
 ## 前の職場の種類ごとに、書き出しを変える
 
 溶接の経験者は、前の職場の種類によって、関心の向きが違います。書き出しと、前に出す事実を変えます。

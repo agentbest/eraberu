@@ -22,6 +22,15 @@ related: ["rpo-hisho-agent", "rpo-hisho-boshuudan", "rpo-hisho-casual", "rpo-his
 
 三つ目は、業務の範囲への不安です。選考の中で、秘書の仕事に加えて総務や経理の仕事も頼まれるかもしれないと分かり、自分が思っていた仕事と違うと感じて辞退するケースです。四つ目は、他社との比較です。秘書の経験者は、複数の会社の選考を同時に受けていることがあり、条件や仕える相手を比べた結果、他社を選ぶこともあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>秘書の内定辞退が起きやすい場面</strong><span>秘書の内定辞退には、他の職種とは少し違う起き方があります。</span></li>
+    <li><strong>選考中に確かめておくこと</strong><span>辞退の芽は、選考の途中で候補者が話すことの中に出てきます。</span></li>
+    <li><strong>現職の引き止めへの備え</strong><span>現職の引き止めは、会社の側からは直接手を出せない場面です。</span></li>
+  </ul>
+</figure>
+
 ## 選考中に確かめておくこと
 
 辞退の芽は、選考の途中で候補者が話すことの中に出てきます。面接の最後の数分や、面接の前後の連絡の中で、次のことを少しずつ確かめておきます。一度に全てを聞くと、候補者に負担がかかるので、段階ごとに分けて聞きます。

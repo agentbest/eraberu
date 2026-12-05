@@ -22,6 +22,16 @@ CADオペレーターの経験者がスカウトで確かめることは、大�
 
 この四つが文面に書かれていないと、経験者は判断ができず、返信を後回しにします。逆に、四つが具体的に書かれていれば、合うかどうかをすぐに判断できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜刺さる訴求と、外す訴求</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スキルアップできる環境</strong><span>何が身につくか分からない ／ 3Dの図面に移る予定があり、操作の研修を用意していると書く</span></li>
+    <li><strong>設計にも挑戦できます</strong><span>設計に進みたくない人には響かない ／ 作図を極める道と、設計に関わる道の両方を書く</span></li>
+    <li><strong>働きやすい職場です</strong><span>どの会社も書く ／ 平均的な月の残業の様子と、在宅の可否を書く</span></li>
+    <li><strong>未経験の分野も歓迎</strong><span>何を覚えるのか分からない ／ 最初に任せる図面と、教える人を書く</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と、外す訴求
 
 同じ事実でも、書き方で受け取られ方が変わります。外す訴求と刺さる訴求の違いを整理します。

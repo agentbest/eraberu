@@ -20,6 +20,16 @@ related: ["rpo-sagyo-ryouhoushi-boshuudan", "rpo-sagyo-ryouhoushi-kyujin", "rpo-
 
 この一文があると、どの経験が必要で、どの経験は入職後に身につけられるかを考えやすくなります。役割を決めるのは、部門の責任者と現場の作業療法士です。責任者が理学療法士の場合は、作業療法士に何を期待しているかを、現場の作業療法士と一緒に言葉にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜分野の経験を必須にするかの判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>回復期・急性期の身体障害</strong><span>入職後すぐに単独で担当を持つ、指導役を兼ねる ／ 先輩と一緒に担当しながら慣れられる</span></li>
+    <li><strong>精神科</strong><span>作業療法士が一人の職場で、作業療法の組み立てを任せる ／ 作業療法士の先輩がいて相談できる</span></li>
+    <li><strong>小児・発達</strong><span>一人で子どもと家族に関わる場面が最初から多い ／ 先輩の関わりに同席する期間を設けられる</span></li>
+    <li><strong>訪問・通所</strong><span>一人で訪問し、その場で判断する場面が多い ／ 同行の期間を設けられる</span></li>
+  </ul>
+</figure>
+
 ## 分野の経験を必須にするかの判断
 
 作業療法士の要件で最も迷うのは、募集する分野の経験を必須にするかどうかです。分野の経験を必須にすると、候補者は大きく絞られます。一方で、分野の経験が無い人を採用すると、立ち上がりに時間がかかることがあります。下の表は、分野ごとに、経験を必須にしやすい場面と、歓迎で足りる場面を整理したものです。

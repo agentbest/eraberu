@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 この二つの問題は、会社が研究をどう説明するかで小さくできます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜研究を三つの軸で説明する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分野</strong><span>高分子材料、とくに樹脂の改質 ／ 研究対象の物質や分野の名前</span></li>
+    <li><strong>手法</strong><span>合成と、物性の評価 ／ 実験で行った作業や使った装置</span></li>
+    <li><strong>仕事の位置</strong><span>製品化を前提とした応用研究 ／ 研究の成果が製品につながった経験の有無</span></li>
+  </ul>
+</figure>
+
 ## 研究を三つの軸で説明する
 
 紹介会社に研究を説明するときは、「分野」「手法」「仕事の位置」の三つに分けて伝えます。分野は、研究の対象（材料、生物、電気・電子、情報など）、手法は、研究で使う方法（合成、分析、シミュレーション、実験系の構築など）、仕事の位置は、基礎研究、応用研究、製品開発のどこに近いかです。

@@ -35,6 +35,15 @@ serviceConfirm_caster: "利用媒体と管理環境、準備・調整する範�
 
 **この三つは、いずれも実際に起こり得ることです**。だから、起こらないようにする設計を具体的に伝える必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場の三つの懸念</strong><span>一.変な候補者が上がってくるのではないか。</span></li>
+    <li><strong>一つめへの答え方</strong><span>合否の判断は自社が持つことを伝える。</span></li>
+    <li><strong>二つめへの答え方</strong><span>文面の型を自社で用意することを伝える。</span></li>
+  </ul>
+</figure>
+
 ## 一つめへの答え方
 
 **合否の判断は自社が持つことを伝える**。書類も面接も、決めるのは自社です。**外部が決めるわけではありません**。

@@ -75,6 +75,16 @@ serviceCheckedAt: "2026-11-09"
 
 「実態を経営者が語れるか」と「生活の情報が一枚にあるか」が要です。要件の言い換えは[採用要件の定義の進め方](/media/rpo-task-youken-teigi-susumekata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜型と雇用の形ごとに代行の型が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通年の中核（施設、畜産、加工販売）</strong><span>長く働く人。経験か育成。生活の設計が要 ／ 農業の学校と移住の窓口に届く経路、生活の情報の整理、一次対応</span></li>
+    <li><strong>季節の雇用（露地の繁忙期）</strong><span>毎年来る人と新しい人。期間と作業と住居 ／ 毎年来る人の記録と定期の連絡、季節の経路、一次対応</span></li>
+    <li><strong>外国人の受け入れ</strong><span>在留の整理が前提。受け入れの体制 ／ 整理された形に沿った運用、記録。判断は会社と専門家</span></li>
+    <li><strong>加工と販売</strong><span>接客と企画。農業の外からも来る ／ 隣接の職種に届く経路、要件の言い換え</span></li>
+  </ul>
+</figure>
+
 ## 型と雇用の形ごとに代行の型が違う
 
 | 型・形 | 採用の特徴 | 代行に出しやすい工程 |

@@ -22,6 +22,16 @@ related: ["rpo-nenshu-sagaru", "rpo-offer-setsumei", "rpo-shoudaku-go-jitai", "r
 
 あわせて、候補者が転勤の何を気にしているかを確かめます。転勤の頻度、行き先の範囲、本人の希望が考慮されるか、家族の事情への配慮、住まいの支援などです。辞退の理由を聞けた場合は、その内容を記録します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：転勤が辞退につながる理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>伝える時期が遅い</strong><span>選考の後半で初めて詳しく知り、それまでの時間が無駄になる ／ 選考の早い段階で実態を伝える</span></li>
+    <li><strong>「あり・なし」しか伝えていない</strong><span>頻度や範囲が分からず、最も厳しい想像をされる ／ 頻度・範囲・時期の実態を伝える</span></li>
+    <li><strong>実態が社内でも整理されていない</strong><span>面接官によって説明が違い、候補者が不安になる ／ 転勤の実態と方針を社内で整理する</span></li>
+    <li><strong>本人の事情の扱いが分からない</strong><span>家族の事情などがあっても転勤させられるのかが分からない ／ 希望や事情の扱いの方針を伝える</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：転勤が辞退につながる理由
 
 転勤が辞退につながる理由は、次のようなものが多くあります。

@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 母集団が尽きているかどうかは、検索や紹介の件数だけでなく、「条件を一つ外したら何人増えるか」で確かめます。同業界の条件を外したときに大きく増えるなら、絞り方が母集団を狭めている合図です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を「技術」と「仕事の型」に言い換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自動車部品の生産技術の経験</strong><span>量産ラインの立ち上げと改善の経験 ／ 家電、精密機器、食品の製造</span></li>
+    <li><strong>医療機器の品質保証の経験</strong><span>規格に沿った記録と監査対応の経験 ／ 医薬品、食品、航空関連の部品</span></li>
+    <li><strong>産業機械の機械設計の経験</strong><span>三次元CADでの設計と図面管理の経験 ／ 設備メーカー、治具や金型の会社</span></li>
+    <li><strong>化学品の製造オペレーターの経験</strong><span>計器を見ながら設備を運転する経験 ／ 食品、製紙、水処理の設備</span></li>
+  </ul>
+</figure>
+
 ## 経験を「技術」と「仕事の型」に言い換える
 
 外から人を呼ぶ前に、求める経験を製品から切り離して言い換えます。下の表は、言い換えの考え方の例です。自社の職種に当てはめて、現場の責任者と一緒に埋めると、どの業界に同じ経験があるかが見えてきます。

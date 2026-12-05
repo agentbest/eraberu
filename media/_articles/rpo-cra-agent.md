@@ -42,6 +42,15 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>推薦が合わないのは、紹介会社に渡す情報が薄いから</strong><span>推薦が合わないと、紹介会社の力量の問題と考えがちです。</span></li>
+    <li><strong>経験者枠と育成枠を、別の求人として伝える</strong><span>CRAの採用では、経験者を採る枠と、医療職や研究職から未経験で採る枠を並行して設けることがあります。</span></li>
+    <li><strong>書類と面接の結果を、理由つきで早く返す</strong><span>紹介会社にとって、推薦した候補者の結果がいつ、どんな理由で返ってくるかは、次にどの候補者を推薦するかを決める材料です。</span></li>
+  </ul>
+</figure>
+
 ## 経験者枠と育成枠を、別の求人として伝える
 
 CRAの採用では、経験者を採る枠と、医療職や研究職から未経験で採る枠を並行して設けることがあります。この二つを一つの求人として紹介会社に出すと、紹介会社はどちらの候補者を推薦すればよいか迷い、結果として推薦が減ることがあります。

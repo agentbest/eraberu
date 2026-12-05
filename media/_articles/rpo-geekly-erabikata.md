@@ -47,6 +47,16 @@ Geeklyの運用代行会社を選ぶとき、見積書を並べるだけでは�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜質問一「ギークリーが対応する工程を、見積もりから外していますか」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>Step02 求人票の作成</strong><span>ギークリー（諸条件を確認して作成） ／ 求人票とは別の何を作るのか</span></li>
+    <li><strong>Step03 書類選考</strong><span>自社（キャリアシートが届く） ／ 一次評価の補助なのか、判断まで含むのか</span></li>
+    <li><strong>Step04 面接日程の調整・合否連絡</strong><span>ギークリー ／ 社内の面接官の予定調整だけを指すのか</span></li>
+    <li><strong>Step05 内定通知・条件交渉・入社日程</strong><span>ギークリー ／ 何の作業を想定しているのか</span></li>
+  </ul>
+</figure>
+
 ## 質問一「ギークリーが対応する工程を、見積もりから外していますか」
 
 最初に聞くのは、依頼範囲の重なりです。公式のサービスご利用の流れには、Step02で基本契約を締結したあと諸条件を確認して求人票を作成し、Step04で面接日程の調整や合否の連絡をギークリーが対応し、Step05で内定通知・条件交渉から入社日程の調整までギークリーが対応すると書かれています。求人媒体の運用代行では、こうした工程が標準の範囲に入っていることがあります。その型のまま出てきた見積もりは、同じ工程に二重に払う形になりかねません。

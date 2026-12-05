@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「採りたい人の像を変えずに数を増やす方法」を知らないことです。方法は、条件を緩める以外に四つあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>母集団が小さい構造</strong><span>母集団が小さすぎるのは、次の構造で起きます。</span></li>
+    <li><strong>広げる六つの順番</strong><span>順番の要点は、「一〜四で像を変えずに増やしてから、五で条件を見直す」ことです。</span></li>
+    <li><strong>順番ごとの広げ方</strong><span>六つの順番それぞれで、具体的に何をするかです。</span></li>
+  </ul>
+</figure>
+
 ## 広げる六つの順番
 
 母集団を広げる順番です。手前ほど、像を変えずに増やせます。

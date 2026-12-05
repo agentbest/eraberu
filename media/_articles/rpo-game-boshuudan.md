@@ -20,6 +20,15 @@ related: ["rpo-game-kyujin", "rpo-game-rpo", "rpo-game-shinsotsu", "rpo-game-hiy
 
 どちらの偏りも、職種に必要な力を「ゲーム業界での経験」という一つの言葉で表していることから生まれます。必要な力を分解すると、ゲーム業界の外で同じ力を使ってきた人が見えてきます。ゲームの企画職の母集団の考え方は[ゲームプランナーの母集団形成](/media/rpo-game-planner-boshuudan/)で詳しく扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>母集団が偏る理由</strong><span>ゲーム業界の母集団は、二つの方向に偏りやすいと言われます。</span></li>
+    <li><strong>職種ごとに隣の業界を地図にする</strong><span>職種ごとに、同じ力を使っている隣の業界を書き出します。</span></li>
+    <li><strong>好きな気持ちと、つくる力を分けて見る</strong><span>ゲーム業界の採用では、「ゲームが好き」という気持ちが評価の中で大きくなりすぎることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとに隣の業界を地図にする
 
 職種ごとに、同じ力を使っている隣の業界を書き出します。これを「隣の業界の地図」と呼びます。

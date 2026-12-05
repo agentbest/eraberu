@@ -40,6 +40,15 @@ serviceConfirm_leggenda: "開催形式と対象者、説明会代行の工程、
 
 手順の要点は、一から三が「場の中身」で、四以降が「段取り」であることです。多くの会社は四の集客から始めて、一から三が決まっていません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：誰に・何のために・何を持ち帰ってもらうかを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考中・スカウト返信済みの候補者</strong><span>チームの人と会ってもらう ／ 「この人たちと働きたい」 ／ 少人数の座談と懇親</span></li>
+    <li><strong>転職を考え始めた経験者</strong><span>会社の技術や仕事を知ってもらう ／ 「この会社の仕事は面白そう」 ／ 社員の事例の発表と質疑</span></li>
+    <li><strong>学生</strong><span>業界と仕事を知ってもらう ／ 「この仕事の実際が分かった」 ／ 社員の一日の紹介と質疑</span></li>
+  </ul>
+</figure>
+
 ## 手順一：誰に・何のために・何を持ち帰ってもらうかを決める
 
 対象と目的と持ち帰るものを、一つずつ決めます。対象が違えば、形式も内容も変わります。

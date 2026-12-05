@@ -28,6 +28,16 @@ related: ["rpo-kyuu-seichou-keikaku", "rpo-kyuu-seichou-rpo", "rpo-kyuu-seichou-
 
 最初の数人に任せることとしてよく挙がるのは、採用の数字の管理と報告、部門との要望の調整、面接官の育成、外部の担当者との窓口です。候補者とのやり取りそのものは、外部の担当者が引き続き担ってもよく、最初の数人は全体を見る役割から始めると、移行の全体像をつかみやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部から社内へ、役割の単位で移す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初</strong><span>採用の量が安定していて、手順が固まっている役割 ／ 外部の手順をそのまま引き継ぎやすい</span></li>
+    <li><strong>次</strong><span>部門との調整が多い役割 ／ 社内の人が担うほうが話が早い</span></li>
+    <li><strong>後</strong><span>一人だけ採る管理職・専門職 ／ 探し方に慣れが要り、外部の知識を借りる期間が長い</span></li>
+    <li><strong>残す候補</strong><span>採用の量が時期によって大きく変わる役割 ／ 社内で抱えると、量が減った時期に人が余る</span></li>
+  </ul>
+</figure>
+
 ## 外部から社内へ、役割の単位で移す
 
 外部の仕事を社内に移すときは、工程の単位ではなく、採用する役割の単位で移すと、責任の所在がはっきりします。ある役割は検索から内定まで社内で担い、別の役割はまだ外部が担う、という形です。

@@ -31,6 +31,16 @@ related: ["fukugyo-kyuyo-seido-fukugyo", "fukugyo-kyuyo-seido-hajimekata", "fuku
 
 止まりやすいのは、「まず他社の例を見せてほしい」で始めるときです。他社のテーブルを見せると、その数字が会社の頭に残り、自社の資金と分布から作る順が崩れます。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、丸投げの見分け方は[丸投げ案件をどう扱うか](/media/fukugyo-marunage/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜現状の分布の整理：幅、逆転、並び、手当、個人名を出さない形</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>等級や役割ごとの幅（最小、最大、中央）を整理</strong><span>等級や役割の定義の確認 ／ 等級が無い会社で、役割の定義もしないまま並べる</span></li>
+    <li><strong>逆転の検出（等級が上で報酬が下、同じ役割で中途と生え抜きの差、年次と報酬のずれ）</strong><span>逆転の背景の説明（採用時の事情など） ／ 逆転を個人の問題として扱う</span></li>
+    <li><strong>手当の使われ方（基本の報酬の調整に手当が使われていないか）</strong><span>手当の定義 ／ 手当の法令上の扱いを自分で判断する（専門家へ）</span></li>
+    <li><strong>昇給の実態（過去の昇給の決まり方、額の分布、理由の記録の有無）</strong><span>過去の記録 ／ 記録が無い。無いなら「無い」が実態</span></li>
+  </ul>
+</figure>
+
 ## 現状の分布の整理：幅、逆転、並び、手当、個人名を出さない形
 
 設計の前に、いまの報酬がどう分布しているかを見ます。テーブルが無い会社にも、分布はあります。

@@ -70,6 +70,15 @@ serviceConfirm_enbsearch: "媒体側との分担、制作・配信・応募後�
 
 出てきた時間を月の稼働時間とみなして、見積もりの稼働時間と比べます。見積もりの時間が計算より明らかに少なければ、何かを省く前提の提案です。省くのが応募への連絡の速さなら、応募から面接までの数字に響きます。どこを省くのかを商談で確かめてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用対効果の見極め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一人あたりの採用単価</strong><span>四つの費用の合計÷採用人数 ／ ほかの手段と比べた割高・割安</span></li>
+    <li><strong>応募一件あたりの費用</strong><span>媒体費とオプション費÷応募数 ／ 媒体の効き方</span></li>
+    <li><strong>応募から面接への移り方</strong><span>面接数÷応募数 ／ 外部代行の対応の速さと質</span></li>
+  </ul>
+</figure>
+
 ## 費用対効果の見極め方
 
 費用を出したら、何と比べて高いか安いかを決めます。比べる相手は、社内で同じ仕事をした場合の人件費か、採用が決まるまでにかかる総額です。後者で見るなら、媒体費、オプション費、外部代行費を足した総額を、期間内の採用人数で割ります。

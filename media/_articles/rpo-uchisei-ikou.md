@@ -40,6 +40,15 @@ serviceConfirm_helpyou: "残す事務と件数、手順・権限、社内の確�
 
 **そして、内製化は目的ではありません**。総額が下がる、速くなる、蓄積が残る。**何を得たいのかを明確にしてください**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内製化の判断を先に置く</strong><span>そもそも内製にすべきかを、先に確認してください。</span></li>
+    <li><strong>三つの段階に分ける</strong><span>この段階は、内製化を決める前から始められます。</span></li>
+    <li><strong>移す順番</strong><span>下の二つは、やってみないと分からない部分が多く、移した直後は質が落ちます。</span></li>
+  </ul>
+</figure>
+
 ## 三つの段階に分ける
 
 **第一段階：資産を自社に集める**

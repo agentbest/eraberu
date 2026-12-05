@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 段階によって、面談で確かめたいことも違います。運用と監視が中心の人は、構築に関われる道筋を、構築が中心の人は、設計への関わり方を、設計の経験がある人は、判断を任される範囲を知りたがります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜段階ごとに、話す中心を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運用と監視が中心</strong><span>構築に関わるまでの道筋と、学ぶ機会 ／ 運用から構築に移ったメンバーの経緯</span></li>
+    <li><strong>構築が中心</strong><span>設計の打ち合わせへの関わり方と、扱う設備の幅 ／ 最近の構築案件の流れ</span></li>
+    <li><strong>設計の経験がある</strong><span>判断を任される範囲と、事業側との関わり ／ 最近決めた構成の判断の例</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとに、話す中心を変える
 
 面談の冒頭で、候補者に今の仕事と、次にやってみたいことを短く話してもらいます。そのうえで、段階に合わせて話す中心を選びます。段階ごとに話す中心と、用意しておく材料を整理すると次のとおりです。

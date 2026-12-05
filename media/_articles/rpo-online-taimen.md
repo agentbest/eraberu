@@ -22,6 +22,16 @@ related: ["rpo-mensetsu-kaisuu", "rpo-dousou-kouho", "rpo-senkou-nagai", "rpo-an
 
 あわせて、辞退した候補者の理由と、入社後の早い時期に出てきた違和感の中身を読み直します。辞退の理由に「日程が合わない」「移動の負担」が多いなら対面の負担が、入社後の違和感に「雰囲気」「チームの様子」が多いならオンラインで伝わっていない情報が、問題の中心にある可能性があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：形式ごとに伝わるもの、伝わらないもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者の経験・考え方</strong><span>質問への答えの中身は十分に伝わる ／ 中身に加えて、話し方や間の取り方も伝わる</span></li>
+    <li><strong>職場の様子</strong><span>画面越しの説明に限られる ／ 執務室や社員の様子を直接見てもらえる</span></li>
+    <li><strong>候補者の負担</strong><span>移動がなく、在職中でも参加しやすい ／ 移動と時間の確保が必要になる</span></li>
+    <li><strong>社内の負担</strong><span>会議室の確保が要らず、複数の面接官が参加しやすい ／ 会議室と受付の準備が要る</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：形式ごとに伝わるもの、伝わらないもの
 
 形式の使い分けを考える前に、それぞれの形式で伝わりやすいものと伝わりにくいものを整理します。大切なのは、候補者を見極める情報だけでなく、会社から候補者に伝わる情報も含めて考えることです。

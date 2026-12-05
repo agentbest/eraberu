@@ -54,6 +54,15 @@ IPO準備企業が採用代行を検討するときは、必要な体制の確�
 
 採用までの期間は約束ではありません。計画どおりに採れない場合、入社日や受入時期が変わる場合、計画自体を見直す場合の確認先も決めます。[費用の記事](/media/rpo-ipo-junbi-hiyou/)では、支払と社内時間を分けて比較できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用計画と専門家への確認事項を分ける</strong><span>社内の担当者と、関係する専門家等へ確認した課題を整理します。</span></li>
+    <li><strong>不足工程を記録から選ぶ</strong><span>一律に外注の順番を決める前に、今回どの作業が止まっているかを見ます。</span></li>
+    <li><strong>作成・実行・評価・承認・通知の担当を決める</strong><span>「運用は外、判断は内」という説明だけでは、原稿の確認や面接結果の扱いが曖昧になります。</span></li>
+  </ul>
+</figure>
+
 ## 不足工程を記録から選ぶ
 
 一律に外注の順番を決める前に、今回どの作業が止まっているかを見ます。判断や承認を待つ作業と、手順に沿って実行できる作業を分けます。

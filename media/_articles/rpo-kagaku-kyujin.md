@@ -42,6 +42,16 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一日の仕事を「設備・数値・判断」で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製造のオペレーター</strong><span>反応の設備、計器の画面 ／ 温度・圧力・流量 ／ 異常の兆しがあれば手順に沿って止めるか</span></li>
+    <li><strong>品質保証</strong><span>分析機器、記録の仕組み ／ 分析の結果と規格の値 ／ 出荷してよいか、原因を調べるか</span></li>
+    <li><strong>生産技術</strong><span>工程の条件、試験の設備 ／ 歩留まりや不良の傾向 ／ 条件を変えるか、設備を直すか</span></li>
+    <li><strong>技術営業</strong><span>試作品、技術資料 ／ 顧客の工程での評価の結果 ／ どの材料を提案するか</span></li>
+  </ul>
+</figure>
+
 ## 一日の仕事を「設備・数値・判断」で書く
 
 仕事内容の欄では、工程名を並べるのではなく、一日の仕事を三つの要素で書きます。どの設備を扱うか、どの数値を見ているか、何を判断するか、です。

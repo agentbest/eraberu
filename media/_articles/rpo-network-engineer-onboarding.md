@@ -44,6 +44,15 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作業への関わり方を「見る・手伝う・担う」で広げる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見る</strong><span>先輩の作業に同行し、計画書と手順を一緒に読む ／ 承認の流れと現場の手続きを説明できる</span></li>
+    <li><strong>手伝う</strong><span>先輩の確認のもとで、設定の投入や試験の一部を担う ／ 手順書どおりの作業を一人で終えられる</span></li>
+    <li><strong>担う</strong><span>小さな変更の計画を自分で立て、承認を得て実施する ／ 計画の差し戻しが少なくなる</span></li>
+  </ul>
+</figure>
+
 ## 作業への関わり方を「見る・手伝う・担う」で広げる
 
 入社後の作業への関わり方を、三つの段階に分けておくと、本人も周りも今どこにいるかが分かります。それぞれの段階で本人がすることと、次の段階に進む目安を整理すると次のとおりです。

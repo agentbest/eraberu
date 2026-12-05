@@ -28,6 +28,16 @@ serviceProfile: "attraction"
 
 両方を募集する場合は、原稿を分けるか、一つの原稿の中で見出しを分けて書きます。アシスタントには成長の道筋、スタイリストにはお客様と給与の決まり方が、最初に目に入るように並べます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜アシスタントとスタイリストでは、比べる情報が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>成長</strong><span>教育の流れ、デビューまでの道筋、練習の時間と場所 ／ 得意を伸ばせるか、新しい技術を学べるか</span></li>
+    <li><strong>給与</strong><span>基本給と、デビュー前後で何が変わるか ／ 歩合の決まり方、指名の扱い</span></li>
+    <li><strong>お客様</strong><span>どんなお客様の施術に入るか ／ 新しいお客様がどう来るか、集客の仕組み</span></li>
+    <li><strong>働き方</strong><span>営業後の練習の有無、休みの取り方 ／ 予約の入れ方の裁量、休みの取り方</span></li>
+  </ul>
+</figure>
+
 ## サロンのコンセプトと客層を、事実で書く
 
 サロンの雰囲気を伝えようとして、形容詞を並べてしまうことがあります。けれども、美容師が知りたいのは、そのサロンでどんな仕事をするかです。コンセプトと客層は、事実で書きます。

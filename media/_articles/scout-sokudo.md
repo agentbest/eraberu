@@ -43,6 +43,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「速さが効く箇所を特定していない」ことです。四つに絞れば、全部を急ぐ必要は無くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜速さが効く四つの箇所</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新着への送信</strong><span>登録や更新の直後は媒体を見ているが、数日で他社のスカウトが溜まり、埋もれる ／ 数日以内。当日である必要は無い</span></li>
+    <li><strong>返信への返答</strong><span>「話を聞きたい」と返信した候補者は、返答を待つ間に、他社の面談に進む。返答が遅いと「本気ではない」と受け取る ／ 営業日の当日か翌営業日。遅くとも数日</span></li>
+    <li><strong>日程の提示</strong><span>返答の後、日程の候補が出るまでが長いと、候補者の予定が他社で埋まる ／ 返答と同時に候補を出す。「別途ご連絡します」にしない</span></li>
+    <li><strong>面談後の連絡</strong><span>面談の後、次の連絡が無い間に、候補者は「不合格か」と考え、他社に気持ちが移る ／ 翌営業日に、感謝と次の流れ</span></li>
+  </ul>
+</figure>
+
 ## 速さが効く四つの箇所
 
 候補者との接点で、遅れが候補者を失う箇所は四つです。

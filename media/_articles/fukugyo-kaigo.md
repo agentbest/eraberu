@@ -29,6 +29,15 @@ related: ["fukugyo-kodomo", "fukugyo-choki", "fukugyo-fukusuu-kanri", "fukugyo-h
 
 違いの要点は、「介護は先が読めず、重くなる方向に変わる」ことです。育児の両立は、「今は大変だが、数年後は楽になる」を前提に設計できますが、介護は、「今より重くなったときに、どう縮めるか」を前提に設計します。副業の枠は、今の介護の状況ではなく、少し重くなった状況を想定して決めます。育児との両立の考え方は[育児・介護と両立できるか](/media/fukugyo-kaigo-ikuji/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>介護の両立が育児と違う点</strong><span>育児との両立と、介護との両立は、似ているようで違います。</span></li>
+    <li><strong>介護の段階ごとの副業の形</strong><span>介護には段階があり、段階によって副業の形が変わります。</span></li>
+    <li><strong>稼働の枠の決め方</strong><span>介護と両立する稼働の枠は、通常の副業の枠とは決め方が違います。</span></li>
+  </ul>
+</figure>
+
 ## 介護の段階ごとの副業の形
 
 介護には段階があり、段階によって副業の形が変わります。今の段階と、次の段階を見ておきます。

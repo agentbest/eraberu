@@ -23,6 +23,15 @@ CADオペレーターの候補者が転職先を比べるとき、気にする�
 
 候補者が「特にありません」と答えるのは、知りたいことがないからではなく、何を聞いてよいか分からないからであることが多いです。面談の前に、確かめたいことを一つだけ聞いておくと、候補者も話の糸口を持てます。面談に誘う段階の工夫は[カジュアル面談がうまく機能しないとき](/media/rpo-casual-mendan-kadai/)でも扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者が面談で確かめたいこと</strong><span>CADオペレーターの候補者が転職先を比べるとき、気にするのは次のような点です。</span></li>
+    <li><strong>面談の時間の使い方</strong><span>面談の時間の使い方の例を、次の表にまとめました。</span></li>
+    <li><strong>図面を見せるときの線引き</strong><span>仕事の中身を伝えるのに最も分かりやすいのは、実際の図面を見せることです。</span></li>
+  </ul>
+</figure>
+
 ## 面談の時間の使い方
 
 面談の時間の使い方の例を、次の表にまとめました。会社の紹介は短く済ませ、仕事の中身と候補者の質問に多くの時間を割きます。

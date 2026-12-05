@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらの問題は、短期の依頼が無理だということではなく、「短期で頼むなら、条件を整える必要がある」ということです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>短期で頼むときの問題</strong><span>スカウト代行は、頼んだ翌日から成果が出るものではありません。</span></li>
+    <li><strong>成り立つ三つの条件</strong><span>短期の依頼が成り立つのは、次の三つのどれかがある場合です。</span></li>
+    <li><strong>契約の形</strong><span>短期の依頼では、契約の形をいくつか検討します。</span></li>
+  </ul>
+</figure>
+
 ## 成り立つ三つの条件
 
 短期の依頼が成り立つのは、次の三つのどれかがある場合です。

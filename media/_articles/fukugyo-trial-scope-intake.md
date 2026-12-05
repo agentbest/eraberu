@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「対象はどの案件か」「誰が判断するか」「どこまで行えば完了か」を確認します。資料は「試行の終了日と提出物」からそろえ、口頭の回答には確認日を添えます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼時にそろえる項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認資料</strong><span>試行の終了日と提出物</span></li>
+    <li><strong>初回の作業</strong><span>期間中に扱う作業と継続後の候補を依頼主と分ける</span></li>
+    <li><strong>着手の確認</strong><span>継続判断に必要な記録が期限までにそろう</span></li>
+  </ol>
+</figure>
+
 ## 確認票の書き方
 
 対象ID／依頼日／担当／参照資料／未決事項の5欄を用意します。初回は一件を選び、「期間中に扱う作業と継続後の候補を依頼主と分ける」までを合意します。判断者が未定なら担当者欄で代用せず、未決事項に入れます。

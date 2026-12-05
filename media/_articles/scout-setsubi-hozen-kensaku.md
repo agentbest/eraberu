@@ -22,6 +22,15 @@ related: ["scout-setsubi-hozen-bunmen", "scout-setsubi-hozen-henshin-go", "scout
 
 この二つを減らすには、検索の言葉を候補者の書き方に合わせて増やし、出てきた人を設備と分野で読み分ける必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「保全」だけで検索すると何が起きるか</strong><span>「保全」という言葉だけで検索すると、二つのことが同時に起きます。</span></li>
+    <li><strong>呼び方を候補者の書き方に置き換える</strong><span>設備保全の仕事を、候補者が経歴に書きがちな言葉に置き換えて、検索語を組みます。</span></li>
+    <li><strong>出てきた人を設備と分野で読み分ける</strong><span>検索で出てきた人は、まず設備の種類で読み分けます。</span></li>
+  </ul>
+</figure>
+
 ## 呼び方を候補者の書き方に置き換える
 
 設備保全の仕事を、候補者が経歴に書きがちな言葉に置き換えて、検索語を組みます。表は、仕事の部分ごとに、候補者が使いがちな言葉を並べたものです。

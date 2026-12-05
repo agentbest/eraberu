@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 「上がらない」を、どの比較で言っているのかを揃えないと、議論がかみ合いません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「上がらない」の中身を確認する</strong><span>最初に、何と比べて上がらないのかを確認します。</span></li>
+    <li><strong>原因を切り分ける順番</strong><span>五つの原因を、影響の大きい順に見ていきます。</span></li>
+    <li><strong>担当者の説明の聞き方</strong><span>担当者の説明は、事実と見立てを分けて聞きます。</span></li>
+  </ul>
+</figure>
+
 ## 原因を切り分ける順番
 
 五つの原因を、影響の大きい順に見ていきます。

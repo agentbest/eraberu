@@ -55,6 +55,15 @@ related: ["rpo-insatsu-jirei", "rpo-insatsu-kadai", "rpo-insatsu-boshuudan", "rp
 
 次に働き方の説明をまとめます。勤務の形、休日、繁忙期、教える体制を、職種群ごとに一枚にします。そのうえで、面接で何を確かめるかという評価の観点を決め、最後に募集の経路（求人媒体、紹介会社、地域の求人、スカウト）を選びます。業界の外からの応募を受け入れるなら、[異業種からの応募をどう扱うか](/media/rpo-igyoushu-oubo/)の考え方も使えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の使いどころ：職種ごとに任せる工程が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工場の技能職</strong><span>求人の運用、一次連絡、日程調整、見学の手配 ／ 経験の見極め、配置、勤務条件の決定</span></li>
+    <li><strong>制作職</strong><span>スカウト送信、紹介会社との連絡、作品の回収 ／ 制作物の評価、担う工程の決定</span></li>
+    <li><strong>営業職</strong><span>母集団の形成、日程の管理、面接後の連絡 ／ 提案力の見極め、合否、条件の決定</span></li>
+  </ul>
+</figure>
+
 ## 外注の使いどころ：職種ごとに任せる工程が違う
 
 材料がそろったら、職種群ごとに任せる工程を決めます。工場の技能職は、応募数を増やすことと連絡の速さが鍵になるため、求人の掲載と運用、応募者への一次連絡、面接日程の調整を代行に任せやすい分野です。工場見学の案内など、候補者が働く場を見る機会の手配も外に出せます。

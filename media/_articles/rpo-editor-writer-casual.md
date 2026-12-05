@@ -29,6 +29,16 @@ related: ["rpo-editor-writer-naitei", "rpo-editor-writer-agent", "rpo-editor-wri
 
 二つ目の、個人で仕事を受けてきたライターは、会社に入ることへの迷いを持っていることが多い人です。会社に入ると何が増え、何が得られるのかを、具体的に話すことが面談の中心になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴ごとに、面談で知りたいことが違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>出版社や編集プロダクションの編集者</strong><span>事業会社の媒体で、記事の質をどこまで保てるか ／ 確認の体制と、記事にかけられる手間</span></li>
+    <li><strong>個人で仕事を受けてきたライター</strong><span>会社に入ると、書く以外の仕事がどれだけ増えるか ／ 一週間の仕事の中身と、書く時間の割合</span></li>
+    <li><strong>事業会社で文書を書いてきた人</strong><span>記事づくりの経験が浅くても任せてもらえるか ／ 最初に任せる記事と、教わる相手</span></li>
+    <li><strong>広告や制作会社のコピーライター</strong><span>長い記事を書く仕事に移れるか ／ 記事の長さと、取材や調べものの進め方</span></li>
+  </ul>
+</figure>
+
 ## 面談の中心に、会社の記事づくりを置く
 
 面談の時間の中心には、候補者の記事ではなく、会社の記事づくりを置きます。媒体の読者と目的、最近の記事、原稿がどう確かめられて公開されるか、これから作りたい記事を話します。候補者は、これを聞いて自分がその中でどう働くかを想像します。

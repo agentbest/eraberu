@@ -43,6 +43,15 @@ serviceConfirm_helpyou: "対象作業と利用環境、指定ツールの可否�
 
 **そして、この線引きは技術の性能の問題ではありません**。判断の責任と説明の問題です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程ごとの整理</strong><span>上の五つは、成果物を人が確認する前提なら使いやすい。</span></li>
+    <li><strong>使いやすい工程</strong><span>求人原稿、スカウト文面、連絡のテンプレート。</span></li>
+    <li><strong>慎重に扱う工程</strong><span>なぜその判断になったかを、社内にも候補者にも説明できる状態が要ります。</span></li>
+  </ul>
+</figure>
+
 ## 使いやすい工程
 
 **文章の下書き**。求人原稿、スカウト文面、連絡のテンプレート。**ゼロから書くより速く、たたき台として使えます**。

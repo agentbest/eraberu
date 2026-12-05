@@ -36,6 +36,16 @@ sources:
 
 時給型は、依頼側にとっては「使った分だけ払う」形で、受ける側にとっては「時間を売る」形です。時間を売る以上、上限は自分が使える時間で決まります。稼働の記録が前提になるので、記録の型を先に持っておきます。記録の取り方は[稼働時間の管理と申告](/media/fukugyo-kadou-kanri/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時給型が向く仕事、向かない仕事</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業の量が読めない（初回のスカウト設計、要件の整理、急な立て直し）</strong><span>毎月ほぼ同じ量が続く（定例の運用）</span></li>
+    <li><strong>期間が短い、単発</strong><span>期間が長く、依頼側が予算を固定したい</span></li>
+    <li><strong>依頼側が「どれくらいかかるか分からない」状態</strong><span>成果物が明確で、時間ではなく物で数えられる</span></li>
+    <li><strong>稼働の記録を出せる体制がある</strong><span>記録を取らずに受けたい</span></li>
+  </ul>
+</figure>
+
 ## 下限をどう置くか
 
 外の相場ではなく、自分の本業の時間単価から始めます。

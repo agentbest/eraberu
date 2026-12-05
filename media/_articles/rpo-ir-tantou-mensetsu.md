@@ -49,6 +49,15 @@ IRの担当は、経営者と日常的にやり取りし、経営者の考えを
 
 経営者の面接では、候補者に経営者の考えを聞いてもらう時間を取ります。経営者が自社の今後について話し、候補者がそれをどう受け止め、どんな質問をするかを見ます。質問の中身から、候補者が経営者の話を投資家の目線で聞いているかが見えてきます。経営者にとっても、自分の考えをこの人に預けられるかを感じる場になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接官の分担と記録の残し方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次</strong><span>管理部門の責任者、IRや経営企画の担当 ／ 経験の中身、数字の読み方、情報の扱いの手順</span></li>
+    <li><strong>二次</strong><span>財務の責任者 ／ 想定問答での伝え方、分からないことの扱い</span></li>
+    <li><strong>最終</strong><span>経営者 ／ 経営者の考えの受け止め方、相性</span></li>
+  </ul>
+</figure>
+
 ## 面接官の分担と記録の残し方
 
 面接官ごとに見る点を分けます。次の表は一つの例です。

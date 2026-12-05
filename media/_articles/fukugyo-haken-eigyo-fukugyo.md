@@ -58,6 +58,15 @@ related: ["fukugyo-haken-eigyo-hajimekata", "fukugyo-haken-eigyo-teian", "fukugy
 
 探すときは、副業の案件を扱う登録型のサービスや知人の紹介で、「現場の要望の聞き取りと求人の整理」「受け入れの手順の整備」と仕事の中身を書きます。プロフィールには、人の紹介や手配は行わないことも明記しておくと、期待のずれを防げます。派遣のコーディネーターの経験との違いは[人材派遣のコーディネーターが副業でできること](/media/fukugyo-haken-coordinator-fukugyo/)に、受け入れの設計は[オンボーディング設計の副業](/media/fukugyo-onboarding-sekkei-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の決まり方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>聞き取りと整理</strong><span>現場の責任者への聞き取り、仕事の中身と条件の整理、求人の構成 ／ 職種の数と聞き取りの回数で一式</span></li>
+    <li><strong>受け入れの整備</strong><span>初日の段取り、教え方の手順、相談の窓口の決まり ／ 現場の数を決めて一式</span></li>
+    <li><strong>伴走</strong><span>新しい受け入れの手順で最初の数人を迎えるときの確認 ／ 期間と月の時間で</span></li>
+  </ul>
+</figure>
+
 ## 単価の決まり方
 
 単価は、具体的な金額ではなく、何を単位に値付けするかで考えます。人材派遣の営業の経験で受ける仕事は、聞き取りと整理、受け入れの整備、伴走に分かれます。

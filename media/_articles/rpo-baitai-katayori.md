@@ -22,6 +22,16 @@ related: ["rpo-onaji-oubosha", "rpo-annai-mail", "rpo-blank-oubo", "rpo-busho-yu
 
 職種ごとに分けて数えることも大切です。会社全体では分散していても、特定の職種では一つの経路に偏っていることがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：偏りが危ういかどうか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用した人の経路</strong><span>採用の大半が一つの経路から ／ 応募は偏っていても、採用は複数の経路から</span></li>
+    <li><strong>その経路が止まったときの影響</strong><span>他に応募の来る経路が無く、採用が止まる ／ 他の経路でも一定の応募が見込める</span></li>
+    <li><strong>その経路の変化の兆し</strong><span>応募の数や質が落ちてきている ／ 安定している</span></li>
+    <li><strong>その経路の費用</strong><span>費用が上がり続けている、または一社への依存で交渉力が無い ／ 費用が見合っている</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：偏りが危ういかどうか
 
 偏りがあるからといって、すぐに問題とは限りません。次の点で、偏りの危うさを確かめます。

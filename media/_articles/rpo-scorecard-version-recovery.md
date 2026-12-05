@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「同じ選考段階で異なる基準の評価が混在する」状態がいつから起きたかを調べます。最終正常時点以降の記録を「評価票の版と対象の選考段階」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>同じ選考段階で異なる基準の評価が混在する</span></li>
+    <li><strong>状況の照合</strong><span>評価票の版と対象の選考段階</span></li>
+    <li><strong>復旧した状態</strong><span>どの評価票で判断したかを候補者ごとに追える</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「切り替え日と旧版で扱う選考を決める」を行い、処理結果を確認してから範囲を広げます。

@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 ずれを減らすには、紹介会社が候補者に質問できる材料を渡すことが近道です。「この候補者は下水の工事を担当したことがありますか」と紹介会社が候補者に聞けるようになれば、推薦の前にずれを減らせます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>推薦がずれるのは、渡している情報が少ないから</strong><span>土木施工管理の推薦がずれるとき、紹介会社の探し方だけに原因があるとは限りません。</span></li>
+    <li><strong>依頼の前にそろえる工事と現場の情報</strong><span>紹介会社と最初に打ち合わせる前に、求人票とは別に、工事と現場の情報を一枚にまとめておきます。</span></li>
+    <li><strong>資格の条件は、意味と一緒に伝える</strong><span>土木施工管理の求人では、資格の条件が推薦の入口になります。</span></li>
+  </ul>
+</figure>
+
 ## 依頼の前にそろえる工事と現場の情報
 
 紹介会社と最初に打ち合わせる前に、求人票とは別に、工事と現場の情報を一枚にまとめておきます。求人票には書けない社内の事情も、紹介会社には伝えられることがあります。

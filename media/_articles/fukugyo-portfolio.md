@@ -30,6 +30,15 @@ related: ["fukugyo-jisseki-shimeshikata", "fukugyo-jissekikoukai", "fukugyo-keik
 
 人事の副業で、ポートフォリオが無い人は多い。あるだけで、依頼側の印象は変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務経歴書との違い</strong><span>職務経歴書とポートフォリオは、役割が違います。</span></li>
+    <li><strong>ポートフォリオに入れる五つの要素</strong><span>ポートフォリオには、次の五つを入れます。</span></li>
+    <li><strong>守秘を守った見せ方</strong><span>人事の成果物は、会社の情報と候補者の情報を含みます。</span></li>
+  </ul>
+</figure>
+
 ## ポートフォリオに入れる五つの要素
 
 ポートフォリオには、次の五つを入れます。

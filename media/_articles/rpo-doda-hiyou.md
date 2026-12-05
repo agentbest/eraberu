@@ -48,6 +48,14 @@ doda ダイレクトの法人向けページによれば、料金プランは次
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜dodaのプランは二つの形に分かれる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>定額プラン（先行投資型）</strong><span>初期費用のみで、成功報酬は0円。何名採用しても費用は一定 ／ 複数の職種・人数を採る予定がある</span></li>
+    <li><strong>月額利用料＋成功報酬プラン（成功報酬型）</strong><span>初期費用0円で、月額費用と成功報酬がかかる ／ 採用予定の人数が少ない</span></li>
+  </ul>
+</figure>
+
 ## 利用期間と配信通数を、代行の作業量に合わせる
 
 定額プランを選ぶ場合は、利用期間と配信通数が、代行に任せる作業量と合っているかを確かめます。doda ダイレクトの法人向けページでは、有料プランの例として、期間8週・配信通数400通が示され、そのほかのプランもあるとされています。

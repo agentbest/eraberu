@@ -42,6 +42,15 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜大学生と服飾系の専門学校生で接点を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>大学生（文系中心）</strong><span>店舗の販売から本部の企画・運営へ ／ 説明会と店舗での職場体験、若手の店長との座談会</span></li>
+    <li><strong>服飾系の専門学校生</strong><span>デザイン、パタンナー、生産、店舗の販売 ／ 学校での説明や作品の講評、本部の企画や生産の社員との交流</span></li>
+    <li><strong>デザインや美術を学ぶ学生</strong><span>売場づくり、販促物の制作 ／ 売場づくりの担当の話、店舗の売場の見学</span></li>
+  </ul>
+</figure>
+
 ## 大学生と服飾系の専門学校生で接点を分ける
 
 アパレルの新卒採用には、大学生と、服飾やデザインを学ぶ専門学校生の両方が応募してきます。学んできたことも、目指している職種も違うため、接点を分けます。

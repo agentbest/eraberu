@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "対象作業と件数、手順・権限、対応時間�
 
 **そして、四番目は現場と分担することが多い**。書類は人事、面接は現場、最終判断は責任者。**この配分が組織によって違います**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>四つの役割</strong><span>採用計画の策定、予算の管理、体制の判断。</span></li>
+    <li><strong>規模ごとの形</strong><span>兼務の担当が、運用と選考の一部を担う</span></li>
+    <li><strong>権限をどこに置くか</strong><span>事業計画に紐づくため、現場の責任者と人事で決めます。</span></li>
+  </ul>
+</figure>
+
 ## 規模ごとの形
 
 **専任がいない規模**

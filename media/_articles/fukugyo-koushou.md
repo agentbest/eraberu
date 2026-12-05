@@ -34,6 +34,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜切り出すまでに揃えておく三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>範囲</strong><span>「文面は御社で確認されますか、こちらで送信まで進めてよいですか」 ／ 確認待ちで止まる時間が誰の負担か決まらない</span></li>
+    <li><strong>稼働の量</strong><span>「月に何名の採用を目指していますか、送信は月何通を想定していますか」 ／ 作業量が読めず、月額の根拠が作れない</span></li>
+    <li><strong>期間と区切り</strong><span>「まず3か月で様子を見る形でよいですか」 ／ 見直しの機会がなく、最初の条件が固定される</span></li>
+  </ul>
+</figure>
+
 ## 切り出すまでに揃えておく三つのこと
 
 金額の話を始める前に、依頼側との間で次の三つが言葉になっているかを確かめます。どれか一つでも曖昧なまま金額を出すと、後で「その作業も含まれていると思っていた」という食い違いが起きます。

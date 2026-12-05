@@ -29,6 +29,16 @@ related: ["rpo-chuken-rpo", "rpo-chuken-shippai", "rpo-chuken-uchisei", "rpo-chu
 
 分け方は会社によって違ってかまいません。大事なのは、この表を人事と事業部門で合意しておくことです。合意があれば、採用が詰まったときに、どの工程の誰の動きを見直せばよいかがすぐに分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人事と事業部門の役割を工程ごとに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件の決定</strong><span>担う業務と必要な経験を決める ／ 要件を求人の形に整理し、市場の状況を伝える</span></li>
+    <li><strong>母集団づくり</strong><span>社員紹介や発信に協力する ／ 媒体・スカウト・紹介会社の運用</span></li>
+    <li><strong>面接</strong><span>面接を担い、評価を記録する ／ 評価の基準をそろえ、日程と記録を管理する</span></li>
+    <li><strong>採否と条件</strong><span>採否を決める ／ 条件を整理し、経営と調整する</span></li>
+  </ul>
+</figure>
+
 ## 掛け持ちの担当者をどう分けるか
 
 採用の量が増えてきた中堅企業では、担当者を増やす、あるいは担当者の役割を分けることを検討する時期が来ます。分け方には大きく二つあります。一つは採用の種類で分ける方法で、新卒の担当、中途の担当、拠点の担当というように分けます。もう一つは工程で分ける方法で、母集団づくりの担当、選考の運営の担当というように分けます。

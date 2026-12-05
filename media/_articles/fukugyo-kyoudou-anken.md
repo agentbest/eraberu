@@ -34,6 +34,16 @@ related: ["fukugyo-chiimu", "fukugyo-houjin-keiyaku", "fukugyo-burnout", "fukugy
 
 向く・向かないの要点は、「工程で分けられるか」と「依頼側が認めるか」の二つです。工程で分けられない案件を二人でやると、同じ工程を二人が触ることになり、候補者と依頼側から見て誰が担当か分からなくなります。依頼側が認めていない案件を二人でやると、再委託と同じ問題になります。一人で受けきれない範囲を頼まれたときの断り方や調整は[条件のすり合わせ](/media/fukugyo-jouken-suriawase/)と[受ける範囲の決め方](/media/fukugyo-scope/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜複数人で受けるのが向く案件と向かない案件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程がはっきり分かれている</strong><span>スカウトと一次対応、求人票と日程調整のように、工程で担当を分けられる</span></li>
+    <li><strong>期間が数か月以上ある</strong><span>準備の手間が、案件の期間に対して小さくなる</span></li>
+    <li><strong>依頼側が複数人で受けることを認めている</strong><span>依頼側の情報管理と契約の型が、複数人を前提にできる</span></li>
+    <li><strong>稼働の山が読める</strong><span>採用の時期に合わせて、二人で山を分けられる</span></li>
+  </ul>
+</figure>
+
 ## 契約の形は三つある
 
 複数人で受けるとき、依頼側との契約の形は大きく三つに分かれます。どれにするかで、責任と報酬の流れが変わります。

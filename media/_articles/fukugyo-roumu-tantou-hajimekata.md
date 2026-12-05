@@ -37,6 +37,16 @@ related: ["fukugyo-roumu-tantou-fukugyo", "fukugyo-roumu-tantou-teian", "fukugyo
 
 最初の段階で「手続きと規則の作成は社会保険労務士の先生にお願いし、私はその前後の社内の段取りを整えます」と言える準備をしておくと、依頼側も線を理解しやすくなります。この一言は、断るためではなく、自分が何をする人かを伝えるための言葉だと考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜始める前に確かめる二つの線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入退社の手続き</strong><span>依頼側の代わりに届出の書類を作り、提出する ／ 社内の手続きの流れを整理し、漏れを防ぐチェックリストを作る</span></li>
+    <li><strong>給与計算</strong><span>依頼側の給与計算そのものを請け負う ／ 締めから支給までの社内の段取りと確認の順番を図にする</span></li>
+    <li><strong>就業規則・規程</strong><span>規則の条文を作成・改定して渡す ／ 現場で規程がどう運用されているかを聞き取り、論点を整理して専門家に渡せる形にする</span></li>
+    <li><strong>勤怠管理</strong><span>法令の解釈を依頼側に断定して伝える ／ 勤怠の締めの運用手順とシステムの設定の確認表を作る</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：作業ではなく「整えたもの」で書く
 
 労務担当の職務経歴は、「勤怠管理」「給与計算」「社会保険手続き」のように作業の名前で書かれがちです。副業の依頼側にとって、作業の名前は「その作業を代わりにやってくれる人」という印象につながり、資格の線と重なって見えます。

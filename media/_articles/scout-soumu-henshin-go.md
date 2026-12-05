@@ -28,6 +28,15 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-henshin-go"
 
 温度の低い候補者に対しては、無理に面談に誘わないことが大切です。総務の転職は、会社の繁忙の時期や年度の区切りを考えて時期を決める人もいます。次に連絡してよい時期を聞いておき、その時期に改めて連絡します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の温度を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>高い</strong><span>応募したい、選考を受けたい ／ 面接の日程を提案し、選考の流れを示す</span></li>
+    <li><strong>中くらい</strong><span>話を聞いてみたい ／ カジュアル面談の日程を提案し、選考ではないと伝える</span></li>
+    <li><strong>低い</strong><span>今すぐではないが関心はある ／ 情報を送ると約束し、次に連絡する時期を確かめる</span></li>
+  </ul>
+</figure>
+
 ## 返信を受けてからの最初の連絡
 
 返信を受けたら、できるだけ早く最初の連絡を返します。総務の候補者は日中に席を外せないことも多いため、連絡の内容は一度で用件が済むように書きます。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 冒頭に「誰に、何を、いつまでに決めてほしいか」を一行で書きます。続けて「候補日時と必須の評価項目」から確認できた事実と、まだ確認していない点を記載します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜定例に持ち込む三つの項目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報告の根拠</strong><span>候補日時と必須の評価項目</span></li>
+    <li><strong>提案する対応</strong><span>同じ評価項目を担当できる予備面接官を登録する</span></li>
+    <li><strong>次回の確認</strong><span>連絡前に代替枠の担当者を確定できる</span></li>
+  </ul>
+</figure>
+
 ## 提案と根拠を同じ段に置く
 
 提案欄には「同じ評価項目を担当できる予備面接官を登録する」を記載します。どの案件を対象にするか、誰の確認が必要か、今週見送ると何が滞るかを書き、単なる進捗報告と分けます。

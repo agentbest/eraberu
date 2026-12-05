@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 書く順番を変えるだけでも、求人票の印象は変わります。先に仕事の姿を書き、技術の名前はその後に、判断に要るものだけを書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が比べる四つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>アプリと利用者</strong><span>何のアプリで、誰が、どんな場面で使うか ／ 自社アプリの開発</span></li>
+    <li><strong>担う範囲</strong><span>新しく作るのか、既存を直すのか、どちらのOSか ／ iOS・Androidアプリの開発全般</span></li>
+    <li><strong>開発の進め方</strong><span>仕様の決め方、レビュー、リリースの間隔と判断 ／ アジャイル開発</span></li>
+    <li><strong>技術の選び方</strong><span>ネイティブかクロスプラットフォームか、その理由 ／ 最新技術を積極的に採用</span></li>
+  </ul>
+</figure>
+
 ## 候補者が比べる四つの情報
 
 モバイルの候補者が求人票で比べている情報は、大きく四つに分けられます。それぞれ、どう書くと伝わるかを表にまとめます。

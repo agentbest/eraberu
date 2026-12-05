@@ -21,6 +21,16 @@ serviceProfile: "newgrad"
 
 そのため、引き継ぎ資料は「説明会の運営」という一つの業務としてではなく、開催ごとの状態の一覧として作るとよいでしょう。開催ごとに、いまどの段階にあり、次に誰が何をする予定かを書いておくと、次の担当は一覧を見ただけで、明日から何をすればよいかが分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜開催ごとの状態の一覧に書く項目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企画中</strong><span>目的と対象、登壇する社員、話す内容の確定の状況 ／ 登壇の依頼が宙に浮き、直前に話し手がいない</span></li>
+    <li><strong>申込受付中</strong><span>告知の場所、申込者の一覧、案内の送信の状況 ／ 申込者に当日の案内が届かない</span></li>
+    <li><strong>開催直前</strong><span>会場や配信の設定、当日の役割分担、資料の最終版 ／ 当日の進行が混乱する</span></li>
+    <li><strong>開催後</strong><span>参加者の一覧、お礼と次の選考の案内の送信の状況、アンケート ／ 案内が二重に届く、または届かない</span></li>
+  </ul>
+</figure>
+
 ## 開催ごとの状態の一覧に書く項目
 
 開催ごとの状態の一覧に入れる項目を、段階ごとに並べます。表の右の列は、その段階で引き継ぎが漏れたときに起きることです。

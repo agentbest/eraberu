@@ -29,6 +29,15 @@ related: ["fukugyo-fasiritation", "fukugyo-gijiroku", "fukugyo-hasshin-hindo", "
 
 起きることの要点は、「担当者が自分から聞きに来る状態を作らない」ことです。担当者が「あの候補者はどうなった」「今月は動いているか」と聞きに来るのは、報告の頻度が担当者の必要に合っていない合図です。聞かれる前に届く頻度が、その案件の適切な頻度です。担当者の側の周期は[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)に書いた社内の構造から見えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三層に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者の動き</strong><span>返信、辞退、日程の確定、面接の結果待ち、内定者からの連絡 ／ 起きたら即時（副業の枠の中で、その日のうちに） ／ チャットかATSの記録。一行 ／ 担当者、面接官</span></li>
+    <li><strong>進捗</strong><span>今週やったこと、来週やること、止まっていること、確認したいこと ／ 週に一度、決まった曜日 ／ 定例か、短い文面 ／ 担当者</span></li>
+    <li><strong>稼働と成果</strong><span>工程別の時間、状態の変化、次の月の見込み、請求 ／ 月に一度、締め日に合わせて ／ 稼働報告の一枚 ／ 担当者、上長、経理</span></li>
+  </ul>
+</figure>
+
 ## 三層に分ける
 
 報告を一つの頻度で出そうとすると、どこかが合いません。三層に分けると、それぞれに合った頻度が決まります。

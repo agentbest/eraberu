@@ -22,6 +22,15 @@ related: ["rpo-rinsho-kensa-agent", "rpo-rinsho-kensa-boshuudan", "rpo-rinsho-ke
 
 そして、教育の体制です。新しい分野の検査を覚えられるか、認定資格の取得を支援しているか、経験の浅い人をどう育てるか。求職者は、いまの職場で身につかない経験を求めて転職を考えることも多く、教育の体制は応募の判断材料になります。これらを言葉にするのは、施設の側の仕事です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜施設の種類で、代行に出す価値が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>病院</strong><span>分野の経験と当直の可否が重視され、技師長が面接を担う ／ 求人票の言語化、応募者への連絡、技師長の面接の日程確保</span></li>
+    <li><strong>健診機関</strong><span>生理機能検査の経験が求められやすく、繁忙期に人手が要る ／ 繁忙期に合わせた募集の運用、短時間勤務を含む応募者対応</span></li>
+    <li><strong>検査センター</strong><span>検体検査の処理の経験が中心で、勤務時間帯が多様 ／ 勤務時間帯ごとの募集の整理、媒体の運用、一次の振り分け</span></li>
+  </ul>
+</figure>
+
 ## 施設の種類で、代行に出す価値が変わる
 
 臨床検査技師を採用する施設は、病院、健診機関、検査センターなどに分かれ、採用の特徴が違います。下の表は、施設の種類ごとに、採用の特徴と、外部に出しやすい工程を並べたものです。

@@ -29,6 +29,14 @@ related: ["fukugyo-benchmark", "fukugyo-eigo", "fukugyo-gakushuu", "fukugyo-hass
 
 線の要点は、「依頼側が特定できるかどうか」で引くことです。「〇〇業界の数十名規模の会社で」と言えば、業界が狭いと特定されます。「ある会社で」と言い、業界も規模も出さない形にします。型と観点は、依頼側を出さなくても伝わるので、それだけを持ち帰ります。依頼側に納品した資料は、依頼側のものなので、構成だけを自分の型として持ち、資料そのものは持ち帰りません。守秘の線は[守秘の線を越える](/media/fukugyo-shippai-8/)に、事例の扱いは[事例を流用しない](/media/fukugyo-jirei-ryuuyou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜持ち帰ってよいものといけないものの線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自分の範囲の再認識（「自分はスカウト文面が得意」「面接設計は苦手」）</strong><span>依頼側の条件（単価、契約の形、依頼側の予算）</span></li>
+    <li><strong>自分が作った資料の「構成」（依頼側の情報を含まない骨組み）</strong><span>依頼側に納品した資料そのもの</span></li>
+  </ul>
+</figure>
+
 ## 還せる三つのもの
 
 本業に還せるのは、型、判断の観点、自分の範囲の再認識の三つです。それぞれ、何をどう還すかです。

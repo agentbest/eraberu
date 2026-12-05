@@ -33,6 +33,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **このうち、上の四つは代行が担っている工程で起きます**。五番目は自社の面接官の領域です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書かれやすいのは対応の雑さ</strong><span>選考について書かれる内容は、おおむね次のどれかです。</span></li>
+    <li><strong>代行運用で起きやすい経路</strong><span>代行を入れているからこそ起きやすい状況があります。</span></li>
+    <li><strong>予防の設計</strong><span>応募から一次連絡までの時間を決め、守れているか確認する</span></li>
+  </ul>
+</figure>
+
 ## 代行運用で起きやすい経路
 
 代行を入れているからこそ起きやすい状況があります。

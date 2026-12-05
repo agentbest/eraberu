@@ -28,6 +28,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 構造の要点は、「勧めやすい一言」が無いと、勧めたくても勧められないことです。「人事の副業をしている人」では、経営者仲間は何を頼めばよいか分かりません。「スカウト運用を週六時間で」なら、思い当たる会社を挙げられます。依頼側に、自分の一言を覚えてもらうことが、紹介の入口です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介が生まれる構造</strong><span>依頼側が、副業の人を別の会社に紹介するとき、何が起きているかを整理します。</span></li>
+    <li><strong>紹介を頼んでよい時期</strong><span>紹介は頼まないのが基本ですが、頼むとしても時期があります。</span></li>
+    <li><strong>頼み方</strong><span>時期が合っていて、頼む場合の頼み方を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 紹介を頼んでよい時期
 
 紹介は頼まないのが基本ですが、頼むとしても時期があります。

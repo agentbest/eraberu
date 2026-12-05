@@ -38,6 +38,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>時間を決めるもの</strong><span>人材紹介会社のコントロールの作業は、次のように分けられます。</span></li>
+    <li><strong>月額で受けるときの上限</strong><span>人材紹介会社のコントロールは、毎月継続して発生する仕事なので、月額で受けることが多くなります。</span></li>
+    <li><strong>自分で候補者を紹介しない</strong><span>人材紹介会社のコントロールを担っていると、知り合いの中に依頼先に合いそうな人がいて、紹介したくなることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 月額で受けるときの上限
 
 人材紹介会社のコントロールは、毎月継続して発生する仕事なので、月額で受けることが多くなります。月額で受けるときは、次の上限を決めておいてください。

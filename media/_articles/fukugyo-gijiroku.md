@@ -28,6 +28,15 @@ related: ["fukugyo-ats-skill", "fukugyo-data-skill", "fukugyo-fasiritation", "fu
 
 理由の要点は、「判断の所在を残す」ことです。外部の立場では、自分で決めてよいことと依頼側に決めてもらうことの線が、案件の途中で動きます。議事録に「〇〇は自分の判断で進める、と確認」と残しておけば、後で「勝手に進めた」と言われることが減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜話した内容ではなく決まったことを書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決まったこと</strong><span>「来月から日程調整の枠を週二回に増やす」「文面の冒頭を会社の状況の説明に変える」 ／ 決まるまでの議論の経緯</span></li>
+    <li><strong>決まらなかったこと</strong><span>「媒体の追加は保留。理由は予算の確認待ち。次回までに担当者が確認」 ／ 保留になった話の詳細</span></li>
+    <li><strong>誰がいつまでに</strong><span>「自分：文面の修正案を〇日までに送る」「担当者：面接官の予定を〇日までに確認」 ／ 期限の無いもの</span></li>
+  </ul>
+</figure>
+
 ## 話した内容ではなく決まったことを書く
 
 議事録が長くて読まれないのは、話した内容を順番に書いているからです。三つに絞ると、短くなり、読まれます。

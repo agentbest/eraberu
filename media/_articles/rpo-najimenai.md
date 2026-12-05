@@ -22,6 +22,15 @@ related: ["rpo-saiyo-ikusei-bundan", "rpo-tenshoku-kaisuu", "rpo-ukeire-ninzu", 
 
 入社した本人と、上司や周りの社員の両方から話を聞くと、どの状態かが分かります。本人と周りの見方が違うこともあるため、両方を聞くことが大切です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：何が、なじめない状態なのか</strong><span>まず、なじめない状態を具体的にします。</span></li>
+    <li><strong>原因の切り分け：採用の段階か、受け入れの段階か</strong><span>なじめない原因を、採用の段階と受け入れの段階に分けて確かめます。</span></li>
+    <li><strong>打ち手1：採用の段階で職場の進め方と文化を伝える</strong><span>選考の中で、職場の仕事の進め方と文化を具体的に伝えます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：採用の段階か、受け入れの段階か
 
 なじめない原因を、採用の段階と受け入れの段階に分けて確かめます。

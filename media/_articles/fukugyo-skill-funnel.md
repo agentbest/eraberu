@@ -25,6 +25,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 依頼側が「応募が足りない」と言うとき、実際には一次の後の日程調整で候補者が流れている、ということが起きます。段階ごとに見ないと、手当ての場所を間違えます。課題の構造化の型は[課題を構造化する](/media/fukugyo-kouzou-ka/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「応募数」と「採用数」だけでは見えない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募数</strong><span>応募の後、どこで減っているか</span></li>
+    <li><strong>採用数</strong><span>採用に至らなかった人が、どこで、なぜ落ちたか</span></li>
+    <li><strong>全体の通過率</strong><span>段階ごとの詰まり。全体の率が同じでも、詰まる場所は違う</span></li>
+    <li><strong>面接の実施数</strong><span>面接から次に進むまでに何日かかっているか</span></li>
+  </ul>
+</figure>
+
 ## 段階を依頼側の選考に合わせる
 
 | 一般的な段階 | 依頼側に合わせる |

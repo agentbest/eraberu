@@ -30,6 +30,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 違いの要点は、「早い成果は、本命の代わりではない」ことです。早い成果を積み重ねても、本命の課題は直りません。早い成果は、本命に入るまでの信頼をつなぐもので、本命は本命で、三段の順番で進めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>早い成果と、本命の成果の違い</strong><span>二つは目的も大きさも違い、混ぜると両方が中途半端になります。</span></li>
+    <li><strong>早い成果になりやすいもの</strong><span>把握の途中で見つかり、範囲の中で、その場で直せるものを整理します。</span></li>
+    <li><strong>把握しながら見つける観点</strong><span>現状把握の作業（文面・数・表・媒体の画面を見る）の中で、早い成果になるものを見つける観点です。</span></li>
+  </ul>
+</figure>
+
 ## 早い成果になりやすいもの
 
 把握の途中で見つかり、範囲の中で、その場で直せるものを整理します。

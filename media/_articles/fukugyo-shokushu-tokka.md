@@ -26,6 +26,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 位置の要点は、「職種は、業界より広く、業務より深い」ことです。エンジニア採用の型は、製造業でも金融でもサービス業でも使えます。一方で、エンジニアの候補者像や経路を知らない人には、エンジニア採用は難しい。この「業界を越えて使えるが、知らないと難しい」という性質が、職種特化の売りになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの絞る軸と、職種の位置</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務</strong><span>スカウト運用、求人票、一次対応など ／ 業務の型と数 ／ 業界も職種も問わない。最も広い</span></li>
+    <li><strong>職種</strong><span>エンジニア、営業、看護師など、採用する職種 ／ 職種の候補者像、経路、訴求、選考の型 ／ 業界をまたぐ。その職種を採用する会社全部</span></li>
+    <li><strong>業界</strong><span>製造、医療、飲食など ／ 業界の採用の型、慣行、繁忙 ／ その業界の会社。最も狭い</span></li>
+  </ul>
+</figure>
+
 ## 職種特化が効く条件
 
 職種特化は、どの職種でも効くわけではありません。効く条件を整理します。

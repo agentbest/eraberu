@@ -29,6 +29,16 @@ related: ["rpo-task-saiyo-site-daikou", "rpo-task-saiyo-site-hikitsugi", "rpo-ta
 
 自社の採用サイトについて、四つの面それぞれで「最後に確かめたのはいつか」を思い出してみてください。思い出せない面があれば、そこが次に失敗が起きやすい場所です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用サイトの運用は四つの面で崩れる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>情報の鮮度</strong><span>募集を終えた求人や退職した社員の紹介が残る ／ 面接で候補者から指摘される</span></li>
+    <li><strong>応募の受け口</strong><span>フォームの通知先が古く、応募に気づかない ／ 候補者から問い合わせが届く</span></li>
+    <li><strong>計測</strong><span>改修の際に計測の設定が外れる ／ 数値が急に途切れていることに後で気づく</span></li>
+    <li><strong>管理の土台</strong><span>ドメインや管理画面の契約者が分からない ／ 更新の期限の連絡が退職者に届き、止まりかける</span></li>
+  </ul>
+</figure>
+
 ## 情報の鮮度：持ち主のいない情報は古くなる
 
 一つ目の失敗は、情報が古くなることです。採用サイトには、求人、社員紹介、働き方の制度、会社の数字など、さまざまな情報が載っています。これらの情報の持ち主が決まっていないと、変化があってもサイトに反映されません。

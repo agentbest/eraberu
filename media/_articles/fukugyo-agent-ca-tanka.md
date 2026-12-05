@@ -34,6 +34,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜企業側の作業に置き換えて値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談で経歴と希望を聞き出してきた</strong><span>カジュアル面談の進め方の設計と、面談の代行 ／ 面談の数が多い</span></li>
+    <li><strong>転職の意向の強さを見極めてきた</strong><span>選考の途中で候補者の意向を確かめる手順 ／ 選考の段階が多い</span></li>
+    <li><strong>内定から入社までの揺れに付き合ってきた</strong><span>内定の後の連絡と面談で、辞退を防ぐ仕組み ／ 内定者が多い</span></li>
+    <li><strong>求人票を候補者の目線で読んできた</strong><span>候補者に伝わる求人票への書き直し ／ 職種が多い</span></li>
+  </ul>
+</figure>
+
 ## 企業側の作業に置き換えて値付けする
 
 キャリアアドバイザーの経験は、企業側の採用の作業に置き換えると、値付けしやすくなります。

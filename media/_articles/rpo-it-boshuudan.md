@@ -22,6 +22,16 @@ IT・Web業界の採用で、求人に「Web業界での経験」と書くと、
 
 大事なのは、業界の外の人を「未経験者」とひとまとめにしないことです。自社の仕事の一部をすでにできる人と、ゼロから覚える人では、入社後の立ち上がりも、選考で見る点も違います。未経験者の採用全般は[未経験者採用の進め方](/media/rpo-mikeiken-saiyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験の置き換え表をつくる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>Webディレクター</strong><span>関係者の調整、進行の管理 ／ 制作進行、事業会社の企画、イベントの運営</span></li>
+    <li><strong>カスタマーサクセス</strong><span>顧客の課題を聞き、使い方を提案する ／ 法人営業、店舗の店長、教育や研修の担当</span></li>
+    <li><strong>Webマーケター</strong><span>数字を見て施策を変える ／ 通販の運営、店舗の販促、営業企画</span></li>
+    <li><strong>エンジニア</strong><span>業務を分解して仕組みにする ／ 社内SE、業務改善の担当、表計算や業務ツールの自動化を担ってきた人</span></li>
+  </ul>
+</figure>
+
 ## 経験の置き換え表をつくる
 
 業界の外から人を呼ぶ準備として、職種ごとに「経験の置き換え表」をつくります。自社の仕事の要素と、それに近い業界の外の経験を並べたものです。

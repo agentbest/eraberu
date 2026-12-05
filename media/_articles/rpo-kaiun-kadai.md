@@ -22,6 +22,16 @@ related: ["rpo-kaiun-rpo", "rpo-kaiun-boshuudan", "rpo-kaiun-jirei", "rpo-kaiun-
 
 辞退や不承諾の理由は、候補者が実際に伝えた内容と、社内の推測を分けて記録します。「たぶん給与が合わなかった」という推測を理由として扱うと、直す場所を間違えます。数字の見方は[採用ファネルの見方](/media/rpo-funnel/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：四つの層を順番に見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知られていない</strong><span>候補者が会社名も業界の仕事も知らず、検索や媒体で目に留まらない ／ 媒体での表示や閲覧の数、応募者が会社を知った経路</span></li>
+    <li><strong>伝わらない</strong><span>求人を見ても仕事の中身が分からず、応募をためらう ／ 閲覧から応募への移り方、面接での候補者の質問</span></li>
+    <li><strong>条件が後から出る</strong><span>乗船の周期・転勤・休日対応を面接の終盤で知り、辞退する ／ 辞退の時期と、候補者が伝えた理由</span></li>
+    <li><strong>連絡が遅い</strong><span>兼務の担当や乗船中の候補者との連絡が合わず、間が空く ／ 応募から初回連絡、面接から結果連絡までの日数</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：四つの層を順番に見る
 
 海運の採用で止まる原因は、次の四つの層に分けると整理しやすくなります。上の層から順に確かめるのは、上の層に問題があると、下の層をいくら直しても効果が見えにくいからです。

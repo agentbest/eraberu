@@ -48,6 +48,16 @@ serviceCheckedAt: "2026-11-22"
 
 復職を検討する人や子育て中の人が、日勤・短時間や託児を希望するとは一律には言えません。支援や勤務調整を書くなら、実施できる条件と内容を示して本人へ確認します。検索結果が少ない場合も、対象の能力条件を確認せず広げたり、特定の属性を厚くすれば解決すると決めたりしないでください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴のどこに関心を持ったかを具体的に書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当業務・病棟の記載</strong><span>今回のどの仕事と接点があるか ／ 具体的な経験と必要な能力</span></li>
+    <li><strong>指導・教育の経験</strong><span>どんな役割について話を聞きたいか ／ 担当範囲と今回の教育体制</span></li>
+    <li><strong>勤務条件の希望</strong><span>今回提示できる条件と相違点 ／ 希望の変化や調整可能な範囲</span></li>
+    <li><strong>復職への関心の記載</strong><span>実施できる教育・支援の内容 ／ 本人が確認したい点と必要条件</span></li>
+  </ul>
+</figure>
+
 ## 経歴のどこに関心を持ったかを具体的に書く
 
 | プロフィール等で確認できたこと | 文面で伝える内容 | 後で確認すること |

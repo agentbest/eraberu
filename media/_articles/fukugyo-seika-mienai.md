@@ -68,6 +68,16 @@ related: ["fukugyo-shippai-4", "fukugyo-hyouka-sareru", "fukugyo-kadou-houkoku",
 
 見せ方の要点は、「依頼側の社内の人への効果」を、数字でなくても一行入れることです。面接官や担当者の手間が減ったことは、依頼側の社内で最も伝わりやすい成果で、上長も「社内の時間が空いた」と理解できます。数字が取れない場合も、「面接官から予定の組み直しの連絡が来なくなった」のような事実で書けます。報告の書き方の型は[報告のしかた](/media/fukugyo-houkoku/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼側の社内の人の時間で見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当者</strong><span>候補者の状況を確認する時間、日程を組む時間、面接官に連絡する時間 ／ 「担当者が採用の事務に使う時間が減り、要件の整理や面接に使えるようになった」</span></li>
+    <li><strong>面接官</strong><span>予定の組み直し、前の面接の内容の確認、準備の資料を探す時間 ／ 「面接官が面接の前に準備の資料を読むだけで済むようになった」</span></li>
+    <li><strong>経営者や上長</strong><span>採用の進捗を担当者に聞く時間 ／ 「進捗が記録で見えるので、担当者に聞かなくても分かるようになった」</span></li>
+    <li><strong>現場の部署</strong><span>候補者の情報を探す、面接の日程を合わせる時間 ／ 「現場から『いつ面接か』の問い合わせが無くなった」</span></li>
+  </ul>
+</figure>
+
 ## 依頼側の社内の人の時間で見せる
 
 数字に出ない業務の多くは、依頼側の社内の人がやっていた業務です。その人の時間がどれだけ空いたかが、最も伝わる成果になります。

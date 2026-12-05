@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 価値は大きいが、送ってよい人と送り方を間違えると、関係を壊します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>退職者に声をかける価値</strong><span>退職者は、通常の候補者と違う点が三つあります。</span></li>
+    <li><strong>送ってよい人の見分け方</strong><span>退職者に声をかける前に、三つの軸で見極めます。</span></li>
+    <li><strong>送り方の順序</strong><span>退職者への声かけは、通常のスカウトと順序が違います。</span></li>
+  </ul>
+</figure>
+
 ## 送ってよい人の見分け方
 
 退職者に声をかける前に、三つの軸で見極めます。

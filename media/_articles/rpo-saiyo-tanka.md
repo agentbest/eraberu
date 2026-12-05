@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 決めたら、**その定義を書いて残す**ことが大事です。定義が変わったのに気づかないまま前期と比べると、増減の解釈を誤ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜分子に何を入れるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>直接費のみ</strong><span>媒体費、紹介手数料、スカウトの従量課金 ／ 経路ごとの比較</span></li>
+    <li><strong>直接費＋運用費</strong><span>上記＋代行費用、採用管理システム ／ 外注の判断</span></li>
+    <li><strong>総額</strong><span>上記＋社内の人件費、面接の時間 ／ 内製と外注の比較</span></li>
+  </ul>
+</figure>
+
 ## 分母をどう置くか
 
 分母は採用人数ですが、ここにも判断があります。

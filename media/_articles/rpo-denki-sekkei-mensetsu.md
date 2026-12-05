@@ -58,6 +58,15 @@ related: ["rpo-denki-sekkei-agent", "rpo-denki-sekkei-casual", "rpo-denki-sekkei
 
 聞き方の例としては、「機械側の設計変更で、電気の設計を直す必要が出たことはありますか。そのとき、誰とどう話して、どこで折り合いをつけましたか」のように、相手と場面を決めて聞きます。調整の経験は、技術の深さとは別に、自社の設計チームの中で一緒に働けるかを見る手がかりになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜技術の確認を誰がどの回で担うか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次面接</strong><span>電気設計のリーダー ／ 担当した設計の範囲、判断の場面、不具合への向き合い方</span></li>
+    <li><strong>二次面接</strong><span>設計部門の責任者と人事 ／ 他部門との調整、任せる仕事と希望の合い方、働き方の条件</span></li>
+    <li><strong>最終面接</strong><span>役員など ／ 入社後の役割の期待、条件のすり合わせ</span></li>
+  </ul>
+</figure>
+
 ## 技術の確認を誰がどの回で担うか
 
 電気設計の面接では、技術の中身を確かめられるのは社内の電気設計者です。一方で、人事や他部門の面接官が技術の質問をすると、答えの良し悪しを判断できず、評価がばらつきます。面接の回ごとに、誰が何を確かめるかを決めておきます。

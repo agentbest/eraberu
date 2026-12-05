@@ -22,6 +22,16 @@ related: ["fukugyo-reference-fk-fukugyo", "fukugyo-reference-fk-hajimekata", "fu
 
 受ける側が候補者や推薦者に連絡する場合も、同意を取ったことを会社から確かめてから動きます。同意の範囲を超えた相手に聞く、同意の前に下調べをする、といったことはしません。個人情報の扱いや同意の取り方の個別の判断は、専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜推薦者に聞いてよいこと、聞かないこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>聞く項目の中心</strong><span>担当していた仕事と役割、仕事の進め方、周りとの協力の仕方、強みと伸びしろ ／ 会社が決めた項目に沿って聞く</span></li>
+    <li><strong>確認の項目</strong><span>在籍の時期や役職など、候補者が申告した経歴の確認 ／ 候補者の同意の範囲で聞く</span></li>
+    <li><strong>聞かない項目</strong><span>家族のこと、健康や病歴、出身や思想、私生活のこと ／ 聞かず、話に出ても記録しない</span></li>
+    <li><strong>扱いに迷う項目</strong><span>退職の理由、勤怠、前職での評価の詳細 ／ 聞くかどうかを会社が事前に決める</span></li>
+  </ul>
+</figure>
+
 ## 推薦者に聞いてよいこと、聞かないこと
 
 推薦者への質問は、候補者の仕事に関わることに絞るのが基本です。仕事と関係のない事柄や、本人に責任のない事柄を聞くと、選考の公正さの面で問題になることがあります。推薦者が話の流れで仕事以外のことを話し始めた場合も、記録に残さず、話を仕事のことに戻します。

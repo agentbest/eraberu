@@ -20,6 +20,15 @@ related: ["fukugyo-jinji-kitei-fukugyo", "fukugyo-jinji-kitei-shigoto", "fukugyo
 
 受けない範囲は、就業規則やその一部の規程の条文の作成、変更案の作成、届出の書類の作成と提出、規程の内容が法令に照らして適切かの判断です。就業規則に含まれるかどうかが曖昧な社内の決まりの作成は、判断が分かれうるため、自分で決めずに社会保険労務士に確かめてから受けるかどうかを決めます。範囲の考え方は[人事規程の見直しの副業案件](/media/fukugyo-jinji-kitei-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に決める：名乗り方と受けない範囲</strong><span>始める前に、自分の仕事を何と名乗るかを決めます。</span></li>
+    <li><strong>経験を言葉にする：条文を書いた経験ではなく、決めてもらった経験</strong><span>本業で規程の改定を担当していた人は、その経験を「規程を作った」と書きたくなります。</span></li>
+    <li><strong>見本を作る：架空の会社の棚卸しと論点の一枚</strong><span>一つ目は、架空の会社の、規程と運用のずれの一覧の一部です。</span></li>
+  </ul>
+</figure>
+
 ## 経験を言葉にする：条文を書いた経験ではなく、決めてもらった経験
 
 本業で規程の改定を担当していた人は、その経験を「規程を作った」と書きたくなります。ただ、社内の担当者として自社の規程の改定に関わることと、外部から請け負って他社の規程を作ることは扱いが異なると一般に整理されています。経験は、条文の手前の仕事として書き出します。

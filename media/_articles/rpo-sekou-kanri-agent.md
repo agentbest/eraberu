@@ -22,6 +22,15 @@ related: ["rpo-sekou-kanri-casual", "rpo-sekou-kanri-hiyou", "rpo-sekou-kanri-ky
 
 これらは、求人票を渡すだけでは伝わりにくい情報です。紹介会社との打ち合わせの場や、補足の資料で伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に伝える三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工事の種類と規模</strong><span>多い工事の種類、規模、新築と改修の割合 ／ 経験が近い候補者を選べる</span></li>
+    <li><strong>現場の場所と移動</strong><span>通勤の範囲、遠方の現場や出張の有無、転勤の可能性 ／ 働き方の希望が合わない候補者を外せる</span></li>
+    <li><strong>休日と残業の実態</strong><span>現場の休みの決め方、繁忙の時期とその扱い ／ 候補者への説明に使え、辞退が減る</span></li>
+  </ul>
+</figure>
+
 ## 先に伝える三つの情報
 
 紹介会社に伝える情報は、資格と経験年数より先に、次の三つを伝えます。

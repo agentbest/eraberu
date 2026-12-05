@@ -62,6 +62,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 この一枚を見て、絞るか、伝え直すか、そのまま続けるかを決めるのは依頼側です。担当者は「推薦は多いが一次に進まない会社は要件の伝え方、推薦が少ない会社は優先順位、返事が遅いのは依頼側」と、読み方を添えて渡すところまでを受け持ちます。数字の伝え方は[数字で語る](/media/fukugyo-suuji/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二か月目から三か月目：絞る判断と、営業の連絡の扱い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新規の紹介会社からの営業</strong><span>依頼側の方針を確認し、受けるなら確認の項目を渡す ／ 依頼側</span></li>
+    <li><strong>既存の紹介会社からの面談の打診</strong><span>定例の場に回す。個別の場を設けるかは依頼側に ／ 依頼側</span></li>
+    <li><strong>「求人を増やしてほしい」</strong><span>採用計画の範囲かを確認して依頼側に渡す ／ 依頼側</span></li>
+    <li><strong>手数料や返金など契約の条件の相談</strong><span>答えずに依頼側に渡す ／ 依頼側と紹介会社</span></li>
+  </ul>
+</figure>
+
 ## 二か月目から三か月目：絞る判断と、営業の連絡の扱い
 
 月次の一枚が二回そろうと、動きの無い会社が見えてきます。推薦ゼロが二か月続いた会社は、依頼側に「依頼書を渡し直すか、取引を止めるか」を判断してもらいます。取引を増やすときは一社ずつにして、増やした会社にも最初の週と同じ一覧の一行を作ります。

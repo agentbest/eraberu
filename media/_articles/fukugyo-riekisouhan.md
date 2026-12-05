@@ -28,6 +28,15 @@ related: ["fukugyo-kadou-jikan", "fukugyo-kyoka-shinsei", "fukugyo-mensetsu-shit
 
 一は、依頼側の業種で分かります。二から四は、依頼側の業種だけでは分からず、業務の内容と、自分の本業の立場で見る必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>利益相反の四つの型</strong><span> 依頼側が、本業の会社と同じ市場で、同じ顧客を取り合っている。</span></li>
+    <li><strong>案件を受ける前の確認</strong><span>案件を受ける前に、四つの型で確認します。</span></li>
+    <li><strong>判断に迷うときの基準</strong><span>四つの型で見ても、判断に迷うことがあります。</span></li>
+  </ul>
+</figure>
+
 ## 案件を受ける前の確認
 
 案件を受ける前に、四つの型で確認します。

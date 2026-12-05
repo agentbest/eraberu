@@ -59,6 +59,16 @@ related: ["rpo-kenchiku-sekkei-kyujin", "rpo-kenchiku-sekkei-agent", "rpo-kenchi
 
 面談に出る人は、設計の進め方を話せる人を入れます。人事だけでは設計の質問に答えられないため、設計部長や主任、または入社して数年の設計者に出てもらいます。年齢や経験の近い設計者が出ると、候補者は働き方の実態を聞きやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出やすい質問への答え方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>若手でも案を出せるか</strong><span>最近の案件で、担当者の案が採用された、または検討された例を話す</span></li>
+    <li><strong>提出前はどのくらい忙しいか</strong><span>忙しい時期の過ごし方と、その後の休みの取り方を実際の例で話す</span></li>
+    <li><strong>資格の取得は支えてもらえるか</strong><span>制度の名前だけでなく、働きながら取った人の例を話す</span></li>
+    <li><strong>住宅から非住宅に移れるか</strong><span>用途を移った人の例と、移るまでの道筋を話す</span></li>
+  </ul>
+</figure>
+
 ## 出やすい質問への答え方
 
 建築設計の候補者から出やすい質問と、答えるときの考え方を表にまとめます。

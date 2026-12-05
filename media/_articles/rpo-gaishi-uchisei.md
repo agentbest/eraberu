@@ -22,6 +22,16 @@ related: ["rpo-gaishi-rpo", "rpo-gaishi-scout", "rpo-gaishi-shippai", "rpo-gaish
 
 目的とあわせて、内製化した後に何を見て判断するかも決めておきます。採用までの日数、選考の途中で辞退する人の割合、採用担当の残業の増減など、本社への報告に使える指標を一つか二つ選んでおくと、内製化の途中で方針を見直すときの材料になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部に任せていた工程と記録を洗い出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体のアカウント</strong><span>契約の名義と管理者の権限 ／ 名義が外部なら、送信の履歴を引き継げるか</span></li>
+    <li><strong>候補者の記録</strong><span>どこに、どの形式で残っているか ／ 本社のATSに入っているか、外部の表計算か</span></li>
+    <li><strong>文面と回答集</strong><span>最新の版がどれか ／ 本社の承認を経た版かどうか</span></li>
+    <li><strong>本社とのやり取り</strong><span>外部が直接担っていた報告や確認 ／ 誰が引き継ぐか、報告の様式は何か</span></li>
+  </ul>
+</figure>
+
 ## 外部に任せていた工程と記録を洗い出す
 
 次に、外部に任せていた工程と、外部が持っている記録を洗い出します。外資系企業の場合、外部の担当者が本社の採用チームと直接やり取りしていたり、日本の媒体のアカウントを外部の名義で運用していたりすることがあります。何を誰が持っているかを確かめずに契約を終えると、記録が戻らないことがあります。

@@ -22,6 +22,15 @@ related: ["rpo-video-creator-boshuudan", "rpo-video-creator-scout", "rpo-video-c
 
 この一枚ができれば、代行に出すかどうかの判断もしやすくなります。一枚が作れない段階で代行を探すと、外部の担当者に要件づくりから頼むことになり、費用も時間もかかります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>代行を考える前に、採る人の姿を一つに決める</strong><span>動画クリエイターと一口に言っても、仕事の中身は会社によって大きく違います。</span></li>
+    <li><strong>工程ごとに、任せられる範囲と残す判断を分ける</strong><span>動画クリエイターの採用を工程に分けると、外部に任せやすい工程と、社内に残したほうがよい判断がはっきりします。</span></li>
+    <li><strong>作品の評価を誰がいつ行うかを先に決める</strong><span>動画クリエイターの採用で止まりやすいのは、作品を見る工程です。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、任せられる範囲と残す判断を分ける
 
 動画クリエイターの採用を工程に分けると、外部に任せやすい工程と、社内に残したほうがよい判断がはっきりします。

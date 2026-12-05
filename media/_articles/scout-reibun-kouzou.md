@@ -44,6 +44,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「順番」と「一段落目」です。順番を四段にし、一段落目を「なぜあなたに」にすれば、読まれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四段の構成</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一段落目</strong><span>なぜあなたに送ったか。相手の経歴の具体的な部分と、それが役割にどう活きるか ／ 「自分宛てか」 ／ 二〜三文</span></li>
+    <li><strong>二段落目</strong><span>何をする役割か。何を決める役割か、誰と働くか、どこまで任されるか ／ 「興味があるか」 ／ 三〜四文</span></li>
+    <li><strong>三段落目</strong><span>なぜこの会社か。会社の段階、この役割が要る理由、一緒に働く人、働き方の実態 ／ 「この会社でよいか」 ／ 二〜四文</span></li>
+    <li><strong>四段落目</strong><span>次の一歩。まず話を聞く場の案内、返信のしやすさ、送り主の名前 ／ 「返信するか」 ／ 二〜三文</span></li>
+  </ul>
+</figure>
+
 ## 四段の構成
 
 スカウト本文の、四段の構成です。

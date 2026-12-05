@@ -22,6 +22,15 @@ related: ["rpo-task-tekisei-kensa-daikou", "rpo-task-tekisei-kensa-shippai", "rp
 
 状況の層も同じです。受検期限を延ばした候補者、受検の案内が迷惑メールに入っていたため再送した候補者、別の職種へ切り替えたため検査の種類を変えた候補者など、個別の事情は記録に残りにくく、引き継いだ直後の連絡でつまずく原因になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>適性検査の運用で引き継ぎが崩れやすい場所</strong><span>適性検査の運用は、大きく三つの層でできています。</span></li>
+    <li><strong>代行へ渡すときに用意する資料</strong><span>社内から外部へ渡すときは、外部の担当者が社内の事情を知らない前提で資料を作ります。</span></li>
+    <li><strong>代行から戻すときに受け取る資料</strong><span>外部から社内へ戻すときは、向きが逆になります。</span></li>
+  </ul>
+</figure>
+
 ## 代行へ渡すときに用意する資料
 
 社内から外部へ渡すときは、外部の担当者が社内の事情を知らない前提で資料を作ります。次の表は、渡す資料と、それが無いと起きることを並べたものです。表の右の列を見て、自社で特に抜けやすいものから先に作ると、準備の時間を短くできます。

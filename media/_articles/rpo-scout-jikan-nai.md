@@ -43,6 +43,15 @@ serviceConfirm_caster: "媒体と職種、送信・返信・日程の範囲、�
 
 構造の共通点は、「スカウトに使う時間が、決まっていない」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>時間が取れない構造</strong><span>スカウトの時間が取れないのは、次の構造で起きます。</span></li>
+    <li><strong>時間を固定する</strong><span>社内でスカウトを続けるなら、時間を固定します。</span></li>
+    <li><strong>工程を分けて、外に出せる部分</strong><span>時間が固定できないなら、工程を分けて、外に出せる部分を出します。</span></li>
+  </ul>
+</figure>
+
 ## 時間を固定する
 
 社内でスカウトを続けるなら、時間を固定します。

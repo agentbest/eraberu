@@ -26,6 +26,15 @@ related: ["fukugyo-hr-tool-fukugyo", "fukugyo-hr-tool-shigoto", "fukugyo-hr-tool
 
 以下、順に書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の1件までの手順</strong><span>最初の1件までを、次の五つの手順に分けます。</span></li>
+    <li><strong>手順1：経験を担った工程で書き出す</strong><span>社内でシステムの入れ替えに関わった経験は、「〇〇という製品を導入した」と書かれがちです。</span></li>
+    <li><strong>手順2：最初に受けるツールの種類を選ぶ</strong><span>人事ツールには、副業の担当者が担いやすい種類と、専門家の領域と重なる種類があります。</span></li>
+  </ul>
+</figure>
+
 ## 手順1：経験を担った工程で書き出す
 
 社内でシステムの入れ替えに関わった経験は、「〇〇という製品を導入した」と書かれがちです。副業の提案で伝わりやすいのは、製品の名前より、自分が担った工程です。業務の流れを書き出した、選定の条件を決める会議を進めた、移行の計画を立てて併用の期間を回した、使い始めの問い合わせをまとめて手順書を直した、といった形で書きます。

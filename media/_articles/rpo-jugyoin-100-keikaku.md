@@ -30,6 +30,15 @@ related: ["rpo-jugyoin-100-hiyou", "rpo-jugyoin-100-rpo", "rpo-jugyoin-100-scout
 
 採用人数が決まったら、部署の責任者と確かめます。数字だけでなく、どんな仕事をする人を採るのかもあわせて確かめると、あとで求める人の像がずれることを防げます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとの採りにくさで時期を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採りにくい専門職</strong><span>年度の初めから通年で探す ／ 入社時期に幅を持たせる</span></li>
+    <li><strong>応募が集まりやすい職種</strong><span>入社してほしい月から逆算して短期で募集 ／ 入社月を決めて逆算する</span></li>
+    <li><strong>欠員の補充</strong><span>退職の見込みの時期に合わせる ／ 予備の枠として置く</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとの採りにくさで時期を分ける
 
 採用人数が決まったら、募集の時期を決めます。この規模では採る職種が多くなるため、職種ごとに採りにくさが違うことを計画に反映させます。採りにくい職種は、募集を始めてから採用が決まるまでに時間がかかるため、年度の早い時期から動き始めます。

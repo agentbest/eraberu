@@ -41,6 +41,15 @@ serviceConfirm_caster: "自社のATS・管理表への対応、入力と集計�
 
 詰まりは、見れば見えます。見ていないだけです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>詰まりが見えない構造</strong><span>ファネルのどこが詰まっているか見えないのは、次の構造で起きます。</span></li>
+    <li><strong>ファネルの段階の切り方</strong><span>段階を、自社の選考の流れに合わせて切ります。</span></li>
+    <li><strong>段階ごとに数と日数を並べる型</strong><span>段階ごとの数と日数を、一枚に並べます。</span></li>
+  </ul>
+</figure>
+
 ## ファネルの段階の切り方
 
 段階を、自社の選考の流れに合わせて切ります。

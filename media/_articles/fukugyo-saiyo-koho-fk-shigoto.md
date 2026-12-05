@@ -31,6 +31,15 @@ related: ["fukugyo-saiyo-koho-fk-fukugyo", "fukugyo-saiyo-koho-fk-hajimekata", "
 
 止まりやすいのは、「まず一本書いてみてください」で始めるときです。伝えない情報の一覧と承認する人と期限だけは、取材の前に決めます。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、見積もりの出し方は[見積もりの出し方](/media/fukugyo-mitsumori/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：決めておくこと</strong><span>採用広報は、「月〇本」の本数だけで契約されやすく、承認の往復と取材の日程の変更で稼働が読めなくなります。</span></li>
+    <li><strong>第1週：取材しない週</strong><span>一覧と方針を確認し、企画の型、場面を聞く質問表、原稿の型、記録の表を整えます。</span></li>
+    <li><strong>企画から公開まで：一本ごとの流れ</strong><span>第2週から、一本ごとに同じ流れを回します。</span></li>
+  </ul>
+</figure>
+
 ## 第1週：取材しない週
 
 第1週は、取材を始めません。一覧と方針を確認し、企画の型、場面を聞く質問表、原稿の型、記録の表を整えます。準備の無いまま取材すると、会社の説明を聞いて帰ることになります。

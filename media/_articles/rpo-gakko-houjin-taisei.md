@@ -28,6 +28,15 @@ related: ["rpo-gakko-houjin-rpo", "rpo-gakko-houjin-shippai", "rpo-gakko-houjin-
 
 この表は一例です。大事なのは、法人本部と各校のどちらかが担うかを決めることより、二重に担っている工程や、どちらも担っていない工程を見つけることです。たとえば、求人の掲載を法人本部と各校がそれぞれ行っていて、条件の書き方が違っている、といった重なりは候補者を混乱させます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜法人本部と各校で、何を誰が決めるのかを書き出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決める</strong><span>採用の枠と予算、条件の承認、最終的な採否 ／ 教科・校種の要件、評価、採否の推薦</span></li>
+    <li><strong>段取りする</strong><span>求人の掲載、応募の受付、記録の管理 ／ 模擬授業や面接の日程、面接官の確保</span></li>
+    <li><strong>受け入れる</strong><span>入職手続き、研修の案内 ／ 配属、校内の受け入れ、初任者への支援</span></li>
+  </ul>
+</figure>
+
 ## 年間の採用の段取りを一枚にまとめる
 
 学校法人の採用は、次年度の体制が決まる時期、求人の掲載、応募の受付、選考、内定、入職前の手続き、という流れを毎年繰り返します。この流れを、月ごとに誰が何をするかを書いた一枚の段取り表にしておくと、担当が替わっても同じ時期に同じ準備を始められます。

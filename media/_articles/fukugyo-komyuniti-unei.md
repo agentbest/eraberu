@@ -34,6 +34,16 @@ related: ["fukugyo-burnout", "fukugyo-chiimu", "fukugyo-choki", "fukugyo-fukusuu
 
 効くことの要点は、「範囲を言う機会が増える」ことです。副業で案件が来るかどうかは、範囲を言える状態にあるかで決まる部分が大きく、主催はその機会を増やします。逆に、案件そのものが来ることを期待すると、来ないときに続ける理由が無くなります。範囲の言葉の決め方は[受ける範囲の決め方](/media/fukugyo-scope/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運営が副業に効くことと、効かない期待</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自分の範囲が周りに知られる</strong><span>主催者は、何をしている人かを最初に名乗る。範囲を言う機会が増える</span></li>
+    <li><strong>範囲が違う人と知り合える</strong><span>参加者の範囲を把握する立場になり、案件を回し合える相手が見つかる</span></li>
+    <li><strong>判断の仕方を言葉にする機会が増える</strong><span>場を回すために、自分の考え方を整理して話すことになる</span></li>
+    <li><strong>発信の材料ができる</strong><span>集まりで出た一般化した話題は、発信の種になる。SNS発信から案件につなげる</span></li>
+  </ul>
+</figure>
+
 ## 始めてよい条件
 
 運営を始めるかどうかは、気持ちではなく条件で決めます。

@@ -47,6 +47,16 @@ serviceConfirm_caster: "媒体の受託可否、候補経路と集計条件、�
 
 四つ目がこの媒体では効きます。採用要件と求職者のレジュメをAIが分析し、マッチする可能性の高い候補者を自動でレコメンドするとされているので、レコメンドから選んだ相手と自分で条件を立てて選んだ相手では反応が違う可能性があります。分けて数えておくと、次に直す場所が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜測り方を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分母</strong><span>その月に送った初回スカウトの通数 ／ 追客を含めた数と混ざり、前月と比べられない</span></li>
+    <li><strong>待つ日数</strong><span>送信から10営業日 ／ 月末に送ったぶんが返信なしに数えられる</span></li>
+    <li><strong>追客の扱い</strong><span>追客からの返信は別に数える ／ 初回の文面が効いたのか分からない</span></li>
+    <li><strong>入口の分け方</strong><span>レコメンド経由と自社の条件設定を分ける ／ どちらの入口が効いたか見えない</span></li>
+  </ul>
+</figure>
+
 ## 見直す1点目：レコメンドの入口
 
 返信が薄いとき、文面より先に入口を見ます。レコメンドの顔ぶれが狙いと合っていなければ、どんな文面でも返信は増えません。顔ぶれを変えるのは要件の記述です。

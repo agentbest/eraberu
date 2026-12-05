@@ -20,6 +20,15 @@ related: ["fukugyo-kanrishoku-kenshu-hajimekata", "fukugyo-kanrishoku-kenshu-shi
 
 もう一つの理由は、研修の設計に手が回らないことです。管理職研修は、会社の評価制度や組織の課題とつながっていなければ、一般的な話で終わってしまいます。会社の制度と課題を踏まえて内容を組み立てるには時間がかかり、人事の担当者が日常の業務と並行して進めるのは難しいことが少なくありません。この設計の部分を、外部の人に頼みたいという相談が多くあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜求められる経験</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>管理職としての経験</strong><span>管理職の悩みを、自分の経験として分かっているか ／ 部下の評価面談や育成で苦労し、工夫した経験</span></li>
+    <li><strong>人事として管理職を支えた経験</strong><span>会社の制度と管理職の行動をつなげられるか ／ 評価制度の運用で管理職の相談に乗った経験</span></li>
+    <li><strong>研修の設計と進行</strong><span>受講者が職場で使える形にできるか ／ 研修の後に職場で何が変わったかを確かめた経験</span></li>
+  </ul>
+</figure>
+
 ## 求められる経験
 
 依頼する側が求める経験は、大きく三つに分けられます。

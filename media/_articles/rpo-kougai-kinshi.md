@@ -27,6 +27,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **三.代行会社が、競合他社に同種の業務を提供しない**。いわゆる競業の制限です。**この三番目は、実務では受け入れられにくい**条項になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの方向がある</strong><span>この種の条項は、誰が誰に対して何を約束するかで三つに分かれます。</span></li>
+    <li><strong>三番目が通りにくい理由</strong><span>代行会社は、複数の会社の採用を担うことで事業が成り立っています。</span></li>
+    <li><strong>候補者の帰属との関係</strong><span>引き抜きの条項とは別に、候補者の帰属という論点があります。</span></li>
+  </ul>
+</figure>
+
 ## 三番目が通りにくい理由
 
 代行会社は、複数の会社の採用を担うことで事業が成り立っています。特定の業界や職種の経験を積み、その知見を他社の案件にも活かす。この構造そのものが、代行会社の価値の源でもあります。

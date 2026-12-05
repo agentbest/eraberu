@@ -25,6 +25,15 @@ serviceProfile: "process"
 4. 一枚の資料にまとめる
 5. 報告の場で判断を依頼し、決まったことを記録する
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：報告を受ける人ごとに、判断してもらうことを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者</strong><span>採用の目標の見直し、予算の追加や配分、条件の変更 ／ 目標に対する進み具合、経路ごとの費用と結果</span></li>
+    <li><strong>部門長</strong><span>要件の見直し、面接官の確保、受け入れの準備 ／ 職種ごとの選考の進み具合、選考で落ちた理由</span></li>
+    <li><strong>面接官</strong><span>評価の基準のそろえ方、日程の出し方 ／ 段階ごとの通過の割合、評価の入力の遅れ</span></li>
+  </ul>
+</figure>
+
 ## 手順一：報告を受ける人ごとに、判断してもらうことを決める
 
 採用の報告を受ける人は、一人ではありません。経営者、部門長、現場の面接官など、立場によって判断してもらうことが違います。同じ資料を全員に見せると、誰にとっても関係の薄い数字が多くなり、読まれなくなります。

@@ -22,6 +22,15 @@ related: ["rpo-infra-engineer-boshuudan", "rpo-infra-engineer-casual", "rpo-infr
 
 推薦がずれたまま数か月が過ぎると、企業側は「この紹介会社は合わない」と判断し、紹介会社側は「この求人は決まりにくい」と判断して、優先度を下げます。お互いの判断が固まる前に、情報の渡し方を直すことが大切です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の打ち合わせで渡す三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当する環境</strong><span>クラウドかオンプレミスか、両方か。扱う規模の目安。コードで管理しているか ／ 経歴に出てくる環境の名前で一次の絞り込みができる</span></li>
+    <li><strong>構築と運用の割合</strong><span>新しく作る仕事と、今ある基盤を守る仕事のおおよその比率 ／ 構築志向か運用志向か、候補者の希望と照らせる</span></li>
+    <li><strong>夜間や休日の対応</strong><span>当番の有無、回り方、呼び出しの頻度の傾向 ／ 働き方の希望が合わない候補者を最初から外せる</span></li>
+  </ul>
+</figure>
+
 ## 最初の打ち合わせで渡す三つの情報
 
 最初の打ち合わせでは、求人票を読み上げるより、次の三つを具体的に話すほうが推薦の精度に効きます。

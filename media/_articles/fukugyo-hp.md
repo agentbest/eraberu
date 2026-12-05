@@ -29,6 +29,16 @@ related: ["fukugyo-koe-kake", "fukugyo-nettowaku", "fukugyo-qa-3", "fukugyo-shou
 
 もう一つの理由は、サイトは作った後に更新が要ることです。経歴が一年前のまま、実績が最初の一件だけ、というサイトは、無いよりも印象を下げることがあります。作る前に、更新を続ける時間が本業と副業の合間に取れるかを考えておく必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初はサイトが要らない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仲介サービス経由</strong><span>サービス上のプロフィール、稼働条件、レビュー ／ ほぼ見ない。サービスの外に出て調べることは少ない</span></li>
+    <li><strong>知人の紹介</strong><span>紹介者の言葉と、面談での受け答え ／ 見ることはあるが、紹介者の信用のほうが大きい</span></li>
+    <li><strong>エラベルのような登録型の窓口</strong><span>登録した経歴と、担当できる業務の範囲 ／ 窓口が経歴を整えて提示するので、別途は見ない</span></li>
+    <li><strong>企業から直接</strong><span>検索して出てくるもの、SNS、過去の発信 ／ 見る。ここで初めてサイトの有無が効く</span></li>
+  </ul>
+</figure>
+
 ## サイトが要る段階の見分け方
 
 サイトが効き始めるのは、案件の入口が「企業から直接」に移る段階です。仲介や紹介で数件を回した後、依頼側の担当者が別の会社に移って声をかけてくれたり、発信を見た企業から問い合わせが来たりするようになると、依頼側は契約前に検索します。

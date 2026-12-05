@@ -53,6 +53,16 @@ related: ["rpo-kanko-boshuudan", "rpo-kanko-jirei", "rpo-kanko-kadai", "rpo-kank
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜雇用の形ごとに、任せ方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通年の正社員</strong><span>媒体の運用、応募者への初回連絡、面談の日程調整 ／ 面接、採否、条件の提示、配属先の決定</span></li>
+    <li><strong>季節雇用</strong><span>原稿の差し替え、応募の受付と日程調整、寮・送迎の案内 ／ 必要人数と期間、採否、勤務シフトの割り当て</span></li>
+    <li><strong>短時間のアルバイト</strong><span>応募受付と連絡、面接日程の調整、書類の回収 ／ 採否、勤務時間帯の調整</span></li>
+    <li><strong>専門職（ガイド・講師など）</strong><span>候補者の探索と初回連絡 ／ 技能や資格の確認、実技の評価、採否</span></li>
+  </ul>
+</figure>
+
 ## 雇用の形ごとに、任せ方を変える
 
 同じ観光施設でも、通年の正社員と繁忙期の短期スタッフでは、採用の進め方が違います。正社員は応募が少なく、一人ひとりとじっくり話す必要があります。短期スタッフは応募が多く、短い期間で大量に連絡と面接を回す必要があります。外注する場合も、雇用の形ごとに任せる範囲を変えたほうが無理がありません。

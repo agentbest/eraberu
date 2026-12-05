@@ -22,6 +22,16 @@ related: ["rpo-iryo-houjin-taisei", "rpo-iryo-houjin-keikaku", "rpo-iryo-houjin-
 
 あわせて、外部に払っている費用も職種ごとに並べます。費用が大きい職種ほど内製化の効果は大きく見えますが、その職種は候補者を集めるのが難しい職種であることも多く、戻す難しさとの釣り合いを見る必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜戻す順番は「難しさ」と「効果」で決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>医療事務・医事課</strong><span>比較的低い ／ 中程度 ／ 最初に戻し、手順の型をつくる</span></li>
+    <li><strong>リハビリ職・医療技術職</strong><span>中程度 ／ 中程度 ／ 二番目。現場の科長と組んで進める</span></li>
+    <li><strong>病棟の看護職</strong><span>地域と条件で高くなる ／ 大きい ／ 並走期間を長めにとって段階的に戻す</span></li>
+    <li><strong>認定資格を持つ専門職・管理職</strong><span>高い ／ 一人あたりは大きい ／ 当面は外部を併用し、急がない</span></li>
+  </ul>
+</figure>
+
 ## 戻す順番は「難しさ」と「効果」で決める
 
 すべての職種を同時に内製化する必要はありません。戻しやすく、戻したときの効果が見えやすい職種から順に進めます。順番を考えるときは、次の表のように職種ごとに二つの軸で見ます。

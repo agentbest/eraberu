@@ -41,6 +41,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 **このうち一番と二番は、聞けばすぐ分かります**。三番から五番は、質問しないと出てきません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>高さの中身は五つに分かれる</strong><span>専任、あるいは専任に近い体制で週の稼働時間が長い。</span></li>
+    <li><strong>分解して確認する</strong><span>高い見積もりを受け取ったら、次を聞きます。</span></li>
+    <li><strong>高さが割に合う場面</strong><span>設計から入ってもらう必要があるなら、その工程を持つ提案のほうが立ち上がりが速い。</span></li>
+  </ul>
+</figure>
+
 ## 分解して確認する
 
 高い見積もりを受け取ったら、次を聞きます。

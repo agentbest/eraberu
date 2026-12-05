@@ -44,6 +44,15 @@ LinkedInの運用を外に出す先を選ぶとき、クレジットの仕組み
 
 代行先にライセンスを渡す場合、使用制限の設定が運用の上限になります。制限を設けずに渡すと、社内のメンバーが使うぶんのクレジットまで消費される可能性があります。逆に厳しすぎると、代行先が月の途中で送れなくなります。契約の条項として範囲を書く形は[スカウト代行として任せられる範囲](/media/scout-linkedin-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>クレジットは契約でプールされる</strong><span>クレジットの扱いについて、ヘルプには次のように書かれています。</span></li>
+    <li><strong>代行先を見る三つの軸</strong><span>いずれもクレジットの仕組みを前提にした質問で確かめられます。</span></li>
+    <li><strong>見積もりで確認する項目</strong><span>製品の種類によって使える機能が変わるので、前提を揃えます。</span></li>
+  </ul>
+</figure>
+
 ## 代行先を見る三つの軸
 
 見るのは三つです。いずれもクレジットの仕組みを前提にした質問で確かめられます。

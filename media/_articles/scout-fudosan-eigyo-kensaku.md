@@ -28,6 +28,16 @@ related: ["scout-fudosan-eigyo-bunmen", "scout-fudosan-eigyo-henshin-go", "scout
 
 この段の候補者が尽きたら、次の段に進みます。尽きたと判断する目安は、新しく出てくる候補者がほとんど送信済みか、読んでも送る理由を書けない人ばかりになったときです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜段ごとの広げ方と読み方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一段目</strong><span>同業の売買営業 ／ 扱った物件、集客の仕組み、担った工程 ／ 集客の仕組みと歩合の決まり方</span></li>
+    <li><strong>二段目</strong><span>隣の種類（賃貸仲介、開発会社の販売など） ／ 売買への関心、顧客対応の経験 ／ 売買の始め方と育て方</span></li>
+    <li><strong>三段目</strong><span>他業界の高額商材の営業（住宅設備、自動車、保険など） ／ 長い検討期間の顧客を追った経験 ／ 前の経験の生かし方、資格取得の支援</span></li>
+    <li><strong>四段目</strong><span>他業界の営業全般 ／ 不動産への関心、希望職種 ／ 研修と最初の担当、業界の働き方</span></li>
+  </ul>
+</figure>
+
 ## 段ごとの広げ方と読み方
 
 一段目の後は、次の順に広げていきます。次の表は、売買仲介を募集する場合の例です。段ごとに、プロフィールで確かめる点と、文面で重心を置く点を変えます。

@@ -29,6 +29,15 @@ related: ["fukugyo-qa-13", "fukugyo-dokuritsu", "fukugyo-qa-1", "fukugyo-qa-10"]
 
 示さない要点は、「目安が期待になり、期待が判断を狂わせる」ことです。目安を基準に案件を選ぶと、自分の時間と工程に合わない案件を、金額で選ぶことになります。自分の三つの数を出してから案件を見れば、金額ではなく、時間と工程で選べます。相場の数字の読み方は[人事の副業単価の相場](/media/fukugyo-tanka-souba/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜収入を決める三つの要素</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、固定できる時間</strong><span>本業の最も忙しい月でも、副業に使える週の時間 ／ 曜日と時間帯で書き出す。閑散期の時間ではなく、繁忙期の時間で。週何時間必要か</span></li>
+    <li><strong>二、受ける工程の単価</strong><span>自分の範囲の工程が、どの単価の帯にあるか ／ 工程で決まる。一次対応と日程調整は低め、文面と求人票は中程度、型づくりと設計は高め、という順。具体の額は案件ごと</span></li>
+    <li><strong>三、続いた月数</strong><span>一年のうち、案件が続いている月数 ／ 最初の一件は三か月程度で区切ることが多い。更新されれば延びる。年間で「案件がある月」を見込む</span></li>
+  </ul>
+</figure>
+
 ## 収入を決める三つの要素
 
 収入は、三つの要素の掛け算です。それぞれを自分の場合で出します。

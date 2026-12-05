@@ -45,6 +45,15 @@ serviceConfirm_helpyou: "対象作業・件数、手順と環境、実務担当�
 **管理や品質を確認する人は別にいますか**
 担当者が替わったときの安定性に関わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一.体制に関する質問</strong><span>すぐに出せる会社は、社内で稼働を管理しています。</span></li>
+    <li><strong>二.進め方に関する質問</strong><span>立ち上げの一か月で、何をどこまで進めますか</span></li>
+    <li><strong>三.実績に関する質問</strong><span>その職種の採用を担当した経験はありますか</span></li>
+  </ul>
+</figure>
+
 ## 二.進め方に関する質問
 
 **立ち上げの一か月で、何をどこまで進めますか**

@@ -39,6 +39,15 @@ sources:
 | 六 | 届出・通知の要否 | ハローワークへの届出・通知 |
 | 七 | 退職時の証明の請求への対応 | 労働基準法第22条 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条文と、確かめる順番</strong><span>「解雇は、客観的に合理的な理由を欠き、社会通念上相当であると認められない場合は、その権利を濫用したものとして、無効とする。</span></li>
+    <li><strong>解雇が禁止される場合</strong><span>厚生労働省のパンフレットでは、主に次のような解雇が禁止されているとして、挙げられています。</span></li>
+    <li><strong>手続と、就業規則の定め</strong><span>やむを得ず一定期間内に相当数の離職者が発生する場合や、高年齢者・障害者・外国人を解雇する場合は、ハローワークに届出や通知を行うことが必要だと案内されています。</span></li>
+  </ul>
+</figure>
+
 ## 解雇が禁止される場合
 
 厚生労働省のパンフレットでは、主に次のような解雇が禁止されているとして、挙げられています。

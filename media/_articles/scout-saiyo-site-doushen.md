@@ -47,6 +47,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 採用サイトは、スカウトの一部です。文面の後に見られる前提で整えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者が見に行く順番</strong><span>スカウトを受け取った候補者の多くは、次の順で動きます。</span></li>
+    <li><strong>文面と採用サイトで揃えること</strong><span>候補者が続けて見て、食い違いを感じないように、次を揃えます。</span></li>
+    <li><strong>リンクを貼るかどうか</strong><span>文面に採用サイトのリンクを貼るべきか。</span></li>
+  </ul>
+</figure>
+
 ## 文面と採用サイトで揃えること
 
 候補者が続けて見て、食い違いを感じないように、次を揃えます。

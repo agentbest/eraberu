@@ -57,6 +57,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜実際の役割と、公開経験の接点を確認する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術・ツール</strong><span>使った場面と担当範囲 ／ 記載があれば現在の技能も十分</span></li>
+    <li><strong>開発・運用の経験</strong><span>工程、役割、支援を受けた範囲 ／ 同じ肩書なら今回も担当できる</span></li>
+    <li><strong>公開された作品や発信</strong><span>募集業務と関係する内容 ／ 公開していれば転職や勧誘を希望する</span></li>
+    <li><strong>勤務歴や拠点</strong><span>職務や勤務地との接点 ／ 通勤・転居や働き方の希望が確定する</span></li>
+  </ul>
+</figure>
+
 ## 文案は、判断に必要な内容から組み立てる
 
 送信元、連絡した理由、仕事と勤務条件、次の行動を整理します。文章の順序や長さは媒体の制約と内容に合わせて検討します。エンジニアなら長文を読む、形容詞では判断しない、と一律には決めません。

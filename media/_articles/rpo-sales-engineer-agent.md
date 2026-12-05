@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 推薦のずれを小さくするには、まず紹介会社の中で誰が求人を扱っているかを確かめます。そのうえで、その担当の入口から見て、どんな経験を重く見てほしいかを伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜紹介会社への説明に入れること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>商談に関わる時点</strong><span>最初の商談から同席し、受注まで担当する ／ 顧客との最初の接点を持った経験が必要か</span></li>
+    <li><strong>営業との分担</strong><span>営業担当一人と組み、構成と検証の計画はセールスエンジニアが決める ／ 自分で提案の中身を決めた経験が必要か</span></li>
+    <li><strong>必要な経験</strong><span>顧客の技術者に製品の仕組みを説明し、質問に答えた経験 ／ エンジニア出身・営業出身のどちらでも当てはまるか</span></li>
+    <li><strong>入社後に学べること</strong><span>自社の製品の知識、業界の業務知識 ／ 製品や業界が違う候補者も推薦してよいか</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社への説明に入れること
 
 紹介会社に渡す求人の説明には、セールスエンジニアの役割を、紹介会社の担当者が候補者の経歴に当てはめられる形で書きます。下の表は、説明に入れる項目と、紹介会社の担当者がそれを使って何を判断できるかを並べたものです。

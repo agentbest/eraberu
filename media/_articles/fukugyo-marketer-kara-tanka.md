@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>届ける相手の像を決めてきた</strong><span>採りたい人の像の整理と、その人に響く伝え方の設計 ／ 職種が多い、経営者と現場の考えが違う</span></li>
+    <li><strong>伝え方を数字で直してきた</strong><span>求人や採用ページの応募の数字の見方と、改善の手順 ／ 記録がない、経路が多い</span></li>
+    <li><strong>広告や経路を組み合わせてきた</strong><span>求人の媒体、SNS、紹介などの経路の組み合わせの見直し ／ 予算が限られる</span></li>
+    <li><strong>発信の計画を立ててきた</strong><span>採用広報の発信の計画と、記事や投稿の型 ／ 発信の量が多い</span></li>
+  </ul>
+</figure>
+
 ## 人事の経験が浅い部分は範囲を絞る
 
 マーケターからの転身では、人事の経験が浅いことを正直に扱うことが大切です。最初は、マーケティングの力がそのまま生きる作業に範囲を絞って受けてください。

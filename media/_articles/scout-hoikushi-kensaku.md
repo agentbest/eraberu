@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「保育士資格」で園の種類と勤務地を決めないときと、フルタイムの枠しか設けないときです。決め方は[保育士の採用要件の作り方](/media/rpo-hoikushi-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「園の種類」「年齢」「勤務地」「働き方の枠」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>園の種類</strong><span>認可と小規模と企業主導は、規模と行事と書類の量が違う。種類は絞る</span></li>
+    <li><strong>年齢</strong><span>乳児と幼児は保育の中身が違う。担当してきた年齢が近い人</span></li>
+    <li><strong>勤務地</strong><span>通える範囲の人。保育士は勤務地で生活が決まる</span></li>
+    <li><strong>働き方の枠</strong><span>フルタイムだけなら現役の層。時短やパートの枠を設けると潜在保育士と子育て中の層が対象に入る</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組み、働き方の枠を分ける
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。資格は前提なので入れますが、年数は歓迎にします。働き方の枠は分けます。

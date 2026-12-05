@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 どの流れでも、「止める」という判断が無いまま、費用だけが続きます。解約は、判断しなければ起きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「使わない媒体」ができる理由</strong><span>使わない媒体は、意図して作られるものではありません。</span></li>
+    <li><strong>解約を検討する五つの状態</strong><span> 使っていないなら、払う理由がありません。</span></li>
+    <li><strong>残す価値がある場合</strong><span>使っていなくても、残す価値がある場合はあります。</span></li>
+  </ul>
+</figure>
+
 ## 解約を検討する五つの状態
 
 次の状態のどれかに当たれば、解約の検討に入ります。

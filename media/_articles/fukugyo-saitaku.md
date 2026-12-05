@@ -28,6 +28,15 @@ related: ["fukugyo-qa-5", "fukugyo-burnout", "fukugyo-chiimu", "fukugyo-choki"]
 
 理由の要点は、「依頼側は人を選んでいる」ことです。副業の業務委託は、会社に頼むのではなく、その人に頼む形が多く、その人が動くことが契約の前提になっています。黙って他の人に回すと、依頼側が知ったときに、契約の話だけでなく信頼の話になります。依頼側から契約を切られる場面の一つがこれで、[契約を切られたとき](/media/fukugyo-kaiyaku-sareta/)に書いた「理由が言われない終了」の中には、再委託が発覚したことが含まれることがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>再委託を前提にしない理由</strong><span>副業の案件で、受けた業務を他の人に回すことが問題になるのは、依頼側が「誰がやるか」を見て契約しているからです。</span></li>
+    <li><strong>契約書で見る条項</strong><span>再委託を考える前に、依頼側と結んだ契約書を読みます。</span></li>
+    <li><strong>依頼側に伝えて了解を得る手順</strong><span>三つの条件が揃いそうなら、依頼側に伝えて了解を得ます。</span></li>
+  </ul>
+</figure>
+
 ## 契約書で見る条項
 
 再委託を考える前に、依頼側と結んだ契約書を読みます。見る場所は決まっています。

@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **このうち、一番目と二番目は自社のものを使う形が基本です**。三番目は、どちらのものを使うかで運用が変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つに分ける</strong><span>候補者の情報、接触の記録、選考の履歴。</span></li>
+    <li><strong>媒体は自社契約が原則</strong><span>契約が終わったときに、アカウントとデータが残ります。</span></li>
+    <li><strong>採用管理システムの扱い</strong><span>接触の記録、返信の内容、選考の履歴。</span></li>
+  </ul>
+</figure>
+
 ## 媒体は自社契約が原則
 
 **名義を自社にする**。契約が終わったときに、アカウントとデータが残ります。

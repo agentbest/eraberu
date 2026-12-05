@@ -41,6 +41,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 **この五つのうち、一番目と二番目が最も大きい**。**同じ担当者が両方を見るには、二つの経験が要ります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何が違うか</strong><span>職務経験の有無、判断の基準、転職の動機と就職活動の動機。</span></li>
+    <li><strong>分ける判断</strong><span>社内に設計できる人がいて、実行だけを任せる</span></li>
+    <li><strong>共通にできるもの</strong><span>項目を揃えると、比較や管理が単純になります。</span></li>
+  </ul>
+</figure>
+
 ## 分ける判断
 
 **分けたほうがよい場合**

@@ -58,6 +58,15 @@ related: ["fukugyo-skill-koushi", "fukugyo-skill-1on1", "fukugyo-skill-engagemen
 
 「していない理由」が「知らない」なら知識を、「やり方が分からない」なら練習を、「機会が無い」なら研修ではなく仕組みを、「やる意味が分からない」なら上司からの説明を、と手当てが変わります。研修で直せるのは前の二つで、後の二つは研修では直りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜受講者の状態は上司と事前の確認で</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上司への聞き取り</strong><span>「部下が、その行動をしている場面を見たことがあるか」「していない理由は何だと思うか」</span></li>
+    <li><strong>受講者への事前の確認</strong><span>「その場面で、いまどうしているか」を一問。答えは研修の演習の材料に</span></li>
+    <li><strong>過去の記録</strong><span>評価シートや1on1の傾向があれば、その行動に関わる部分</span></li>
+  </ul>
+</figure>
+
 ## 受講者の状態は上司と事前の確認で
 
 | 手段 | 聞くこと |

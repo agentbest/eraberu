@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「二通目の役割を決めていない」ことです。役割が決まれば、変える要素も決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二通目の役割</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見落としを拾う</strong><span>一通目を開いていない、または開いたが読んでいない ／ 件名を変え、一段落目で「先日ご連絡した件」と触れ、一通目の要点を一文で</span></li>
+    <li><strong>動かなかった理由に別の面を見せる</strong><span>読んだが、役割か会社か条件のどこかで止まった ／ 一通目に無かった面（役割の別の側面、一緒に働く人、働き方、会社の別の事実）</span></li>
+    <li><strong>ハードルを下げる</strong><span>読んで興味はあるが、「面談」が重い ／ 「ご質問だけでも」「一言で結構です」と、次の一歩を軽くする</span></li>
+  </ul>
+</figure>
+
 ## 二通目の役割
 
 二通目の役割は、一通目と分けて考えます。一通目は「自分宛てだと分かり、役割が見え、興味を持てば返せる」一通です。二通目は、次の三つのどれかです。

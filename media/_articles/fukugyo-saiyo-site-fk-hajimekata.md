@@ -20,6 +20,14 @@ related: ["fukugyo-saiyo-site-fk-fukugyo", "fukugyo-saiyo-site-fk-shigoto", "fuk
 
 この強みを見せるには、経験を「候補者の疑問」と「それに答えた事実」の組で書き出します。たとえば、候補者によく聞かれた「配属はどう決まるか」に対して、配属の決め方を職種ページに書いたら面接で同じ質問が減った、という組です。会社が特定できない形で、許可の範囲で書きます。数字が無くても、面接での候補者の反応の変化で十分に伝わります。実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見本を二つ作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>載せる事実の一覧</strong><span>候補者の疑問、答えになる事実、それを知っている人、載せるページを並べた表 ／ 書く前に何を集めるかを決められる</span></li>
+    <li><strong>職種ページの原稿</strong><span>仕事の中身と一日の流れ、最初の数か月に任されること、一緒に働く人、求める経験と歓迎する経験、選考の流れ ／ 候補者が働く自分を想像できる原稿を書ける</span></li>
+  </ul>
+</figure>
+
 ## 見本を二つ作る
 
 見本は、架空の会社と架空の職種を一つ置いて作ります。

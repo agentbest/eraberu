@@ -20,6 +20,15 @@ related: ["rpo-task-naitei-tsuchi-daikou", "rpo-task-naitei-tsuchi-shippai", "rp
 
 一般には、条件を決めることと最終確認は社内に残し、書類の作成と送付、承諾の回収の管理を代行に任せる形が多く見られます。この線を前提にすると、代行に渡す資料は「決まった条件を正しく書類にするための材料」、社内に戻すときに受け取る資料は「代行が作業の中で蓄えた記録」と整理できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>引き継ぎの前に、業務の線を引き直す</strong><span>内定通知書の業務は、条件を決める、書類を作る、内容を確認する、送る、承諾を回収する、という工程に分かれます。</span></li>
+    <li><strong>代行へ渡すときに用意する資料</strong><span>社内から代行へ渡すときに揃える資料を、次の表に並べます。</span></li>
+    <li><strong>代行から戻すときに受け取る資料</strong><span>契約の終了や内製化で社内に戻すときは、代行が契約期間中に作った記録を受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 代行へ渡すときに用意する資料
 
 社内から代行へ渡すときに揃える資料を、次の表に並べます。表の右の列は、その資料が古くなったときに誰が更新するかです。内定通知書は条件に関わるため、更新する人が決まっていない資料を渡すと、古い条件で書類が作られる原因になります。

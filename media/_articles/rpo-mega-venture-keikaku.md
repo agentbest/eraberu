@@ -26,6 +26,15 @@ related: ["rpo-mega-venture-hiyou", "rpo-mega-venture-rpo", "rpo-mega-venture-sc
 
 社内の異動を検討するときは、社内公募の仕組みや、人事の担当同士の情報の共有を使います。どの役割を社内で埋められそうかは、事業部の人事の担当が集まる場で確かめます。異動で埋めると決めた分は、異動元の事業部で新たな欠員になるため、その補充も計画に加えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜残りを新卒と中途に振り分け、新卒は早く確定させる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内の異動</strong><span>社内の事業や仕組みの知識が効く役割 ／ 期の初めに候補を確かめる ／ 本人の意向や異動元の事情で動く ／ 異動元の欠員を計画に加える</span></li>
+    <li><strong>新卒</strong><span>育てる前提で層を厚くしたい役割 ／ 中途より早い時期 ／ 小さい ／ 配属の考え方を先に決める</span></li>
+    <li><strong>中途</strong><span>すぐに担ってほしい役割 ／ 四半期ごと ／ 大きい ／ 採用チームの受け持ちで上限を置く</span></li>
+  </ul>
+</figure>
+
 ## 残りを新卒と中途に振り分け、新卒は早く確定させる
 
 社内で埋められない分を、新卒と中途に振り分けます。振り分けの考え方は、入社してすぐに担ってほしい役割は中途、育てる前提で数年先の層を厚くしたい役割は新卒、というのが基本です。

@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 直近の一か月で、どれが遅かったかを振り返ってください。一が遅いなら急いで直す必要があります。三だけが遅いなら、結果への影響は限られます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「遅い」の場所を四つに分ける</strong><span>遅さの中身を分けないと、直す場所が分かりません。</span></li>
+    <li><strong>原因を三つで切り分ける</strong><span>遅さの原因は、たいてい次の三つのどれかです。</span></li>
+    <li><strong>発注側が原因であることは多い</strong><span>三つのうち、承認の滞りは発注側の問題です。</span></li>
+  </ul>
+</figure>
+
 ## 原因を三つで切り分ける
 
 遅さの原因は、たいてい次の三つのどれかです。

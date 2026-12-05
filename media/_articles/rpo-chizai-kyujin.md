@@ -45,6 +45,15 @@ related: ["rpo-chizai-agent", "rpo-chizai-casual", "rpo-chizai-mensetsu", "rpo-c
 
 技術分野は、すでに公開している製品や、公表している事業の範囲で書きます。今後の方向を伝えたいときは、「既存の事業の周辺の技術へ広げていく段階」のように、具体的なテーマを出さずに書きます。他社との係争や、権利の課題を具体的に書くことも避けます。どこまで書いてよいかは、研究開発部門や事業の責任者と事前に決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜領域ごとの書き出しの例</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>発明の発掘と権利化</strong><span>技術分野、研究開発との距離、関われる段階 ／ 特許の出願と中間の対応の経験</span></li>
+    <li><strong>契約とライセンス</strong><span>扱う契約の種類、交渉の相手 ／ 知財に関わる契約の作成や交渉の経験</span></li>
+    <li><strong>商標とブランド</strong><span>扱うブランドの数と地域の広がり ／ 商標の出願と管理の経験</span></li>
+  </ul>
+</figure>
+
 ## 領域ごとの書き出しの例
 
 書き出しは、知財の領域によって変えます。次の表は、領域ごとに書き出しで強調したい点を並べたものです。

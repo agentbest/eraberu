@@ -22,6 +22,15 @@ related: ["rpo-startup-series-b-hiyou", "rpo-startup-series-b-keikaku", "rpo-sta
 
 機能で分けると、それぞれに求められる力が違うことが見えてきます。要件を決め選考を進める仕事には部門との関係づくりが、候補者を探す仕事には検索と文面の力が、選考の運営には正確さと速さが求められます。この違いが、社内に持つか外部に残すかを考える材料になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の仕事を、職種ではなく機能で分ける</strong><span>採用担当が増えたとき、多くの会社はまず「開発職はこの人、営業職はこの人」と職種で受け持ちを分けます。</span></li>
+    <li><strong>機能ごとに、社内に持つか外部に残すかを決める</strong><span>機能に分けたら、一つずつ、社内に持つか外部に残すかを決めます。</span></li>
+    <li><strong>チームの役割を置く順番</strong><span>社内に持つ機能が決まったら、その機能を担う役割をチームに置いていきます。</span></li>
+  </ul>
+</figure>
+
 ## 機能ごとに、社内に持つか外部に残すかを決める
 
 機能に分けたら、一つずつ、社内に持つか外部に残すかを決めます。判断の軸は、会社の判断がどれだけ含まれるか、量の波がどれだけ大きいか、社内に知見をためる意味がどれだけあるか、の三つです。

@@ -26,6 +26,16 @@ related: ["scout-network-engineer-bunmen", "scout-network-engineer-henshin-go", 
 
 検索の言葉には、自社が担ってほしい段階の言葉を使います。構築の担当者を探すなら、構築の段階の言葉で検索し、結果の中から設計の言葉も書かれている人を優先します。言葉の一覧は、社内のネットワークの担当者に一度見てもらうと、経歴で使われやすい言い回しを足してもらえます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜扱ってきた設備の種類で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内の拠点を結ぶ通信</strong><span>拠点、社内の通信、無線の環境 ／ 利用者とのやりとりの多さ、拠点の数の感覚</span></li>
+    <li><strong>通信事業者の設備</strong><span>回線、事業者、大きな設備の運用 ／ 設備の規模、作業の手順の厳しさ</span></li>
+    <li><strong>データセンターの設備</strong><span>データセンター、サーバーとの接続 ／ サーバー側の知識、作業の時間帯</span></li>
+    <li><strong>客先の設備の請負</strong><span>客先、案件、複数の顧客 ／ 関わってきた工程、元の発注元との距離</span></li>
+  </ul>
+</figure>
+
 ## 扱ってきた設備の種類で分ける
 
 段階に加えて、扱ってきた設備の種類でも候補者を分けます。同じ構築の経験でも、社内の拠点を結ぶ通信と、通信事業者の大きな設備と、データセンターの設備とでは、求められる知識や作業の進め方が違います。下の表は、設備の種類ごとに、経歴に表れやすい言葉と、自社の仕事との近さを考えるときの観点を並べたものです。

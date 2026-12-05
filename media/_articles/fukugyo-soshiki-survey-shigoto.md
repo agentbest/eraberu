@@ -53,6 +53,16 @@ related: ["fukugyo-soshiki-survey-fukugyo", "fukugyo-soshiki-survey-hajimekata",
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜実施：案内の送付、回収の確認と督促、データの扱い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>案内の送付（会社の名義で、承認された一枚。回答の期間は短く）</strong><span>送付 ／ 自分の名義で送る</span></li>
+    <li><strong>回収の確認（回答率を、個人を特定しない形で。部署ごとの回答率は出せる単位で）</strong><span>ツールの閲覧の権限（回答の中身は見ない形か、匿名の形） ／ 誰が答えていないかを見る</span></li>
+    <li><strong>督促（全体に、会社の名義で。個人に督促しない）</strong><span>督促の文面の承認 ／ 未回答者に個別に督促する</span></li>
+    <li><strong>実施中の質問への対応（匿名性や目的の質問は、案内に沿って会社が答える）</strong><span>質問の窓口 ／ 自分が答えて案内と違うことを言う</span></li>
+  </ul>
+</figure>
+
 ## 実施：案内の送付、回収の確認と督促、データの扱い
 
 | やること | 依頼側に持ってもらうこと | 落とし穴 |

@@ -20,6 +20,16 @@ related: ["fukugyo-saiyo-manager-fukugyo", "fukugyo-saiyo-manager-hajimekata", "
 
 採用マネージャーの経験がある人は、こうした判断を経営とすり合わせてきたはずです。提案では、その経験を、経営者が決めるべきことの整理として使います。決めることを並べ、それぞれに選択肢を示し、選んだときに社内で何が必要になるかを書く。経営者が知りたいのは答えそのものより、決めるための材料であることが多いからです。経営者との進め方は[経営者直下で動くときの立ち回り](/media/fukugyo-keieisha-chokka/)にも書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を、提案に書ける型と書かない情報に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の計画から採用の計画を立ててきた</strong><span>事業の計画を職種と時期に分け、採用の計画に置き換える手順 ／ 本業の事業の計画や採用の人数</span></li>
+    <li><strong>採用の予算を配分してきた</strong><span>採用の手段ごとにかかる費用と時間の考え方 ／ 本業の予算の額、取引先との条件</span></li>
+    <li><strong>採用の体制を組んできた</strong><span>会社の段階に合わせて、社内と外部の役割を分ける考え方 ／ 本業のチームの構成や評価</span></li>
+    <li><strong>経営と採用の目標をすり合わせてきた</strong><span>経営者と採用の担当が、何を一緒に見るかを決める進め方 ／ 本業の経営会議の内容</span></li>
+  </ul>
+</figure>
+
 ## 経験を、提案に書ける型と書かない情報に分ける
 
 提案に使う経験を選んだら、書ける型と、本業の会社に属する情報を分けます。

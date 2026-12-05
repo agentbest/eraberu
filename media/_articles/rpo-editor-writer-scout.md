@@ -58,6 +58,16 @@ related: ["rpo-editor-writer-boshuudan", "rpo-editor-writer-rpo", "rpo-editor-wr
 
 たとえば雑誌や書籍の編集の経験者には、企画の段階から関われることと、読者に向き合う時間が取れることを伝えます。ウェブメディアの編集の経験者には、記事の目的が事業のどの数字とつながっているかを伝えます。どの経歴に送る場合も、気にしやすい点について、事実を一文添えておくと、面談に進んでからの行き違いを減らせます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外す訴求：ほめ言葉・本数・「自由に」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>文章力・感性を活かせます</strong><span>記事を読んでいないと受け止められる ／ 読んだ記事の具体的な一点を書く</span></li>
+    <li><strong>月に多くの記事を書いていただきます</strong><span>量だけを求められると受け止められる ／ 一本にかける時間と、記事の目的を書く</span></li>
+    <li><strong>自由に書けます、裁量があります</strong><span>方針や確認が無い体制と読まれる ／ 決められる範囲と、確認する人を書く</span></li>
+    <li><strong>急成長中のメディアです</strong><span>媒体の中身が分からない ／ 読者と記事の種類を書く</span></li>
+  </ul>
+</figure>
+
 ## 外す訴求：ほめ言葉・本数・「自由に」
 
 閉じられやすい訴求も整理しておきます。どれも悪意から書かれるものではなく、伝えたい気持ちが抽象的な言葉や数の話になったものです。

@@ -22,6 +22,15 @@ related: ["rpo-doboku-sekou-agent", "rpo-doboku-sekou-boshuudan", "rpo-doboku-se
 
 三つ目は、自分のために書かれていないと感じることです。プロフィールのどこを見て声をかけたのかが書かれていないと、一斉に送られた文面だと受け取られます。この三つを裏返すと、読まれるスカウトの条件になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>土木施工管理がスカウトを読み飛ばす理由</strong><span>土木施工管理の経験者がスカウトを読み飛ばすのは、主に三つの理由からです。</span></li>
+    <li><strong>送る前に、相手を工種と立場と経歴で分ける</strong><span>文面を書く前に、送る相手を分けます。</span></li>
+    <li><strong>刺さる訴求と、外す訴求</strong><span>土木施工管理に向けて、返信につながりやすい書き方と、読み飛ばされやすい書き方を並べます。</span></li>
+  </ul>
+</figure>
+
 ## 送る前に、相手を工種と立場と経歴で分ける
 
 文面を書く前に、送る相手を分けます。土木施工管理の場合、工種、立場、経歴の三つで分けると、文面の型が決めやすくなります。工種は、自社の工事と同じか、隣の工種か。立場は、所長として現場を任されてきた人か、所長の下で担当として動いてきた人か。経歴は、土木の施工管理の経験者か、建築の施工管理や現場の作業員などからの転向者か、です。

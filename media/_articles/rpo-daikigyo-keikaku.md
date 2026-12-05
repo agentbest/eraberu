@@ -30,6 +30,16 @@ related: ["rpo-daikigyo-hiyou", "rpo-daikigyo-rpo", "rpo-daikigyo-scout", "rpo-d
 
 具体的にした方針は、部門に要望を出してもらうときの様式に組み込みます。要望の一つひとつが、どの方針に沿ったものか、方針とは別の欠員の補充かを書いてもらうと、集まった要望を方針に照らして見られるようになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜予算編成の時期と計画の時期を合わせる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>方針の決定</strong><span>全社の人材の方針を具体的にする ／ 経営、経営企画、人事</span></li>
+    <li><strong>部門の計画づくり</strong><span>部門の要望を様式で集める ／ 部門の責任者、人事</span></li>
+    <li><strong>全社での調整</strong><span>要望を方針に照らして並べ、優先順位を決める ／ 経営企画、人事</span></li>
+    <li><strong>予算の確定</strong><span>人数・時期・手段・費用を確定する ／ 経営、人事</span></li>
+  </ul>
+</figure>
+
 ## 予算編成の時期と計画の時期を合わせる
 
 大企業では、全社の予算編成に決まった時期と手順があります。採用計画をその時期とずらして作ると、計画が予算に反映されなかったり、予算が決まったあとで計画を作り直したりすることになります。

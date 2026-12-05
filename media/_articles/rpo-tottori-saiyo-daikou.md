@@ -94,6 +94,16 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜県境をまたぐ採用を考えるときに、代行会社と決めておくこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>毎月の報告に使う資料</strong><span>三つの月次資料のどれか ／ 月によって違う資料の数字が並ぶ</span></li>
+    <li><strong>有効求人倍率の基準</strong><span>受理地別か就業地別か、原数値か季節調整値か ／ 同じ月でも数字が食い違う</span></li>
+    <li><strong>比較の方法</strong><span>前月比か前年同月比か ／ 季節の影響と実際の変化が区別できない</span></li>
+    <li><strong>通勤圏として想定する範囲</strong><span>県内のみか、隣県を含むか ／ 母集団の見積もりが報告ごとにずれる</span></li>
+  </ul>
+</figure>
+
 ## 県境をまたぐ採用を考えるときに、代行会社と決めておくこと
 
 鳥取県は隣県との往来がある県で、採用の検討でも県内だけで考えない場面があります。隣県からの通勤が見込める拠点があるか、県内の求職者が県外に就職する動きがどれくらいあるか、転居を伴う採用を想定するか、の三つです。労働市場月報には就職の状況も載るため、県内就職と県外就職の状況を確かめられる可能性があります。資料を開いて該当する表を探し、なければ代行会社に隣県の資料もあわせて見てもらいます。

@@ -22,6 +22,15 @@ related: ["fukugyo-rpo-keikensha-hajimekata", "fukugyo-rpo-keikensha-fukugyo", "
 
 大量の運用を長く任せたい依頼主には、採用代行の会社のほうが合うこともあります。その場合は、そう伝えることも選択肢です。合わない依頼を無理に受けないことが、副業を長く続ける条件になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主は「会社に頼むか、個人に頼むか」で迷っている</strong><span>採用代行の経験者に声をかける依頼主の多くは、採用代行の会社に頼むか、個人の副業人材に頼むかで迷っています。</span></li>
+    <li><strong>強みは「比較の目」で詰まりを言い当てる力</strong><span>採用代行の経験者の強みは、多くの企業の採用を同時に見てきたことです。</span></li>
+    <li><strong>提案書には「型を残して手放す」設計を入れる</strong><span>採用代行の経験者の提案書には、依頼主の社内に型を残し、最後は自分が手放すまでの設計を入れます。</span></li>
+  </ul>
+</figure>
+
 ## 強みは「比較の目」で詰まりを言い当てる力
 
 採用代行の経験者の強みは、多くの企業の採用を同時に見てきたことです。一社の人事として働いてきた人は、自社のやり方しか知らないことが多いのに対し、採用代行の経験者は、同じ詰まりがさまざまな企業で起きることと、その原因の型を知っています。

@@ -35,6 +35,15 @@ serviceConfirm_caster: "媒体・原稿・権限の準備、実施量と担当�
 
 **この三つを分けて聞いてください**。まとめて「三か月で成果を出します」と答える会社より、段階ごとに何をするかを言える会社のほうが、運用の経験があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの段階に分けて聞く</strong><span>要件のヒアリング、文面と検索条件の作成、媒体と権限の設定。</span></li>
+    <li><strong>第一段階で確認すること</strong><span>求人票の内容だけか、その先を聞くか。</span></li>
+    <li><strong>第二段階で確認すること</strong><span>いつから送信や応募対応が始まりますか</span></li>
+  </ul>
+</figure>
+
 ## 第一段階で確認すること
 
 **何をヒアリングしますか**

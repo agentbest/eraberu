@@ -50,6 +50,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜まず仕事を棚卸しする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日々の運営</strong><span>郵便、来客、備品、オフィスの管理 ／ 事務の経験があれば担いやすい</span></li>
+    <li><strong>社内の仕組み</strong><span>規程の管理、社内の手続き、社内行事の運営 ／ 社内の調整や文書づくりの経験</span></li>
+    <li><strong>会社の機関</strong><span>株主総会・取締役会の準備、登記の手配 ／ 機関の運営に関わった経験</span></li>
+    <li><strong>隣の領域</strong><span>経理や労務の一部、情報システムの管理 ／ それぞれの領域の実務経験</span></li>
+  </ul>
+</figure>
+
 ## 兼務の時間と外部委託から逆算する
 
 総務の担当者がいない、または足りない会社では、多くの場合、その仕事を誰かが兼務しています。払える額の手がかりは、その兼務の時間と、外部に頼んでいる費用です。

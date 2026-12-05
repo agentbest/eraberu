@@ -20,6 +20,15 @@ related: ["rpo-hoken-eigyo-agent", "rpo-hoken-eigyo-boshuudan", "rpo-hoken-eigyo
 
 それにもかかわらず、要件を一つの時点で考えると、「保険の知識がある方」「業界経験のある方」のように、研修で身につく項目まで必須に入ってしまいます。時点で分けると、入社の時点で本当に必要なものと、研修で補えるものを区別できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>保険営業の要件を時点で分ける理由</strong><span>保険営業の仕事は、入社してすぐに顧客に提案するわけではないことが多い仕事です。</span></li>
+    <li><strong>三つの時点ごとの要件の例</strong><span>三つの時点ごとに、どんな要件が当てはまるかを表にまとめます。</span></li>
+    <li><strong>営業成績を要件にするときの注意</strong><span>営業の経験者を採るとき、前の職場での営業成績を要件にしたくなることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 三つの時点ごとの要件の例
 
 三つの時点ごとに、どんな要件が当てはまるかを表にまとめます。自社の研修の流れや、営業の形（保険会社の営業職員、代理店、来店型店舗）に合わせて置き換えてください。

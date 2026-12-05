@@ -53,6 +53,15 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「沖縄の倍率」は二つある</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>有効求人倍率（季節調整値）</strong><span>1.07倍 ／ 0.93倍</span></li>
+    <li><strong>新規求人倍率（季節調整値）</strong><span>1.77倍 ／ 1.54倍</span></li>
+    <li><strong>正社員有効求人倍率（原数値）</strong><span>0.76倍 ／ 0.65倍</span></li>
+  </ul>
+</figure>
+
 ## 勤務地で分かれる五つの市場
 
 県全体の数字の読み方を押さえたら、勤務地の単位まで下ります。ハローワーク別の数字を前年同月と並べると、地域ごとの違いがはっきりします。いずれも全数・原数値です。

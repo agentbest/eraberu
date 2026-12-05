@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 四つのどれかを、担当者に確認します。理由によって、対処が違います。一と四はプランを下げる方向、二は対象の見直しか別の手法、三はそのままで問題ありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>枠が余る四つの理由</strong><span>枠が余る理由は、たいてい次のどれかです。</span></li>
+    <li><strong>余った枠の三つの使い道</strong><span>枠が余っていて、稼働に余裕があるなら、次の使い道があります。</span></li>
+    <li><strong>使ってはいけない使い方</strong><span>余った枠を、次の形で使うと、成果が落ちます。</span></li>
+  </ul>
+</figure>
+
 ## 余った枠の三つの使い道
 
 枠が余っていて、稼働に余裕があるなら、次の使い道があります。

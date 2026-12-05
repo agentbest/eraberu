@@ -20,6 +20,16 @@ related: ["fukugyo-chiho-zaiju-jinji-fukugyo", "fukugyo-chiho-zaiju-jinji-teian"
 
 地方ならではの注意点もあります。地元の会社は、本業の取引先や同業、知人の勤め先であることが少なくありません。本業の採用で知った地元の求職者の情報、取引先の人事の事情、地域の他社の採用状況などは、副業の場では使いません。狭い地域では、話したつもりのない情報でも、相手が誰の話か分かってしまうことがあります。守秘の考え方は[守秘義務の考え方](/media/fukugyo-himitsu-hoji/)に、利益が相反する場合の考え方は[利益相反を避ける](/media/fukugyo-riekisouhan/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順2：地元で探すか、オンラインで探すかを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の入口</strong><span>知人や団体の紹介、顔の見える関係 ／ 副業の募集サービス、発信を見た人からの連絡</span></li>
+    <li><strong>強みになる経験</strong><span>地元の通勤圏や生活事情を踏まえた採用 ／ 少人数の人事を回してきた段取り、地方採用の視点</span></li>
+    <li><strong>進め方</strong><span>対面とオンラインの組み合わせ ／ 打ち合わせも作業もオンラインで完結</span></li>
+    <li><strong>気をつける点</strong><span>本業の取引先・同業との重なり、情報の広がり ／ 対面が要る仕事は受けにくい、比べられる相手が多い</span></li>
+  </ul>
+</figure>
+
 ## 手順2：地元で探すか、オンラインで探すかを決める
 
 地方在住の人の副業は、大きく分けて二つの探し方があります。地元の中小企業を相手にする探し方と、オンラインで都市部や他地域の会社を相手にする探し方です。どちらにも向き不向きがあり、両方を同時に追うと、どちらも中途半端になりがちです。最初の1件は、どちらか一方に絞ります。

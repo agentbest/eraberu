@@ -28,6 +28,15 @@ related: ["fukugyo-jouhou-shuushuu", "fukugyo-account-kanri", "fukugyo-ai-bunmen
 
 目的の要点は、「気づいて、伝えて、つなぐ」の三つで、「解釈して、変える」は入っていないことです。副業の担当者が解釈を語ると、依頼側はそれを判断の根拠にし、解釈が違っていたときに責任が来ます。気づくところまでは自分の役割で、解釈と判断は専門家と依頼側の役割です。法令の解釈を断定しない姿勢は[会社の代表として話す責任](/media/fukugyo-kaisha-daihyou/)にも書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>追う目的は、解釈ではなく気づき</strong><span>法改正を追う目的を、副業の担当者の役割に合わせて絞ります。</span></li>
+    <li><strong>自分の範囲に関わる改正の種類</strong><span>採用に関わる法令は多くありますが、副業の担当者の範囲に関わるものは限られます。</span></li>
+    <li><strong>一次情報の見つけ方</strong><span>法改正の情報は、公的な機関が公開している一次情報だけを見ます。</span></li>
+  </ul>
+</figure>
+
 ## 自分の範囲に関わる改正の種類
 
 採用に関わる法令は多くありますが、副業の担当者の範囲に関わるものは限られます。種類で押さえ、条文や内容は追いません。

@@ -22,6 +22,16 @@ related: ["rpo-embedded-engineer-boshuudan", "rpo-embedded-engineer-casual", "rp
 
 この三つの答えが求人票の前半で見つかれば、候補者は続きを読みます。見つからなければ、多くの場合そこで読むのをやめます。原稿を書くときは、この三つを冒頭近くに置くことから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜製品と担う層を、守秘の範囲で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品名・型番</strong><span>製品の分野と、使われる場面（工場の生産ライン、家庭の調理など）</span></li>
+    <li><strong>取引先の会社名</strong><span>取引先の業界と、取引の続き方（長く続く取引か、案件ごとか）</span></li>
+    <li><strong>開発中の製品の仕様</strong><span>担う層と、扱う部品や通信の種類のおおまかな範囲</span></li>
+    <li><strong>チームの人数の細部</strong><span>ハード・ソフト・評価の担当がどう分かれているか</span></li>
+  </ul>
+</figure>
+
 ## 製品と担う層を、守秘の範囲で書く
 
 組み込みの求人票で製品を具体的に書けない理由の多くは、守秘です。自社製品でも未発表のものは書けず、受託開発なら取引先の名前は出せません。ただ、書けないからといって「各種組み込み機器」とだけ書くと、候補者には何も伝わりません。下の表は、書きにくいことと、その代わりに書けることを並べたものです。

@@ -40,6 +40,16 @@ serviceConfirm_neo: "募集区分・媒体と職種への対応、広告・送�
 
 手順の要点は、経路を足す（手順八）が最後にあることです。一から七を回して、それでも足りないときに、次の経路を足します。最初に足すと、記録が無いまま経路が増え、どれが効いているか分からなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：層を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>いまいる人で、続いている人はどうやって入ったか</strong><span>媒体で自分から応募した ／ 自分から転職媒体を見ている層</span></li>
+    <li><strong>同業で、うちに来てほしい人はどこにいるか</strong><span>大手の分業に物足りなさを感じている人。転職は急いでいない ／ スカウトでしか動かない層</span></li>
+    <li><strong>社員の前職の同僚に、要件に合う人はいるか</strong><span>数名いる ／ 社員の知り合いにいる層</span></li>
+    <li><strong>未経験から育てられるか</strong><span>受け入れの流れがあれば ／ 隣の職種からの転向を考えている層</span></li>
+  </ul>
+</figure>
+
 ## 手順一：層を決める
 
 要件に合う人が、いまどこにいて、何を見て動くかを、現場に聞いて決めます。

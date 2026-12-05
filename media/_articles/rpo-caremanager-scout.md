@@ -21,6 +21,15 @@ serviceProfile: "scout"
 
 スカウトの訴求は、こうした転職理由に答える形で組みます。自事業所の文面を読み返し、どの転職理由に答えているかを確かめます。答えているものが無ければ、言い回しを整える前に、訴求の中身から作り直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>転職理由から訴求を逆算する</strong><span>ケアマネジャーが転職を考える理由には、いくつかの型があります。</span></li>
+    <li><strong>刺さりやすい訴求と外れやすい訴求</strong><span>ケアマネジャーに向けた訴求を、転職理由ごとに並べます。</span></li>
+    <li><strong>層ごとに厚くする訴求を変える</strong><span>ケアマネジャーの候補者にはいくつかの層があり、同じ訴求でも響き方が違います。</span></li>
+  </ul>
+</figure>
+
 ## 刺さりやすい訴求と外れやすい訴求
 
 ケアマネジャーに向けた訴求を、転職理由ごとに並べます。外れやすい書き方と刺さりやすい書き方の違いは、中身を確かめられるかどうかです。

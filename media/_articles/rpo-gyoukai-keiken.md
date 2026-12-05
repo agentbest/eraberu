@@ -37,6 +37,15 @@ serviceConfirm_caster: "対象職種・媒体の担当経験、検索・連絡�
 
 **この四つに当てはまる採用では、業界経験の有無が結果に効きます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業界経験が効く場面</strong><span>技術職の採用では、経歴書に並ぶ技術名やプロジェクトの内容を読み取る必要があります。</span></li>
+    <li><strong>業界経験が効かない場面</strong><span>日程調整、応募者への連絡、データの整理。</span></li>
+    <li><strong>業界経験がない場合の補い方</strong><span>経験がない相手に依頼する場合、次で補えます。</span></li>
+  </ul>
+</figure>
+
 ## 業界経験が効かない場面
 
 **定型的な事務が中心の依頼**。日程調整、応募者への連絡、データの整理。**手順で伝えられる業務では、業界の知識はほとんど使いません**。

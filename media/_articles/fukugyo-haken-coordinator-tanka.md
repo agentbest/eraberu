@@ -34,6 +34,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜直接雇用の採用の作業に置き換えて値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>急ぎの依頼に短い期間で人を合わせてきた</strong><span>応募への即日の連絡と、面接までの日数を縮める手順 ／ 応募の数が多い</span></li>
+    <li><strong>短い面談で仕事に合うかを見極めてきた</strong><span>パート・有期雇用の人の面接の進め方と、見るべき点の手引き ／ 職種や働き方が多い</span></li>
+    <li><strong>働き始めた後の相談に乗ってきた</strong><span>入社後の早い時期の面談と、相談の窓口の仕組み ／ 事業所が多い</span></li>
+    <li><strong>職場とのすれ違いを調整してきた</strong><span>求人で伝える働き方の実態の見直し ／ 実態と求人のずれが大きい</span></li>
+  </ul>
+</figure>
+
 ## 直接雇用の採用の作業に置き換えて値付けする
 
 コーディネーターの経験は、依頼先の直接雇用の採用の作業に置き換えると、値付けしやすくなります。

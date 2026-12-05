@@ -49,6 +49,15 @@ serviceConfirm_leggenda: "初期データの整備、スケジュールと工程
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用計画を工程に分ける</strong><span>採用計画の設計は、次の工程に分けられます。</span></li>
+    <li><strong>数字の準備が工数を左右する</strong><span>採用計画の工数は、社内の数字がどれだけそろっているかで大きく変わります。</span></li>
+    <li><strong>料金の形ごとの考え方</strong><span>採用計画の設計を外部に頼むときの料金の形は、主に次のように分かれます。</span></li>
+  </ul>
+</figure>
+
 ## 数字の準備が工数を左右する
 
 採用計画の工数は、社内の数字がどれだけそろっているかで大きく変わります。依頼する前に、次の数字があるかを確かめてください。

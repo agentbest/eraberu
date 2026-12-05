@@ -28,6 +28,15 @@ related: ["rpo-helpdesk-kyujin", "rpo-helpdesk-agent", "rpo-helpdesk-casual", "r
 
 勤務の形を正直に書くと、応募の数は一時的に減ることがあります。けれども、条件の合わない応募が減り、一次対応の手間も減るため、採用全体で見ると早く進むことが多くあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つ目：対応範囲と段階を書き分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「ヘルプデスク業務全般」</strong><span>ほとんど判断できない</span></li>
+    <li><strong>「社員からのパソコン・アカウントの問い合わせへの一次対応」</strong><span>対応の相手と段階</span></li>
+    <li><strong>「一次対応に加え、アカウント管理や機器の手配も担当」</strong><span>運用の業務の範囲</span></li>
+  </ul>
+</figure>
+
 ## 二つ目：対応範囲と段階を書き分ける
 
 次に、対応範囲と段階を書き分けます。社員からの問い合わせに答えるのか、自社製品の利用者に答えるのか。受付と記録が中心の一次対応なのか、調べて解決するところまで担う二次対応なのか。アカウントの管理や機器の手配など、運用の業務も含むのか。

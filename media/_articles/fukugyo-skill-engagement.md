@@ -26,6 +26,16 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-exit-interview", "fukugyo-skill-g
 
 下がっている箇所は、日々の仕事の中（期待・上司・判断・情報）にあります。そこに触れる施策は、管理職の行動の変化として設計するしかありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜下がっている箇所を一つ特定する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>サーベイの変化</strong><span>前回より下がった設問。部門で差が大きい設問</span></li>
+    <li><strong>離職の理由</strong><span>退職の面談の記録から、傾向として。「上司」「仕事の中身」「見通し」など</span></li>
+    <li><strong>1on1のテーマの傾向</strong><span>月次で人事に戻る傾向。「人間関係」「仕事の進め方」が増えている部門</span></li>
+    <li><strong>現場の責任者の困りごと</strong><span>「部下が何を考えているか分からない」など</span></li>
+  </ul>
+</figure>
+
 ## 下がっている箇所を一つ特定する
 
 | 材料 | 読むこと |

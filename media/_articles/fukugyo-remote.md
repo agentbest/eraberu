@@ -28,6 +28,16 @@ related: ["fukugyo-taimen", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-f
 
 違いの要点は、「依頼側の社内が、遠隔で回っているか」です。社内がリモートで働いていて、ツールと運用がある会社なら、副業の人が加わっても回ります。社内が対面前提で、副業の人だけ遠隔だと、情報と判断が自分のところで止まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜完結するための四つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務そのもの</strong><span>現地が要らない業務（スカウト運用、求人票、一次対応、記録、進捗管理） ／ 対面の同席や説明会が混ざり、行く必要が出る</span></li>
+    <li><strong>情報の受け渡し</strong><span>媒体の権限、応募者情報、社内の連絡先が、ツール上で渡される。紙や口頭でない ／ 情報が届かず止まる。自分の端末に情報が残る</span></li>
+    <li><strong>判断の流れ</strong><span>誰に、どのツールで、どのくらいの時間で判断を仰げるかが決まっている ／ 判断待ちで数日止まる。自分で判断してしまう</span></li>
+    <li><strong>稼働の記録</strong><span>日付、時間、やったこと、次にやることを、依頼側に見える形で残す仕組み ／ 働きが見えず、信頼が育たない。稼働の根拠が無い</span></li>
+  </ul>
+</figure>
+
 ## 完結するための四つの条件
 
 リモートで完結する案件は、四つの条件がそろっています。面談で確認する項目でもあります。

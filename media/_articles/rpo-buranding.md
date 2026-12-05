@@ -40,6 +40,15 @@ serviceCheckedAt: "2026-11-09"
 
 分担と確認方法を決めることは問題を減らすための対策ですが、すべてを防げる保証ではありません。委託後も実際の対応を確認し、発生した問題の原因と処理を記録します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>悪化する五つの経路</strong><span>候補者からの返信に、定型文しか返らない。</span></li>
+    <li><strong>それぞれの防ぎ方</strong><span>共有する情報は量を増やすことより、正確さ・必要性・利用範囲を確認します。</span></li>
+    <li><strong>良くなる場合</strong><span>代行を入れて候補者体験が良くなることもあります。</span></li>
+  </ul>
+</figure>
+
 ## それぞれの防ぎ方
 
 | 接点 | 確認する対策 |

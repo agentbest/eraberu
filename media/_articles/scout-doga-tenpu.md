@@ -39,6 +39,15 @@ serviceConfirm_caster: "資料を案内する条件、返信後の連絡と面�
 
 添えることで得られる「情報量」より、失う「読まれる確率」と「返信の速さ」のほうが大きいことが多いです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>添えると何が起きるか</strong><span>最初の文面に動画や資料のリンクを添えると、次のことが起きます。</span></li>
+    <li><strong>添えてよいタイミング</strong><span>動画や資料は、最初の文面ではなく、返信が来た後に使います。</span></li>
+    <li><strong>効く動画・資料</strong><span>添えるなら、候補者が「文面や面談では分からないこと」を知れるものが効きます。</span></li>
+  </ul>
+</figure>
+
 ## 添えてよいタイミング
 
 動画や資料は、最初の文面ではなく、返信が来た後に使います。

@@ -28,6 +28,15 @@ related: ["fukugyo-keihi", "fukugyo-20man", "fukugyo-aoiro", "fukugyo-genzei"]
 
 これらは、税理士などの専門家か、公的な機関の公式の案内で確認してください。この記事は、専門家に相談する前に、受ける側が自分で整えておくことを整理するものです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>この記事で扱わないこと</strong><span>確定申告について、次のことは、この記事では扱いません。</span></li>
+    <li><strong>年間を通じて記録を残す</strong><span>確定申告の準備は、年末ではなく、副業を始めた月から始まります。</span></li>
+    <li><strong>収入と経費を整理する</strong><span>収入を、依頼側ごと・月ごとに一覧に。</span></li>
+  </ul>
+</figure>
+
 ## 年間を通じて記録を残す
 
 確定申告の準備は、年末ではなく、副業を始めた月から始まります。残す記録は、次のとおりです。

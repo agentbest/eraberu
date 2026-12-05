@@ -22,6 +22,15 @@ related: ["fukugyo-shakaihoken-tantou-fukugyo", "fukugyo-shakaihoken-tantou-haji
 
 一般に、健康保険や厚生年金、雇用保険などの手続きの書類の作成や提出の代行は、社会保険労務士の独占業務と整理されています。打ち合わせで手続きそのものの相談が出た場合は、専門家に任せる部分として分けて聞き、提案には含めません。個別の判断は専門家にご確認ください。最初の打ち合わせの進め方は[初回打ち合わせの進め方](/media/fukugyo-shodan/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主の困りごとを「節目」の単位で聞く</strong><span>提案を書く前の打ち合わせでは、依頼主の困りごとを、社員の節目の単位で聞きます。</span></li>
+    <li><strong>手続きの言葉を、困りごとの言葉に書き換える</strong><span>社会保険の担当の経験を、提案に書く言葉に書き換える例を並べます。</span></li>
+    <li><strong>提案書の組み立て方：三つの役割を書き分ける</strong><span>社会保険の副業の提案書は、次の順番で組み立てます。</span></li>
+  </ul>
+</figure>
+
 ## 手続きの言葉を、困りごとの言葉に書き換える
 
 社会保険の担当の経験を、提案に書く言葉に書き換える例を並べます。左が社内でよく使う書き方、右が依頼主に伝わる書き方です。右の列は、社員や会社の困っている状態から書き始め、整えるものと、変わる状態を続けています。

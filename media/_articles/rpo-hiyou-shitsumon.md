@@ -41,6 +41,15 @@ serviceCheckedAt: "2026-11-15"
 
 準備、日々の運用、分析報告、修正、引き継ぎを対象に含めるかも決めます。「スカウト運用」などの名称が同じでも、検索条件の設計や返信対応まで同じとは限りません。工程と成果物を確認してから金額を比較します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に依頼する工程と数量・期間を用意する</strong><span>商談前に、担当職務と勤務地、募集人数と時期、依頼したい工程を書き出します。</span></li>
+    <li><strong>対象範囲と料金単位を聞く</strong><span>最初に、次の質問で見積もりの対象を確認します。</span></li>
+    <li><strong>担当体制と報告は実際の提供内容で確認する</strong><span>「誰がどの工程を担当し、どの経験を持っていますか」「責任者と交代時の引き継ぎはどうなりますか」と聞きます。</span></li>
+  </ul>
+</figure>
+
 ## 対象範囲と料金単位を聞く
 
 最初に、次の質問で見積もりの対象を確認します。

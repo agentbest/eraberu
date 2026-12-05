@@ -25,6 +25,15 @@ serviceProfile: "process"
 
 四つ目は、仕事の負担への不安です。難しい問い合わせや苦情に一人で対応しなければならないのではないか、という不安を抱えたまま内定を受けると、他社と比べたときに支えの仕組みが見える会社を選ぶことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の期間を短くする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接の回数を絞る</strong><span>一次と最終を一回にまとめ、責任者と現場の指導役が同席する ／ 確かめることを事前に分け、時間内に収める</span></li>
+    <li><strong>合否の判断を早める</strong><span>面接の当日か翌日に判断する人と基準を決めておく ／ 判断する人の予定を面接の日に合わせて押さえる</span></li>
+    <li><strong>結果を早く伝える</strong><span>合格の場合は電話で先に伝え、書面は後から送る ／ 条件の説明は書面と同じ内容にする</span></li>
+  </ul>
+</figure>
+
 ## 選考の期間を短くする
 
 一つ目の理由に対しては、選考の期間を短くすることが最も効果的です。カスタマーサポートの採用では、面接の回数を絞り、面接から結果の連絡までの日数を短くする工夫をします。

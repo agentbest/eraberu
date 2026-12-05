@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 型の要点は、「自社の件名が、どの型に当てはまるか」を見ることです。一つの件名が、複数の型に当てはまることもあります（「【急募】〇〇職募集｜年収△△〜」は、二と三と五）。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名の失敗には型がある</strong><span>件名の失敗は、会社ごとにばらばらに見えて、型があります。</span></li>
+    <li><strong>九つの失敗の型と直し方</strong><span>直し方の要点は、「外す」ことが多いことです。</span></li>
+    <li><strong>失敗を見つける点検の手順</strong><span> 一件ずつ、どの型に当てはまるかに印を付ける。</span></li>
+  </ul>
+</figure>
+
 ## 九つの失敗の型と直し方
 
 型ごとの、直し方です。

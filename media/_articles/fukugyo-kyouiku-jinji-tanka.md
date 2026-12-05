@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年度の暦に沿って採用を回してきた</strong><span>新年度に向けた採用の計画と、年度途中の欠員への備えの設計 ／ 校舎や教室が多い</span></li>
+    <li><strong>教員の免許や授業の力を見てきた</strong><span>免許の確認の手順と、模擬授業の評価の基準 ／ 教科や学校種が多い</span></li>
+    <li><strong>常勤・非常勤・学生講師を採ってきた</strong><span>働き方の型ごとの求人の書き方と、採用の経路の使い分け ／ 型が多い、コマ数の調整が複雑</span></li>
+    <li><strong>校長や教室長と一緒に採用してきた</strong><span>教室長が面接で見る点の手引きと、面接の枠の確保の手順 ／ 教室長が授業で忙しい</span></li>
+  </ul>
+</figure>
+
 ## 繁忙期に合わせて受ける範囲を決める
 
 教育機関の採用は、新年度に向けた時期に集中し、年度の途中は欠員の補充が中心になります。副業の受け方も、この暦に合わせて決めると、時間と報酬を合わせやすくなります。

@@ -24,6 +24,15 @@ related: ["fukugyo-mitsumori", "fukugyo-choka-kadou", "fukugyo-koushin", "fukugy
 
 どちらも、「線が無い」ことから起きます。線があれば、線の内側はその場で受け、外側は見積もりに回す。依頼側にも「この人は、ここまでは受けてくれて、ここからは見積もりが要る」が伝わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>全部見積もる・全部無償の問題</strong><span>追加の業務への対応を、両極端にすると、問題が起きます。</span></li>
+    <li><strong>無償で受ける線の決め方</strong><span>無償で受ける線は、次の考え方で決めます。</span></li>
+    <li><strong>単発と継続を分ける</strong><span>線を超えた追加は、単発か継続かで、見積もりの形が変わります。</span></li>
+  </ul>
+</figure>
+
 ## 無償で受ける線の決め方
 
 無償で受ける線は、次の考え方で決めます。

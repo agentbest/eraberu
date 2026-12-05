@@ -42,6 +42,15 @@ serviceConfirm_caster: "対象業務と件数、使う媒体・環境、開始�
 
 構造の大半は、「全部」で考えていることです。「一つ」と「三つ」に分解します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手を付けられない構造</strong><span>何から手を付ければよいか分からないのは、次の構造で起きます。</span></li>
+    <li><strong>最初の一週間でやること</strong><span>一週間の要点は、「数える→一つ特定する→三つ挙げる→合意する→一つ始める」です。</span></li>
+    <li><strong>止まっている段階の特定</strong><span>段階ごとの数字から、止まっている段階を一つ特定します。</span></li>
+  </ul>
+</figure>
+
 ## 最初の一週間でやること
 
 動き出す最初の一週間です。

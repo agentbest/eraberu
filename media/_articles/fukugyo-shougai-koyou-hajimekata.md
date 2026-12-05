@@ -28,6 +28,15 @@ related: ["fukugyo-shougai-koyou-fukugyo", "fukugyo-shougai-koyou-shigoto", "fuk
 
 この五つを、プロフィールと提案の最初に書きます。線の考え方は[副業で法令違反をしないために](/media/fukugyo-ihan-shinai/)と[候補者の個人情報の扱い](/media/fukugyo-kojin-jouhou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：切り出し・配慮の型・定着の仕組み</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>切り出し</strong><span>各部署の業務をどう分解し、成果が見える一人分の仕事をどう組んだか。「任せられる仕事が無い」をどう崩したか ／ 仕事を作れるか</span></li>
+    <li><strong>配慮の型</strong><span>本人の同意の取り方、伝える範囲と相手、「仕事の上で配慮すること」の形での説明を、どう型にし、守ったか ／ 同意の範囲を超えずに、上司と同僚が動ける形にできるか</span></li>
+    <li><strong>定着の仕組み</strong><span>支援機関との連携の型（誰が、いつ、何を）、会社の人が行う面談の型、記録、兆しの見方を、どう作り、定着にどうつながったか（個人が特定されない形で） ／ 人事一人に集めず、回る仕組みにできるか</span></li>
+  </ul>
+</figure>
+
 ## 経験を棚卸しする：切り出し・配慮の型・定着の仕組み
 
 依頼側が読むのは、「制度の知識」ではなく、「任せる仕事を作り、受け入れて、定着する運用を、配慮の情報を守りながら作れるか」です。社内の経験を三つに分けて書き出します。

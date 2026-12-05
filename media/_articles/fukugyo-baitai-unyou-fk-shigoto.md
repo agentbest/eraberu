@@ -28,6 +28,15 @@ related: ["fukugyo-baitai-unyou-fk-fukugyo", "fukugyo-baitai-unyou-fk-hajimekata
 
 条件の詰め方は[条件のすり合わせ](/media/fukugyo-jouken-suriawase/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：範囲と名義と承認者を決める</strong><span>契約の前に決めておきたいのは、どの工程を持つか、誰の名義で動くか、誰が承認するかの三つです。</span></li>
+    <li><strong>最初の一週：数字を見て、現場に聞く</strong><span>最初の一週は、原稿に手を付けず、現状を確かめます。</span></li>
+    <li><strong>二週目以降：原稿を直し、応募への対応を整える</strong><span>原稿を直すときは、冒頭に仕事の中身と一日の流れを置き、入社後に最初に任されること、一緒に働く人の様子、求める経験と歓迎する経験を分けて書きます。</span></li>
+  </ul>
+</figure>
+
 ## 最初の一週：数字を見て、現場に聞く
 
 最初の一週は、原稿に手を付けず、現状を確かめます。掲載中の原稿を読み、閲覧・応募・面接・採用の数を、媒体と職種ごとに出してもらいます。数字がまとまっていない会社も多いので、管理画面から自分で集め、足りない部分は人事に聞きます。

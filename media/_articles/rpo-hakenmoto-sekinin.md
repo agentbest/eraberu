@@ -26,6 +26,15 @@ related: ["rpo-chuuto-kaiyaku", "rpo-jidou-koushin", "rpo-saitei-keiyaku-kikan",
 
 **つまり再委託は、品質を下げるための手段とは限りません**。むしろ、その職種の実務経験を持つ人が担当につくなら、質が上がることもあります。確認すべきは、誰が担当するのかと、義務がどこまで及んでいるかです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>再委託が起きる理由</strong><span>代行会社が再委託を使うのには、構造的な理由があります。</span></li>
+    <li><strong>業務の性質で線を引く</strong><span>一律に禁止するより、業務の性質で分けるほうが現実的です。</span></li>
+    <li><strong>承諾するときに確認すること</strong><span>再委託を認める判断をするとき、次を確認します。</span></li>
+  </ul>
+</figure>
+
 ## 業務の性質で線を引く
 
 一律に禁止するより、業務の性質で分けるほうが現実的です。

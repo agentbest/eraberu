@@ -37,6 +37,15 @@ serviceConfirm_caster: "AI利用の具体的な範囲、入力情報と利用条
 
 **そして、返信率を分けているのは三番目です**。ここを削ると、送信数は増えても返信は減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>文面を三つの層に分ける</strong><span>冒頭の挨拶、会社の説明、募集の概要、締めの一文。</span></li>
+    <li><strong>生成が向く場面</strong><span>どの型が効くかを試すときに使えます。</span></li>
+    <li><strong>生成が向かない場面</strong><span>その人の経歴のどこに触れるか、なぜ合うと考えたか。</span></li>
+  </ul>
+</figure>
+
 ## 生成が向く場面
 
 **型のたたき台を作る**。ゼロから書くより速い。**複数の型を作って比較できます**。

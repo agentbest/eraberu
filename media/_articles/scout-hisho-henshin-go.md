@@ -22,6 +22,15 @@ related: ["scout-hisho-bunmen", "scout-hisho-kensaku", "scout-backend-engineer-h
 
 三つ目は、役員の日程です。秘書の選考では、最終の段階で役員と話す機会を設けることが多くありますが、役員の予定は先まで埋まっていることが多く、面談の後に選考の日程を組もうとすると、最終の面接が先送りになります。この間に候補者の関心は薄れていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜伏せていた情報を明かす順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の返事</strong><span>会社名、仕える相手の立場と人数、主な仕事の範囲 ／ 役員の個人名、採用の背景の細かい事情</span></li>
+    <li><strong>面談の場</strong><span>役員の仕事の進め方、秘書の体制、働き方の波 ／ 社内の人間関係、前任者の退職の細かい理由</span></li>
+    <li><strong>選考の中</strong><span>役員の個人名、扱う情報の種類、採用の背景 ／ 選考に関係しない社内の事情</span></li>
+  </ul>
+</figure>
+
 ## 伏せていた情報を明かす順番
 
 情報を明かす順番は、返信が来る前に社内で決めておきます。全てを一度に明かす必要はありませんが、候補者が次の一歩を決めるのに必要な情報は、その段階で明かします。次の表は、明かす順番の一例です。

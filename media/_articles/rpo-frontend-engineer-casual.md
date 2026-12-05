@@ -41,6 +41,15 @@ related: ["rpo-frontend-engineer-kyujin", "rpo-frontend-engineer-mensetsu", "rpo
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の転職の段階で、面談の終え方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>すぐにでも転職したい</strong><span>選考の流れ、課題の有無、入社の時期 ／ 選考に進む場合の手順を示し、希望を聞く</span></li>
+    <li><strong>良い会社があれば考えたい</strong><span>画面と課題、チームの様子、決められる範囲 ／ 現場のエンジニアとの追加の面談を提案する</span></li>
+    <li><strong>情報を集めている</strong><span>技術の選び方、開発の進め方、学べること ／ 今後の連絡の仕方を確認し、関係を残す</span></li>
+  </ul>
+</figure>
+
 ## 候補者の転職の段階で、面談の終え方を変える
 
 カジュアル面談に来る候補者は、転職への気持ちの強さがそれぞれ違います。すぐにでも転職したい人もいれば、良い会社があれば考えたいという人、まだ情報を集めているだけの人もいます。面談の冒頭で、今の転職の段階を軽く聞いておくと、面談の終え方を合わせられます。下の表は、段階ごとの話す中心と終え方を並べたものです。

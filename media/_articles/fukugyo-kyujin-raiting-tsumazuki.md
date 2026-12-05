@@ -20,6 +20,15 @@ related: ["fukugyo-kyujin-raiting-fukugyo", "fukugyo-kyujin-raiting-hajimekata",
 
 受ける前に、現場の責任者や一緒に働く社員に話を聞く時間を取れるかを確かめます。取材の時間が取れない場合は、質問の一覧を渡して書面で答えてもらう方法もあります。取材の回数と時間は、原稿の単価に含めて見積もります。取材の進め方は[ヒアリングの進め方](/media/fukugyo-hearing/)に、原稿の型は[求人原稿の書き方](/media/fukugyo-skill-kyujin-genkou/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>取材：話を聞ける相手がいない</strong><span>会社から「この求人票をもとに原稿を書いてほしい」と、条件の一覧だけを渡されることがあります。</span></li>
+    <li><strong>条件の書き方：魅力を出したいが、事実と違ってはいけない</strong><span>二つ目のつまずきは、条件の書き方です。</span></li>
+    <li><strong>確認と承認：誰の承認で完成なのか分からない</strong><span>三つ目のつまずきは、確認と承認です。</span></li>
+  </ul>
+</figure>
+
 ## 条件の書き方：魅力を出したいが、事実と違ってはいけない
 
 二つ目のつまずきは、条件の書き方です。会社は応募を増やしたいので、給与や働き方をできるだけ魅力的に書いてほしいと考えます。一方で、求人の条件の表示には、職業安定法で労働条件を明示することや、事実と違う表示や誤解を招く表示をしないことが求められていると整理されています。給与の幅、固定残業代の扱い、試用期間の条件、勤務地の変更の範囲などは、書き方によって候補者の受け止め方が大きく変わります。

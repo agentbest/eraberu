@@ -22,6 +22,15 @@ related: ["rpo-tatenaoshi-scout", "rpo-tatenaoshi-uchisei", "rpo-tatenaoshi-rpo"
 
 採らない職種を決めるときは、立て直しの計画を作っている経営者や担当役員と一緒に決めます。人事だけで決めると、立て直しの計画で縮小する予定の事業に採用が残っていたり、強化する事業の採用が漏れていたりすることがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立て直し期の計画は「採らない職種」から決める</strong><span>平時の採用計画は、採りたい人数を積み上げて作ることが多いですが、立て直し期は順番を逆にします。</span></li>
+    <li><strong>残る職種を二つに分ける</strong><span>採らない職種を除いた残りを、性質の違う二つに分けます。</span></li>
+    <li><strong>人数は配置転換と退職を差し引いて出す</strong><span>採る職種が決まったら、人数を出します。</span></li>
+  </ul>
+</figure>
+
 ## 残る職種を二つに分ける
 
 採らない職種を除いた残りを、性質の違う二つに分けます。

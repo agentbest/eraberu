@@ -31,6 +31,15 @@ related: ["fukugyo-shorui-senkou-fk-fukugyo", "fukugyo-shorui-senkou-fk-hajimeka
 
 止まりやすいのは、「まず溜まっている分から見てください」で始めるときです。応募書類の扱いの契約と、迷う人を決める人だけは、始める前に決めます。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、個人情報の扱いは[候補者の個人情報の扱い](/media/fukugyo-kojin-jouhou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：決めておくこと</strong><span>書類選考は、応募書類という個人情報を扱い、候補者への連絡が会社の名前で出る仕事です。</span></li>
+    <li><strong>第1週：仕分けない週</strong><span>要件の確認と、基準と文面の承認と、記録の表の準備に使います。</span></li>
+    <li><strong>第2週以降：受付・仕分け・切り出し・連絡・週次の報告</strong><span>ここからは、受け付ける、仕分ける、迷う人を返す、連絡する、記録する、の繰り返しです。</span></li>
+  </ul>
+</figure>
+
 ## 第1週：仕分けない週
 
 第1週は、仕分けません。要件の確認と、基準と文面の承認と、記録の表の準備に使います。溜まっている応募があっても、基準の無いまま仕分けると、見る人によって通す人が違う状態が外に移るだけです。

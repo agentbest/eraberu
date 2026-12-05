@@ -40,6 +40,15 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜機能する条件：「合う人」の基準を言葉にする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接に呼ぶ</strong><span>お客様と話す仕事の経験があり、通える範囲に住んでいる ／ 社長の面接の枠の中で日程を決める</span></li>
+    <li><strong>社長が判断する</strong><span>経験が離れている、通勤が遠いなど、基準の一部だけを満たす ／ 書類と気になる点をまとめて社長に送る</span></li>
+    <li><strong>見送る</strong><span>必要な運転免許が無いなど、仕事に欠かせない条件を満たさない ／ 決めておいた文面で丁寧に連絡する</span></li>
+  </ul>
+</figure>
+
 ## 機能する条件：「合う人」の基準を言葉にする
 
 社長の頭の中の基準を言葉にするには、今いる社員や、過去に採用した人を思い浮かべてもらうのが近道です。活躍している人は、入社前に何をしていたか、どんなところが合っていたか。早く辞めた人は、どこが合わなかったか。代行会社が聞き取りの役を担うと、社長は答えるだけで済みます。

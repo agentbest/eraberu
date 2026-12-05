@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この五つから、代行に出せる工程が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>財務採用が他の職種と違う点</strong><span>一つ目は、「財務」の名前で経理を募集している会社が多いことです。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>線の要点は、「財務か経理かの整理と、自社の状況の明確化が、募集の前に社内でできているか」です。</span></li>
+    <li><strong>代行に出す前に社内で確認すること</strong><span>代行に出す前に、社内で揃えておくことを六つ挙げます。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 任せられるか | 理由 |

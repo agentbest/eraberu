@@ -28,6 +28,15 @@ related: ["fukugyo-seika-teigi", "fukugyo-shippai-2", "fukugyo-shippai-6", "fuku
 
 五つの要点は、「どちらも自分の前提を当たり前だと思っていて、確認していない」ことです。依頼側は、外部の担当者を社員に近い形で想像し、自分は、副業の枠で想像しています。どちらも口に出さないので、ずれは契約の後に、行動の違いとして現れます。範囲の決め方は[受ける範囲の決め方](/media/fukugyo-scope/)に、成果の定義は[成果をどう定義しておくか](/media/fukugyo-seika-teigi/)に、判断の所在は[権限がないと動けない場面](/media/fukugyo-kengen-nai/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ずれが起きる五つの項目</strong><span>期待値のずれは、五つの項目のどれかで起きます。</span></li>
+    <li><strong>依頼側の側にある期待の形</strong><span>依頼側の期待は、依頼側の型と、外部に頼む理由で形が決まります。</span></li>
+    <li><strong>ずれたまま始めると起きること</strong><span>五つのどれかがずれたまま始めると、それぞれの形で「思っていたのと違う」が現れます。</span></li>
+  </ul>
+</figure>
+
 ## 依頼側の側にある期待の形
 
 依頼側の期待は、依頼側の型と、外部に頼む理由で形が決まります。形を知ると、ずれやすい項目が読めます。

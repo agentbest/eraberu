@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 この三つは、入社してから準備を始めると間に合いません。採用の段階、遅くとも内定を出す時期には、受け入れ側の準備として動き始める必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決める三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初に触るデータの範囲</strong><span>入社後の最初の時期に読む処理・表と、そのための権限 ／ 配属先の責任者と基盤の管理者</span></li>
+    <li><strong>最初に会う利用者</strong><span>データを使う部門の担当者と、その困りごと ／ 配属先の責任者</span></li>
+    <li><strong>一人で直してよい範囲</strong><span>相談なしに変えてよい処理と、相談が要る処理の線 ／ 配属先の責任者</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決める三つのこと
 
 受け入れの準備を、選考を進めながら決めておく項目に分けると次のようになります。誰が決めるかもあわせて書いておくと、入社直前に慌てずに済みます。

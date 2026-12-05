@@ -45,6 +45,15 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜レセプトの経験は「どこまで一人でしたか」で聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>点検の補助</strong><span>先輩が作ったものを確かめる役でしたか ／ 点検の手順から教える</span></li>
+    <li><strong>作成と点検</strong><span>自分で作成し、点検もしていましたか ／ 職場のシステムと診療科の違いを教える</span></li>
+    <li><strong>提出と返戻への対応</strong><span>提出や、戻ってきたものの修正まで担っていましたか ／ 早い時期から中心を任せられる</span></li>
+  </ul>
+</figure>
+
 ## レセプトの経験は「どこまで一人でしたか」で聞く
 
 レセプトの経験を聞くときは、「レセプトの経験はありますか」と聞くと、点検を手伝った程度でも「あります」と答えることがあります。経験の深さを知るには、担い方を段階で聞きます。

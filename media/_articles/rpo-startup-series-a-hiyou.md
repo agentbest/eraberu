@@ -66,6 +66,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 担当者を選ぶときは、人数を集める力だけでなく、職種ごとに「この段階で要る人」の像を責任者と一緒に言葉にし、その像に合う人を選べる人かどうかを見てください。計画の人数に少し届かなくても、合う人を採るほうが、次の資金調達までに事業を伸ばすうえでは近道になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内に採用担当を置く場合と比べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>費用</strong><span>給与と社会保険料などの会社負担が毎月かかる ／ 任せる範囲と料金の形による</span></li>
+    <li><strong>立ち上がり</strong><span>採用担当を採るところから始まる ／ 契約後すぐに動ける</span></li>
+    <li><strong>社内に残るもの</strong><span>採用の型と候補者とのつながりが残る ／ 記録の残し方を決めないと残りにくい</span></li>
+    <li><strong>量の増減</strong><span>人数の増減に合わせにくい ／ 範囲を広げたり狭めたりしやすい</span></li>
+  </ul>
+</figure>
+
 ## 社内に採用担当を置く場合と比べる
 
 シリーズAでは、社内に最初の採用担当を置くか、採用代行に任せるかを考える時期でもあります。比べるときは、次の点を並べてください。

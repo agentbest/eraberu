@@ -35,6 +35,16 @@ related: ["fukugyo-baitai-unyou-fk-fukugyo", "fukugyo-baitai-unyou-fk-hajimekata
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者とのやり取りをどこまで担うか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトの送信、応募のお礼の連絡</strong><span>担いやすい ／ 文面の型と、会社の名前で送ることの了解</span></li>
+    <li><strong>面接の日程の調整</strong><span>担える場合がある ／ 日程の候補を誰が出すか、平日の日中の返信を誰が受けるか</span></li>
+    <li><strong>条件や仕事内容の質問への回答</strong><span>会社が担う ／ 受ける側は質問を会社に取り次ぐ</span></li>
+    <li><strong>合否の連絡、辞退の引き止め</strong><span>会社が担う ／ 受ける側は連絡の型を整えるまで</span></li>
+  </ul>
+</figure>
+
 ## 候補者とのやり取りをどこまで担うか
 
 運用代行では、媒体の上で候補者とのやり取りが発生します。どこまでを受ける側が担い、どこからを会社が担うかを決めておかないと、運用の途中で範囲が広がります。

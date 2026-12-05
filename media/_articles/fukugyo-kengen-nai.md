@@ -29,6 +29,15 @@ related: ["fukugyo-gaibu-tachiba", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-
 
 六つの要点は、「四と五は、権限をもらうものではなく、通す経路を決めるもの」ということです。費用の判断や現場への依頼は、副業の人が権限を持つべきものではありません。誰を通せば動くかを決めておけば、止まりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>権限が無いと動けない六つの場面</strong><span>副業の立場で止まる場面を六つに整理します。</span></li>
+    <li><strong>権限の種類と頼み方</strong><span>権限には、もらうものと、経路を決めるものがあります。</span></li>
+    <li><strong>権限が届くまでにできること</strong><span>届くまでの間に、権限が要らない作業を進めます。</span></li>
+  </ul>
+</figure>
+
 ## 権限の種類と頼み方
 
 権限には、もらうものと、経路を決めるものがあります。頼み方を整理します。

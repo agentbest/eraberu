@@ -22,6 +22,15 @@ related: ["rpo-kankon-sousai-jirei", "rpo-kankon-sousai-rpo", "rpo-kankon-sousai
 
 時期による違いも書き添えます。婚礼の繁忙期や、葬祭の依頼が重なる時期に、応募への対応や面接が止まっていないかを確かめます。採用の課題が、特定の時期にだけ起きていることもあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：職種ごとに課題の形を書く</strong><span>最初に、職種ごとに、直近の募集の応募・面接・内定・入社と、入社後の在籍の状況を書き出します。</span></li>
+    <li><strong>原因の切り分け：確かめる順番</strong><span>原因は、次の順番で確かめると整理しやすくなります。</span></li>
+    <li><strong>原因ごとの打ち手</strong><span>期待と実態のずれがある場合は、説明会や面接で、仕事の大変な場面を具体的に伝えます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：確かめる順番
 
 原因は、次の順番で確かめると整理しやすくなります。入社後のずれを先に確かめるのは、そこに原因があるまま応募を増やすと、辞める人も増えてしまうからです。

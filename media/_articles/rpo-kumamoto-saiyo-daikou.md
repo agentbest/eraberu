@@ -56,6 +56,16 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜求人は5か月増え、求職者は2か月減った</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>有効求人数（季節調整値）</strong><span>34,116人 ／ 前月比0.2％増（5か月連続で増加）</span></li>
+    <li><strong>有効求職者数（季節調整値）</strong><span>28,532人 ／ 前月比1.0％減（2か月連続で減少）</span></li>
+    <li><strong>有効求人倍率（季節調整値）</strong><span>1.20倍 ／ 前月から0.02ポイント上回った</span></li>
+    <li><strong>正社員有効求人倍率（原数値）</strong><span>1.08倍 ／ 前年同月を0.04ポイント上回った</span></li>
+  </ul>
+</figure>
+
 ## 増えているのはフルタイム、パートは6か月減っている
 
 求人の中身を見ると、増えているのはフルタイムの求人です。新規の数字は次のとおりです。雇用形態によって向きが逆なので、正社員を採るかパートを採るかで、読み方が変わります。

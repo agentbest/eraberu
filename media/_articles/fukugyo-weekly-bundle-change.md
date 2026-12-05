@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 変更日・変更の理由・今動いている案件の扱い・問い合わせ先を一画面にまとめます。「作業依頼と必要な入力資料」を参照し、旧ルールを使う例外の終了日も書きます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜手順の切り替え</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>変更前に確認</strong><span>作業依頼と必要な入力資料</span></li>
+    <li><strong>担当が変える作業</strong><span>週初に受付一覧を確定し、遅れて来た依頼の扱いを決める</span></li>
+    <li><strong>切り替え後の確認</strong><span>納品予定と依頼一覧を週末に照合できる</span></li>
+  </ol>
+</figure>
+
 ## 受け取る相手に必要な行動を伝える
 
 担当者向けの連絡には「週初に受付一覧を確定し、遅れて来た依頼の扱いを決める」と、いつから行うかを入れます。影響を受ける人が複数いる場合は、誰が受領確認し、誰が実際に変更するかを表にします。

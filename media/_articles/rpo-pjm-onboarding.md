@@ -55,6 +55,15 @@ related: ["rpo-pjm-agent", "rpo-pjm-casual", "rpo-pjm-hiyou", "rpo-pjm-kyujin"]
 
 書き出しておくとよいのは、予算や発注の承認の流れ、委託先との契約の手続き、定例の会議と報告の形式、プロジェクトの文書を置く場所、困ったときに相談する窓口、などです。書き出すときに迷ったら、直近に入社した別の職種の人に「入社してから分からなくて困ったこと」を聞くと、抜けている項目が見つかります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社後の段階ごとの進め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知る</strong><span>関係者と顔を合わせ、プロジェクトの経緯と決まりごとを把握する ／ 関係者の地図と決まりごとの一覧を渡し、面談の場を用意する</span></li>
+    <li><strong>一部を持つ</strong><span>会議の進行や進捗の報告など、プロジェクトの一部を担う ／ 担う範囲を明確にし、判断に迷ったときの相談相手を決める</span></li>
+    <li><strong>全体を持つ</strong><span>計画の見直しや関係者との合意を含め、プロジェクト全体を担う ／ 権限の範囲を本人と確かめ、定期的に状況を一緒に見る</span></li>
+  </ul>
+</figure>
+
 ## 入社後の段階ごとの進め方
 
 入社後は、段階を分けて進めます。いきなりプロジェクトの全部を任せるのではなく、知る段階、一部を持つ段階、全体を持つ段階と、少しずつ範囲を広げます。

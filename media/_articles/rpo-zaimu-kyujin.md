@@ -21,6 +21,16 @@ serviceProfile: "attraction"
 
 求人票に「財務業務全般」と書かれていると、候補者はどれを任されるのか分かりません。資金調達の経験を生かしたい人は、日々の資金管理が中心だと分かれば応募しませんし、逆に資金管理を着実に担いたい人は、調達の交渉を任されるなら不安に思います。範囲が伝わらないことは、応募の少なさと、面接での辞退の両方の原因になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が比べている四つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>任せる財務の範囲</strong><span>資金繰りの管理と金融機関との窓口が中心。予算の策定にも関わる ／ 範囲の合わない人が応募し、面接で辞退する</span></li>
+    <li><strong>経営との距離</strong><span>経営会議に出席し、資金の見通しを毎月報告する ／ 経営に関わりたい人が応募をためらう</span></li>
+    <li><strong>会社の段階</strong><span>事業の拡大期にあり、借入の見直しを進めている ／ 環境の合わない人が応募する</span></li>
+    <li><strong>経理との分担</strong><span>経理は別の担当者が担い、財務は資金と予算に集中する ／ 経理の経験者ばかりが応募する</span></li>
+  </ul>
+</figure>
+
 ## 候補者が比べている四つの情報
 
 財務の候補者が複数の求人を比べるときに見ている情報は、おおむね次の四つです。

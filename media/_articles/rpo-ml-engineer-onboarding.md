@@ -42,6 +42,16 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の題材の選び方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>既存のモデルを手元で再現する</strong><span>データの流れと、モデルの経緯の理解 ／ 再現の手順が残っていないと時間がかかる</span></li>
+    <li><strong>既存のモデルの小さな改善</strong><span>本番に反映するまでの流れの理解 ／ 改善の効果を測る方法を先に決める</span></li>
+    <li><strong>データの品質の点検</strong><span>データの意味と、問題のありかの理解 ／ 点検の結果を誰に渡すかを決めておく</span></li>
+    <li><strong>事業の担当者からの小さな分析の依頼</strong><span>事業の言葉と、やりとりの流れの理解 ／ 機械学習の仕事から離れすぎないようにする</span></li>
+  </ul>
+</figure>
+
 ## 最初の題材の選び方
 
 最初の題材は、成果の大きさより、データと既存の仕組みを理解できることを重んじて選びます。題材の種類と、それぞれから得られること、注意する点を表にまとめます。

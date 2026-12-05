@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 求人票に「公共測量、民間測量全般」とだけ書くと、候補者はこれらの情報を求人票から読み取れず、問い合わせるより先にほかの求人を見に行きます。求人票の原稿が古いまま使われている場合の見直し方は[求人票の原稿が古いとき](/media/rpo-kyujin-genkou-furui/)で扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜求人票に具体的に書く三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>測量の種類と比重</strong><span>測量業務全般 ／ 自治体からの基準点測量と地形測量が中心。用地測量もあり</span></li>
+    <li><strong>外業と内業</strong><span>現場作業あり ／ 外業が中心の時期と内業が中心の時期がある。内業ではCADで成果品を作成</span></li>
+    <li><strong>現場の範囲と移動</strong><span>県内各地 ／ 現場は主に県内。社用車で班ごとに移動。遠方の現場では泊まりがけになることがある</span></li>
+  </ul>
+</figure>
+
 ## 求人票に具体的に書く三つのこと
 
 候補者が比べる情報のうち、特に具体的に書きたい三つを、書き方の例とあわせて次の表にまとめました。数値を出せない場合でも、どちらが多いか、どういう場合にそうなるかを書けば、候補者は判断の材料にできます。

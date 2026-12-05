@@ -22,6 +22,15 @@ related: ["rpo-jugyoin-10-keikaku", "rpo-jugyoin-10-hiyou", "rpo-jugyoin-10-rpo"
 
 三つのうち一つでも難しいと感じる場合は、全部を一度に戻すのではなく、戻しやすい工程から順に戻す計画にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内製化に向くかを先に確かめる</strong><span>内製化を決める前に、自社で採用を回せる状態かを確かめます。</span></li>
+    <li><strong>契約終了の前に受け取るものを一覧にする</strong><span>代行先が作ったものや、代行先の手元にある情報は、契約が終わると受け取りにくくなります。</span></li>
+    <li><strong>並走期間に経営者が覚えること</strong><span>受け取るものをそろえたら、契約が終わる前の一定の期間を、代行先と自社が同じ作業を並んで行う期間にします。</span></li>
+  </ul>
+</figure>
+
 ## 契約終了の前に受け取るものを一覧にする
 
 代行先が作ったものや、代行先の手元にある情報は、契約が終わると受け取りにくくなります。契約の終了を伝えたら、すぐに受け取るものの一覧を作り、代行先と確かめます。

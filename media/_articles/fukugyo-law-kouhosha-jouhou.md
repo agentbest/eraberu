@@ -42,6 +42,16 @@ sources:
 
 つまり、年数を決めるための材料は二つです。一つは、その情報の**収集目的**が何だったか。もう一つは、その目的にとって**いつ必要がなくなるか**。この順番で考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜目的から逆算して期間を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>不採用になった応募者</strong><span>選考という目的は終わっている。第22条の「利用する必要がなくなったとき」に当たるかを検討する</span></li>
+    <li><strong>辞退した応募者</strong><span>同上。加えて、辞退の理由の分析に使うなら、個人が分からない形にできないかを検討する</span></li>
+    <li><strong>内定に至らなかったが再応募を想定する人</strong><span>目的が変わる。指針の「他の保管若しくは使用の目的を示して本人の同意を得た場合」の形にできるか</span></li>
+    <li><strong>採用に至った人</strong><span>従業員の情報に変わる。労働関係の法令で保存が求められる書類があるため、別に確認する</span></li>
+  </ul>
+</figure>
+
 ## 目的から逆算して期間を決める
 
 採用で集める情報は、目的が混ざりがちです。ほどいて並べると、期間の目安が立ちます。

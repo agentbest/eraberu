@@ -28,6 +28,16 @@ serviceProfile: "process"
 
 表は、比べているものと、辞退につながる場面、確かめる段階を並べたものです。どれも内定の後に初めて分かるものではなく、選考の途中で確かめられます。確かめる段階を決めておくと、面接する人が変わっても兆しを見逃しにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜エステティシャンが内定の前後で比べているもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>給与</strong><span>条件の提示で、基本給が想像より低いと分かる ／ 面接と条件の提示</span></li>
+    <li><strong>提案と目標</strong><span>内定の後に、目標の話を初めて詳しく聞く ／ 最初の面接</span></li>
+    <li><strong>配属先の雰囲気</strong><span>配属先を見て、思っていた雰囲気と違うと感じる ／ 内定の前の見学</span></li>
+    <li><strong>今のサロンとの関係</strong><span>退職を申し出て引き止められる、担当のお客様が気がかり ／ 最終面接と内定の後</span></li>
+  </ul>
+</figure>
+
 ## 面接の段階：提案と目標の受け止め方を確かめる
 
 提案と目標についての食い違いは、内定の後の辞退だけでなく、入社後の早い時期の離職にもつながります。最初の面接の段階で、サロンの提案の考え方と、目標の決め方、達成しなかったときの扱いを具体的に伝え、候補者の受け止め方を確かめます。

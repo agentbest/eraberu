@@ -20,6 +20,15 @@ related: ["fukugyo-butsuryu-jinji-hajimekata", "fukugyo-butsuryu-jinji-fukugyo",
 
 そのため、物流業の人事の経験者の提案は、答えを出す前に、依頼主の拠点の状況を聞く姿勢を示すことから始めます。現場職の応募者がどこを見て応募を決めるか、拠点の責任者がどこで手が回らなくなるかを知っていることを、質問の形で見せると、経験の深さが伝わります。提案の全体の考え方は[副業の提案の組み立て方](/media/fukugyo-teian/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主が知りたいのは「うちの現場に合うか」</strong><span>物流の現場職の採用を手伝ってほしい依頼主は、倉庫や配送の拠点を持つ会社です。</span></li>
+    <li><strong>拠点の状況を聞いてから書く提案</strong><span>物流業の人事の経験者は、拠点の状況を聞く質問を持っています。</span></li>
+    <li><strong>避けたい書き方：人数の約束と、雇用の形の断定</strong><span>物流業の人事の経験者の提案で避けたい書き方があります。</span></li>
+  </ul>
+</figure>
+
 ## 拠点の状況を聞いてから書く提案
 
 物流業の人事の経験者は、拠点の状況を聞く質問を持っています。その質問を提案の前半に置くと、依頼主は「この人は現場を分かっている」と受け取ります。

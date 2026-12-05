@@ -57,6 +57,16 @@ related: ["fukugyo-nittei-chousei-fk-fukugyo", "fukugyo-nittei-chousei-fk-hajime
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜第2週以降：提示・当日返信・確定と共有・前日の連絡・変更・報告</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補日の提示（枠から三つ、時間帯に幅を持たせて、優先順位の順に）</strong><span>候補者の返信が来た当日 ／ 一つだけ出す。同じ時間帯ばかり出す（在職中の候補者が選べない）</span></li>
+    <li><strong>当日返信（候補者の返事に当日中に返す。決まらなければ次の三つを出す）</strong><span>決めた時間帯に毎日 ／ 翌日に持ち越す。「面接官に確認します」で止める</span></li>
+    <li><strong>カレンダーの登録（含む場合。面接の予定だけ。既存の予定は触らない）</strong><span>確定と同時 ／ 誤操作。面接以外の予定に触れる</span></li>
+    <li><strong>記録（返信日、提示日、確定日、面接日、変更の有無と理由）</strong><span>起きるたび ／ 後でまとめて書く。日数が出ない</span></li>
+  </ul>
+</figure>
+
 ## 第2週以降：提示・当日返信・確定と共有・前日の連絡・変更・報告
 
 第2週から往復を始めます。ここからは、出す、返す、確定する、共有する、思い出させる、変更を受ける、記録する、の繰り返しです。

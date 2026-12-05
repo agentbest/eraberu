@@ -37,6 +37,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側が年数の代わりに見ているもの</strong><span>副業の人事に仕事を頼む会社は、たいてい何かに困っています。</span></li>
+    <li><strong>年数と単価が結びつく場合・結びつかない場合</strong><span>経験年数が単価にそのまま効く場面もあります。</span></li>
+    <li><strong>年数が短い人の単価の考え方</strong><span>人事の経験が数年の人でも、副業の単価を控えめにしすぎる必要はありません。</span></li>
+  </ul>
+</figure>
+
 ## 年数と単価が結びつく場合・結びつかない場合
 
 経験年数が単価にそのまま効く場面もあります。年数の中身によって、単価への効き方は変わります。

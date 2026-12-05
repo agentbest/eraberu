@@ -32,6 +32,14 @@ related: ["fukugyo-koukei-ikusei-fukugyo", "fukugyo-koukei-ikusei-hajimekata", "
 
 止まりやすいのは、「まず候補者のリストを作ってほしい」で始めるときです。要る経験が無いままのリストは、印象で選ばれた名前の一覧です。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、見積もりの出し方は[見積もりの出し方](/media/fukugyo-mitsumori/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜役割と要る経験の定義：責任者に聞き、経験の言葉で、JDと接続</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要る経験の数を絞る（五つまで。全部を満たす人はいない前提で、必須と歓迎に分ける）</strong><span>必須と歓迎の合意 ／ 十個並べる</span></li>
+    <li><strong>書面（役割ごとに一枚。要る経験、必須と歓迎、積める機会）</strong><span>承認 ／ 個人の名前を書く</span></li>
+  </ul>
+</figure>
+
 ## 役割と要る経験の定義：責任者に聞き、経験の言葉で、JDと接続
 
 候補者の前に、役割ごとに「要る経験」を定義します。資質ではなく、経験の言葉で書きます。

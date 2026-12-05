@@ -24,6 +24,16 @@ related: ["rpo-tencho-kouho-youken", "rpo-tencho-kouho-agent", "rpo-tencho-kouho
 
 この四つのどれにも触れていない文面は、相手から見ると「どこにでも送っている案内」に見えます。逆に、一つでも具体的に書かれていれば、自分の経歴を読んだうえで送られた案内だと受け取られやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜刺さる訴求と外す訴求を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>アルバイトリーダーや社員経験の浅い人</strong><span>店長になるまでに経験する工程と、教える人がいること ／ 「若いうちから裁量」など抽象的な成長の言葉</span></li>
+    <li><strong>副店長・店長代理</strong><span>店長として任される範囲と、本部の支え方 ／ 「店長経験不問」など今の経験を軽く見る言い方</span></li>
+    <li><strong>店長経験者</strong><span>任せる範囲の広さ、評価の仕組み、その先の役割 ／ 入門向けの研修の充実だけを強調すること</span></li>
+    <li><strong>異業種の接客・販売経験者</strong><span>業態の違いと、最初に覚える業務の順番 ／ 業界経験者と同じ前提で書くこと</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と外す訴求を分ける
 
 訴求を選ぶときは、「相手の経歴から見て、何が今の職場と違うのか」を考えます。同じ「店長までの道筋」でも、未経験に近い人と、すでに店長経験のある人とでは、意味がまったく違うからです。下の表は、経歴の違いごとに、響きやすい訴求と外れやすい訴求を並べたものです。

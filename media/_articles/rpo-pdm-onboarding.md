@@ -22,6 +22,15 @@ related: ["rpo-pdm-agent", "rpo-pdm-casual", "rpo-pdm-hiyou", "rpo-pdm-kyujin"]
 
 これらは、入社してから一人ずつ話を聞いて回れば分かりますが、時間がかかります。採用の段階で、知るための道具を用意しておくことで、立ち上がりを早められます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上がりを遅らせる「人と経緯の知らなさ」</strong><span>プロダクトマネージャーの立ち上がりを遅らせるのは、プロダクトの知識より、人と経緯についての知らなさであることが多いようです。</span></li>
+    <li><strong>採用の段階で用意する三つのもの</strong><span>内定を出す前後に、配属先のチームと人事、事業責任者で次の三つを用意します。</span></li>
+    <li><strong>入社前に整えておく準備</strong><span>採用の段階で用意した三つのものをもとに、入社前に次の準備を進めます。</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で用意する三つのもの
 
 内定を出す前後に、配属先のチームと人事、事業責任者で次の三つを用意します。

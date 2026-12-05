@@ -30,6 +30,16 @@ serviceProfile: "attraction"
 
 表の「一人で担当する範囲」も、経験者が比べる点です。案内だけを担う会社もあれば、契約や引き渡しまで一人で担う会社もあります。前の会社と範囲が違うと、入社後に戸惑う原因になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が最初に知りたいのは、営業の種類と顧客の集め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業の種類</strong><span>不動産の提案営業 ／ 賃貸か売買か投資用か、個人向けか法人向けか</span></li>
+    <li><strong>顧客の集め方</strong><span>安定した集客力 ／ 来店・問い合わせが中心か、自分で探す営業がどのくらいあるか</span></li>
+    <li><strong>扱う物件</strong><span>幅広い物件を扱う ／ 主な物件の種類と、担当するエリア</span></li>
+    <li><strong>一人で担当する範囲</strong><span>一貫して担当 ／ 案内から契約、引き渡しまでのどこを担うか</span></li>
+  </ul>
+</figure>
+
 ## 報酬は、金額の例より「何で決まるか」を書く
 
 不動産営業の求人票では、高い年収の例を大きく載せることがよくあります。ただ、例として載せた金額が、ごく一部の人のものだったり、歩合の多い時期のものだったりすると、候補者は入社後に「話が違う」と感じます。収入を保証するように読める書き方は、行き違いのもとになります。

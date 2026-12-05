@@ -44,6 +44,15 @@ serviceProfile: "scout"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜関門2：最初の面談に誰が出て何を話すか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者</strong><span>財務に期待すること、今の財務の課題、数字への考え方 ／ 見極めにせず、候補者の問いに答える側に回る</span></li>
+    <li><strong>管理部門の責任者</strong><span>財務の仕事の範囲、経理との分担、社内の体制 ／ 経営との関わり方は経営者の言葉で補う</span></li>
+    <li><strong>スカウトの担当者</strong><span>進行、記録、面談後の案内 ／ 財務の中身を自分で語らない</span></li>
+  </ul>
+</figure>
+
 ## 関門2：最初の面談に誰が出て何を話すか
 
 財務の候補者との最初の面談には、会社の財務の課題を話せる人が出ます。多くの会社では、経営者か管理部門の責任者がこの役割を担います。財務の候補者は経営者と直接話せることに価値を感じるため、経営者が出られるなら、最初の面談から出ることを検討します。

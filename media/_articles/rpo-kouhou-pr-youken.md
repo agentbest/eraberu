@@ -22,6 +22,16 @@ related: ["rpo-kouhou-pr-agent", "rpo-kouhou-pr-boshuudan", "rpo-kouhou-pr-casua
 
 重心を決めるのは、経営者の判断です。採用担当だけで決めると、経営者の期待とずれた要件になり、面接の最後の段階で「求めていた人と違う」となりがちです。要件を書き始める前に、経営者と重心について一度話し合います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜必須と歓迎を分ける基準</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報道対応</strong><span>発表の内容を整理し、報道機関に伝わる形にまとめた経験 ／ 特定の業界の報道機関とのやり取りの経験</span></li>
+    <li><strong>社内広報</strong><span>社内の関係者を巻き込み、継続して発信した経験 ／ 社外への発表の経験</span></li>
+    <li><strong>発信の運営</strong><span>発信の方針を決め、続けて改善してきた経験 ／ 特定の交流サイトの運用の経験</span></li>
+    <li><strong>危機対応の準備</strong><span>経営と連携し、説明の手順を整えた経験 ／ 実際に大きな問題に対応した経験</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 必須にするのは、**入社後すぐに必要で、社内にも外部の支援にも代わりがいない力**です。歓迎にするのは、入社後に身につけられる力や、社内の誰か、外部の支援で補える力です。次の表は、重心ごとに、必須にしやすい力と、歓迎に回しやすい力を並べた例です。

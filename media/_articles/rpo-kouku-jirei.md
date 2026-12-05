@@ -22,6 +22,15 @@ related: ["rpo-kouku-boshuudan", "rpo-kouku-kadai", "rpo-kouku-kyujin", "rpo-kou
 
 委託先はこの枠に合わせて応募者の面接を組み、訓練の枠を超える内定が出そうなときは、次の訓練に回す提案を社内に上げました。社内は承認と評価に集中でき、委託先は運用に集中できた、という分担です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>想定例1：地上業務の募集を任せ、運用が回った場合</strong><span>ここでは、空港で旅客案内や手荷物の業務を担う会社を想定します。</span></li>
+    <li><strong>想定例2：整備職の母集団形成を任せ、空回りした場合</strong><span>次に、機体整備を担う会社を想定します。</span></li>
+    <li><strong>機能する条件と機能しない条件を並べる</strong><span>想定例から取り出した条件を、委託の前に確かめる形で並べます。</span></li>
+  </ul>
+</figure>
+
 ## 想定例2：整備職の母集団形成を任せ、空回りした場合
 
 次に、機体整備を担う会社を想定します。経験者の整備職が足りず、母集団形成とスカウトを採用代行に任せました。委託先は経歴の条件に合いそうな人に声をかけ、応募は集まりましたが、書類と技術面接でほとんどが通らず、現場からは「合わない人ばかり来る」、委託先からは「条件に合う人を集めている」という声が出ました。

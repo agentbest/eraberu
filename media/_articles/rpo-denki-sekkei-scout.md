@@ -48,6 +48,16 @@ serviceCheckedAt: "2026-11-14"
 
 候補数が少ない場合も、分野だけ固定して製品や出身企業を広げる、と一律には進めません。必要な業務と時期、教育・分担で補える範囲を再確認し、要件変更の根拠と承認を残します。[要件定義の記事](/media/rpo-denki-sekkei-youken/)と原稿・評価表をそろえてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜公開経験と、今回の業務を照合する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>公開された製品・装置・設備の経験</strong><span>今回の対象や関連する作業との接点 ／ 同じ名称なら必要技能をすべて満たす</span></li>
+    <li><strong>担当工程と役割</strong><span>提案・設計・評価等で本人が担ったこと ／ 所属部門の仕事を本人がすべて担当した</span></li>
+    <li><strong>機器・設計環境</strong><span>必要作業と習得時期、代替経験 ／ 機器名の記載だけで習熟度が確定する</span></li>
+    <li><strong>出身企業・就業形態</strong><span>経験の背景として確認する事項 ／ 大手なら裁量を、派遣なら安定を求める</span></li>
+  </ul>
+</figure>
+
 ## 文面には接点・仕事・条件と次の案内を載せる
 
 以下は確認項目であり、各項目を一行ずつ並べる固定の型ではありません。媒体の表示や文字数、候補者が確認できる求人情報に合わせて構成します。

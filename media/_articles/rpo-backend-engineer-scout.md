@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 これらはいずれも、入社後の働き方に直結する情報です。スカウトの文面でこれらの一部にでも触れていれば、候補者は求人票を読みに行く理由を持てます。逆に、どの会社でも言える内容だけでは、文面を最後まで読んでもらえないことが多くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜届きやすい訴求：課題・設計・運用・負債</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>解く課題</strong><span>どんな処理やデータに、どんな難しさがあるか ／ 課題の種類と、いま取り組んでいる理由</span></li>
+    <li><strong>設計への関与</strong><span>設計をどの段階から誰と決めるか ／ 設計の決め方と、直近の設計の見直しの例</span></li>
+    <li><strong>運用の体制</strong><span>障害対応の分担、当番の有無、負担を減らす工夫 ／ 当番の仕組みと、障害後の振り返りの進め方</span></li>
+    <li><strong>技術的負債への向き合い方</strong><span>古い仕組みをどう扱い、改善の時間をどう確保しているか ／ 改善に充てている時間の考え方、進んでいる改善の例</span></li>
+  </ul>
+</figure>
+
 ## 届きやすい訴求：課題・設計・運用・負債
 
 バックエンドの候補者に届きやすい訴求を、根拠として用意するものと一緒に整理します。

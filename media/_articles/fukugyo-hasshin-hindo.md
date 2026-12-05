@@ -27,6 +27,16 @@ related: ["fukugyo-hasshin-neta", "fukugyo-hasshin-nglines", "fukugyo-honmyou-ha
 
 効く仕組みの要点は、「止まっていないこと」が「頻度が高いこと」より依頼側に見えることです。依頼側は、毎日投稿しているかを数えません。直近の投稿がいつかと、内容が判断の仕方かを見ます。毎日投稿して止まった人の発信は、最終の投稿が古い時点で「止まった人」に見えます。二週間に一度でも続いていれば、「続けている人」に見えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜頻度より続くことが効く理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>登録先や紹介で候補に上がった後、発信を確認する</strong><span>この人はどう考える人か。依頼側の話を外に出さない人か ／ 直近の投稿が数本あれば足りる。毎日は要らない</span></li>
+    <li><strong>発信を見て問い合わせようと思う</strong><span>判断の仕方が自分たちの状況に合うか ／ 内容が効く。頻度は「最近も書いているか」の確認程度</span></li>
+    <li><strong>過去に見た発信を思い出して声をかける</strong><span>「あの考え方の人」として記憶に残っているか ／ 続いていることが効く。長い期間、同じ考え方で書いていること</span></li>
+    <li><strong>最終の投稿が古い</strong><span>「もう副業をしていないのでは」と思う ／ ここで頻度ではなく「止まっていないか」が効く</span></li>
+  </ul>
+</figure>
+
 ## 頻度の上限を稼働から決める
 
 頻度は、書きたい気持ちではなく、本業と副業の稼働から決めます。発信の稼働は、副業の稼働の一部です。

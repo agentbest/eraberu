@@ -46,6 +46,15 @@ serviceConfirm_caster: "媒体の受託可否と外部操作条件、直接・�
 
 三つ目を選ぶ理由は一つです。企業が直接送ると、現場の話をそのまま渡せます。人材紹介会社を介する場合は、仕事の中身を伝えるときに一度翻訳が入ります。この差を使いたいが社内に時間が無い、という状況で代行が意味を持ちます。契約の条項として範囲を書く形は[スカウト代行として任せられる範囲](/media/scout-middle-tenshoku-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの使い方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社で送る</strong><span>採用担当に週の時間があり、要件が固まっている ／ 条件設計、レジュメを読む、文面、送信、返信対応</span></li>
+    <li><strong>人材紹介会社を介する</strong><span>社内に時間が取れない。候補者を推薦してほしい ／ 要件を渡す、推薦に返答する、面接する</span></li>
+    <li><strong>代行会社に送らせる</strong><span>直接送る利点は使いたいが、手が足りない ／ 要件の決定、返信後の判断、面接</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と、出せない工程
 
 直接送る形を代行に任せる場合、工程を分けて考えます。

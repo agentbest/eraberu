@@ -48,6 +48,16 @@ serviceCheckedAt: "2026-11-15"
 
 社内時間を金額に換算しても、その額が新たな支出や直ちに削減できる人件費になるわけではありません。比較用の評価額と、実際に増減する外部支出・残業代等を分けて説明します。承認を待つ経過日数も、作業した時間とは別に記録します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部支出と社内時間を分けて記録する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>委託料等</strong><span>対象業務、料金単位、初期・追加作業、最低期間と更新・終了条件</span></li>
+    <li><strong>媒体・ツール等</strong><span>委託料に含むか、別料金か、契約・支払主体と手数料</span></li>
+    <li><strong>社内時間</strong><span>準備、確認承認、面接等の担当作業と時間、計測か見積もりか</span></li>
+    <li><strong>時間の換算額</strong><span>使用する単価、含む費用、換算の目的と仮定</span></li>
+  </ul>
+</figure>
+
 ## 月額に含まれる業務と別料金を確認する
 
 見積もりでは、要件整理、原稿、対象検索、送信、応募連絡、日程調整、評価支援、報告などの範囲を確認します。各工程で、準備・運用・確認・修正・引き継ぎを含むかを聞きます。「採用支援一式」といった名称だけで同じ内容とは扱いません。

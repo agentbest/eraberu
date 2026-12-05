@@ -68,6 +68,14 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜医療・福祉以外の会社が、賃金資料で見るべき行</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>医療、福祉</strong><span>自社の環境にほぼ近い ／ 自社の職種の求人賃金と求職希望賃金の差</span></li>
+    <li><strong>医療、福祉以外</strong><span>背景として見るにとどめる ／ 自社の職種の行と、医療・福祉と重なる職種の行</span></li>
+  </ul>
+</figure>
+
 ## 医療・福祉以外の会社が、賃金資料で見るべき行
 
 奈良労働局は、同じ月について一般職業紹介状況、労働市場の動き、求人・求職バランスシート、求人賃金・求職希望賃金情報の四つの資料を公開しています。四つ目は、求人側が提示している賃金と、求職者が希望している賃金が、月次で出る資料です。

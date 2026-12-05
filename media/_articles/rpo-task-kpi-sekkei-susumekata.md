@@ -90,6 +90,15 @@ serviceConfirm_bsearch: "媒体運用なしでの依頼可否、対象工程と�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順四：採用人数から目標を逆算して幅で置く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>承諾率</strong><span>いまの値 ／ 必要な内定数から ／ いまの値から少し上の幅</span></li>
+    <li><strong>内定から承諾までの日数</strong><span>いまの値 ／ ― ／ いまより短い幅</span></li>
+    <li><strong>内定後の接点の回数</strong><span>いまの値 ／ ― ／ 一人あたり数回</span></li>
+  </ul>
+</figure>
+
 ## 手順四：採用人数から目標を逆算して幅で置く
 
 採用の目標人数から、いまの通過率で逆算して、各段階に必要な数を出します。KPIの目標は、その逆算と、いまの数字の差から「動かす幅」で置きます。他社の率は使いません。目標は一点ではなく幅で置き、三か月で見直します。

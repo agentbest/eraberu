@@ -103,6 +103,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>課題、領域、段階、予算、指標、体制と分担を社内が出す ／ 聞き取って候補者に伝わる言葉にする。一行目の案</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断 ／ 領域に合わせた経路の提案、転向層を含めた運用、数の整理</span></li>
+    <li><strong>スカウト</strong><span>領域と段階の確定 ／ 領域と段階で分けた検索、一行目の個別化、送信、一次対応</span></li>
+    <li><strong>面接</strong><span>マーケティングの分かる人と決める人の面接の枠、施策の質の評価、予算と段階の説明 ／ 一次返信、日程調整、領域の分類、進捗の管理</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

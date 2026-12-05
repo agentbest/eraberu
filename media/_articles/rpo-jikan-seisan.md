@@ -39,6 +39,16 @@ serviceCheckedAt: "2026-11-15"
 
 文書で条件が食い違うときは、適用する版、対象期間、優先関係と変更の合意記録を両者で確かめます。担当者の説明だけで請求条件を確定した扱いにはしません。契約の効力や支払義務など個別の法的判断は、資料をそろえて弁護士等の専門家に確認してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜上限・最低料金・繰越・超過を区別する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上限</strong><span>作業時間・対応量・請求額のどれの上限か。実費や税を含むか</span></li>
+    <li><strong>最低料金・最低時間</strong><span>設定の有無、対象期間、業務を止めた月や途中開始月の扱い</span></li>
+    <li><strong>未利用分</strong><span>繰越・返金の可否、対象単位、期限、上限、利用順序、終了時の扱い</span></li>
+    <li><strong>超過</strong><span>作業を止めるか、追加承認で続けるか。単価・通知先・例外の条件</span></li>
+  </ul>
+</figure>
+
 ## 上限・最低料金・繰越・超過を区別する
 
 以下は契約を確認するための整理表です。各社共通の規定や、推奨する固定条件を示したものではありません。

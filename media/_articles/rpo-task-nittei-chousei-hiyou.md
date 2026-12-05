@@ -49,6 +49,16 @@ serviceConfirm_caster: "カレンダー・ATSへの操作対応、複数面接�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜日程調整の道具を使う場合と比べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内で手作業</strong><span>件数が少ない ／ 件数が増えると人事の時間を圧迫する</span></li>
+    <li><strong>日程調整の道具</strong><span>面接官の予定が決まった枠で取れる ／ 面接官が枠を開けておく運用が必要</span></li>
+    <li><strong>外部に頼む</strong><span>件数が多い、面接官の予定が流動的、変更が多い ／ 外部との情報の共有の仕組みが必要</span></li>
+    <li><strong>道具と外部の組み合わせ</strong><span>道具で取れない調整だけを外部に頼む ／ 役割の線引きを決めておく</span></li>
+  </ul>
+</figure>
+
 ## 日程調整の道具を使う場合と比べる
 
 日程調整は、外部に頼む以外に、日程調整の道具を使って手間を減らす方法もあります。候補者が空いている時間から自分で予約できる道具を使えば、往復の回数を大きく減らせます。

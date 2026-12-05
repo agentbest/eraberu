@@ -30,6 +30,16 @@ serviceProfile: "process"
 
 表の右側の四つが、この記事で扱う失敗です。自社で起きている症状に近い行から読んでください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜要件の失敗を見分ける：症状から逆にたどる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募がほとんど来ない、スカウトの対象が見つからない</strong><span>条件を盛りすぎている</span></li>
+    <li><strong>現場の面接で通った人が、最終面接で見送られる</strong><span>経営と現場の食い違いを残している</span></li>
+    <li><strong>書類では要件を満たすのに、面接で見送りが続く</strong><span>年数や資格の言葉だけで書いている</span></li>
+    <li><strong>以前は採れていたのに、最近採れなくなった</strong><span>決めた後に見直していない</span></li>
+  </ul>
+</figure>
+
 ## 失敗一：条件を盛りすぎる
 
 要件を決める場で、関わる人がそれぞれ「これもあったほうがいい」を足していくと、必須の条件が増え続けます。経験年数、業界の経験、特定の道具を使った経験、管理職の経験、語学と並ぶと、すべてを満たす人はほとんどいません。結果として応募が来ず、スカウトを送る相手も見つかりません。

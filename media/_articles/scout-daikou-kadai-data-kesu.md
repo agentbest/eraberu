@@ -27,6 +27,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 削除の取り決めは、こうした場面への備えです。取り決めが無いと、終了後に「消してください」と言っても、代行会社は「何を、どこまで」と返すしかなく、こちらも答えられません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>なぜ削除を取り決める必要があるか</strong><span>スカウトの運用では、代行会社の手元に候補者の情報が溜まります。</span></li>
+    <li><strong>契約時に決めておくこと</strong><span>削除に関して、契約書か覚書に入れておくのは次の点です。</span></li>
+    <li><strong>終了時に削除を求める範囲</strong><span>契約の終了が決まったら、取り決めに沿って、削除を求めます。</span></li>
+  </ul>
+</figure>
+
 ## 契約時に決めておくこと
 
 削除に関して、契約書か覚書に入れておくのは次の点です。

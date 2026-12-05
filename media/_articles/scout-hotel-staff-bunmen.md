@@ -63,6 +63,15 @@ related: ["scout-hotel-staff-henshin-go", "scout-hotel-staff-kensaku", "scout-ba
 
 三つ目は、入社後の昇格や待遇を約束するような書き方です。責任者の役割に進む道があるなら、その道があるという事実と、これまでの例を幅を持たせて書くにとどめます。四つ目は、長い会社紹介です。ホテルの歴史や理念を長く書くと、相手にとっての情報にたどり着く前に読むのをやめられてしまいます。会社の紹介は一文か二文にし、詳しくは見学や面談で伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送る時間帯と、返信後の流れ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信の受け取り</strong><span>誰が、いつまでに返すか ／ 現場が忙しく、返事が遅れる</span></li>
+    <li><strong>見学・面談の日程</strong><span>選べる時間帯の数 ／ 平日の日中しか枠がない</span></li>
+    <li><strong>見学・面談の当日</strong><span>誰が話し、何を見せるか ／ 文面と違う説明をしてしまう</span></li>
+  </ul>
+</figure>
+
 ## 送る時間帯と、返信後の流れ
 
 ホテルスタッフはシフトで働いている人が多いため、送る時間帯によって読まれ方が変わることがあります。媒体で送信の時間を選べる場合は、相手が休みの時間に読みやすい時間帯を試し、返信の様子を見て調整します。どの時間帯がよいかは相手の働き方によって違うため、決めつけずに記録を取りながら探ります。

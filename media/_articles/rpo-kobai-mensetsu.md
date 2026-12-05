@@ -28,6 +28,15 @@ related: ["rpo-kobai-agent", "rpo-kobai-casual", "rpo-kobai-kyujin", "rpo-kobai-
 | 仕様・発注単位の見直し | 設計や生産をどう巻き込んだか、反対はあったか | 社内の調整、技術への理解 |
 | 取引先の切り替え・集約 | 新しい取引先の品質と供給をどう確かめたか | リスクの見方、立ち上げの段取り |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜コスト削減の実績を三つに分けて聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>価格の交渉</strong><span>相手が応じた理由、交渉の材料をどう集めたか ／ 情報の集め方、相手の事情を読む力</span></li>
+    <li><strong>仕様・発注単位の見直し</strong><span>設計や生産をどう巻き込んだか、反対はあったか ／ 社内の調整、技術への理解</span></li>
+    <li><strong>取引先の切り替え・集約</strong><span>新しい取引先の品質と供給をどう確かめたか ／ リスクの見方、立ち上げの段取り</span></li>
+  </ul>
+</figure>
+
 ## 場面を使って動き方を確かめる
 
 購買の仕事の多くは、価格の交渉ではなく、納期と品質の問題への対応です。経歴書に書かれにくいこの部分は、具体的な場面を示して、どう動くかを聞くと確かめやすくなります。

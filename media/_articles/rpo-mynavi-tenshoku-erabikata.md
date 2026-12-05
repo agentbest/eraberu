@@ -54,6 +54,14 @@ serviceConfirm_caster: "媒体・機能別の受託可否、権限と媒体側�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に、媒体の費用の形と支援を差し引く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人広告掲載</strong><span>求人原稿の制作と取材 ／ スカウトの運用、気になるへの連絡、応募後の連絡</span></li>
+    <li><strong>成果報酬サービス</strong><span>専任担当が各種業務を代行 ／ 媒体側の範囲外の作業に限る</span></li>
+  </ul>
+</figure>
+
 ## 見積もりで確認する項目
 
 見積もりでは、次の項目を確かめてください。

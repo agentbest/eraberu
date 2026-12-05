@@ -20,6 +20,15 @@ related: ["rpo-chizai-boshuudan", "rpo-chizai-rpo", "rpo-chizai-scout", "rpo-bac
 
 もう一つの理由は、技術分野の扱いです。知財の仕事は技術の理解が前提になるため、「自社と同じ分野」を要件に入れたくなります。ところが、領域と技術分野の両方で絞ると、当てはまる人は急に少なくなります。要件が全部入りになる一般的な原因は[採用要件が高すぎるときの見直し方](/media/rpo-youken-takasugi/)でも扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知財の要件が「全部入り」になる理由</strong><span>知財の要件が膨らむのは、知財の仕事の幅が広いからです。</span></li>
+    <li><strong>二つの軸で考える：領域と技術分野</strong><span>知財の要件は、領域と技術分野の二つの軸に分けて考えると整理しやすくなります。</span></li>
+    <li><strong>一年目の仕事から必須を決める手順</strong><span>必須を決めるときは、一年目の仕事から逆算します。</span></li>
+  </ul>
+</figure>
+
 ## 二つの軸で考える：領域と技術分野
 
 知財の要件は、領域と技術分野の二つの軸に分けて考えると整理しやすくなります。領域は、発明の発掘と権利化、調査、契約とライセンス、商標などの、知財の仕事の種類です。技術分野は、化学、電気、機械、ソフトウェアなどの、扱う技術の種類です。

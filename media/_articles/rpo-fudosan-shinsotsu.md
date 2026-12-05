@@ -23,6 +23,16 @@ serviceProfile: "newgrad"
 
 説明会では、まず学生が持っているイメージを確かめ、そのイメージと実際の仕事の幅の違いを示すところから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜建物の一生に沿って仕事を見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>土地を探す・建物を企画する</strong><span>用地の仕入れ、企画、開発 ／ 多くの関係者をまとめる仕事であること</span></li>
+    <li><strong>建物を売る・貸す</strong><span>売買の仲介、賃貸の仲介、販売 ／ お客様の人生の大きな決断に関わること</span></li>
+    <li><strong>建物を保つ</strong><span>管理、修繕の企画、入居者の対応 ／ 建物の価値を長く保つ仕事であること</span></li>
+    <li><strong>次の使い方を考える</strong><span>建て替えや用途の変更の提案 ／ 建物の一生を見て判断する仕事であること</span></li>
+  </ul>
+</figure>
+
 ## 建物の一生に沿って仕事を見せる
 
 不動産の仕事の幅を伝えるには、一つの建物の一生に沿って、どの段階で誰が何をしているかを見せる方法が分かりやすいです。学生は、自分が関心を持つ段階を見つけやすくなります。

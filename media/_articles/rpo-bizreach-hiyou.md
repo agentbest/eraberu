@@ -58,6 +58,15 @@ serviceConfirm_agentbest: "対象プランと送信条件、作業範囲、月�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜媒体の料金は「期間×通数」で組まれている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>短期間で1〜2名の採用枠</strong><span>6か月 ／ 400通</span></li>
+    <li><strong>年間を通じて2〜3名の採用枠</strong><span>12か月 ／ 800通</span></li>
+    <li><strong>その他</strong><span>問い合わせ ／ 問い合わせ</span></li>
+  </ul>
+</figure>
+
 ## 代行費は「通数をどう使うか」で値段が付く
 
 プラチナスカウトは、公式に企業から候補者へ面談・面接を確約した特別なスカウトと説明されています。通数は買った時点で決まっているので、代行に払う費用は、その通数を誰に、どの順番で使うかという判断と作業に対するものになります。代行費の型ごとに、通数との関係を並べると次のようになります。

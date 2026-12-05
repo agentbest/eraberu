@@ -29,6 +29,16 @@ related: ["rpo-shokuhin-boshuudan", "rpo-shokuhin-jirei", "rpo-shokuhin-kadai", 
 
 製造職や品質管理の考え方は、職種別の記事として[製造オペレーターの採用代行](/media/rpo-seizou-operator-rpo/)、[品質管理の採用代行](/media/rpo-hinshitsu-kanri-rpo/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜食品業界の採用構造：職種ごとに候補者が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製造職（ライン・オペレーター）</strong><span>工場の近くに住む人、他業種の製造・物流の経験者 ／ 交代制や早朝の勤務、温度環境、衛生ルールの説明</span></li>
+    <li><strong>品質管理・品質保証</strong><span>食品・化学系の分析や検査の経験者、理系の学生 ／ 衛生管理の仕組みの経験、検査と判断の責任範囲</span></li>
+    <li><strong>商品開発・研究</strong><span>食品・農学・栄養系の出身者、他社の開発経験者 ／ 何を開発するかの説明、試作と量産の距離</span></li>
+    <li><strong>営業</strong><span>量販店・業務用・外食向けの営業経験者 ／ 取引先の種類、商談の時期、物流との調整</span></li>
+  </ul>
+</figure>
+
 ## よくある詰まり方：繁閑と衛生のルールが後から伝わる
 
 食品の採用でよくある詰まり方の一つは、繁忙期に合わせて急いで募集し、入社後の教育が間に合わないことです。年末や季節商品の時期など、生産が増える時期は会社ごとに違いますが、その直前に募集を始めると、採用と教育の両方が慌ただしくなります。

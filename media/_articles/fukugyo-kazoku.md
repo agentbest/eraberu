@@ -108,6 +108,16 @@ related: ["fukugyo-kaigo", "fukugyo-kodomo", "fukugyo-burnout", "fukugyo-chiimu"
 
 兆候の要点は、「やめたら?」と言われたら、一度止めることです。止める条件を家族と決めていたなら、家族がそう言うのは、条件が崩れている合図です。「もう少し」と続けると、約束を破ったことになり、次に始めるときの理解が得られなくなります。一度止め、枠と負担の埋め方を直し、三か月後に再開の相談をします。止め方は[副業をやめるとき](/media/fukugyo-yameru/)に、続ける設計は[長く続けるための設計](/media/fukugyo-choki/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜家族との枠の見直しの仕方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>始めて三か月</strong><span>枠が守れていたか。家族の負担は偏っていないか。収入と目的は合っているか ／ 枠を縮めるか、そのまま続けるか、広げるか</span></li>
+    <li><strong>家族の状況が変わったとき</strong><span>子どもの進学、家族の体調、引っ越し、本業の異動 ／ 枠を一時的に縮めるか、時間帯を変える</span></li>
+    <li><strong>年に一度</strong><span>一年の稼働、収入、家族の負担、本業への影響 ／ 来年の枠と目的を決め直す</span></li>
+    <li><strong>家族から「見直したい」と言われたとき</strong><span>何が崩れているか、家族の言葉で聞く ／ その場で枠を直す。先延ばしにしない</span></li>
+  </ul>
+</figure>
+
 ## 家族との枠の見直しの仕方
 
 枠は、家族の状況の変化に合わせて見直します。見直しの仕方です。

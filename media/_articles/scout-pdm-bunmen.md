@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「プロダクト全体をお任せ」と書くときです。PdMは「全体」を信用しません。決める範囲と決めない範囲を両方書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「決めてもらう範囲」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>機能の優先順位と要件</strong><span>「何を作るかの順番と中身を決めてもらう。価格と対象顧客は経営が決める」</span></li>
+    <li><strong>対象顧客と価値の定義まで</strong><span>「誰に何の価値を届けるかから決めてもらう。開発の順番は開発と一緒に」</span></li>
+    <li><strong>事業の数字まで</strong><span>「売上の目標と施策まで持ってもらう。経営と月次で決める」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 PdMが件名で見るのは、「自分が決めてきた範囲を見ているか」「この会社で何を決められるか」の二つです。

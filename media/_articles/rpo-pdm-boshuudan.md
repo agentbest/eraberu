@@ -37,6 +37,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 どちらの症状かで、見直す場所が変わります。応募が無いなら出し先と条件から、合わない応募が来るなら求人の記述から見直します。以下は、後者を中心に、見直す順番を書いていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募が集まらないのか、合わない応募が来ているのか</strong><span>一つ目は、そもそも応募がほとんど無い状態です。</span></li>
+    <li><strong>見直す順番の一番目：求人に「何を決めるか」が書いてあるか</strong><span>求人票を開いて、次の四つが読み取れるかを確認してください。</span></li>
+    <li><strong>見直す順番の二番目：出し先が職種の層に合っているか</strong><span>求人の記述が固まったら、出し先を見ます。</span></li>
+  </ul>
+</figure>
+
 ## 見直す順番の一番目：求人に「何を決めるか」が書いてあるか
 
 求人票を開いて、次の四つが読み取れるかを確認してください。

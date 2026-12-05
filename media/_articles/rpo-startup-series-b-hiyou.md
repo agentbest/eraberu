@@ -54,6 +54,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>この段階で採用に割ける体制</strong><span>シリーズB以降では、採用チームが採用の計画を立て、経路を選び、面接の段取りを組んでいます。</span></li>
+    <li><strong>職種ごとの採用単価から予算を決める</strong><span>代行に回す予算は、職種ごとの採用単価を見て決めます。</span></li>
+    <li><strong>管理職の採用での費用の考え方</strong><span>シリーズB以降では、事業部長や部門の責任者など、管理職の採用が増えます。</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとの採用単価から予算を決める
 
 代行に回す予算は、職種ごとの採用単価を見て決めます。

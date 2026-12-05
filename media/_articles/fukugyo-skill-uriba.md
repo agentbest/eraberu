@@ -25,6 +25,15 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 魅力は、数ではなく「その人にとって効くか」で決まります。三つに絞るのは、三つが上限だからではなく、三つを超えると「どれが効いたか」が分からなくなり、次の改善ができなくなるからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：全部書き出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者</strong><span>理念、事業の将来、市場での位置。大きい話</span></li>
+    <li><strong>現場の責任者</strong><span>裁量、チームの雰囲気、仕事の幅。日々の話</span></li>
+    <li><strong>いまうまくやっている人</strong><span>「入ってみて良かったこと」「前の会社と違うこと」。実感の話</span></li>
+  </ul>
+</figure>
+
 ## 手順一：全部書き出す
 
 最初に削らず、依頼側が思う魅力を全部出してもらいます。経営者・現場の責任者・いまうまくやっている人の三者に、別々に聞きます。

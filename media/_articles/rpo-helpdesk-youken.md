@@ -26,6 +26,15 @@ related: ["rpo-helpdesk-agent", "rpo-helpdesk-boshuudan", "rpo-helpdesk-casual",
 
 表の右の列は、入社後に覚えてもらえることの例です。社内のシステムや環境に固有の知識は、どれほど経験のある人でも入社後に覚えることになります。要件の必須に置くのは、左の列のような、どの職場でも通じる力です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜対応の段階ごとに求める力を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次対応</strong><span>相手の困りごとを聞き取り、記録する力 ／ 社内のシステムの名前と、手順書の使い方</span></li>
+    <li><strong>二次対応</strong><span>原因を切り分け、調べて解決する力 ／ 社内の環境に固有の設定や構成</span></li>
+    <li><strong>運用</strong><span>手順を整え、繰り返しを減らす力 ／ 使っている管理の仕組みの操作</span></li>
+  </ul>
+</figure>
+
 ## 技術と接遇の比重を決める
 
 ヘルプデスクの要件で迷いやすいのが、技術の知識と接遇のどちらを重く見るかです。どちらも必要ですが、担う段階や相手によって比重が変わります。

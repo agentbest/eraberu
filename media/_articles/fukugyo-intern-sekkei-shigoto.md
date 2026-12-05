@@ -28,6 +28,15 @@ related: ["fukugyo-intern-sekkei-fukugyo", "fukugyo-intern-sekkei-hajimekata", "
 
 選考との関係や学生の情報の扱いは、時期の指針や決まりが関わるため、会社が社会保険労務士や弁護士に確かめて決めるものとし、自分は案を出す側に回ります。条件の詰め方は[条件のすり合わせ](/media/fukugyo-jouken-suriawase/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：範囲と、決める人を決める</strong><span>インターンシップの設計は、人事、現場、経営が関わり、決める人が分かれやすい仕事です。</span></li>
+    <li><strong>第一週：目的を一文にする</strong><span>最初の打ち合わせでは、中身の話をする前に目的を決めます。</span></li>
+    <li><strong>第二〜三週：現場に聞き、題材を選ぶ</strong><span>目的が決まったら、題材になる仕事を探します。</span></li>
+  </ul>
+</figure>
+
 ## 第一週：目的を一文にする
 
 最初の打ち合わせでは、中身の話をする前に目的を決めます。「参加した学生に、終わったときに何を持ち帰ってほしいか」を聞き、答えを一文にしてもらいます。たとえば「営業の仕事が、売り込みではなく顧客の課題を聞く仕事だと分かってもらう」のように、学生の側の変化で書きます。

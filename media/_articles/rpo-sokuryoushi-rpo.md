@@ -22,6 +22,15 @@ related: ["rpo-sokuryoushi-boshuudan", "rpo-sokuryoushi-youken", "rpo-sokuryoush
 
 自社がどちらで詰まっているかによって、外に出す工程が変わります。候補者が見つからないなら探す工程を、選考が回らないなら連絡と日程の工程を、外に出すことを考えます。両方で詰まっているなら、探す工程から始めると効果が見えやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>測量士の採用で詰まりやすい工程</strong><span>測量士の採用で詰まりやすい工程は、大きく二つに分かれます。</span></li>
+    <li><strong>工程ごとの線引き</strong><span>工程ごとに、外に出しやすいものと社内に残すものを整理します。</span></li>
+    <li><strong>外部に渡す情報をそろえる</strong><span>代行に任せるとき、外部の担当者は測量の仕事をよく知らないことがあります。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの線引き
 
 工程ごとに、外に出しやすいものと社内に残すものを整理します。

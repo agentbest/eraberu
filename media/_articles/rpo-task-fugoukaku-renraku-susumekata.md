@@ -35,6 +35,15 @@ serviceProfile: "process"
 
 保留を認めないのではなく、保留にした応募者には「選考に時間をいただいている」と一度連絡する決まりにしておくと、応募者を放置する時間が減ります。面接の評価の出し方は[一次面接の進め方](/media/rpo-task-ichiji-mensetsu-susumekata/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順二：送る人と期限を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接官が自分で送る</strong><span>面接の様子を踏まえた一言を添えやすい ／ 文面と時期がばらつく、忙しい人ほど遅れる ／ 応募が少なく、面接官が一人か二人</span></li>
+    <li><strong>人事の担当者がまとめて送る</strong><span>文面と時期がそろう、記録が一か所に残る ／ 合否の確定を待つ時間が長くなりやすい ／ 応募が多い、面接官が複数</span></li>
+    <li><strong>採用管理システムで自動送信</strong><span>送り忘れがない ／ 段階に合わない文面が送られることがある ／ 書類選考の段階で応募が多い</span></li>
+  </ul>
+</figure>
+
 ## 手順二：送る人と期限を決める
 
 次に、不合格の連絡を誰が送るかを決めます。小さな会社では、面接官が自分で送るか、人事の担当者がまとめて送るかのどちらかになります。おすすめは、送る人を一人か二人に絞ることです。面接官がそれぞれ送ると、文面も時期もそろいません。

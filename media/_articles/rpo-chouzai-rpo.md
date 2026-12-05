@@ -58,6 +58,16 @@ related: ["rpo-chouzai-kadai", "rpo-chouzai-boshuudan", "rpo-chouzai-jirei", "rp
 
 二番目は、外部に任せにくい工程です。退職の予定は社内の人事の情報であり、店舗と本部の間で伝える仕組みをつくる必要があります。ここが整っていないと、外部に依頼しても、募集を始める時期がいつも遅れることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の使いどころ：作業と判断を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原稿と媒体</strong><span>店舗ごとの原稿の作成、媒体の運用、掲載内容の更新 ／ 店舗の働き方の情報の提供、表現の最終確認</span></li>
+    <li><strong>紹介会社</strong><span>複数の紹介会社への依頼内容の整理、推薦の受け付けと記録 ／ 紹介会社との契約、推薦された人の評価</span></li>
+    <li><strong>応募者対応</strong><span>最初の連絡、日程の調整、店舗見学の段取り ／ 見学当日の案内、店舗での説明</span></li>
+    <li><strong>選考と条件</strong><span>面接の記録の整理、選考の進み具合の報告 ／ 合否、配属先、給与と勤務条件の提示</span></li>
+  </ul>
+</figure>
+
 ## 外注の使いどころ：作業と判断を分ける
 
 調剤薬局の採用で外部に任せやすい工程と、薬局に残す判断を並べます。

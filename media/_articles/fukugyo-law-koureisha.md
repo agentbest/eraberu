@@ -37,6 +37,15 @@ sources:
 
 **依頼先で確かめること。**依頼先の就業規則に、継続雇用の対象者を限定する基準が残っていないかを確認します。経過措置に基づく基準が残ったままだと、現在の運用と合いません。就業規則の条文の確認と変更の手続は、社会保険労務士にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜65歳までの雇用確保措置（義務）</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>定年制の廃止</strong><span>定年そのものをなくす</span></li>
+    <li><strong>65歳までの定年の引き上げ</strong><span>定年年齢を65歳まで引き上げる</span></li>
+    <li><strong>希望者全員の65歳までの継続雇用制度の導入</strong><span>希望者全員を65歳まで継続して雇用する制度（再雇用制度・勤務延長制度）を設ける</span></li>
+  </ul>
+</figure>
+
 ## 70歳までの就業確保措置（努力義務）
 
 厚生労働省の記載では、70歳までの就業確保措置として、事業主は次のいずれかの措置を講ずるよう努めることとされています。令和3年4月1日から施行されています。

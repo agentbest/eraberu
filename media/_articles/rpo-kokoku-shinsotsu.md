@@ -39,6 +39,15 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>学生に見えているのは、完成した広告と目立つ職種だけ</strong><span>広告業界を志望する学生の多くは、広告を作る仕事、つまりクリエイティブの職種を思い浮かべています。</span></li>
+    <li><strong>説明会とインターンで、修正と数字の仕事を見せる</strong><span>説明会やインターンでは、完成した広告を見せるだけでなく、その広告ができるまでの過程を見せます。</span></li>
+    <li><strong>クリエイティブ職の選考では、作品で何を見るかを伝える</strong><span>クリエイティブ職を職種別に採用する場合、選考で作品の提出を求めることが多くあります。</span></li>
+  </ul>
+</figure>
+
 ## 説明会とインターンで、修正と数字の仕事を見せる
 
 説明会やインターンでは、完成した広告を見せるだけでなく、その広告ができるまでの過程を見せます。実際の案件の資料を使うと得意先の情報に触れるおそれがあるので、架空の商品と得意先を用意し、よくある進め方の想定例として見せます。

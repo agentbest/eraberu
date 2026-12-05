@@ -41,6 +41,15 @@ serviceConfirm_leggenda: "採用要件と経路別の現状、設計の成果物
 
 媒体選びの失敗は、媒体そのものより、「選ぶ前に決めるべきこと」を決めていないことから起きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体選びで起きている失敗</strong><span>媒体選びで、次の失敗が起きています。</span></li>
+    <li><strong>媒体を選ぶ前に決めること</strong><span>媒体の名前を見る前に、三つを決めます。</span></li>
+    <li><strong>媒体の種類と向き不向き</strong><span>個別の媒体の名前ではなく、型で見ます。</span></li>
+  </ul>
+</figure>
+
 ## 媒体を選ぶ前に決めること
 
 媒体の名前を見る前に、三つを決めます。

@@ -39,6 +39,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 五つのうち、代行で解決できるのは母集団形成と速さと中途の運用の型で、資格・確認・承認・見極めは社内の関わりが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>金融業界の採用が難しい五つの理由</strong><span>五つのうち、代行で解決できるのは母集団形成と速さと中途の運用の型で、資格・確認・承認・見極めは社内の関わりが要ります。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>「信用と適格の確認」と「承認の手順」は、金融に特有の残す工程です。</span></li>
+    <li><strong>代行に出す前に社内で確認すること</strong><span>「確認と承認の手順と日数が決まっているか」が要です。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 任せられるか | 理由 |

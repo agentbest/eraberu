@@ -51,6 +51,15 @@ serviceConfirm_myrefer: "対象社員と採用区分、紹介と進捗共有の�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程に分ける</strong><span>リファラル採用の仕事は、次の工程に分けられます。</span></li>
+    <li><strong>紹介報酬の払い方と職業安定法</strong><span>リファラル採用では、紹介した社員に紹介報酬を払う会社が多くあります。</span></li>
+    <li><strong>仕組みを続ける工数</strong><span>リファラル採用は、仕組みをつくって終わりではありません。</span></li>
+  </ul>
+</figure>
+
 ## 紹介報酬の払い方と職業安定法
 
 リファラル採用では、紹介した社員に紹介報酬を払う会社が多くあります。このとき気をつけたいのが、職業安定法第40条です。同条は、労働者の募集を行う者は、その被用者で当該労働者の募集に従事するものまたは募集受託者に対し、**賃金、給料その他これらに準ずるものを支払う場合**などを除き、報酬を与えてはならないと定めています。

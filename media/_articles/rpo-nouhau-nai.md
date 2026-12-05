@@ -41,6 +41,15 @@ serviceConfirm_caster: "任せる工程、打ち合わせと説明の頻度、�
 
 やり方を知らないのは、恥ずかしいことではありません。知らないまま手探りで進め、失敗の理由も分からないことが、問題です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内にノウハウが無い会社で起きていること</strong><span>採用のやり方を知る人がいない会社では、次のことが起きています。</span></li>
+    <li><strong>最初に決めること</strong><span>やり方を借りる前に、社内で決めることがあります。</span></li>
+    <li><strong>やり方を借りる先</strong><span>採用のやり方は、外部から借りられます。</span></li>
+  </ul>
+</figure>
+
 ## 最初に決めること
 
 やり方を借りる前に、社内で決めることがあります。

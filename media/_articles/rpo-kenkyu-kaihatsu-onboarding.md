@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 三つ目は、人のつながりです。社内の誰がどの分野に詳しいのか、どの装置を誰が管理しているのか、事業部門の誰と話せば研究の成果を事業につなげられるのか。これらを知らないと、研究の途中で困ったときに誰に相談すればよいか分からず、研究が止まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決めておく三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初のテーマ</strong><span>何から始めるかを入社者が探すことになる ／ 既存のテーマに加わり、一部を担当する</span></li>
+    <li><strong>最初の評価の置き方</strong><span>成果を急ぎ、無理な計画を立てる ／ 最初の評価では研究計画とテーマの理解を見る</span></li>
+    <li><strong>相談相手と事業部門の窓口</strong><span>研究が事業から離れ、困りごとも相談できない ／ 研究は先輩研究者、事業は企画担当者を窓口にする</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 受け入れの準備は、内定を出す前、できれば求人を出す段階から考えておきます。採用の段階で決めておきたいのは、次の三つです。

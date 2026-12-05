@@ -46,6 +46,15 @@ serviceConfirm_helpyou: "対象CMSへの対応、原稿・入力・公開の分�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>つくる費用と、更新し続ける費用</strong><span>採用サイトにかかる費用は、次の二つに分けて考えてください。</span></li>
+    <li><strong>運用の工数は更新の頻度と求人の数で決まる</strong><span>採用サイトの運用は、次の工程に分けられます。</span></li>
+    <li><strong>求人の情報を正確かつ最新に保つ</strong><span>採用サイトに載せる求人の情報には、決まりがあります。</span></li>
+  </ul>
+</figure>
+
 ## 運用の工数は更新の頻度と求人の数で決まる
 
 採用サイトの運用は、次の工程に分けられます。

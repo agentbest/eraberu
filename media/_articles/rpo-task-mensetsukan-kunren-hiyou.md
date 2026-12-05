@@ -54,6 +54,16 @@ serviceConfirm_leggenda: "トレーニング単独の依頼、基準・教材の
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工程に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>評価の基準づくり</strong><span>何を見て、どう評価するかを決める ／ 外部が手伝える。決定は社内</span></li>
+    <li><strong>研修</strong><span>面接の進め方、質問の仕方、評価の付け方、聞いてはいけないことを学ぶ ／ 外部が担える</span></li>
+    <li><strong>面接への同席</strong><span>実際の面接に同席し、進め方や評価について助言する ／ 外部が担える</span></li>
+    <li><strong>振り返り</strong><span>面接官どうしで評価を突き合わせ、ずれを話し合う ／ 外部が進行を担える。参加は面接官</span></li>
+  </ul>
+</figure>
+
 ## 研修に含めたい決まり
 
 面接官トレーニングでは、面接の技術だけでなく、採用選考に関する決まりも学ぶ必要があります。

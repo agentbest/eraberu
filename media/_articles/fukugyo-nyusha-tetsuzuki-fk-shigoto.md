@@ -26,6 +26,16 @@ related: ["fukugyo-nyusha-tetsuzuki-fk-hajimekata", "fukugyo-nyusha-tetsuzuki-fk
 
 抜けの多くは、部署と部署の間で起きています。人事は案内を送ったつもりでも、情報システムにはアカウントの依頼が届いていない、現場は初日の予定を知らされていない、といった形です。聞き取りの段階では、誰かの責任として扱わず、どの受け渡しで落ちたかを記録します。聞き取りの進め方は[ヒアリングの技能](/media/fukugyo-hearing-skill/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜内定から初日までの一覧と手引きをつくる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定の直後</strong><span>必要な書類と期日の案内文、問い合わせの窓口の整理 ／ 労働条件の書面の作成と交付</span></li>
+    <li><strong>入社の前</strong><span>回収の状況の確認と催促、備品やアカウントの依頼の段取り、初日の流れの調整 ／ 回収した書類の中身の確認、届出に向けた準備</span></li>
+    <li><strong>初日</strong><span>受け入れの進行表、当日の連絡の窓口 ／ 雇用契約の取り交わしの立ち会い</span></li>
+    <li><strong>入社の後</strong><span>未回収の書類の確認、振り返りの記録 ／ 社会保険・雇用保険の届出、給与の登録</span></li>
+  </ul>
+</figure>
+
 ## 内定から初日までの一覧と手引きをつくる
 
 聞き取りをもとに、内定から初日までの作業の一覧を作ります。一覧は、時期（内定の直後、入社の前、初日、入社の後）ごとに、作業、担い手、期日の目安、使う書面、次に渡す相手を一行ずつ書きます。届出やその書類の作成に関わる行には、担い手として会社の担当者か社会保険労務士を書き、自分の担う行と見分けがつくようにします。

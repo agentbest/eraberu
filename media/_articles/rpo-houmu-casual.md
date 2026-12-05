@@ -58,6 +58,15 @@ related: ["rpo-houmu-agent", "rpo-houmu-hiyou", "rpo-houmu-kyujin", "rpo-houmu-m
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜次につなげる場の提案</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業部との関わり方</strong><span>事業部の責任者との面談 ／ 法務に相談したい場面と、法務に期待すること</span></li>
+    <li><strong>法務の位置づけ</strong><span>経営者との面談 ／ 法務を採用する理由と、意見が分かれたときの決め方</span></li>
+    <li><strong>仕事の進め方</strong><span>法務の業務を兼任してきた人との面談 ／ 相談の流れ、決裁の流れ、外部の弁護士との分担</span></li>
+  </ul>
+</figure>
+
 ## 次につなげる場の提案
 
 面談の後、候補者の関心に応じて、次の一歩を提案します。法務の候補者に効果があることが多いのは、事業部の責任者と話す場です。法務の仕事は事業部との関わりが中心になるため、事業部の責任者が法務に何を期待しているのかを直接聞くことは、候補者にとって大きな判断の材料になります。

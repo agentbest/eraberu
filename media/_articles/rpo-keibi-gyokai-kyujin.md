@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 書き直しの作業は、この二つの場所を見つけて、言葉を言い換え、前提を書き足すことから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業界の外の人は、警備の求人のどこで止まるか</strong><span>求人票を書き直す前に、業界の外の人が読んだとき、どこで読むのをやめるかを確かめます。</span></li>
+    <li><strong>業界の言葉を、外の人に通じる言葉に言い換える</strong><span>業界の言葉は、使ってはいけないわけではありません。</span></li>
+    <li><strong>一日の勤務を、流れで書く</strong><span>業界の外の人が知りたいのは、警備の仕事が一日の中でどう進むかです。</span></li>
+  </ul>
+</figure>
+
 ## 業界の言葉を、外の人に通じる言葉に言い換える
 
 業界の言葉は、使ってはいけないわけではありません。警備の経験者には、業界の言葉があるほうが自分の経験が生きる仕事だと伝わります。言い換えるときは、外の人に通じる言葉を先に置き、業界の言葉を括弧で添える形にすると、両方に届きます。下の表は、言い換えの例です。

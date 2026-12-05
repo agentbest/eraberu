@@ -23,6 +23,14 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 二つは別の問題です。見つかるが開かれないなら、後半（仕事の中身・会社の型）を直します。開かれるが見つからないなら、先頭（職種の言葉）を直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜タイトルが決める二つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検索で見つかるか</strong><span>候補者が検索に使う職種の言葉が入っているか ／ 一覧に出ない。本文がどれだけ良くても読まれない</span></li>
+    <li><strong>合う人が開くか</strong><span>仕事の中身と会社の型が、ターゲット像の「動く理由」に触れているか ／ 開かれない。または合わない人ばかりが開く</span></li>
+  </ul>
+</figure>
+
 ## 開かれないタイトルの共通点
 
 | 形 | 何が起きるか |

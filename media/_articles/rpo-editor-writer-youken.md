@@ -26,6 +26,15 @@ related: ["rpo-editor-writer-boshuudan", "rpo-editor-writer-rpo", "rpo-editor-wr
 
 型が決まらないまま要件を書くと、三つの型の要件が混ざります。たとえば、方針を持つ編集者を採りたいのに「月に多くの記事を書けること」を必須にすると、企画や管理が得意で、自分ではあまり書かない編集者を落とすことになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜要件を書く前に、役割の型を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体の方針を持つ編集者</strong><span>読者と記事の方針を決め、企画を立て、書き手に依頼し、品質を保つ ／ 企画を立てて公開まで進めた経験、書き手と進める力</span></li>
+    <li><strong>取材して書くライター</strong><span>社内外の人に話を聞き、記事にまとめる ／ 取材の準備から原稿までを担った経験</span></li>
+    <li><strong>文書を正確に整える書き手</strong><span>製品の説明や手順の文書を、正確に分かりやすく書き直し続ける ／ 正確さを保つ手順、専門的な内容を読み解く力</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 必須にするのは、**入社後すぐに必要で、社内に代わりにできる人がいない力**です。歓迎にするのは、入社後に身につけられる力や、社内の誰か、または外部の書き手が補える力です。この基準で項目を仕分けると、必須の数は絞られます。

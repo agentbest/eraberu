@@ -51,6 +51,15 @@ serviceConfirm_bsearch: "採用広報だけの依頼可否、取材と撮影の�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程に分ける</strong><span>採用広報の仕事は、次の工程に分けられます。</span></li>
+    <li><strong>見えにくい工数は社員の取材の時間</strong><span>採用広報の見積もりで見落としやすいのが、取材に出る社員の時間です。</span></li>
+    <li><strong>内容の正確さ</strong><span>採用広報の記事で、仕事の内容や働き方、条件に触れる場合は、内容の正確さに気をつけてください。</span></li>
+  </ul>
+</figure>
+
 ## 見えにくい工数は社員の取材の時間
 
 採用広報の見積もりで見落としやすいのが、**取材に出る社員の時間**です。記事を一本つくるには、取材の日程を合わせ、話をし、原稿を確認するという時間が、取材される社員にかかります。現場の社員は本業で忙しいため、取材の時間が確保できず、記事の公開が遅れることもよくあります。

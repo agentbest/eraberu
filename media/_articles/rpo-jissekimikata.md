@@ -37,6 +37,15 @@ serviceConfirm_caster: "対象媒体と工程、担当者の経験、業務量�
 
 **同じ会社の同じプランでも、入る担当者が違えば結果は変わります**。だから、一番目を見た後に二番目を聞くという順番になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>実績には三つの層がある</strong><span>支援社数、累計の採用人数、対応した業種の数。</span></li>
+    <li><strong>会社の実績で分かること</strong><span>会社の規模と、業務の標準化の度合いを推測できます。</span></li>
+    <li><strong>担当者の実績を聞く</strong><span>会社の実績を確認したら、担当予定者の実績を聞きます。</span></li>
+  </ul>
+</figure>
+
 ## 会社の実績で分かること
 
 **支援社数**。会社の規模と、業務の標準化の度合いを推測できます。数が多いほど、社内に型があることが多い。

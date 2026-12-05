@@ -46,6 +46,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 あわせて、**時間の数字**も並べます。応募から一次連絡までの時間、依頼から候補日提示までの日数、書類の合否までの日数。量の数字と時間の数字を両方見ると、詰まりの原因が絞れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程ごとに数字を並べる</strong><span>数字は、採用の工程順に上から並べます。</span></li>
+    <li><strong>前月と比べる</strong><span>上がった工程、下がった工程を見て、その月に何をしたかと突き合わせます。</span></li>
+    <li><strong>会の組み立て</strong><span>時間を短く保ちながら判断まで進める順番です。</span></li>
+  </ul>
+</figure>
+
 ## 前月と比べる
 
 絶対値だけでは判断できません。前月、あるいは前四半期と比べます。

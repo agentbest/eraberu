@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「寄り添う」「アットホーム」と書いて、病棟の実態を書かないときです。看護師は「実態を隠している」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「病棟の実態」「教育と両立の支援」「師長の言葉と離職の状況」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>病棟の実態</strong><span>「〇〇病棟（急性期、〇〇科）。患者層は〇〇。夜勤は月〇回程度、〇人体制。受け持ちは日勤で〇人程度。残業は月〇〇時間程度の幅。希望休は月〇日」</span></li>
+    <li><strong>教育と両立の支援</strong><span>「新しく入った方には指導者が〇か月付く。時短と夜勤の回数の調整は相談できる。院内保育あり。子どもの急な発熱は他のスタッフで回す運用」</span></li>
+    <li><strong>師長の言葉と離職</strong><span>「師長は『〇〇』と話す人。昨年の離職は〇名で、〇〇の対策をした」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 看護師が件名で見るのは、「自分の病棟の経験を見ているか」「どの病棟で、夜勤は何回か」の二つです。

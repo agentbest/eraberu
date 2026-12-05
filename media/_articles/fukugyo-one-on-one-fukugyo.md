@@ -27,6 +27,16 @@ related: ["fukugyo-one-on-one-hajimekata", "fukugyo-one-on-one-shigoto", "fukugy
 
 向かない会社では、外部メンターではなく、管理職の1on1の設計と練習の型を提案します。上司の1on1が無い会社に外の人を置くと、社員は外の人にだけ話し、上司との関係は作られません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：第三者の場が向く会社と、向かない会社</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上司との1on1は行われていて、それとは別に、部門や利害の外の相談相手を置きたい</strong><span>上司が1on1をしておらず、その代わりに外の人を置きたい</span></li>
+    <li><strong>対象と目的が決まっている（若手の定着、管理職候補の内省、異動した人の適応など）</strong><span>「全社員の悩みを聞いてほしい」</span></li>
+    <li><strong>守秘の範囲（会社に返すのはテーマの傾向だけ）に会社が同意する</strong><span>「誰が何を話したか教えてほしい」</span></li>
+    <li><strong>専門の窓口（医療、ハラスメント、労務）が別にある</strong><span>専門の窓口が無く、全部を外の人に集めたい</span></li>
+  </ul>
+</figure>
+
 ## 1on1・メンタリングの案件の四つの型
 
 募集文は「外部メンター」「1on1の導入支援」「キャリア面談の実施」と書かれていることが多いですが、任される範囲は四つに分かれます。受ける前に、どの型かを確かめます。

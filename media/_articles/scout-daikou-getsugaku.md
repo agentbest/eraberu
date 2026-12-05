@@ -35,6 +35,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 利点を活かし、弱点を抑えるには、月額の中身を書面にすることです。曖昧なまま始めると、弱点だけが表に出ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>月額固定型の利点と弱点</strong><span> 費用が毎月同じで、予算に組みやすい。</span></li>
+    <li><strong>月額に含めるもの：五つの項目</strong><span>月額固定型の契約で、月額に含まれるものを、次の五つの項目で書面にします。</span></li>
+    <li><strong>月額と成果報酬の組み合わせ</strong><span>月額固定型に、成果報酬を組み合わせる形があります。</span></li>
+  </ul>
+</figure>
+
 ## 月額に含めるもの：五つの項目
 
 月額固定型の契約で、月額に含まれるものを、次の五つの項目で書面にします。

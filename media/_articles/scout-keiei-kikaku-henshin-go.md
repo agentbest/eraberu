@@ -23,6 +23,16 @@ serviceProfile: "scout"
 
 この三つが決まっていれば、返信が来た日のうちに、具体的な候補日と面談の中身を添えて返事を送れます。スカウトの文面そのものの組み方は[経営企画へのスカウト文面の型](/media/scout-keiei-kikaku-bunmen/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の種類ごとの返し方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>話を聞いてみたい</strong><span>関心はあるが、まだ比べている段階 ／ 面談に出る人と、話す論点、候補日</span></li>
+    <li><strong>具体的な質問がある</strong><span>仕事の中身や待遇を確かめたい ／ 質問への答えと、詳しくは面談で話すという案内</span></li>
+    <li><strong>今すぐではないが関心がある</strong><span>転職の時期がまだ先 ／ 時期を尊重する一言と、時期を空けた連絡の約束</span></li>
+    <li><strong>条件を先に知りたい</strong><span>待遇が合うかを先に確かめたい ／ 話せる範囲の条件と、決め方の説明</span></li>
+  </ul>
+</figure>
+
 ## 返信の種類ごとの返し方
 
 経営企画の候補者からの返信は、いくつかの種類に分けられます。種類ごとに、最初の返事で伝えることを変えます。

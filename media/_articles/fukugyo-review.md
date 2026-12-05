@@ -28,6 +28,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 違いの要点は、「三点（何を・何が変わった・どう働く）と、一般化」の両方が要ることです。三点が無いと判断に使えず、一般化が無いと外に出せません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>使えるレビューと、使えないレビュー</strong><span>違いの要点は、「三点（何を・何が変わった・どう働く）と、一般化」の両方が要ることです。</span></li>
+    <li><strong>頼む時期と頼み方</strong><span>レビューは、依頼側が良く思っている瞬間の直後に、負担の少ない形で頼みます。</span></li>
+    <li><strong>一般化の線</strong><span>レビューを外で使うときに、消すものと残すものを整理します。</span></li>
+  </ul>
+</figure>
+
 ## 頼む時期と頼み方
 
 レビューは、依頼側が良く思っている瞬間の直後に、負担の少ない形で頼みます。番号付きで整理します。

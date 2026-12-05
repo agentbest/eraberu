@@ -66,6 +66,16 @@ serviceProfile: "process"
 
 企画課題を出す場合は、負担の大きさに気をつけます。課題に何日もかかるようだと、在職中の候補者は辞退しやすくなります。課題は短い時間で取り組める範囲に絞り、出す前に「何を見るための課題か」を社内で決めておきます。課題の出来ばえそのものより、面接で課題の考え方を説明してもらう時間を取る方が、判断に使えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接官の分担を決めておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事</strong><span>志望の理由、働き方の条件、転職の理由</span></li>
+    <li><strong>プランナーの先輩・リーダー</strong><span>三つの問いと担当領域ごとの質問</span></li>
+    <li><strong>ディレクター</strong><span>チームの方向性と合うか、任せられる範囲</span></li>
+    <li><strong>エンジニアのリーダー（加わる場合）</strong><span>仕様の伝え方、調整の仕方</span></li>
+  </ul>
+</figure>
+
 ## 面接官の分担を決めておく
 
 ゲームプランナーの面接には、プランナーの先輩やディレクター、場合によってはエンジニアのリーダーも加わります。人数が増えるほど、同じ質問が繰り返されたり、誰も聞かない点が残ったりします。

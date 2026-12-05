@@ -30,6 +30,16 @@ related: ["rpo-daikigyo-hiyou", "rpo-daikigyo-keikaku", "rpo-daikigyo-rpo", "rpo
 
 声をかけた理由は、候補者のプロフィールのどの経験に注目したかを具体的に書きます。大企業からの連絡は、候補者から「一斉に送られたもの」と受け取られやすいため、理由の部分で個別に書かれたことが伝わるようにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送信前の承認を軽くする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>文面の型</strong><span>人事、部門、必要に応じて広報・法務 ／ 型を作るとき、変えるとき</span></li>
+    <li><strong>声をかけた理由の書き方の決まり</strong><span>人事 ／ 決まりを作るとき</span></li>
+    <li><strong>個別の送信</strong><span>送る担当者 ／ 送るたび（承認は不要）</span></li>
+    <li><strong>型の範囲を外れる送信</strong><span>人事の管理者 ／ 送る前</span></li>
+  </ul>
+</figure>
+
 ## 送信前の承認を軽くする
 
 確認の多さを減らすには、承認の対象を分けます。文面の型（部署と仕事の具体、会社の紹介、次の一歩など）は、作るときと変えるときに関係者の承認を取ります。一方で、型を使って一人ずつ送る個別の送信は、型の範囲で書かれていれば、送る担当者の判断で送れるようにします。

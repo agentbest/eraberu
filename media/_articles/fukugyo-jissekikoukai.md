@@ -26,6 +26,15 @@ related: ["fukugyo-jisseki-shimeshikata", "fukugyo-keiken-nensuu", "fukugyo-port
 
 三つの線を、実績ごとに確認します。線の内側なら公開でき、外側なら公開しない。迷うなら、粒度を粗くするか、公開しない。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>公開の線を三つで引く</strong><span>実績の公開は、三つの線で判断します。</span></li>
+    <li><strong>依頼側の了承の取り方</strong><span>依頼側の了承は、次の手順で取ります。</span></li>
+    <li><strong>公開する粒度</strong><span>了承の範囲に応じて、粒度を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 依頼側の了承の取り方
 
 依頼側の了承は、次の手順で取ります。

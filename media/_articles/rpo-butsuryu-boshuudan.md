@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 職種ごとの探し方は、[ドライバーの母集団形成](/media/rpo-driver-boshuudan/)や[倉庫作業の母集団形成](/media/rpo-soko-boshuudan/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとに、業界の外からの入口を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ドライバー</strong><span>配達や送迎の運転の経験者、営業車で長く運転してきた人 ／ 免許の取得支援、同乗での研修</span></li>
+    <li><strong>倉庫の作業</strong><span>小売の品出しや製造の現場の経験者、短時間で働きたい人 ／ 短時間の勤務、作業の切り出し</span></li>
+    <li><strong>運行の管理</strong><span>事務や配車に近い調整の経験者、コールセンターの経験者 ／ 資格の取得支援、配車の補助からの段階</span></li>
+    <li><strong>物流の企画・営業</strong><span>小売やメーカーの物流担当、法人営業の経験者 ／ 物流の基礎を教える研修</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとに、業界の外からの入口を作る
 
 物流・運送の職種は、ドライバー、倉庫の作業、運行の管理、物流の企画や営業など、いくつかに分かれます。職種ごとに、業界の外のどこから人が来やすいかを考えると、入口の作り方が見えてきます。

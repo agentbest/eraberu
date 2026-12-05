@@ -50,6 +50,16 @@ serviceConfirm_herptrust: "質問と回答者条件の設定、回答依頼・�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工数は推薦者の数とやりとりで決まる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本人への説明と同意</strong><span>候補者に目的と進め方を説明し、同意を得る。推薦者を紹介してもらう ／ 候補者ごとに発生する</span></li>
+    <li><strong>推薦者への連絡</strong><span>推薦者に連絡し、話を聞く日時を決める ／ 推薦者の数とやりとりの往復で増える</span></li>
+    <li><strong>聞き取り</strong><span>推薦者から、候補者の仕事ぶりを聞く ／ 推薦者の数に比例する</span></li>
+    <li><strong>記録とまとめ</strong><span>聞いた内容を記録し、選考の資料にまとめる ／ 推薦者の数に比例する</span></li>
+  </ul>
+</figure>
+
 ## 本人の同意と個人情報の扱い
 
 リファレンスチェックでは、推薦者から候補者の情報を聞き、自社や外部がその情報を受け取ります。個人情報の保護に関する法律第27条第1項は、個人情報取扱事業者は、法令に基づく場合などを除き、**あらかじめ本人の同意を得ないで、個人データを第三者に提供してはならない**と定めています。推薦者の勤める会社が、候補者の在籍時の情報を提供する場合にも関わる決まりです。

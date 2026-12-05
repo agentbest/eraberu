@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「マーケティング全般」「戦略から実行まで」と書くときです。マーケターはこれを「一人で全部」と読み、予算が無いことを疑います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「領域」「予算」「実行か戦略か」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域</strong><span>「主は広告運用。コンテンツは外部と」「コンテンツが主で、広告はまだ」</span></li>
+    <li><strong>予算</strong><span>「月の予算は〇〇の幅。配分は任せる」「予算はまだ無く、まず何に使うかを決めたい」</span></li>
+    <li><strong>段階</strong><span>「何をやるかは決まっていて、実行と改善を任せる」「何をやるかから決めてもらう。決めた施策の予算は経営が承認」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 マーケターが件名で見るのは、「自分の領域と数字を見ているか」「この会社に予算と課題があるか」の二つです。

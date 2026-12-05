@@ -39,6 +39,15 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 三つを合わせると、「割合を決めずに、知っている言葉を並べ、面接で確かめるべきことを要件に書く」のが、膨らむ構造です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内SEで要件が膨らむ理由</strong><span>社内SEの要件が膨らむ理由は、三つあります。</span></li>
+    <li><strong>必須と歓迎を分ける基準</strong><span>基準は、「その要件が無いと、中身の割合と一人目かどうかと決裁の範囲を回せないか」です。</span></li>
+    <li><strong>必須を三つに絞る手順</strong><span>一つ目：中身の割合と一人目かどうかと決裁の範囲を決める。</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 基準は、「その要件が無いと、中身の割合と一人目かどうかと決裁の範囲を回せないか」です。回せないなら必須、あれば早いなら歓迎です。

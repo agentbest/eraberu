@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 冒頭に「誰に、何を、いつまでに決めてほしいか」を一行で書きます。続けて「予約配信と求人の公開状況」から確認できた事実と、まだ確認していない点を記載します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜定例に持ち込む三つの項目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報告の根拠</strong><span>予約配信と求人の公開状況</span></li>
+    <li><strong>提案する対応</strong><span>予約を止めて対象者と再開条件を記録する</span></li>
+    <li><strong>次回の確認</strong><span>再開前に求人内容と文面を再承認できる</span></li>
+  </ul>
+</figure>
+
 ## 提案と根拠を同じ段に置く
 
 提案欄には「予約を止めて対象者と再開条件を記録する」を記載します。どの案件を対象にするか、誰の確認が必要か、今週見送ると何が滞るかを書き、単なる進捗報告と分けます。

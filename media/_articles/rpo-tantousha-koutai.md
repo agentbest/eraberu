@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **この四つのうち、四番目がいちばん時間を無駄にします**。同じ試行が繰り返されると、立ち上げからやり直しに近い状態になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>引き継がれないもの</strong><span>引き継ぎ資料には、求人原稿も検索条件も選考フローも書けます。</span></li>
+    <li><strong>交代に気づくための仕組み</strong><span>交代したこと自体を知らされないケースもあります。</span></li>
+    <li><strong>交代の前後で見る指標</strong><span>比較する項目を決めておくと、変化に気づけます。</span></li>
+  </ul>
+</figure>
+
 ## 交代に気づくための仕組み
 
 交代したこと自体を知らされないケースもあります。気づく仕組みを運用に入れておきます。

@@ -29,6 +29,15 @@ serviceProfile: "scout"
 
 件名を長くしすぎると、一覧で途中までしか表示されないことがあります。最も伝えたい言葉を前のほうに置き、サロン名は後ろに回すか省きます。媒体ごとに件名の表示の仕方は違うため、実際に表示を確かめてから決めてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名は「メニュー・働き方・育成」から一つを具体的に</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当メニュー</strong><span>技術を活かせます ／ フェイシャル中心のサロンで、ご経験を活かしませんか</span></li>
+    <li><strong>働き方</strong><span>働きやすい環境です ／ 平日中心のシフトも相談できるサロンです</span></li>
+    <li><strong>育成</strong><span>未経験歓迎・研修充実 ／ 接客のご経験を、施術の研修から活かせるサロンです</span></li>
+  </ul>
+</figure>
+
 ## 本文は「理由→仕事→働き方→体制→次の一歩」の順に
 
 本文は、候補者が知りたい順に並べます。サロンの紹介から始めると、候補者は自分に関係のある情報にたどり着く前に読むのをやめてしまいます。

@@ -20,6 +20,15 @@ related: ["scout-sales-engineer-henshin-go", "scout-sales-engineer-kensaku", "sc
 
 件名に職種名を入れる場合も、職種名だけにしないことが大切です。職種名に、候補者の経験と担う場面を添えると、受け止め方のずれが小さくなります。件名は短いため、すべてを入れることはできません。経験と場面の両方を詰め込むより、候補者が「自分の経験の話だ」と分かる言葉を一つ入れることを意識します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型と、避けたい件名</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術の経験＋顧客の課題（〇〇の経験で、顧客の△△の課題に）</strong><span>技術から来る人 ／ 「営業」を前面に出す</span></li>
+    <li><strong>営業の経験＋技術の提案（〇〇の営業経験に、技術の提案を加えて）</strong><span>営業から来る人 ／ 「高度な技術力」を前面に出す</span></li>
+    <li><strong>製品の分野＋担う場面（△△製品の技術提案・デモ担当）</strong><span>同じ分野の経験者 ／ 製品名だけで場面を書かない</span></li>
+  </ul>
+</figure>
+
 ## 件名の型と、避けたい件名
 
 件名の型をいくつか用意しておくと、候補者に合わせて選べます。下の表は、セールスエンジニア向けに使いやすい型と、向いている相手、避けたい書き方を並べたものです。

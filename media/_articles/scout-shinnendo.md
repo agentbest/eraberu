@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この流れを避けるには、計画の確定を待たずに、確定する前に整えられるものを整えておくことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>計画が決まってから動くと何が起きるか</strong><span>新年度の採用計画は、多くの会社で年度の直前か、年度に入ってから確定します。</span></li>
+    <li><strong>前年度の終わりに整えておくこと</strong><span>計画の確定前でも、整えられるものは多くあります。</span></li>
+    <li><strong>新年度の最初の一か月</strong><span>前年度の終わりに整えてあれば、年度の最初の一か月は、次のように動けます。</span></li>
+  </ul>
+</figure>
+
 ## 前年度の終わりに整えておくこと
 
 計画の確定前でも、整えられるものは多くあります。

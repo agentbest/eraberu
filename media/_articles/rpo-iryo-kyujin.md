@@ -21,6 +21,16 @@ serviceProfile: "attraction"
 
 医療の経験者向けの求人票は、この三つを分かっている前提で書かれています。業界の外から人を呼ぶ求人票では、三つの分からないことに一つずつ答えていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜働く場所を、部門と患者との関わり方で説明する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>外来</strong><span>通院してくる患者の受付や会計、案内をする場所 ／ 一日の患者の流れ、混む時間帯</span></li>
+    <li><strong>病棟</strong><span>入院している患者が過ごす場所 ／ 看護師との連携の場面、事務の仕事の中身</span></li>
+    <li><strong>検査・リハビリの部門</strong><span>検査や機能の回復の訓練を行う場所 ／ 予約の管理、患者の案内の仕事</span></li>
+    <li><strong>医事・管理の部門</strong><span>診療の費用の計算や、病院の運営を支える場所 ／ 月の中の忙しい時期、他の部門との関わり</span></li>
+  </ul>
+</figure>
+
 ## 働く場所を、部門と患者との関わり方で説明する
 
 最初に、働く部門と、その部門で患者とどう関わるかを説明します。同じ医療事務でも、外来の受付と病棟の事務では、患者と接する場面も、一日の流れも違います。

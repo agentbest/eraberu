@@ -50,6 +50,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **選定のために複数社を比べるなら、一番目が向きます**。**一社に絞ってから、二番目で試す形が現実的です**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>二つの形</strong><span>複数社に同じ職種を依頼すると、候補者に重複して届きます。</span></li>
+    <li><strong>成果物で比べる</strong><span>検索条件を一本（母数と、外した層の理由も）</span></li>
+    <li><strong>評価の観点</strong><span>この三つのうち、「理由を説明できるか」が最も判断材料になります。</span></li>
+  </ul>
+</figure>
+
 ## 成果物で比べる
 
 **依頼する内容**

@@ -65,6 +65,15 @@ Greenの条件設計には、運営が「外してください」と案内して
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の検索は、炎マークをONにし、最終アクション日を空けて始める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>赤</strong><span>「気になる」や「スカウト」を打つ際に返信期待値が高い ／ 表示される</span></li>
+    <li><strong>黄</strong><span>アプローチに対する返信がされにくい傾向 ／ 表示される</span></li>
+    <li><strong>灰</strong><span>同上 ／ 表示されない</span></li>
+  </ul>
+</figure>
+
 ## 人数が少ないときは、要件より先に接続子を疑う
 
 最初の検索で人数が想定より少ないとき、多くの人は要件を緩めようとします。その前に確かめたいのが、条件どうしのつなぎ方です。ヘルプの「検索ボックスに表示されるAND・ORとは？」には、検索ボックス内のAND・ORマークをクリックするとプルダウンが表示され、条件を変更できると書かれています。条件ごとにANDとORを切り替えられるので、つなぎ方ひとつで母集団の幅が大きく変わります。

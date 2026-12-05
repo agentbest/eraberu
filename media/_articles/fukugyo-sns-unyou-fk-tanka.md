@@ -38,6 +38,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業の時間から月額を組み立てる</strong><span>採用SNSの運用の作業は、次のように分けられます。</span></li>
+    <li><strong>投稿の本数で受けるときの落とし穴</strong><span>採用SNSの運用を「月何本の投稿」で受けると、次のような落とし穴があります。</span></li>
+    <li><strong>投稿の内容で気をつけること</strong><span>採用SNSの投稿で、仕事の内容や働き方に触れるときは、内容の正確さに気をつけてください。</span></li>
+  </ul>
+</figure>
+
 ## 投稿の本数で受けるときの落とし穴
 
 採用SNSの運用を「月何本の投稿」で受けると、次のような落とし穴があります。

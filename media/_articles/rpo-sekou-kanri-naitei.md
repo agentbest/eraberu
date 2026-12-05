@@ -26,6 +26,15 @@ related: ["rpo-sekou-kanri-agent", "rpo-sekou-kanri-casual", "rpo-sekou-kanri-hi
 
 一つ目の場面は、どの職種でも起きる辞退ですが、二つ目と三つ目は、施工管理で特に起きやすい場面です。施工管理の候補者は、担当している現場を途中で離れることに責任を感じる人が多く、今の会社からもその点で引き止められます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜辞退が起きやすい三つの場面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定の回答まで</strong><span>他社と条件を比べた、配属の現場や働き方が分からない ／ 配属の方針、休日と残業の実態を内定の前に伝える</span></li>
+    <li><strong>退職の申し出から</strong><span>今の会社の引き止め、今の現場が終わるまで抜けられない ／ 入社の時期を現場の区切りに合わせて相談する</span></li>
+    <li><strong>入社の直前</strong><span>連絡が途絶えて不安になった、家族の反対 ／ 入社までの間に定期的に連絡し、家族向けの情報を渡す</span></li>
+  </ul>
+</figure>
+
 ## 選考中に確かめておくこと
 
 辞退を減らすために、内定を出す前の選考の中で、次の点を確かめておきます。

@@ -27,6 +27,16 @@ related: ["rpo-hotel-staff-agent", "rpo-hotel-staff-boshuudan", "rpo-hotel-staff
 
 表から読み取ってほしいのは、量が多く時期の読める部門と、量は少なくても見極めが難しい部門があることです。代行に向くのは主に前者で、後者は工程の一部だけを任せるほうが合うことが多くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜部門ごとに採用の性質を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フロント・予約</strong><span>欠員に応じて通年で発生しやすい ／ 接客の姿勢、夜勤を含む勤務への適応、語学の程度</span></li>
+    <li><strong>客室（ハウスキーピング）</strong><span>パート・アルバイトが多く、量が多い ／ 作業の正確さと、決められた時間内での段取り</span></li>
+    <li><strong>レストラン・宴会</strong><span>繁忙期や催事に合わせて増減しやすい ／ 繁忙時の動き方、チームでの連携</span></li>
+    <li><strong>管理・企画・営業</strong><span>少数で、時期は不定期 ／ 業務の経験と、会社の方針との相性</span></li>
+  </ul>
+</figure>
+
 ## 代行に出すかを判断する問い
 
 部門ごとの性質を整理したら、次の問いに答えていきます。答えが「はい」に近いものが多いほど、代行に出す効果が出やすくなります。

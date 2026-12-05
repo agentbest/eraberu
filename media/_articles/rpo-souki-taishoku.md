@@ -32,6 +32,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 人材紹介では、入社後の一定期間内の退職について手数料の一部が返金される定めが置かれていることがあります。これは、報酬が採用の成立に紐づいているためです。成立が短期間で覆った場合の調整として置かれています。代行は業務に払う契約なので、同じ建て付けは作りにくい。両者の費用構造の違いは[人材紹介との違い｜費用構造で比べる](/media/rpo-agent-tono-chigai/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>保証が馴染まない理由</strong><span>早期退職の原因は、採用の工程だけでは説明できません。</span></li>
+    <li><strong>それでも置ける取り決め</strong><span>保証そのものは難しくても、次のような形なら合意できることがあります。</span></li>
+    <li><strong>定着を左右する要素の切り分け</strong><span>早期退職が起きたとき、原因を切り分ける手順です。</span></li>
+  </ul>
+</figure>
+
 ## それでも置ける取り決め
 
 保証そのものは難しくても、次のような形なら合意できることがあります。

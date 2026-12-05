@@ -29,6 +29,16 @@ related: ["rpo-task-senkou-flow-daikou", "rpo-task-senkou-flow-hikitsugi", "rpo-
 
 表から読み取ってほしいのは、症状の多くが「段階の数」ではなく「段階の役割と期限」から来ていることです。段階を減らすだけでは直らない場合もあり、役割を決め直すことが先になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考フローの失敗を見分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考中の辞退が多い</strong><span>段階と段階の間 ／ 判断の期限がなく、次の連絡まで間が空く</span></li>
+    <li><strong>最終面接で見送りが多い</strong><span>最終面接 ／ 前の段階で確かめるべきことを確かめていない</span></li>
+    <li><strong>同じ質問を何度もされたと言われる</strong><span>二次面接以降 ／ 段階ごとに見るものが重なっている</span></li>
+    <li><strong>面接官の負担が重い</strong><span>全体 ／ 段階が多い、一回の面接に多くの面接官が出る</span></li>
+  </ul>
+</figure>
+
 ## 段階を増やしすぎる失敗
 
 最も多いのは、選考の段階を増やしすぎることです。一次面接、二次面接、役員面接、最終面接、さらに適性検査や課題、と段階が増えていくと、候補者は選考の途中で他社の内定を得ます。段階が増える理由は、多くの場合、それぞれの段階で判断に自信が持てず、次の段階に判断を送っていることにあります。

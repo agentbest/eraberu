@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「営業なら誰でも」で型を決めないときです。新規の法人営業と、既存の個人営業は、別の職種と考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「自社の営業の型」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手</strong><span>「中小企業の経営者に」「大手の担当部門に」</span></li>
+    <li><strong>売り方</strong><span>「新規が七割。紹介と問い合わせが三割」「既存の深耕が主」</span></li>
+    <li><strong>単価と期間</strong><span>「一件の規模は〇〇の幅。商談から受注は数か月」</span></li>
+    <li><strong>段階</strong><span>「型はまだ無く、一緒に作る」「型があり、数を伸ばす」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 営業が件名で見るのは、「自分の型を見ているか」「条件を隠していないか」の二つです。

@@ -28,6 +28,16 @@ related: ["rpo-biyou-gyokai-kadai", "rpo-biyou-gyokai-boshuudan", "rpo-biyou-gyo
 
 美容の学校以外に、受付や本部の仕事を担う人を一般の大学などから採用する会社もあります。この場合は、他の業界と同じように、業界の仕事そのものを伝える設計が必要になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜サロン見学で、日常の様子を見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業中のフロア</strong><span>サロンの雰囲気、先輩の働き方、客層 ／ お客様の了解を得たうえで、施術の様子を見学できる時間をつくる</span></li>
+    <li><strong>練習の時間</strong><span>練習がいつ、どのように行われるか ／ 練習の時間に見学の時間を合わせる、または練習の様子を説明する</span></li>
+    <li><strong>若手との会話</strong><span>入社後の毎日、先輩との関係 ／ 入社して間もない社員と、採用担当がいない場で話せる時間をつくる</span></li>
+    <li><strong>休憩の場所</strong><span>働く環境の実際 ／ 控室や休憩の場所を案内する</span></li>
+  </ul>
+</figure>
+
 ## サロン見学で、日常の様子を見せる
 
 美容の新卒採用では、学生がサロンを見学する機会が、就職先を決める大きな材料になります。見学では、サロンの見た目だけでなく、日常の様子を見せることを意識します。

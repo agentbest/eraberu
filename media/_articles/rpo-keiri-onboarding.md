@@ -40,6 +40,16 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社前に整えておく準備</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>勘定科目の使い分け</strong><span>迷いやすい取引の例と、会社での扱い ／ 経理の責任者か前任者</span></li>
+    <li><strong>締めの日程</strong><span>各部署からの資料の提出期限、締めの各工程の期限 ／ 経理の責任者</span></li>
+    <li><strong>承認の流れ</strong><span>支払い、経費、仕訳の修正などを誰が承認するか ／ 管理部門の責任者</span></li>
+    <li><strong>関わる人</strong><span>各部署の窓口、会計事務所の担当者、銀行の担当者 ／ 人事と経理の責任者</span></li>
+  </ul>
+</figure>
+
 ## 入社前に整えておく準備
 
 内定から入社までの間に、会社独自のルールの資料化と、権限の準備を進めます。ルールの資料は、完璧なマニュアルでなくても構いません。次のような項目について、今のやり方を書き出しておくだけで、本人が最初に読む資料になります。

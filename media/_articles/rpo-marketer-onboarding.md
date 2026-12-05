@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 この三つは、入社してから本人が一つずつ探していくと時間がかかります。どれも採用の段階で会社の側が把握しておけるものなので、内定から入社までの間に整えておくことが現実的です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決めておく三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初に任せる課題</strong><span>入社後の最初の期間で取り組んでほしいテーマを一つに絞る ／ マーケティング責任者と事業責任者</span></li>
+    <li><strong>最初に見る数字</strong><span>現状を把握するための指標と、その数字の出どころ ／ マーケティング責任者</span></li>
+    <li><strong>最初に会う人</strong><span>社内外で早めに話しておくべき相手と、その理由 ／ 人事とマーケティング責任者</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 受け入れ準備は、内定を出した後に始めると間に合わないことがあります。採用要件を決める段階で、次の三つをあわせて決めておきます。

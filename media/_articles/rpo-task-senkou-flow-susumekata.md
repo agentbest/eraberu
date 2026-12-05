@@ -28,6 +28,16 @@ serviceProfile: "process"
 
 この順番の要は、段階の数を最初に決めないことです。項目を割り振った結果として、段階の数が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一と二：要件を項目に分け、確かめる方法を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書類</strong><span>経験の有無、資格、担当した業務の範囲 ／ 仕事の進め方、考え方</span></li>
+    <li><strong>適性検査</strong><span>基礎的な能力、仕事の傾向 ／ 具体的な経験の中身</span></li>
+    <li><strong>面接</strong><span>経験の中身、判断の理由、対人の姿勢 ／ 実際の作業の質</span></li>
+    <li><strong>実技・課題</strong><span>作業の質、手順の確かさ ／ 長期的な姿勢や価値観</span></li>
+  </ul>
+</figure>
+
 ## 手順一と二：要件を項目に分け、確かめる方法を決める
 
 採用要件を、選考で確かめる項目に分けます。たとえば「顧客対応の経験があり、チームで働ける人」という要件なら、「顧客対応の経験の中身」「難しい顧客への対応の仕方」「チームでの役割」のように、確かめられる単位に分けます。要件そのものが曖昧なら、先に要件を決めてください。要件の決め方は[採用要件の定義の進め方](/media/rpo-task-youken-teigi-susumekata/)で扱っています。

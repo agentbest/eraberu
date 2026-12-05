@@ -29,6 +29,15 @@ related: ["fukugyo-seikyuu-timing", "fukugyo-qa-1", "fukugyo-qa-10", "fukugyo-qa
 
 流れの要点は、「稼働と入金の間に、締めと処理の期間が挟まる」ことです。本業の給与は、会社が毎月決まった日に処理して振り込みますが、副業の報酬は、自分が報告と請求を出し、依頼側が処理して、支払日に振り込む、という段階を踏みます。段階のどこかで止まると、入金が遅れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>支払いの流れの基本</strong><span>報酬が入るまでの流れは、本業の給与とは違います。</span></li>
+    <li><strong>稼働から入金までに時間がかかる理由</strong><span>一か月以上空くのは、依頼側の事情によるもので、遅れているわけではありません。</span></li>
+    <li><strong>契約の形と入口で変わる時期</strong><span>報酬の時期は、契約の形と、案件の入口で変わります。</span></li>
+  </ul>
+</figure>
+
 ## 稼働から入金までに時間がかかる理由
 
 一か月以上空くのは、依頼側の事情によるもので、遅れているわけではありません。

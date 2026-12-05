@@ -41,6 +41,15 @@ related: ["rpo-pdm-agent", "rpo-pdm-casual", "rpo-pdm-hiyou", "rpo-pdm-kyujin"]
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜権限の範囲を言葉にする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プロダクトマネージャーが決めること</strong><span>機能の優先順位、仕様の詳細、リリースの時期の調整、利用者への調査の進め方</span></li>
+    <li><strong>事業責任者と合意して決めること</strong><span>四半期ごとの目標、大きな機能の追加や廃止、料金に関わる変更</span></li>
+    <li><strong>経営が決めること</strong><span>プロダクトの大きな方向転換、新しいプロダクトの立ち上げ、人員の配置</span></li>
+  </ul>
+</figure>
+
 ## 権限の範囲を言葉にする
 
 「裁量が大きい」という言葉だけでは、候補者は権限の範囲を判断できません。プロダクトマネージャーが決められることと、誰かとの合意が必要なことを、具体的に言葉にして伝えます。

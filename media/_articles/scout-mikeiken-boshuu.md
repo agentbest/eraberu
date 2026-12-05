@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらの理由で、未経験歓迎の求人は、スカウトより求人媒体が合うことが多い。それでもスカウトを使うなら、対象の選び方を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>未経験歓迎でスカウトが効きにくい理由</strong><span>スカウトの強みは、経歴を読んで「この人に」と選べることです。</span></li>
+    <li><strong>「隣の経験」で対象を選ぶ</strong><span>未経験歓迎の求人でスカウトを使うなら、「その職種の経験」ではなく、「その職種で活きる、別の職種の経験」で対象を選びます。</span></li>
+    <li><strong>文面の型</strong><span>未経験歓迎の求人の文面は、通常のスカウトと一段落目が違います。</span></li>
+  </ul>
+</figure>
+
 ## 「隣の経験」で対象を選ぶ
 
 未経験歓迎の求人でスカウトを使うなら、「その職種の経験」ではなく、「その職種で活きる、別の職種の経験」で対象を選びます。

@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この傾向は、賞与制度のある会社に勤める候補者に限られます。賞与の無い会社や、年俸制の候補者には当てはまりません。対象の層によって、影響の大きさは違います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>賞与の時期に起きること</strong><span>賞与の支給が近づくと、候補者の動きに次のような傾向が出ることがあります。</span></li>
+    <li><strong>支給前：関係づくりの時期</strong><span>支給の前、一か月から二か月の間は、返信率が下がることがあります。</span></li>
+    <li><strong>支給直後：面談の集中の時期</strong><span>支給の直後、一か月ほどは、動き出した候補者が増える時期です。</span></li>
+  </ul>
+</figure>
+
 ## 支給前：関係づくりの時期
 
 支給の前、一か月から二か月の間は、返信率が下がることがあります。この時期に「返信率が低い」と焦って送信数を増やすと、合わない人に送ることになります。

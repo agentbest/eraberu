@@ -40,6 +40,16 @@ serviceConfirm_agentbest: "対応媒体と職種、選定と文面の承認、�
 
 手順の要点は、一と二が「最初に一度作る」で、三から七が「送るたびに回す」、八が「見直す」であることです。一を飛ばして二から始めると、検索で出た人に数だけ送ることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：送る相手の基準を具体にする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験</strong><span>営業経験者 ／ 既存顧客の対応を三年以上。業界は問わない</span></li>
+    <li><strong>現職</strong><span>― ／ 社員数〇〇以下の会社。大手の一部門の人は面談で確かめる</span></li>
+    <li><strong>送らない条件</strong><span>― ／ 現職が同業の直接の競合、直近三か月で送った人、勤務地が通える範囲外</span></li>
+    <li><strong>触れる一点の候補</strong><span>― ／ 引き継いだ顧客の規模、担当した業界、続けた年数</span></li>
+  </ul>
+</figure>
+
 ## 手順一：送る相手の基準を具体にする
 
 要件から、「この経歴の人に送る」「この条件の人には送らない」を具体にします。

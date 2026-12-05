@@ -22,6 +22,16 @@ related: ["rpo-doboku-sekou-kyujin", "rpo-doboku-sekou-naitei", "rpo-doboku-seko
 
 三つ目は、工事の規模と人の数です。一つの現場に施工管理の担当者が何人いたのか、協力会社がどのくらい入っていたのかで、一人が担う範囲が変わります。大きな現場で分業していた人と、小さな現場を一人で回していた人では、得意なことが違います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一つの工事を選び、立場と四つの仕事を聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施工計画</strong><span>その工事の施工計画書は誰が作りましたか。どの部分を担当しましたか ／ 工程や手順を自分で組み立てた経験があるか</span></li>
+    <li><strong>発注者との協議</strong><span>発注者との打ち合わせには出ていましたか。どんな協議をしましたか ／ 設計の変更や工程の調整を自分で交渉した経験</span></li>
+    <li><strong>出来形と品質の管理</strong><span>測量や出来形の確認、写真の管理は誰が行いましたか ／ 管理の手順を理解し、自分で記録をまとめられるか</span></li>
+    <li><strong>安全</strong><span>協力会社への安全の指示や、朝の打ち合わせは誰が行いましたか ／ 現場の人を動かす立場にあったか</span></li>
+  </ul>
+</figure>
+
 ## 一つの工事を選び、立場と四つの仕事を聞く
 
 経験を確かめるには、最近担当した工事を一つ選んでもらい、その工事での立場と、施工管理の四つの仕事のそれぞれを誰が担っていたかを聞きます。

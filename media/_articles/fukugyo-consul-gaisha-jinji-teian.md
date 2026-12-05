@@ -22,6 +22,15 @@ related: ["fukugyo-consul-gaisha-jinji-hajimekata", "fukugyo-consul-gaisha-jinji
 
 依頼主が提案で知りたいのは、最初に何を変えれば、いちばん困っていることが軽くなるかです。提案は、その一点に答える形にします。課題の全体像は、依頼主が求めたときに口頭で伝える程度で足ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主はなぜ「重い」と感じるのか</strong><span>提案を書く前に、コンサルティング会社の人事の提案が、依頼主にどう読まれやすいかを知っておきます。</span></li>
+    <li><strong>仕組みの言葉を、依頼主の規模に合う言葉に書き換える</strong><span>コンサルティング会社の人事が使いがちな言葉を、提案に書く言葉に書き換える例を並べます。</span></li>
+    <li><strong>提案書の組み立て方：論点を一つに絞る</strong><span>本業の資料のように章立てを増やさず、一枚から二枚に収めます。</span></li>
+  </ul>
+</figure>
+
 ## 仕組みの言葉を、依頼主の規模に合う言葉に書き換える
 
 コンサルティング会社の人事が使いがちな言葉を、提案に書く言葉に書き換える例を並べます。左が本業でよく使う書き方、右が依頼主に伝わる書き方です。右の列は、依頼主の困っている状態から始め、最小限の形で何を渡すかを書いています。

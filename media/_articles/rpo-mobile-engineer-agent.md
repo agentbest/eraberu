@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 打ち合わせでは、アプリを触ってもらいながら、どの画面を担うのか、いまどこに課題があるのかを話します。担当者が後で候補者に話せるよう、要点を短くまとめた資料を渡しておくと、紹介の質がそろいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当者に自社のアプリを触ってもらう</strong><span>紹介会社との最初の打ち合わせで、自社のアプリを担当者に触ってもらうことを勧めます。</span></li>
+    <li><strong>OSと技術の線を言葉で渡す</strong><span>モバイルの推薦で最もずれやすいのが、OSと技術の線です。</span></li>
+    <li><strong>推薦の前に候補者へ聞いてほしいこと</strong><span>モバイルの経歴書には、公開や運用の経験が書かれていないことがよくあります。</span></li>
+  </ul>
+</figure>
+
 ## OSと技術の線を言葉で渡す
 
 モバイルの推薦で最もずれやすいのが、OSと技術の線です。求人票に「iOSアプリの開発経験」と書いてあっても、それがSwiftでのネイティブ開発を指すのか、クロスプラットフォームでiOS向けに出した経験でもよいのかは、担当者には判断がつきません。

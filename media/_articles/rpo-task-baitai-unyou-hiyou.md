@@ -64,6 +64,15 @@ serviceConfirm_caster: "媒体への操作対応、原稿と広告変更の承�
 
 外部に運用を頼むなら、書き直しと振り返りを、どの頻度で、どんな数字を見て行うかを決めてください。同じ料金・同じ業務範囲でも、数字を見て手を打つ担当者と、掲載の手続きだけをこなす担当者では、同じ掲載費から得られる応募がまったく違います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運用を工程に分ける</strong><span>求人媒体の運用は、次の工程に分けられます。</span></li>
+    <li><strong>媒体の契約とアカウントの扱い</strong><span>求人媒体の運用を外部に頼むときは、次の点も確かめてください。</span></li>
+    <li><strong>工数の見積もり方</strong><span>運用の工数は、次の要素で変わります。</span></li>
+  </ul>
+</figure>
+
 ## 媒体の契約とアカウントの扱い
 
 求人媒体の運用を外部に頼むときは、次の点も確かめてください。

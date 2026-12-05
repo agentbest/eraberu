@@ -80,6 +80,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 発注側にできるのは、面談の後に理由を伝えることです。「経験の深さが足りなかった」「役割の認識がずれていた」「条件が合わなかった」。三つのどれかを伝えるだけで、担当者は次の抽出を変えられます。伝えなければ、変わりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当者に渡す判断基準の作り方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>必須の経験</strong><span>職務経歴のどこに、どう書かれていれば「ある」と判断するか</span></li>
+    <li><strong>対象外の条件</strong><span>この経歴・この志向の人は送らない、という線</span></li>
+    <li><strong>役割の記述</strong><span>何を決めるか・誰と決めるか・どこまで担うか・数字を持つか</span></li>
+    <li><strong>合った人・合わなかった人の例</strong><span>個人が特定できない形で、経歴の特徴と合わなかった理由</span></li>
+  </ul>
+</figure>
+
 ## 担当者に渡す判断基準の作り方
 
 「質」を担当者に渡せる形にするには、判断基準を書面にします。

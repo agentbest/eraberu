@@ -51,6 +51,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工事現場に技術者を置く決まり</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>主任技術者になれる資格・経験があるか</strong><span>現場を任せられるかどうかが決まる</span></li>
+    <li><strong>監理技術者になれる資格・経験があるか</strong><span>一定規模以上の元請工事を受けられるかに関わる</span></li>
+    <li><strong>専任が求められる工事を担えるか</strong><span>同時に担当できる現場の数に関わる</span></li>
+  </ul>
+</figure>
+
 ## 受けられない工事から逆算する
 
 施工管理の採用にかけてよい額を考える手がかりは、**技術者が足りないことで受けられていない工事**です。

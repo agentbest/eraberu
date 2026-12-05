@@ -72,6 +72,15 @@ Offers AI RPOの公式案内では、Offers側が作成した候補者リスト�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件数が少ないなら：必須・歓迎・不問を分けて、言葉で渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>必須</strong><span>これが無ければ仕事が成り立たない要件 ／ 増やすほど母集団が減る ／ 三つまでに絞る</span></li>
+    <li><strong>歓迎</strong><span>あると立ち上がりが早い要件 ／ 優先順位づけに使われる ／ 必須から外したものをここに回す</span></li>
+    <li><strong>不問</strong><span>見なくてよい項目 ／ 明示すると母集団が広がる ／ 「業界は不問」「マネジメント経験は不問」</span></li>
+  </ul>
+</figure>
+
 ## 件数が少ないなら：必須・歓迎・不問を分けて、言葉で渡す
 
 件数が少ないと分かったら、要件の渡し方を変えます。選定は媒体側が行うので、渡した言葉の精度がそのままリストの質になります。要件を三つの層に分けて渡すと、選定する側がどこまで広げてよいかを判断しやすくなります。

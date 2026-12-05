@@ -60,6 +60,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜必須・歓迎・入社後の習得を、根拠と時点で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募時に必要</strong><span>選考対象とするための理由がある ／ 条件、理由、確認資料、例外判断の窓口</span></li>
+    <li><strong>入社時・担当前に必要</strong><span>担当開始までに満たす必要がある ／ 期限、確認者、未充足時の配属や対応</span></li>
+    <li><strong>歓迎する経験</strong><span>あれば今回の仕事に生かせる ／ 生かせる作業と評価方法</span></li>
+    <li><strong>入社後に習得</strong><span>教育と評価を実施できる ／ 指導者、時間、費用、到達基準と再確認</span></li>
+  </ul>
+</figure>
+
 ## 必須・歓迎・入社後の習得を、根拠と時点で分ける
 
 必須条件の数に固定の正解はありません。法令上必要な条件、業務を安全に行うための技能、会社が用意できる教育、勤務条件の合意をそれぞれ検討します。

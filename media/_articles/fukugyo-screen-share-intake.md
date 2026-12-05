@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「対象はどの案件か」「誰が判断するか」「どこまで行えば完了か」を確認します。資料は「教わる画面と操作の前提」からそろえ、口頭の回答には確認日を添えます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼時にそろえる項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認資料</strong><span>教わる画面と操作の前提</span></li>
+    <li><strong>初回の作業</strong><span>依頼主にテスト用の画面で手順を再現してもらう</span></li>
+    <li><strong>着手の確認</strong><span>手順書が実在の候補者情報なしで成立する</span></li>
+  </ol>
+</figure>
+
 ## 確認票の書き方
 
 対象ID／依頼日／担当／参照資料／未決事項の5欄を用意します。初回は一件を選び、「依頼主にテスト用の画面で手順を再現してもらう」までを合意します。判断者が未定なら担当者欄で代用せず、未決事項に入れます。

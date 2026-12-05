@@ -59,6 +59,15 @@ doda Xのヘルプによれば、求人詳細ページの「連絡先」に直�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜文面を書く前に押さえる三つの前提</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募前に質問できない</strong><span>企業スカウトでは応募前に企業に質問ができる機能がないとされている ／ 判断に要る情報を文面で伝えきる</span></li>
+    <li><strong>在籍企業名が見えないことがある</strong><span>会員は企業スカウトサービスで在籍企業名を非公開にできるとされている ／ 会社名ではなく、経歴の中身に触れる</span></li>
+    <li><strong>職務経歴書は一つ</strong><span>登録できる職務経歴書は一つのみとされている ／ 幅広く書かれた経歴から、自社に合う部分を拾う</span></li>
+  </ul>
+</figure>
+
 ## 返信が来る文面の型
 
 一通の文面は、次の順で組み立てると、相手が判断しやすくなります。

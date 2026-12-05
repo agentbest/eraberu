@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施工管理や技能者を、資格と経験年数と工事の種類で見てきた</strong><span>現場の配置から逆算した要件（必須の資格、取得を支援する資格）の整理 ／ 現場が多い、工事の種類が多い</span></li>
+    <li><strong>複数の経路で人を集めてきた</strong><span>紹介・学校・協力会社・地域の経路の組み合わせの設計 ／ 経路が何もない</span></li>
+    <li><strong>現場の所長や職長と一緒に面接してきた</strong><span>現場の管理者が面接に出やすい流れと、見るべき点の手引き ／ 現場が遠い、日中は面接に出られない</span></li>
+    <li><strong>協力会社への外注と自社の雇用の線を扱ってきた</strong><span>外注で回す仕事と雇用で抱える仕事の整理 ／ 協力会社との関係が複雑</span></li>
+  </ul>
+</figure>
+
 ## 現場の訪問を分けて見積もる
 
 建設業の案件では、現場の様子を見たり、所長と直接話したりするために、訪問が要ることがあります。単価は、オンラインの作業と訪問の作業を分けて組み立てます。

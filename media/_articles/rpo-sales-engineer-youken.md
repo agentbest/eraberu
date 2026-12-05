@@ -20,6 +20,16 @@ related: ["rpo-sales-engineer-agent", "rpo-sales-engineer-boshuudan", "rpo-sales
 
 足し算になるもう一つの理由は、今いるセールスエンジニアを基準に要件を作ることです。何年も自社の製品を扱ってきた人を基準にすると、その人が入社後に身につけたものまで要件に入ってしまいます。要件は、今いる人の姿ではなく、入社直後に担う仕事から作ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担う場面から逆算する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>課題の聞き取りから関わる</strong><span>顧客と直接話して要望を整理した経験 ／ 自社製品の分野の深い技術知識</span></li>
+    <li><strong>技術的な提案・構成づくり</strong><span>顧客の要件をもとに構成や仕様を考えた経験 ／ 商談全体を主導した経験</span></li>
+    <li><strong>技術的な質問への回答・検証の支援</strong><span>製品分野の技術の理解、検証を進めた経験 ／ 提案書の作成経験</span></li>
+    <li><strong>導入担当への引き継ぎまで担う</strong><span>関係者の間で情報を整理して渡した経験 ／ 価格や契約の交渉の経験</span></li>
+  </ul>
+</figure>
+
 ## 担う場面から逆算する
 
 セールスエンジニアが担う商談の場面は、会社によって違います。初回の打ち合わせで顧客の課題を聞く場面から関わるのか、営業担当が聞いた課題をもとに技術的な提案を作る場面から関わるのか、導入の可否を判断する技術的な質問に答える場面を担うのかで、必須の要件が変わります。下の表は、場面ごとに必須に置きやすいものと、歓迎に回しやすいものの例です。

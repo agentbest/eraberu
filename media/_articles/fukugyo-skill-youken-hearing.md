@@ -78,6 +78,15 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-ab-test", "fukugyo-skill-agent-br
 
 掘った言葉は、経歴で読める（担った仕事の中身）か、面接で確かめる（行動の場面）かのどちらかになります。年数と学歴と肩書は、掘ると中身の言葉に変わり、たいてい歓迎に落ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜必須・歓迎・面接で確かめる項目に切り分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>必須</strong><span>無いと最初に困る。経歴で読める ／ 担った仕事の中身の言葉（「〇〇を一人で回した」）</span></li>
+    <li><strong>歓迎</strong><span>あれば助かる。入ってから覚えられる ／ 製品名、業界、資格、年数</span></li>
+    <li><strong>面接で確かめる項目</strong><span>経歴で読めない。性質や動き方 ／ 「〇〇した場面を具体的に語れる」の形</span></li>
+  </ul>
+</figure>
+
 ## 必須・歓迎・面接で確かめる項目に切り分ける
 
 聞いたことを、三つに分けます。分け方の基準は「無いと最初に困るか」です。

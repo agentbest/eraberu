@@ -28,6 +28,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 五つの要点は、「三の型が、逆説的に継続を生む」ことです。自分がいないと回らない状態を作れば依頼側は離れられませんが、それは依存で、依頼側はいずれ負担に感じます。自分がいなくても回る型を残す人は、「次の課題も、この人に頼めば仕組みになる」と思われ、次の課題で続きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側が続ける理由の五つ</strong><span>依頼側が「続けたい」と判断するとき、その理由は五つに分かれます。</span></li>
+    <li><strong>区切りでの動き方</strong><span>区切りの前後で、五つがそろっていることを依頼側に見せる動き方を、番号付きで整理します。</span></li>
+    <li><strong>続かなくなる兆候と直し方</strong><span>案件が続かなくなる前には、兆候があります。</span></li>
+  </ul>
+</figure>
+
 ## 区切りでの動き方
 
 区切りの前後で、五つがそろっていることを依頼側に見せる動き方を、番号付きで整理します。

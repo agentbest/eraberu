@@ -22,6 +22,16 @@ SIer業界の採用で「SIerでの開発経験」を条件にすると、候補
 
 たとえば、事業会社の情報システム部門の人は、社内の困りごとを聞き取り、外部の会社に仕組みづくりを依頼し、出来上がったものを確かめてきました。業務部門で表計算や業務の道具を使って仕組みを整えてきた人は、聞き取りと整理の経験を持っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業務知識と技術の二軸で候補者を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>A</strong><span>ある ／ ある ／ 事業会社の情報システム部門で開発も担った人 ／ SIerの進め方と契約の考え方</span></li>
+    <li><strong>B</strong><span>ある ／ 少ない ／ 金融・物流・製造などの業務部門で仕組みづくりに関わった人 ／ 設計とプログラムの基礎</span></li>
+    <li><strong>C</strong><span>少ない ／ ある ／ Web系の開発者、組み込みの技術者 ／ 顧客の業務の知識と、聞き取りの進め方</span></li>
+    <li><strong>D</strong><span>少ない ／ 少ない ／ 他業界の若手 ／ 業務と技術の両方</span></li>
+  </ul>
+</figure>
+
 ## 業務知識と技術の二軸で候補者を分ける
 
 業界の外の候補者を、業務知識と技術の二つの軸で分けると、呼び方と入社後の補い方が整理できます。

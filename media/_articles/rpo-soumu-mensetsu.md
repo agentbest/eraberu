@@ -49,6 +49,15 @@ related: ["rpo-soumu-agent", "rpo-soumu-casual", "rpo-soumu-hiyou", "rpo-soumu-k
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接官の組み合わせと回の分け方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次</strong><span>人事・総務の担当者 ／ 担当してきた業務の範囲と、一つの業務の流れ</span></li>
+    <li><strong>二次</strong><span>総務の責任者 ／ 優先順位の判断、断り方、社外とのやり取り</span></li>
+    <li><strong>最終</strong><span>経営または管理部門の責任者 ／ 任せたい範囲と本人の希望が合っているか</span></li>
+  </ul>
+</figure>
+
 ## 面接官の組み合わせと回の分け方
 
 総務の面接は、人事と総務の責任者だけで行うことが多いのですが、総務の仕事は社内の他の部署と接する場面が多いため、回によって面接官を変える方法があります。下の表は、回ごとに誰が何を確かめるかの一例です。

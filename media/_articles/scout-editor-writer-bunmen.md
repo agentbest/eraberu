@@ -22,6 +22,15 @@ related: ["scout-editor-writer-kensaku", "scout-editor-writer-henshin-go", "scou
 
 この二つが決まらないと、件名は「編集者募集」「ライター募集」だけになり、本文は会社の紹介と「文章力を活かして」のような言葉で埋まります。文面の工夫で補える部分ではないため、ここに時間をかける価値があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の記事の一点＋自社の読者</strong><span>〇〇の手順の解説記事を拝見｜経理の担当者向けの記事づくりを ／ 記事を読んだことと、読者が分かる</span></li>
+    <li><strong>担当媒体＋任せる範囲</strong><span>〇〇（媒体）の企画のご経験に｜企画から公開後の改善までお任せしたく ／ 編集の範囲が分かる</span></li>
+    <li><strong>扱ってきた分野＋自社の分野</strong><span>〇〇分野の取材記事のご経験へ｜社内の専門家への取材を中心に ／ 分野と仕事の形が重なる</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 編集者・ライターが件名で見るのは、「自分の仕事を見たか」と「何を書く仕事か」の二つです。表示される文字数が限られる媒体が多いため、前半に相手の仕事の一点を、後半に自社の読者や記事の種類を置きます。

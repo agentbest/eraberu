@@ -40,6 +40,16 @@ serviceConfirm_caster: "分析のみの依頼可否、収集・整理と検証�
 
 手順の要点は、八の「分析」が最後にあることです。多くの会社は分析から始めようとして、一から五が無いので何も始まりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：数える項目を四つに絞る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募</strong><span>何件来たか ／ ―</span></li>
+    <li><strong>面接（一次に進んだ数）</strong><span>何人進んだか ／ 応募から一次まで</span></li>
+    <li><strong>内定</strong><span>何人出したか ／ 応募から内定まで</span></li>
+    <li><strong>辞退（段階と理由）</strong><span>どの段階で何人、なぜ ／ ―</span></li>
+  </ul>
+</figure>
+
 ## 手順一：数える項目を四つに絞る
 
 最初に数えるのは、応募・面接・内定・辞退の四つです。それぞれを経路ごと（媒体、スカウト、紹介、リファラル、直接応募）に数え、応募から各段階までの日数を残します。それ以上の項目は、半年溜まってから足します。

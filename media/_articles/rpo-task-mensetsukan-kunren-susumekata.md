@@ -46,6 +46,16 @@ serviceConfirm_leggenda: "トレーニング単独の依頼、基準・教材の
 
 止まりやすいのは、責任者が「全部見たい」と言うときです。三十分で四つ以上は見られません。「一次で落とす理由になるもの」だけを一次に残します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順二：面接官を決めて「型に沿う」合意を取る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>型に沿って聞く</strong><span>質問は台本ではなく、外してはいけない項目。聞き方は自分の言葉で</span></li>
+    <li><strong>根拠で記録する</strong><span>「良い印象」ではなく、場面と行動で</span></li>
+    <li><strong>研修と模擬面接と同席を受ける</strong><span>評価のためではなく、型を揃えるため</span></li>
+    <li><strong>記録の振り返りを受ける</strong><span>月に一度、十分</span></li>
+  </ul>
+</figure>
+
 ## 手順二：面接官を決めて「型に沿う」合意を取る
 
 面接官を職種と段階ごとに決め、責任者から面接官に「型に沿って面接する」「研修と模擬面接と同席と振り返りを受ける」ことを求め、合意を取ります。「自分のやり方で」を許すと、研修は聞き流されます。

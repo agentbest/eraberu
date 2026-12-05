@@ -21,6 +21,15 @@ serviceProfile: "attraction"
 
 この順番を踏まえると、求人票の冒頭に書くべきは、会社の理念や沿革ではなく、どの店舗で、どんな処方を、どんな体制で扱うかです。冒頭で店舗の姿が浮かべば、候補者は自分が働く様子を想像しながら残りを読み進めます。応募が集まらないときの見直しの順番は[薬剤師の母集団形成](/media/rpo-yakuzaishi-boshuudan/)で扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>薬剤師が求人を見比べる順番</strong><span>求人票を書く前に、薬剤師がどんな順番で求人を見比べるかを考えます。</span></li>
+    <li><strong>候補者が比べる店舗の実態を書く</strong><span>候補者が比べるのは、店舗の実態です。</span></li>
+    <li><strong>書きすぎない情報</strong><span>求人票には、書かないほうがよい情報もあります。</span></li>
+  </ul>
+</figure>
+
 ## 候補者が比べる店舗の実態を書く
 
 候補者が比べるのは、店舗の実態です。次の表は、薬剤師の求人票に書くとよい項目と、書き方の例を整理したものです。数を書ける項目は、自社で確かめた範囲で書きます。

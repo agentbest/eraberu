@@ -29,6 +29,16 @@ related: ["rpo-task-onboarding-daikou", "rpo-task-onboarding-susumekata", "rpo-t
 
 外部を使う場合の失敗は、外部の仕事の質ではなく、外部と社内の間で情報が途切れることから起きています。外部がどれだけ丁寧に研修や面談を行っても、その結果が配属先や採用の担当に届かなければ、オンボーディングは社内の仕組みとしてつながりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時期ごとに起きる失敗を並べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社前</strong><span>機器や権限の準備が初日に間に合わない ／ 準備の一覧が外部と社内で分かれ、抜けが出る</span></li>
+    <li><strong>最初の週</strong><span>受け入れの担当が決まっておらず、誰も声をかけない ／ 外部の研修は整っているが、配属先との接点が薄い</span></li>
+    <li><strong>最初の数か月</strong><span>忙しさで面談が流れる、逆に研修を詰め込む ／ 外部の面談で出た本音が配属先に届かない</span></li>
+    <li><strong>振り返り</strong><span>早期離職の理由を記録せず、採用に生かさない ／ 外部の報告が採用の担当に共有されない</span></li>
+  </ul>
+</figure>
+
 ## 入社前の失敗：準備の抜け
 
 一つ目の失敗は、初日の準備が間に合わないことです。机や機器、システムの権限、名刺や社員証、初日の予定表などが整っていないと、新しく入った人は初日から会社の段取りの悪さを感じます。準備に関わる部署が多いほど、抜けが起きやすくなります。

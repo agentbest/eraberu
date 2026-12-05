@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 体制を組み直すときは、この二つを分けて考えます。一つは「誰が判断の基準を持つか」で、これは社内に残す役割です。もう一つは「誰が手を動かすか」で、こちらは外に出すことも含めて考えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先代のころの体制で、何が足りなくなるのか</strong><span>先代のころの採用は、社長の人脈と勘で回っていた会社も少なくありません。</span></li>
+    <li><strong>人ごとに残す役割を決める</strong><span>第二創業期の採用体制で、社内に残す役割を人ごとに並べます。</span></li>
+    <li><strong>新旧の考え方がぶつかる場面の決め方</strong><span>役割を分けても、新旧の考え方がぶつかる場面は出てきます。</span></li>
+  </ul>
+</figure>
+
 ## 人ごとに残す役割を決める
 
 第二創業期の採用体制で、社内に残す役割を人ごとに並べます。会社の規模によって一人が複数を兼ねることもありますが、役割そのものは分けて書いておくと、誰が何を決めるのかで揉めにくくなります。

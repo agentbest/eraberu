@@ -22,6 +22,15 @@ related: ["rpo-sales-boshuudan", "rpo-sales-mensetsu", "rpo-sales-naitei", "rpo-
 
 型が合わない応募が多いと、面接で「思っていた営業と違う」となり、選考に時間がかかります。求人票で型をはっきりさせることが、ずれを減らす最初の手になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業の求人票が似通う理由</strong><span>営業の求人票が似通うのは、営業という仕事を一般的な言葉で説明しようとするからです。</span></li>
+    <li><strong>冒頭で営業の型を示す</strong><span>求人票の冒頭、仕事内容の最初の数行で、営業の型を示します。</span></li>
+    <li><strong>目標と評価の書き方</strong><span>営業の候補者が求人票で特に確かめたいことの一つが、目標と評価です。</span></li>
+  </ul>
+</figure>
+
 ## 冒頭で営業の型を示す
 
 求人票の冒頭、仕事内容の最初の数行で、営業の型を示します。型を作る要素について、よくある書き方と、具体的に書いた例を表にまとめます。

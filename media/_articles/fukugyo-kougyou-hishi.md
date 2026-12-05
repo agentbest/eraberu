@@ -34,6 +34,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人事の副業で問題になりやすい場面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本業と同じ職種の候補者を、副業先のために探す</strong><span>本業の会社が採りたい候補者を、副業先に回すことになりかねない</span></li>
+    <li><strong>本業の会社の社員に、副業先からスカウトを送る</strong><span>本業の会社から人材を引き抜くことに直接つながる</span></li>
+    <li><strong>本業の採用で知った候補者を副業先に紹介する</strong><span>競業に加えて、候補者の情報の扱いとしても問題になる</span></li>
+    <li><strong>本業の取引先や競合他社から副業を受ける</strong><span>本業の事業上の利益や関係に影響しうる</span></li>
+  </ul>
+</figure>
+
 ## 人事の副業で問題になりやすい場面
 
 人事の副業は、他の副業に比べて競業の問題が起きやすい事情があります。採用は、同じ候補者を複数の会社が取り合う場面だからです。具体的には、次のような場面で本業の会社の利益を害するおそれが出てきます。

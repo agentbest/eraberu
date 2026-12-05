@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「候補者からの日程確定が担当個人の受信箱に残る」状態がいつから起きたかを調べます。最終正常時点以降の記録を「未返信のスレッドと候補者の希望日時」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>候補者からの日程確定が担当個人の受信箱に残る</span></li>
+    <li><strong>状況の照合</strong><span>未返信のスレッドと候補者の希望日時</span></li>
+    <li><strong>復旧した状態</strong><span>休暇前後で未対応のスレッドを照合できる</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「代理者に回答できる範囲と判断先を渡す」を行い、処理結果を確認してから範囲を広げます。

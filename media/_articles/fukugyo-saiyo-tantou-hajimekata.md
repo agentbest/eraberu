@@ -22,6 +22,16 @@ related: ["fukugyo-saiyo-tantou-fukugyo", "fukugyo-saiyo-tantou-teian", "fukugyo
 
 採用担当の副業で特に考えておきたいのは、時間帯です。採用の実務は、応募者や面接官とのやり取りが平日の日中に集中しがちです。本業の勤務時間中に副業の連絡に対応することは、本業の規定にも、両立にも響きます。最初の1件は、平日の日中に即答が要らない業務を選ぶのが現実的です。時間の確保の考え方は[副業の時間をどう確保するか](/media/fukugyo-jikan-kakuho/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴を「止まっている一か所を整える」形で見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票を書いてきた</strong><span>求人の内容が伝わらず応募が来ない ／ 職種ごとの求人票の書き直し</span></li>
+    <li><strong>面接の日程を調整してきた</strong><span>日程が決まるまでに応募者が離れる ／ 日程調整の段取りと連絡文の型</span></li>
+    <li><strong>紹介会社とやり取りしてきた</strong><span>紹介会社に求める人が伝わっていない ／ 紹介会社に渡す求人の説明資料</span></li>
+    <li><strong>選考の記録を管理してきた</strong><span>誰がどこまで進んでいるか分からない ／ 選考の状況を一覧で見られる表の設計</span></li>
+  </ul>
+</figure>
+
 ## 経歴を「止まっている一か所を整える」形で見せる
 
 採用担当の経歴は、工程を並べると「よくある採用の実務」に見えます。依頼側から見て選びやすいのは、自社の止まっている場所を直してくれる人です。そこで、経験を工程ごとの成果物に分けて見せます。

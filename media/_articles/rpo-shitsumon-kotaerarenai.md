@@ -22,6 +22,16 @@ related: ["rpo-gyaku-mensetsu", "rpo-hyouka-setsumei", "rpo-inshou-chigau", "rpo
 
 種類ごとに、答えられなかった質問を並べると、どの種類の答えが不足しているかが分かります。面接官によって答えられる種類が違うことも見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ答えられないのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接官がその情報を持っていない</strong><span>配属先と違う部署の面接官が、配属先の様子を聞かれる ／ 面接官ごとに答える範囲を決め、他はつなぐ</span></li>
+    <li><strong>社内で答えが決まっていない</strong><span>評価の仕組みや配属の決め方が、社内でも言葉になっていない ／ 社内で答えを決める</span></li>
+    <li><strong>答えてよい範囲が分からない</strong><span>残業の実態や離職の状況など、どこまで話してよいか迷う ／ 答え方を社内で決めておく</span></li>
+    <li><strong>答えを準備していない</strong><span>聞かれそうな質問を想定していない ／ 質問と答えの一覧を用意する</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ答えられないのか
 
 答えられない理由は、次のどこかにあることが多くあります。

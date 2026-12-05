@@ -37,6 +37,15 @@ serviceConfirm_leggenda: "提示前後の手順、説明資料・連絡の分担
 
 **この三つを分けずに「年収の話は自社が持つ」とすると、二番目まで自社に戻ることになります**。すると、選考の後半まで目線が合わないまま進み、最後にずれが出ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの場面に分ける</strong><span>年収の話が出るのは、次の三つの場面です。</span></li>
+    <li><strong>二番目を任せる意味</strong><span>選考の早い段階で目線を合わせておくと、後半の辞退が減ります。</span></li>
+    <li><strong>事前に決めておくこと</strong><span>代行に目線合わせを任せるなら、次を決めて渡します。</span></li>
+  </ul>
+</figure>
+
 ## 二番目を任せる意味
 
 選考の早い段階で目線を合わせておくと、後半の辞退が減ります。

@@ -58,6 +58,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 退職者の連絡先を採用の目的で使うことは、個人情報の扱いに関わり、法令上の整理があると一般に整理されています。退職時にどう同意を取ったか、連絡先をどこに保管しているか、採用の目的で使ってよい範囲はどこまでかは、依頼側の決まりと専門家の確認に従います。担当者が「大丈夫だろう」と判断しません。個別の判断は専門家にご確認ください。扱いは[個人情報の扱い](/media/fukugyo-kojin-jouhou/)と[副業で法令違反をしないために](/media/fukugyo-ihan-shinai/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜戻る形を先に決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割</strong><span>同じ役割／辞めた後の経験を活かす別の役割 ／ 辞めた理由が「役割の固定」なら別の役割。要件の一枚を作る</span></li>
+    <li><strong>条件の考え方</strong><span>前の条件を基準／新規と同じ基準／辞めた後の経験で評価 ／ 依頼側の制度に従う。担当者は選択肢を並べるまで</span></li>
+    <li><strong>選考の段階</strong><span>通常と同じ／短縮 ／ 短縮するなら、何を省き、何を確かめるか（辞めた後の経験、戻る理由、辞めた理由の解消）</span></li>
+    <li><strong>受け入れの担当</strong><span>元の上司／新しい上司 ／ 辞めた理由が上司との関係なら、新しい上司</span></li>
+  </ul>
+</figure>
+
 ## 戻る形を先に決める
 
 | 決めること | 選択肢 | 考え方 |

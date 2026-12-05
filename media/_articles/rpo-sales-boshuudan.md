@@ -103,6 +103,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>営業の型の四つ、目標と評価、進め方と受け入れを社内が出す ／ 聞き取って候補者に伝わる言葉にする。一行目の案</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断 ／ 型に合わせた経路の提案、運用、数の整理</span></li>
+    <li><strong>スカウト</strong><span>型の確定 ／ 型で分けた検索、一行目の個別化、送信、一次対応</span></li>
+    <li><strong>一次対応と一次絞り</strong><span>一次絞りの基準（型）の確定、売る力の評価 ／ その日か翌日の一次返信、型での一次絞り、日程調整、進捗の管理</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

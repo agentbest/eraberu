@@ -39,6 +39,15 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 三つを合わせると、「離れたい動機の応募者に、中身の違う仕事を、期待と実態のずれた文面で募集する」のが、起きていることです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内SE採用で起きていること</strong><span>社内SEは、他のエンジニア職と違う事情が三つあります。</span></li>
+    <li><strong>代行に出す判断基準</strong><span>一つ目：中身と割合が決まっているか。</span></li>
+    <li><strong>中身の整理の仕方</strong><span>代行に出す前でも後でも、最初にやるのは中身の整理です。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出す判断基準
 
 判断基準は四つです。

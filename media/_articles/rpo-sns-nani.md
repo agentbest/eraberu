@@ -43,6 +43,15 @@ serviceConfirm_bsearch: "対象SNSと投稿形式、取材・撮影の範囲、�
 
 構造の大半は、「目的」と「何を出すか」と「続けられる体制」が無いことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>発信が続かない構造</strong><span>採用SNSの発信が続かない、効かないのは、次の構造で起きます。</span></li>
+    <li><strong>目的の置き方</strong><span> SNSの投稿から直接応募が来ることは、少ないです。</span></li>
+    <li><strong>候補者が知りたい五つ</strong><span>候補者が応募の前に知りたいことは、五つです。</span></li>
+  </ul>
+</figure>
+
 ## 目的の置き方
 
 採用SNSの目的を、置き直します。

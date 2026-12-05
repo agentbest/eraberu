@@ -30,6 +30,15 @@ related: ["fukugyo-hajimekata", "fukugyo-mukanai", "fukugyo-nani-kara", "fukugyo
 
 構造の大半は、「経験と肩書きで判断している」ことです。副業で頼まれるのは業務であり、業務を頼める人かどうかは、五つの特徴で決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>向き不向きが分からない構造</strong><span>向いているかが分からず、決められないのは、次の構造で起きます。</span></li>
+    <li><strong>向いている人の五つの特徴</strong><span>人事の副業に向いている人の、五つの特徴です。</span></li>
+    <li><strong>特徴ごとに自分で確かめる方法</strong><span>五つの特徴を、始める前に自分で確かめる方法です。</span></li>
+  </ul>
+</figure>
+
 ## 向いている人の五つの特徴
 
 人事の副業に向いている人の、五つの特徴です。それぞれ、なぜ要るかと、無いと何が起きるかを示します。

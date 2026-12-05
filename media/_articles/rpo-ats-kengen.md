@@ -41,6 +41,15 @@ serviceCheckedAt: "2026-11-09"
 
 情報の集約先、任せる業務、見せない情報を決めたら、現行のATSとプランで設定できるかを確認します。業務だけで権限が自動的に決まるわけではありません。必要な操作と、不要な情報が見えないことを確認し、実現できない制限は別の受け渡し方法や分担を検討します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>権限を渡す前に決めること</strong><span>システムの設定に入る前に、三つを決めます。</span></li>
+    <li><strong>業務ごとに必要な権限</strong><span>ユーザーと権限の変更を承認する担当、実際に設定する担当を自社側で把握します。</span></li>
+    <li><strong>権限を渡した後の管理</strong><span>渡して終わりにせず、運用に組み込みます。</span></li>
+  </ul>
+</figure>
+
 ## 業務ごとに必要な権限
 
 | 任せる業務 | 必要になりやすい権限 |

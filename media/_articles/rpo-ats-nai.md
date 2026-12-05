@@ -42,6 +42,15 @@ serviceConfirm_caster: "対象の管理環境、連絡・入力の範囲、結�
 
 問題は、「スプレッドシートだから」ではなく、「一つの表が無く、列が決まっておらず、更新する人がいない」ことです。ATSを入れても、三つが無ければ同じことが起きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スプレッドシート管理で起きていること</strong><span>スプレッドシートや紙や記憶で応募者を管理している会社では、次のことが起きています。</span></li>
+    <li><strong>道具より先に決める三つ</strong><span> 媒体ごと、職種ごとに分けず、全部の応募者を一つの表に入れます。</span></li>
+    <li><strong>一つの表の列の型</strong><span>最小の列から始め、足りなければ足します。</span></li>
+  </ul>
+</figure>
+
 ## 道具より先に決める三つ
 
 道具を変える前に、三つを決めます。

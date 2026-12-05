@@ -88,6 +88,16 @@ serviceConfirm_caster: "対象工程と応募件数、使う媒体、承認者�
 
 目安の要点は、「作業の合計が、判断の合計より大きい」ことが多い、ということです。作業に埋もれて、判断の時間が無い。分解すると、「作業を減らす・出す」で、判断の時間が生まれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜分解した後の三つの判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>減らすと出すで、残す工程が担当者の時間に収まる</strong><span>運用の見直しで済む。増員も外注も要らない</span></li>
+    <li><strong>減らしても、作業が多く残る</strong><span>作業を外に出す（採用代行、道具、社内の別の人）</span></li>
+    <li><strong>作業を出しても、判断の工程が多すぎる</strong><span>判断を分担する人が要る（増員、または現場に判断の一部を）</span></li>
+    <li><strong>兼務で、採用に使える時間が週に数時間しか無い</strong><span>判断だけを残し、材料と作業の大半を出す</span></li>
+  </ul>
+</figure>
+
 ## 分解した後の三つの判断
 
 分解した一枚から、三つの判断をします。

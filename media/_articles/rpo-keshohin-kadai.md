@@ -22,6 +22,16 @@ related: ["rpo-keshohin-jirei", "rpo-keshohin-rpo", "rpo-keshohin-boshuudan", "r
 
 辞退や退職の理由は、本人が伝えた内容と社内の推測を分けて記録します。化粧品の会社では、「ブランドが好きで入ったが、仕事が思っていたものと違った」という理由が出ることがあります。この言葉は、次に説明する印象と実態のずれの手がかりになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：四つの原因を順に確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>印象と実態のずれ</strong><span>入社後の在籍が短い、面接で仕事の説明に驚かれる ／ 退職者・辞退者の言葉、面接での候補者の質問</span></li>
+    <li><strong>選考の詰まり</strong><span>応募は多いが、連絡が遅れ、会いたい人に辞退される ／ 応募から初回連絡、書類から結果連絡までの日数</span></li>
+    <li><strong>店頭の条件のばらつき</strong><span>店舗によって応募の数や在籍の長さが大きく違う ／ 店舗・売場の形態ごとの数字、勤務の時間帯</span></li>
+    <li><strong>専門職への言葉の不足</strong><span>研究・品質・製造で応募が少ない、経験の合う人が来ない ／ 求人に書いている仕事の中身、スカウトの返信</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：四つの原因を順に確かめる
 
 症状が分かったら、四つの原因を次の順に確かめます。最初に印象と実態のずれを見るのは、これがほかの三つの原因にも影響しているからです。

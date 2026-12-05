@@ -47,6 +47,15 @@ related: ["fukugyo-venture-jinji-teian", "fukugyo-venture-jinji-fukugyo", "fukug
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴の見せ方：詰まりと直し方で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>急拡大期の採用を担当</strong><span>採用の数が増えて面接の日程が回らなくなった会社に、日程が詰まらない形を作れる</span></li>
+    <li><strong>受け入れの仕組みを整備</strong><span>入社する人が増えて受け入れが追いつかない会社に、準備の一覧と担当を整理できる</span></li>
+    <li><strong>評価制度の運用に関与</strong><span>社員が増えて評価がばらつき始めた会社に、上司がそろえて見る点を整理できる</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：詰まりと直し方で書く
 
 プロフィールや自己紹介では、拡大の大きさより、どの詰まりを直せるかを書きます。

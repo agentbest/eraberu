@@ -20,6 +20,15 @@ related: ["fukugyo-kyouiku-tantou-fukugyo", "fukugyo-kyouiku-tantou-hajimekata",
 
 そのため、依頼主が提案で知りたいのは、「この人は自分の会社の課題を研修で解けるのか、研修以外の手段も含めて考えてくれるのか」です。研修担当として、研修を企画する前に現場の話を聞き、研修では解けない課題を別の手段に回してきた経験があれば、それは大きな強みになります。研修を何本実施したかより、研修をしないと判断した経験のほうが、依頼主には響くことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主は研修の「何」を買うのか</strong><span>研修の外部人材を探す依頼主は、研修そのものより、研修を通じて解きたい課題を抱えています。</span></li>
+    <li><strong>強みを「設計の問い」で書く</strong><span>研修担当の強みを提案に書くときは、自分がいつも立てている問いを書くと伝わりやすくなります。</span></li>
+    <li><strong>提案に入れる設計の骨組み</strong><span>研修の副業の提案書には、設計の骨組みを入れます。</span></li>
+  </ul>
+</figure>
+
 ## 強みを「設計の問い」で書く
 
 研修担当の強みを提案に書くときは、自分がいつも立てている問いを書くと伝わりやすくなります。問いは、その人が研修をどう考えているかをそのまま表すからです。たとえば、次のような問いです。

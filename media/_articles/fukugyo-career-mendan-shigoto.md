@@ -29,6 +29,15 @@ related: ["fukugyo-career-mendan-fukugyo", "fukugyo-career-mendan-hajimekata", "
 
 止まりやすいのは、「まず希望者に話を聞いてみてほしい」と言われて、返す範囲を決めないまま始めるときです。返す範囲は、面談の案内に書く文面の一部になります。案内を作る前に決めると考えておくと、順番を間違えにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前の取り決め：面談の目的と返す範囲</strong><span>契約前に決めることは多くありますが、優先するのは面談の目的と、聞いた話を会社に返す範囲です。</span></li>
+    <li><strong>案内と準備：面談をしない期間</strong><span>最初の一、二週間は、面談をしません。</span></li>
+    <li><strong>面談の期間：場を整え、記録し、つなぐ</strong><span>面談の期間に繰り返すのは、日程の調整、面談の実施、記録、必要なときのつなぎ、の四つです。</span></li>
+  </ul>
+</figure>
+
 ## 案内と準備：面談をしない期間
 
 最初の一、二週間は、面談をしません。目的に合わせた問いの設計、面談シートと記録の型の作成、案内の文面の作成と承認、面談の枠の確保に使います。準備を飛ばして面談を始めると、面談のたびに聞くことが変わり、あとで傾向をまとめられなくなります。

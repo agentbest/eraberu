@@ -26,6 +26,16 @@ related: ["fukugyo-skill-grade", "fukugyo-skill-jinji-seido", "fukugyo-skill-mbo
 
 選考の評価シートと同じ構造です。点数ではなく、観点ごとに「事実」と「判断」を分けて残せば、説明できる評価になります。評価シートの型は[評価シートを作る](/media/fukugyo-skill-hyouka-sheet/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜設計の四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>観点</strong><span>等級の期待から起こす。三〜五つ。「この段階の人に期待すること」を、行動で</span></li>
+    <li><strong>行動の言葉</strong><span>観点ごとに、「期待どおり」「期待を超える」「期待に届かない」が、どういう行動かを一行ずつ</span></li>
+    <li><strong>評価の面談</strong><span>結果を伝える場ではなく、本人の事実（その期間に何をしたか）を聞き、観点に照らす場</span></li>
+    <li><strong>記録</strong><span>観点ごとに、事実（本人と評価者が確認した場面）と判断（三段階）。総合点を作らない</span></li>
+  </ul>
+</figure>
+
 ## 設計の四つ
 
 | 決めること | 中身 |

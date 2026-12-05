@@ -26,6 +26,15 @@ ATSを入れるほどの規模ではない、または入れる前に回る形�
 
 崩れたシートを直すより、構造を決めて作り直すほうが早いことが多い。ただし、選考中の候補者の情報は正確に移します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜基本の三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一人一行</strong><span>候補者一人につき一行。応募や面接で行を増やさない ／ 「段階ごとに何人」が数えられる</span></li>
+    <li><strong>段階は一列で選択式</strong><span>「段階」の列を一つ作り、プルダウンで選ぶ（応募／書類／一次／二次／最終／内定／入社／見送り／辞退） ／ 並べ替えと絞り込みができる。表記の揺れが出ない</span></li>
+    <li><strong>記録は別シートで紐づけ</strong><span>評価シートの記録は別のシートに、候補者の番号で紐づける ／ 一覧が重くならない。面接官に一覧を見せずに記録だけ書ける</span></li>
+  </ul>
+</figure>
+
 ## 基本の三つ
 
 | 基本 | 中身 | なぜ |

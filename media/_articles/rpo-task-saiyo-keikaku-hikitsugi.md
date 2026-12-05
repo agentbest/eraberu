@@ -21,6 +21,15 @@ serviceProfile: "process"
 
 前提が書かれていない表を受け取った人は、数字を守ることだけを目指します。前提が崩れても気づかず、たとえば現場の面接の時間が減っているのに、応募の目標だけを追い続けることになります。前提が書かれていれば、どの前提が崩れたかを見て、表のどこを直すべきかを判断できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜渡す時期で、資料の重みが変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>計画を作る前</strong><span>計画の設計から代行に任せる ／ 過去の採用の記録、経営の人数の考え、現場の余力</span></li>
+    <li><strong>計画を作った直後</strong><span>社内で作った計画の運用を任せる ／ 数字の前提、比率の根拠、ずれたときの手</span></li>
+    <li><strong>年の途中</strong><span>運用の途中で代行に任せる・代行を替える ／ 上の資料に加え、ここまでの実績と直した点</span></li>
+  </ul>
+</figure>
+
 ## 渡す時期で、資料の重みが変わる
 
 引き継ぎの資料は、計画のどの時期に渡すかで、重みが変わります。年の初めに渡すのか、途中で渡すのかで、必要な資料が違います。

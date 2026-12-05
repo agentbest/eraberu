@@ -26,6 +26,15 @@ related: ["scout-chizai-bunmen", "scout-chizai-henshin-go", "scout-backend-engin
 
 一つの検索条件に全部の工程の言葉を入れると、工程の違う人が混ざります。任せたい工程ごとに条件を分けて保存し、一番任せたい工程の条件から送り始めます。**工程の言葉は、候補者が実際に担ってきたことを示す言葉なので、肩書よりも頼りになる手がかりです。**
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜技術分野を三段に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>近い</strong><span>自社と同じか、ほぼ同じ分野 ／ 電子部品、コンデンサ、実装 ／ 経験がそのまま生きる仕事</span></li>
+    <li><strong>学べる距離</strong><span>基礎が共通し、入社後に学べる分野 ／ 半導体、電気回路、材料 ／ どこがつながるかと学び方</span></li>
+    <li><strong>離れている</strong><span>基礎が違い、学ぶのに時間がかかる分野 ／ 医薬品、食品 ／ 対象にしないか、別の領域で迎える</span></li>
+  </ul>
+</figure>
+
 ## 技術分野を三段に分ける
 
 技術分野の言葉は、自社の技術との距離で三段に分けます。段ごとに、送る順と文面を変えるためです。

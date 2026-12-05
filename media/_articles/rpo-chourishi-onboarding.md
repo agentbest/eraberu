@@ -28,6 +28,16 @@ serviceProfile: "team"
 
 表のうち、入社前と入社した週の準備が、調理師の立ち上がりで抜けやすい部分です。経験者だからすぐに動けるだろうと考えて準備を省くと、本人は店の決まりが分からないまま手探りで動くことになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社から戦力になるまでの流れを、時間で区切る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社前</strong><span>持ち物の準備、初日の流れの確認 ／ 持ち場と教える人を決め、本人に伝える</span></li>
+    <li><strong>入社した週</strong><span>厨房の配置と段取り、衛生の決まりを覚える ／ 一日の流れを一緒に回し、分からない点を聞く場をつくる</span></li>
+    <li><strong>最初の一か月</strong><span>任された持ち場の仕込みと仕上げを覚える ／ 店の味の基準を伝え、できたことを言葉で返す</span></li>
+    <li><strong>その後</strong><span>持ち場を一人で回す。次の持ち場を覚える ／ 振り返りの場を設け、次に任せることを決める</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておくこと
 
 受け入れの準備の多くは、実は採用の段階で決まります。面接で何を伝え、内定のときに何を約束したかが、入社後の期待の土台になるからです。採用の段階で、次の三つを決めておきます。

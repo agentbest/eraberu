@@ -28,6 +28,15 @@ related: ["rpo-kenkyu-kikan-scout", "rpo-kenkyu-kikan-keikaku", "rpo-kenkyu-kika
 
 この表で見てほしいのは、同じ「内製化」でも、出発点によって中身が逆方向になることです。研究室任せの職種では作業を研究室から引き離し、外部任せの職種では作業を外部から引き取ります。職種群ごとに出発点を確かめてから計画を立てます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出発点が「研究室任せ」か「外部任せ」かを確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究室任せ</strong><span>研究室の責任者の負担が大きい、手順と記録が研究室ごとに違う ／ 作業を事務部門に集め、手順と記録をそろえる</span></li>
+    <li><strong>外部任せ</strong><span>手順と記録が外部の側にある、研究の中身が伝わりにくい ／ 手順と記録を機関に移し、作業を引き取る</span></li>
+    <li><strong>混在</strong><span>職種によって進め方が違い、全体が見えない ／ 職種群ごとに出発点を確かめて、順番を決める</span></li>
+  </ul>
+</figure>
+
 ## 事務部門に集める作業と、研究室に残す判断を分ける
 
 内製化の中心は、研究室の責任者や研究者が本来担うべき判断と、事務部門がまとめて担える作業を分けることです。研究の中身に関わる判断は研究室に残し、それ以外の作業は事務部門に集めます。

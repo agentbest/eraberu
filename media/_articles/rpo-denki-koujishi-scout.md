@@ -20,6 +20,15 @@ related: ["rpo-denki-koujishi-boshuudan", "rpo-denki-koujishi-rpo", "rpo-denki-k
 
 確かめられやすいのは、工事の種類が自分の経験と合っているか、現場の場所と通い方、休日と残業の実態、給与がいまと比べてどうか、の四つです。加えて、経験の浅い人は「教えてもらえるか」、経験の長い人は「任せてもらえるか」を気にします。スカウトの文面は、この判断材料を短い言葉で先に出すことが基本になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>電気工事士がスカウトを開いて確かめること</strong><span>電気工事士は、日中は現場にいて、スカウトを読むのは休憩中や仕事のあとが多くなります。</span></li>
+    <li><strong>文面の型：受け止める、見せる、会わせる</strong><span>電気工事士向けのスカウトは、三つの段落で組むと書きやすくなります。</span></li>
+    <li><strong>刺さる訴求と、外す訴求</strong><span>電気工事士に向けて、どんな訴求が返信につながりやすく、どんな訴求が読み飛ばされやすいかを並べます。</span></li>
+  </ul>
+</figure>
+
 ## 文面の型：受け止める、見せる、会わせる
 
 電気工事士向けのスカウトは、三つの段落で組むと書きやすくなります。

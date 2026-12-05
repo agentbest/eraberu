@@ -47,6 +47,15 @@ serviceConfirm_caster: "候補者選定・文面・配信の分担、現場へ�
 
 八つのうち、一と七は会社にしかできず、二から六と八は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「材料」と「書く」を分ける</strong><span>スカウト文面の作成を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「自社らしさの元になる言葉」が会社に残ることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、文面が「ご経歴を拝見し」「成長中の企業」「一緒に働きませんか」でできていて、返信が来ないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

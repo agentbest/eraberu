@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 二つの迷いは、どちらも会社から渡す情報で減らせます。紹介会社の力量に頼るのではなく、紹介会社が判断し、説明できる材料を渡すことが、推薦の質を上げる近道です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験の段階の見本を渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>運用と監視</strong><span>監視、一次対応、手順書に沿った作業 ／ 今回は対象外（別の募集で検討）</span></li>
+    <li><strong>構築</strong><span>設定の投入、試験、機器の入れ替え ／ 今回の中心。設計への関わりがあれば歓迎</span></li>
+    <li><strong>設計</strong><span>構成の検討、機器の選定、設計書の作成 ／ 歓迎。設計のみで構築の経験がない場合は相談</span></li>
+  </ul>
+</figure>
+
 ## 経験の段階の見本を渡す
 
 最初の打ち合わせで、経験の段階の見本を渡します。経歴書に出やすい言葉と、自社がその段階をどう扱うかを並べておくと、紹介会社の担当者は経歴書を読むときの手がかりにできます。

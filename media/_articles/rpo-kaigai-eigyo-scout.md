@@ -47,6 +47,15 @@ related: ["rpo-kaigai-eigyo-agent", "rpo-kaigai-eigyo-boshuudan", "rpo-kaigai-ei
 
 三つ目は、出張や駐在の負担を書かないことです。出張が多い仕事であることを伏せて関心を引いても、面談や内定の段階で知った候補者は辞退します。出張の頻度や駐在の可能性は、訴求の中で正直に触れます。出張が多いことを魅力と感じる人もいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴ごとに、訴求の重心を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>海外営業の経験者</strong><span>担当地域や商材を変えること、決められる範囲 ／ 地域と市場の段階、決められる範囲</span></li>
+    <li><strong>国内営業で海外の取引先がある人</strong><span>海外営業として本格的に担当すること ／ 海外営業として任せる範囲と、入社後の支え</span></li>
+    <li><strong>外国籍の営業経験者</strong><span>母国や近い地域での営業、日本の会社での働き方 ／ 担当地域と、日本語でのやり取りの範囲</span></li>
+  </ul>
+</figure>
+
 ## 経歴ごとに、訴求の重心を変える
 
 送る相手の経歴によって、訴求の重心を変えます。海外営業の経験者だけでなく、近い経験を持つ人にも送る場合は、特に重心を変えることが大切です。

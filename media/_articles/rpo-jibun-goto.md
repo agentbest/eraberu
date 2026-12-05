@@ -37,6 +37,15 @@ serviceConfirm_caster: "共有する背景と記録、工程別の改善提案�
 
 **この四つのうち、三番目が最も見落とされています**。代行の担当者は、自分が探した候補者のその後を知らないことが多い。**入社したかどうかすら伝わっていないことがあります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>当事者意識を生む四つ</strong><span>事業の背景、組織の課題、なぜその人が要るのか。</span></li>
+    <li><strong>情報の量が判断の深さを決める</strong><span>求人票だけを渡された場合、担当者ができるのは条件に合う候補者を探すことです。</span></li>
+    <li><strong>判断に参加してもらう</strong><span>要件をどうするか、条件を緩めるべきか。</span></li>
+  </ul>
+</figure>
+
 ## 情報の量が判断の深さを決める
 
 **求人票だけを渡された場合**、担当者ができるのは条件に合う候補者を探すことです。それ以上の判断はできません。

@@ -22,6 +22,15 @@ related: ["rpo-embedded-engineer-boshuudan", "rpo-embedded-engineer-scout", "rpo
 
 二つ目は、実機を扱う仕事であることです。試作の基板や実際の製品を使って確かめる工程があるため、出社が必要な場面が多く、勤務地の条件が採用の大きな制約になります。三つ目は、技術の評価が難しいことです。ソフトウェアとハードウェアの境目の仕事であり、経歴の言葉から実力を読み取るには、その領域の知識が必要です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工程を三つの区分に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>外に出しやすい</strong><span>日程の調整、候補者への連絡、媒体の運用、記録の整理 ／ 連絡の文面の型、報告の頻度</span></li>
+    <li><strong>条件を付ければ出せる</strong><span>スカウトの検索と送信、書類の一次の振り分け、紹介会社との連絡 ／ 製品の領域ごとの経験の読み方、勤務地の条件、伝えてよい情報の範囲</span></li>
+    <li><strong>社内に残す</strong><span>要件の決定、技術の面接、合否と条件の判断 ／ 誰が担うか、判断までの期限</span></li>
+  </ul>
+</figure>
+
 ## 工程を三つの区分に分ける
 
 採用の工程を、外に出しやすいもの、条件を付ければ出せるもの、社内に残すものの三つに分けます。中央の列は、条件を付けて出す場合に何を決めておくかです。

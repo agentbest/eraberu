@@ -63,6 +63,16 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 二か月目の要点は、「六週目で、数が変わっていなければ仕組みを直す」ことです。一か月待ってから見ると、直す機会を失います。週次で数を見て、二週目で判断する。変わらない理由の多くは、依頼側の分担が動いていないことなので、そこを数で示して動かします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三か月目：型にして渡し、次を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>九週目</strong><span>直した仕組みを、手順と文面の型として書面にする。誰が、いつ、何を、どの文面で ／ 型の書面（下書き）</span></li>
+    <li><strong>十週目</strong><span>依頼側の担当に型を渡し、担当が回せるかを確認する。回せない部分を直す ／ 型の書面（確定）</span></li>
+    <li><strong>十一週目</strong><span>残っていた課題の一覧を更新し、次の一つを選ぶ。次の提案の一枚を作る ／ 次の提案の一枚</span></li>
+    <li><strong>十二週目</strong><span>区切りの打ち合わせ。三か月の数、型、次の提案。続ける・広げる・止めるを決める ／ 区切りの一枚</span></li>
+  </ul>
+</figure>
+
 ## 三か月目：型にして渡し、次を決める
 
 三か月目は、直した仕組みを、自分がいなくても依頼側が回せる型にします。そのうえで、次の課題を決めます。

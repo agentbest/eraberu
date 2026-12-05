@@ -28,6 +28,16 @@ related: ["fukugyo-kango-kara-fukugyo", "fukugyo-kango-kara-teian", "fukugyo-age
 
 職員の情報も同じです。勤め先の看護職の採用の状況、辞めた人の理由、職場の人間関係、夜勤の体制の事情などは、勤め先に属する情報です。同じ地域の医療機関は互いの事情を知っていることが多く、名前を伏せても誰の話か分かってしまうことがあります。経験は、事例ではなく進め方の型として使います。守秘の考え方は[守秘義務の考え方](/media/fukugyo-himitsu-hoji/)に、健康情報の扱いは[健康診断と人事の情報の扱い](/media/fukugyo-law-kenkou-shindan/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順3：看護師の経験を、人事の工程に置き換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>夜勤や交代勤務の負担を知っている</strong><span>医療職の求人で、勤務の形を誤解なく伝える書き方 ／ 医療職の求人の書き直し案</span></li>
+    <li><strong>新しく来た人を現場で支えてきた</strong><span>医療職の入職後の受け入れの段取り ／ 入職から最初の時期の受け入れの段取り表</span></li>
+    <li><strong>現場の視点で人を見てきた</strong><span>医療職の面接で確かめる観点の整理 ／ 医療職向けの面接の観点と質問の一覧</span></li>
+    <li><strong>辞めていく人の兆しを見てきた</strong><span>入職後の面談の進め方 ／ 入職後の面談の時期と聞くことの型</span></li>
+  </ul>
+</figure>
+
 ## 手順3：看護師の経験を、人事の工程に置き換える
 
 看護師の経験は、資格の名前で書くと「健康のことを相談できる人」と受け取られ、人事の仕事として何を頼めるかが伝わりにくくなります。経験を人事の工程に置き換えて書きます。

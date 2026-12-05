@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「ノルマなし」と書いて個人目標の実態を書かないときです。販売は「別の名前で呼んでいる」と読みます。あるならあると書き、評価との関係を書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「店舗と商材と客層」「足りない時間帯と土日祝」「個人目標の実態」「店長」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店舗と商材と客層</strong><span>「〇〇駅の〇〇店。〇〇（商材）を〇〇（客層）に。客単価は〇〇程度」</span></li>
+    <li><strong>足りない時間帯と土日祝</strong><span>「足りないのは平日の〇時から〇時。土日祝は月〇回程度、連休は交代で」</span></li>
+    <li><strong>個人目標の実態</strong><span>「個人の目標は無く、店舗の目標のみ。評価は接客の質と勤務の安定で」（あるなら「個人目標はあり、評価の一部。達成しなくても時給は下がらない」）</span></li>
+    <li><strong>店長と異動</strong><span>「店長は〇〇年の経験で、〇〇と話す人。異動は〇〇エリア内で本人の希望を聞く」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 販売が件名で見るのは、「どの店舗か」「足りない時間帯が自分の生活と合うか」の二つです。

@@ -44,6 +44,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「四つの要素（何を、誰と、何分、選考でない）が無い」ことです。「気軽に」の言葉では、四つは埋まりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談を軽く見せる四つの要素</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、何をする場か</strong><span>「会社と役割の説明を聞き、質問をする場」。候補者が「聞く側」であることを明示 ／ 「自分が話す場＝面接」に見える</span></li>
+    <li><strong>二、誰と話すのか</strong><span>「この役割の責任者の〇〇」「一緒に働く△△」。人事や面接官ではなく、役割を知っている人 ／ 「人事と話す＝選考」に見える</span></li>
+    <li><strong>三、何分か</strong><span>「三十分」。短い時間を明示。「オンラインで」も添える ／ 「長い時間を取られる」に見える</span></li>
+    <li><strong>四、選考ではないこと</strong><span>「選考ではありません。応募するかどうかは、面談の後にお決めください」。明示 ／ 「選考」と想定される</span></li>
+  </ul>
+</figure>
+
 ## 面談を軽く見せる四つの要素
 
 候補者が「行ってみよう」と思うために、誘いに入れる四つの要素です。

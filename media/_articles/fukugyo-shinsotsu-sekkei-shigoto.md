@@ -56,6 +56,14 @@ related: ["fukugyo-shinsotsu-sekkei-fukugyo", "fukugyo-shinsotsu-sekkei-hajimeka
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜母集団作りと説明の場：経路ごとの動き、社員が語る場、参加者ごとの記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>説明の場の進行（受付、最初の五分、社員が語る、質問、次の案内。自分は進行と記録）</strong><span>社員が語る ／ 自分が会社の話をする</span></li>
+    <li><strong>翌日の連絡（会社の名義で、次の段階の案内。選考の合否に触れない）</strong><span>文面の承認 ／ 連絡が遅れる</span></li>
+  </ul>
+</figure>
+
 ## 母集団作りと説明の場：経路ごとの動き、社員が語る場、参加者ごとの記録
 
 | やること | 依頼側に持ってもらうこと | 落とし穴 |

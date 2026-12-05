@@ -28,6 +28,16 @@ serviceProfile: "scout"
 
 この表を現場のスーパーバイザーと一緒に作ると、どの職種の人に送るかについて、採用担当と現場の考えがそろいます。近い経験の定義が無いまま「未経験可」として幅広く送ると、窓口の仕事のイメージが湧かない人にも届き、返信の質が下がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜窓口の種類から「近い経験」を定義する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受ける電話の問い合わせ</strong><span>店舗の接客、受付、窓口業務 ／ 相手の用件を聞いて答える流れが似ている</span></li>
+    <li><strong>注文・予約の受付</strong><span>販売、事務の受注処理 ／ 話しながら画面に入力する作業が似ている</span></li>
+    <li><strong>かける電話の案内</strong><span>営業、販売、イベントの案内 ／ 相手に説明し、反応に合わせて話を進める点が似ている</span></li>
+    <li><strong>メール・チャットの対応</strong><span>事務、文章を書く仕事 ／ 用件を文章で短く正確に伝える力が要る</span></li>
+  </ul>
+</figure>
+
 ## 検索条件を三つの層に分けて保存する
 
 近い経験を定義したら、検索条件を三つの層に分けて保存します。層ごとに文面も変えるため、条件を混ぜずに分けておくほうが運用しやすくなります。

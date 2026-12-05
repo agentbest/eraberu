@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「列名の違いで日付や選考状況が別項目に入る」兆候がある場合、処理中の全案件を一律に止める前に、対象IDと影響範囲を特定します。関連案件の候補が複数あるときは「項目定義と検証用のダミーデータ」で照合します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜例外が出たときの判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>例外の兆候</strong><span>列名の違いで日付や選考状況が別項目に入る</span></li>
+    <li><strong>判断材料</strong><span>項目定義と検証用のダミーデータ</span></li>
+    <li><strong>再開前の確認</strong><span>実データを渡す前に列単位の確認が済む</span></li>
+  </ul>
+</figure>
+
 ## 判断表に三つの行を置く
 
 確認済みなら担当が続行、情報不足なら不足項目の所有者へ照会、本来の判断権限を超える場合は承認者へ保留を依頼します。照会には「入出力の対応表を作り試験用データで照合する」に必要な事実と回答期限を添えます。

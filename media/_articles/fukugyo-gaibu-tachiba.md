@@ -29,6 +29,15 @@ related: ["fukugyo-kengen-nai", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-ank
 
 源の要点は、「制約を消そうとすると、強みも消える」ことです。社内の人事のように振る舞おうとして前提を学び、関係を作り、遠慮を覚えると、外部の強みが無くなります。制約を受け入れたまま、強みを出します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>制約と強みは同じ源から来る</strong><span>外部の制約と、外部の強みは、同じ性質の裏表です。</span></li>
+    <li><strong>五つの強みと、効く場面</strong><span>五つの強みを、それぞれどんな場面で効くか、どう出すかで整理します。</span></li>
+    <li><strong>強みを出す手順</strong><span>五つの強みを、反発されずに出す手順を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 五つの強みと、効く場面
 
 五つの強みを、それぞれどんな場面で効くか、どう出すかで整理します。

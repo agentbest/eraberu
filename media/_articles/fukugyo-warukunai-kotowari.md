@@ -28,6 +28,16 @@ related: ["fukugyo-gijiroku", "fukugyo-hantai-sareta", "fukugyo-hyouka-sareru", 
 
 起きることの要点は、「後で断ると、その場で断るより信頼を失う」ことです。その場で断れば、依頼側は「この人には頼めない範囲がある」と分かり、別の手を打てます。後で断ると、依頼側はその間に予定を組んでいて、手を打つ時間が無くなります。曖昧な返事は、優しさではなく、判断の先送りです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜無理の四つの種類</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>範囲の外</strong><span>契約の範囲に入っていない業務 ／ 面接の評価、合否の判断、条件の交渉、社内の人事の相談</span></li>
+    <li><strong>稼働の外</strong><span>範囲内だが、稼働の枠に入らない量や時期 ／ 今週中に求人票を三本、繁忙期に送信数を倍に</span></li>
+    <li><strong>立場の外</strong><span>外部の担当者が判断してよい範囲を超えている ／ 候補者に条件を約束する、依頼側の代表として媒体と交渉する</span></li>
+    <li><strong>自分の能力や経験の外</strong><span>範囲と稼働は合うが、自分にはできない ／ 経験の無い職種の要件の設計、使ったことの無いツールでの高度な設定</span></li>
+  </ul>
+</figure>
+
 ## 無理の四つの種類
 
 「無理」の中身は、四つに分かれます。種類で、伝え方と代わりの案が変わります。

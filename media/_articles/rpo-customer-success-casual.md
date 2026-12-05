@@ -31,6 +31,16 @@ serviceProfile: "operations"
 
 関心が読み取れない場合は、面談の最初に「今回お話を聞いてみようと思ったのは、どんな点に関心を持ったからですか」と聞き、その答えから話の重点を決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴ごとに話の重点を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>サポートの経験者</strong><span>問い合わせ対応から一歩進んで、顧客に働きかける仕事ができるか ／ 自分から顧客に働きかける場面と、その支え方</span></li>
+    <li><strong>営業の経験者</strong><span>売ることから支えることへ、どう考え方が変わるか ／ 顧客の成果の定義と、追加の提案との関係</span></li>
+    <li><strong>カスタマーサクセスの経験者</strong><span>前の会社との違い、担当の持ち方、仕組みへの関わり ／ 担当の持ち方、社内の連携、仕組みづくりの余地</span></li>
+    <li><strong>顧客側の立場にいた人</strong><span>顧客だったときの経験が生きるか ／ 顧客の視点が生きる場面と、覚えることの範囲</span></li>
+  </ul>
+</figure>
+
 ## 経歴ごとに話の重点を変える
 
 候補者の経歴ごとに、持ちやすい関心と、面談で話の重点にするとよい内容を整理します。

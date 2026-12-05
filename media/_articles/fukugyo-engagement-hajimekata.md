@@ -26,6 +26,15 @@ related: ["fukugyo-engagement-fukugyo", "fukugyo-engagement-shigoto", "fukugyo-e
 
 いちばん差がつくのは二つ目です。「エンゲージメント施策を実施しました」ではなく、「サーベイで低かった『上司から期待を伝えられている』に絞り、上司の1on1で期待を一つ言葉にする型を管理職に落とし、三か月で実施率が上がり、次のサーベイでその項目が動いた」と、絞ったことと落としたことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：絞る力・管理職が動く設計・行動で見る記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>絞る力</strong><span>成功の定義を行動でどう決め、サーベイや面談や離職の傾向から、下がっている箇所をどう一つに絞ったか。何を後回しにしたか ／ 施策を増やさず、一つに絞れるか</span></li>
+    <li><strong>管理職が動く設計</strong><span>選んだ施策を、管理職の何の行動に、どういう型と頻度と記録で落としたか。管理職への説明をどうしたか ／ 人事のイベントではなく、日常の行動にできるか</span></li>
+    <li><strong>行動で見る記録</strong><span>実施率や型の使われ方をどう記録し、サーベイの点が動く前に何を見て、何を直したか ／ 点で一喜一憂せず、行動で判断できるか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：成功の定義・箇所の見方・選択肢の表・動く型の例・記録の型
 
 エンゲージメント施策は、社内の結果を見せられません。見本は、型だけを、架空の会社で作ります。

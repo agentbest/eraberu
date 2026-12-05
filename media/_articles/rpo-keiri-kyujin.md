@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 この三つが書かれていない求人票では、候補者は比べる材料を持てず、より具体的に書かれた他社の求人を選びがちです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事内容は工程と範囲で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日次</strong><span>仕訳入力、支払処理 ／ 請求書の受付から仕訳、支払いの準備まで。承認は経理責任者</span></li>
+    <li><strong>月次</strong><span>月次決算業務 ／ 締めの日程を組み、各部署の資料を集め、試算表を作って責任者に報告する</span></li>
+    <li><strong>年次</strong><span>年次決算補助 ／ 決算整理の一部を担当し、会計事務所とのやり取りの窓口を担う</span></li>
+    <li><strong>その他</strong><span>経理業務全般 ／ 経費精算の仕組みの見直しを、入社後の課題として任せたい</span></li>
+  </ul>
+</figure>
+
 ## 仕事内容は工程と範囲で書く
 
 仕事内容は、業務名を並べるのではなく、工程ごとに「どこまで担うか」を書きます。

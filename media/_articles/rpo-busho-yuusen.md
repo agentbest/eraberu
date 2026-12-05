@@ -22,6 +22,16 @@ related: ["rpo-kizon-shain-fuman", "rpo-saiyo-tomatta-go", "rpo-sekinin-aimai", 
 
 後回しにされた部署の不満の中身も聞きます。後回しにされたこと自体より、なぜ後回しなのかが分からないことに不満を持っている場合が多くあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ争いになるのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決める人が決まっていない</strong><span>採用担当が判断を迫られ、どの部署にも説明できない ／ 経営と部署の責任者で決める場をつくる</span></li>
+    <li><strong>決める物差しが無い</strong><span>部署ごとに「うちが大事」と主張し、比べる基準が無い ／ 共通の物差しを決める</span></li>
+    <li><strong>決めた結果が共有されていない</strong><span>なぜその順番なのかが、後回しの部署に伝わっていない ／ 順番と理由を全部署に共有する</span></li>
+    <li><strong>見直しの機会が無い</strong><span>一度決まった順番が変わらず、後回しの部署が待ち続ける ／ 見直しの時期を決める</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ争いになるのか
 
 優先順位が争いになる理由は、次のようなものが多くあります。

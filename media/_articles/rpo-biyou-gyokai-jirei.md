@@ -26,6 +26,15 @@ related: ["rpo-biyou-gyokai-boshuudan", "rpo-biyou-gyokai-kadai", "rpo-biyou-gyo
 
 一つ目と二つ目は、採用代行の効果が採用の結果につながるかどうかを左右します。三つ目は、採用した人が残るかどうかを左右します。三つのうち一つでも欠けると、代行の働きで応募や見学が増えても、どこかの段階で人が減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜機能を分ける三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見学の分担</strong><span>日程は外部、当日の案内と会話はサロンの技術者が担う ／ 見学の日程が組めても、当日に話す人が決まっていない</span></li>
+    <li><strong>条件の伝え方</strong><span>経歴ごとの条件を文面にし、見学の前に伝える ／ 条件は面接で話すとして、求人や連絡では触れない</span></li>
+    <li><strong>育成の受け皿</strong><span>担当できるまでの流れと教える人が決まっている ／ 入社後の教え方が人によって違う</span></li>
+  </ul>
+</figure>
+
 ## 想定例1：中途スタイリストの採用で見学までを任せる
 
 一つ目は、機能しやすい形の想定例です。複数の店舗を持つ美容室が、中途のスタイリストを採用したいと考えていると想定します。店長が施術に入りながら採用を担っていたため、応募への返信が営業後になり、見学の日程のやり取りも長引いていたとします。

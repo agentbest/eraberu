@@ -78,6 +78,16 @@ irootsの学生向けサイトは、参画企業について「社会貢献・�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜品質確認と報告の条項：同じ表を同じ場で見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>読んで書いた本数</strong><span>下書きを含めるか、送信済みだけか ／ 読む時間が確保されているか</span></li>
+    <li><strong>開封率</strong><span>分母を送信数に置くか ／ 件名と冒頭の書き方</span></li>
+    <li><strong>返信率</strong><span>辞退の返信を含めるか ／ 相手の選び方と文面</span></li>
+    <li><strong>渡したものへの参加率</strong><span>申し込みで数えるか、当日の参加で数えるか ／ 渡している中身の強さ</span></li>
+  </ul>
+</figure>
+
 ## 品質確認と報告の条項：同じ表を同じ場で見る
 
 「読んで書いた」かどうかは、文面を見れば分かります。品質の条項には、毎週、送った文面のうち数本を社内が読むことと、差し戻しの基準を書いておきます。たとえば「一行目にレジュメのどこを読んだかが書かれていない文面は差し戻す」といった一文があるだけで、定型化に早く気づけます。差し戻しが続いたときに担当者の交代を求められるかどうかも、この条項で決めておくと安心です。

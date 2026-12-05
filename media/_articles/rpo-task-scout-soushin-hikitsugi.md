@@ -22,6 +22,15 @@ related: ["rpo-task-scout-soushin-daikou", "rpo-task-scout-soushin-shippai", "rp
 
 このため、引き継ぎの最初に、媒体をまたいだ送信履歴を一つの表にまとめます。表には、候補者を特定できる媒体上の識別子、送った日、送った担当、使った文面、返信の有無、その後の経緯を並べます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最優先で受け渡す三つの資料</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送信履歴</strong><span>候補者ごとの送信日・担当・文面・返信の有無 ／ 同じ候補者への重複送信</span></li>
+    <li><strong>除外リスト</strong><span>辞退者、選考で見送った人、在籍中の社員、取引先の関係者など ／ 送ってはいけない人への送信</span></li>
+    <li><strong>やり取り中の一覧</strong><span>返信があり、面談の日程調整や質問への回答が途中の人 ／ 途中まで進んだ候補者の放置</span></li>
+  </ul>
+</figure>
+
 ## 最優先で受け渡す三つの資料
 
 送信の引き継ぎで最初に揃える資料は、次の三つです。この三つは、新しい担当者が最初の一通を送る前に手元にある必要があります。条件や文面は後から整えられますが、この三つが無いまま送り始めると、取り返しのつかない送信が起きます。

@@ -22,6 +22,15 @@ related: ["rpo-jugyoin-300-hiyou", "rpo-jugyoin-300-keikaku", "rpo-jugyoin-300-r
 
 内製化を始める前に、今外部に任せている範囲を書き出し、その中で「企画」「判断」「データ」に当たるものがどれだけ外部にあるかを確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>300名規模で内製化が意味すること</strong><span>小さな会社の内製化は、外部に任せていた作業を社内の誰かが引き取ることでした。</span></li>
+    <li><strong>社内に持つ機能と外に残す機能</strong><span>外部に任せている仕事を、社内に持つ機能と外に残す機能に分けます。</span></li>
+    <li><strong>移行の計画を段階に区切る</strong><span>内製化は、段階を区切って計画します。</span></li>
+  </ul>
+</figure>
+
 ## 社内に持つ機能と外に残す機能
 
 外部に任せている仕事を、社内に持つ機能と外に残す機能に分けます。分け方の目安は、その仕事が会社の採用の質を左右するか、それとも量の変動に応じる作業か、です。

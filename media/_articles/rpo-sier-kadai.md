@@ -60,6 +60,16 @@ SIer業界で最も多い詰まりは「役割」です。「SE経験三年以�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜役割の課題：「SE」のままで対象が絞れない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「SE経験三年以上」</strong><span>「〇〇の案件で、要件定義から基本設計を担った経験」（年数は歓迎に）</span></li>
+    <li><strong>「上流から下流まで幅広く」</strong><span>「一つの案件を、設計から運用まで一人で担った経験」</span></li>
+    <li><strong>「〇〇言語の経験」</strong><span>「〇〇の規模のシステムで、〇〇の改修を自分で設計した経験」</span></li>
+    <li><strong>「コミュニケーション力」</strong><span>面接で確かめる項目に。「顧客と仕様で意見が分かれた件を合意まで持っていった場面」</span></li>
+  </ul>
+</figure>
+
 ## 役割の課題：「SE」のままで対象が絞れない
 
 | ずれている要件 | 直した要件 |

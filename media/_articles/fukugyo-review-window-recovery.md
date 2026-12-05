@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「確認待ちが続いて本業の予定と再作業が重なる」状態がいつから起きたかを調べます。最終正常時点以降の記録を「レビュー担当者と回答予定日」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>確認待ちが続いて本業の予定と再作業が重なる</span></li>
+    <li><strong>状況の照合</strong><span>レビュー担当者と回答予定日</span></li>
+    <li><strong>復旧した状態</strong><span>返信が遅れたときの納期調整先が分かる</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「返答の期限と次の作業の開始条件を合意する」を行い、処理結果を確認してから範囲を広げます。

@@ -30,6 +30,16 @@ related: ["fukugyo-hayaasa", "fukugyo-heijitsu-yoru", "fukugyo-shuumatsu", "fuku
 
 全体像の要点は、「自分の枠の翌日に、依頼側が動く」ことです。火曜の夜に作ったものが水曜に動き、木曜の夜に作ったものが金曜に動き、土曜に作ったものが月曜に動く。一週間に三周が回ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜平日夜の枠の中身</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>冒頭</strong><span>前回の枠以降の反応（候補者の返信、依頼側の判断の結果、担当からの連絡）を確認する。見るだけで、返さない ／ 十五分ほど</span></li>
+    <li><strong>前半</strong><span>返信が要るものに、返信の下書きを作る。依頼側の名前で送るものは、翌朝に送れる形で ／ 四十五分ほど</span></li>
+    <li><strong>後半</strong><span>翌週分の文面の仕上げ、送信リストの整理、予約送信の設定（あれば） ／ 四十五分ほど</span></li>
+    <li><strong>終盤</strong><span>判断が要る項目を一覧にする。依頼側に、翌朝に動くものと一覧を渡す。記録を一行残す ／ 十五分ほど</span></li>
+  </ul>
+</figure>
+
 ## 平日夜の枠の中身
 
 火曜と木曜の夜、二時間の枠の中身を、順番に整理します。

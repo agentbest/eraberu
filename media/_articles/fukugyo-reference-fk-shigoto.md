@@ -26,6 +26,16 @@ related: ["fukugyo-reference-fk-hajimekata", "fukugyo-reference-fk-fukugyo", "fu
 
 補いたい点は三つ程度に絞ります。多くすると聞き取りの時間が延び、推薦者の負担が増えます。絞った点ごとに、推薦者に「具体的な場面」を聞く質問を二つか三つ作り、会社と合意します。合意した質問の一覧の外は聞かない、というのが運用の前提になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜同意と依頼の流れをつくる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者への説明</strong><span>目的、聞く相手、聞く内容の範囲、記録の扱い、結果の使い方 ／ 断っても選考で不利に扱わないかを会社と確かめる</span></li>
+    <li><strong>同意の確認</strong><span>同意を書面や画面で残す方法 ／ 口頭だけで進めない</span></li>
+    <li><strong>推薦者の選び方</strong><span>候補者が挙げた人に限る。人数と関係（上司、同僚など） ／ 候補者が挙げていない人に連絡しない</span></li>
+    <li><strong>推薦者への依頼</strong><span>会社の名義、目的、所要時間、日程の候補、記録の扱い ／ 推薦者の連絡先は候補者から受け取る</span></li>
+  </ul>
+</figure>
+
 ## 同意と依頼の流れをつくる
 
 質問が決まったら、候補者への説明と同意、推薦者への依頼の流れを作ります。流れの中で決めることは、次のように整理できます。

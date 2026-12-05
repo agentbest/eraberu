@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「地域医療」「アットホーム」と書いて、店舗の実態を書かないときです。薬剤師は「実態を隠している」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「店舗の実態」「在宅と管理薬剤師の方針」「異動と残業と土日」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店舗の実態</strong><span>「〇〇駅から〇分。門前は〇〇科。薬剤師〇名、事務〇名。処方箋は一日〇〇枚程度の幅」</span></li>
+    <li><strong>在宅と管理薬剤師</strong><span>「在宅は月に〇件程度。管理薬剤師は〇か月後を目安に、手当と本社の支援あり」</span></li>
+    <li><strong>異動と残業と土日</strong><span>「異動は〇〇エリア内で、本人の希望を聞く。残業は月〇〇時間程度の幅。土曜は隔週、日曜は休み」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 薬剤師が件名で見るのは、「自分の店舗の経験を見ているか」「どこの店舗で、どの診療科か」の二つです。

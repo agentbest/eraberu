@@ -56,6 +56,14 @@ Greenのヘルプによれば、成功報酬は募集求人の「職種分類」
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用は「Greenの成功報酬」と「代行費」の二つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>成功報酬</strong><span>Green ／ 採用が決まったときに、募集求人の職種分類によって決まる金額</span></li>
+    <li><strong>代行費</strong><span>代行会社 ／ 月額、成果報酬、作業の時間など、代行会社の料金の形による</span></li>
+  </ul>
+</figure>
+
 ## 早期退職の返金と、請求の時期
 
 成功報酬には、早期退職時の返金の決まりがあります。Greenのヘルプによれば、採用された求職者が入社後30日以内に退職した場合は、成功報酬費用の50%を返金するとされています。ただし、入社予定日（就業開始日）を入社予定日までに報告した場合などに限られ、入社予定日を過ぎて報告した場合は、いかなる理由でも返還の対象外とされています。また、退職の日から7日以内に退職の連絡をした場合のみ適用されるとされています。

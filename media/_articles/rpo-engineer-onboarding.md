@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 これらはどれも、入社日を迎えてから対応しても遅れが出るものです。採用の段階で、内定を出す頃までに決めておくと、入社日から手を動かせる状態を作れます。受け入れの全体の進め方は[入社後の受け入れの進め方](/media/rpo-task-onboarding-susumekata/)でも整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決めること1：最初に任せる仕事と期間</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社直後</strong><span>開発環境を整え、小さな修正を一つリリースする ／ 権限、手順書、最初の修正の候補</span></li>
+    <li><strong>最初の期間</strong><span>既存機能の改修を、相談しながら一人で進められる ／ 改修の候補、レビューの担当</span></li>
+    <li><strong>慣れてきた頃</strong><span>機能の設計に関わり、仕様の相談に参加する ／ 設計に関わる機会、企画担当との場</span></li>
+    <li><strong>その後</strong><span>採用時に想定した仕事を主担当として任される ／ 任せる仕事の範囲と、評価の基準</span></li>
+  </ul>
+</figure>
+
 ## 決めること1：最初に任せる仕事と期間
 
 最初に任せる仕事は、本人の経験と、チームの状況の両方から決めます。経験のある技術で取り組める仕事から始めると、本人は早く成果を出せ、コードや業務の流れにも慣れていけます。

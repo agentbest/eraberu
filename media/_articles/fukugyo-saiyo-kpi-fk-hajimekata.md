@@ -22,6 +22,15 @@ related: ["fukugyo-saiyo-kpi-fk-fukugyo", "fukugyo-saiyo-kpi-fk-shigoto", "fukug
 
 組が書き出しにくい場合は、数字の取り方をそろえた経験や、記録の項目を決めた経験を書き出します。定義をそろえる地道な作業は、設計支援の中でも会社が自分ではやりきれない部分で、最初の1件の入口になりやすい仕事です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見本を作る：定義の一覧と定例の資料</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>定義の一覧</strong><span>工程ごとの指標、数える時点、記録する人、下がったら見直すこと ／ 自社の記録に当てはめられるか</span></li>
+    <li><strong>定例の資料</strong><span>前回の打ち手の確認、詰まっている工程の動き、次の打ち手 ／ 会議で判断が生まれる形か</span></li>
+    <li><strong>記録の読み込みの報告（あれば）</strong><span>数字の出し方の違いの一覧と、そろえ方の案 ／ 自社でも同じ違いがありそうか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：定義の一覧と定例の資料
 
 実績が無い段階では、見本を見せます。用意するのは、定義の一覧と、定例で使う資料の見本の二つです。下の表は、見本ごとに入れることと、会社が見本から確かめることを並べたものです。

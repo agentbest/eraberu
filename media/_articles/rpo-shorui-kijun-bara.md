@@ -22,6 +22,15 @@ related: ["rpo-blank-oubo", "rpo-fusaiyou-riyuu", "rpo-igyoushu-oubo", "rpo-insh
 
 この確認は、担当者を責めるためではありません。基準が言葉になっていない状態では、それぞれが自分の経験で判断するのは自然なことです。読み比べは、言葉にすべき部分を見つけるための作業です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：ずれが生まれる三つの場所</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を見るか</strong><span>担当者によって注目する欄が違う（経歴の年数、業界、転職回数など） ／ 確かめる項目を決める</span></li>
+    <li><strong>どこで線を引くか</strong><span>同じ項目を見ていても、合格とする水準が違う ／ 項目ごとに水準の例を決める</span></li>
+    <li><strong>迷ったときにどうするか</strong><span>判断が難しい書類を、通す人と見送る人がいる ／ 迷ったときの扱いを決める</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：ずれが生まれる三つの場所
 
 読み比べで出てきた理由を、次の三つに分けます。どこでずれているかによって、直す場所が違います。

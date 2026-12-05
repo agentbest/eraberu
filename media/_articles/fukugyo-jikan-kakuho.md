@@ -30,6 +30,15 @@ related: ["fukugyo-hayaasa", "fukugyo-heijitsu-yoru", "fukugyo-schedule", "fukug
 
 構造の要点は、「空いた時間は、本業と家庭の変動をそのまま受ける」ことです。副業の時間を最後に置くと、ほかの全部の変動が副業に集まります。副業の時間を先に確保して、変動はその外で吸収する形にしないと、続きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「空いた時間でやる」が消える構造</strong><span>空いた時間で副業をしようとすると、どう消えていくかを整理します。</span></li>
+    <li><strong>先に置くものと、あとに置くもの</strong><span>週の時間を、先に置くものとあとに置くものに分けます。</span></li>
+    <li><strong>週の枠を確保する手順</strong><span>副業の枠を確保する手順を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 先に置くものと、あとに置くもの
 
 週の時間を、先に置くものとあとに置くものに分けます。副業は最後ではなく、休息の次に置きます。

@@ -58,6 +58,16 @@ related: ["rpo-iyakuhin-kadai", "rpo-iyakuhin-rpo", "rpo-iyakuhin-boshuudan", "r
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの想定例に共通する条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書ける範囲</strong><span>公開してよい範囲、外部にだけ渡す範囲が決まっている ／ 機密を理由に、書ける範囲が決まっていない</span></li>
+    <li><strong>判断の線</strong><span>外部が分ける項目と、社内の専門家が見る項目が決まっている ／ 外部が独自に判断するか、すべてを社内に回す</span></li>
+    <li><strong>説明の鮮度</strong><span>働き方や体制が変わったら、原稿と説明を更新する ／ 以前の原稿や資料を使い続ける</span></li>
+    <li><strong>返す仕組み</strong><span>合う・合わないの理由や、候補者の反応を外部に返す ／ 結果だけを受け取り、理由を返さない</span></li>
+  </ul>
+</figure>
+
 ## 三つの想定例に共通する条件
 
 三つの想定例を並べると、機能するかどうかを分ける条件は、職種が違っても似ています。下の表は、共通する条件を整理したものです。

@@ -46,6 +46,15 @@ serviceConfirm_caster: "媒体の受託可否と権限、求人・候補確認�
 
 この構造だと、採用が決まらない期間は代行費だけが積み上がります。だから代行の契約には期間の区切りと、その期間に何を残すかを決めておく必要があります。残すものは、条件セット、使った文面とその結果、返信の実数、見送りの理由です。採用の成否だけを成果に置くと、決まらない期間に何も残りません。費用の分け方そのものの考え方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行費が唯一の固定費になる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体の初期費用</strong><span>発生しない（0円） ／ 変わらない</span></li>
+    <li><strong>採用決定手数料</strong><span>入社時のみ（理論年収×15%） ／ 採用人数に連動</span></li>
+    <li><strong>代行費</strong><span>契約期間中は毎月 ／ 稼働時間が増えれば増える</span></li>
+  </ul>
+</figure>
+
 ## 送信無制限の媒体で、何を約束させるか
 
 スカウト送信数に制限がなく、求めるターゲットに網羅的かつ継続的なアプローチが可能とされています。媒体側に量を縛る理由がないので、通数で約束すると提案はいくらでも大きく書けます。

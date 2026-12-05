@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 逆に、候補者にとって判断の材料になりにくいのは、どの企業でも言えることです。「成長できる環境」「風通しの良い職場」といった言葉は、根拠が添えられていなければ、他社のスカウトとの違いが見えません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜届きやすい訴求と、その根拠</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>画面の設計への関与</strong><span>画面の仕様をデザイナーと一緒に決める段階から入ってもらう ／ 仕様が決まるまでの流れ、誰が何を決めるか</span></li>
+    <li><strong>技術の選び方</strong><span>フレームワークや部品の選定をフロントエンドの担当が提案して決めている ／ 直近で見直した技術と、その理由</span></li>
+    <li><strong>品質への取り組み</strong><span>レビューやテストの仕組みをチームで整えている途中 ／ いま整えている仕組みと、残っている課題</span></li>
+    <li><strong>利用者との距離</strong><span>利用者の声や利用の状況を見ながら画面を直している ／ 利用者の声がどう届くか、改善の進め方</span></li>
+  </ul>
+</figure>
+
 ## 届きやすい訴求と、その根拠
 
 届きやすい訴求には、共通して根拠があります。訴求の言葉だけでなく、その言葉を裏づける事実を一緒に書くことで、候補者は自分に合うかを判断できます。

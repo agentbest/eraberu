@@ -42,6 +42,15 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事を「病院のどこで、どのように時間を使うか」で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>臨床の支援・営業</strong><span>手術室、検査室、医局 ／ 手術の立ち会い、医師への説明、院内の勉強会 ／ 立ち会いの頻度、呼び出しの有無、担当する病院の範囲</span></li>
+    <li><strong>フィールドサービス</strong><span>機器が置かれた部屋、検査室 ／ 定期点検、故障の修理、使い方の説明 ／ 担当地域の広さ、移動の手段、休日の対応</span></li>
+    <li><strong>開発・品質</strong><span>主に社内、ときどき病院 ／ 設計や試験、医療の現場での使われ方の確認 ／ 病院に行く頻度、社内での仕事の進め方</span></li>
+  </ul>
+</figure>
+
 ## 仕事を「病院のどこで、どのように時間を使うか」で書く
 
 医療機器の仕事では、職種によって、病院にいる時間も、病院の中で過ごす場所も大きく違います。この違いを書くと、候補者は自分の働く姿を想像しやすくなります。

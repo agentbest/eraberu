@@ -37,6 +37,16 @@ related: ["rpo-kaigai-eigyo-agent", "rpo-kaigai-eigyo-boshuudan", "rpo-kaigai-ei
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜語学の要件を、場面ごとに必須と歓迎に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>取引先とのメールでの連絡</strong><span>読み書き、定型の表現 ／ 入社直後から担うなら必須</span></li>
+    <li><strong>オンラインでの定例の打ち合わせ</strong><span>聞き取りと、状況の説明 ／ 先輩の同席期間を設けられるなら歓迎</span></li>
+    <li><strong>価格や契約条件の交渉</strong><span>相手の意図をくみ取り、条件を詰める力 ／ 担当開始の時期を遅らせられるなら歓迎</span></li>
+    <li><strong>展示会での新規の提案</strong><span>初対面の相手に商材を説明する力 ／ 開拓が主な仕事なら必須</span></li>
+  </ul>
+</figure>
+
 ## 語学の要件を、場面ごとに必須と歓迎に分ける
 
 語学の要件は、使う場面ごとに必要な力を書き出し、それぞれを必須か歓迎かに分けます。場面によって必要な力が違うため、ひとまとめに「ビジネスレベル」とするより、要件がはっきりします。

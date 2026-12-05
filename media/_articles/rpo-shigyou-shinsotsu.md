@@ -22,6 +22,15 @@ related: ["rpo-shigyou-boshuudan", "rpo-shigyou-jirei", "rpo-shigyou-kadai", "rp
 
 準備が整っていない状態で新卒を迎えると、新人は放っておかれたと感じ、早く辞めてしまうことがあります。新卒の採用は、募集を始める前の準備が結果を大きく左右します。入社後の定着まで見据えた考え方は[新卒の定着](/media/rpo-shinsotsu-teichaku/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新卒を迎える前に、育てる準備を確かめる</strong><span>士業事務所の多くは少人数で運営されており、新卒を迎えるのは初めてという事務所も少なくありません。</span></li>
+    <li><strong>資格を目指す学生と、目指さない学生で伝える中心を分ける</strong><span>士業事務所に関心を持つ学生には、資格の取得を目指している学生と、資格は目指していないが事務所の仕事に関心を持つ学生がいます。</span></li>
+    <li><strong>事務所の一日を、顧客とのやり取りの場面で見せる</strong><span>学生は、士業の仕事を「書類を作る仕事」「机に向かって計算する仕事」と想像していることが多くあります。</span></li>
+  </ul>
+</figure>
+
 ## 資格を目指す学生と、目指さない学生で伝える中心を分ける
 
 士業事務所に関心を持つ学生には、資格の取得を目指している学生と、資格は目指していないが事務所の仕事に関心を持つ学生がいます。気にする点が違うため、伝える中心を分けます。

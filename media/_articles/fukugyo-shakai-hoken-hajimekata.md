@@ -25,6 +25,14 @@ related: ["fukugyo-shakai-hoken-fukugyo", "fukugyo-shakai-hoken-shigoto", "fukug
 
 この記事は、一つ目の道について書きます。資格を取る道については[社会保険労務士が副業でできること](/media/fukugyo-sharoushi-fukugyo/)と[資格は単価に影響するか](/media/fukugyo-shikaku/)にまとめています。どちらを選ぶ場合も、本業の会社の副業の決まりを先に確かめてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決める：二つの道のどちらで始めるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格なしで仕組みづくり</strong><span>場面の一覧、期日の管理、情報を集める流れ、受け渡しの型、担当者の育成 ／ 経験の棚卸し、見本、受けない範囲の線</span></li>
+    <li><strong>資格を取って届出の実務</strong><span>届出の作成と提出の代行、相談への対応など ／ 資格の取得と登録、事務所の形の検討</span></li>
+  </ul>
+</figure>
+
 ## 名乗り方と受けない範囲を書き出す
 
 一つ目の道を選んだら、自分の仕事を何と名乗るかを決めます。「社会保険の手続きの仕組みづくり」「労務の情報の流れの整備」のように、届出そのものではなく仕組みを担うことが伝わる言葉を選びます。「手続きの代行」「手続きのサポート」のように、届出まで任せられると受け取られやすい言葉は避けます。

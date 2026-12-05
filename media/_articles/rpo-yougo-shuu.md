@@ -37,6 +37,15 @@ serviceConfirm_helpyou: "作業の具体例と件数、手順・権限、例外�
 
 **スカウト代行**。ダイレクトリクルーティングの運用を代行するもの。**採用代行の一部として扱われることも、独立したサービスとして扱われることもあります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>サービスの種類</strong><span>採用業務の一部または全部を外部に委託する仕組み。</span></li>
+    <li><strong>業務の名前</strong><span>媒体への掲載、スカウト、紹介会社への依頼、リファラル。</span></li>
+    <li><strong>指標の名前</strong><span>書類の通過率、面談の設定率、内定の承諾率。</span></li>
+  </ul>
+</figure>
+
 ## 業務の名前
 
 **母集団形成**。候補者を集める工程の総称。媒体への掲載、スカウト、紹介会社への依頼、リファラル。**「母集団形成」と言われたら、どの経路を指すか確認してください**。

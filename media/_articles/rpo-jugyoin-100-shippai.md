@@ -42,6 +42,16 @@ serviceCheckedAt: "2026-11-16"
 
 この記事では、確認負担、面接の待ち、評価方法、手順の負担、費用の五つを点検します。100名なら初めての専任人事が一人いる、年間十数名を採用する、とは前提にしません。[任せる業務と順番](/media/rpo-jugyoin-100-rpo/)や[社内外の採用体制](/media/rpo-jugyoin-100-taisei/)も合わせて確認してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜確認負担が増えたときは、質問と未処理を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>質問と社内回答</strong><span>必要な照会、重複質問、回答未反映 ／ 回答範囲、参照資料、実行担当</span></li>
+    <li><strong>未処理の仕事</strong><span>未着手、情報不足、評価・承認待ち ／ 能力、稼働、権限と確認先</span></li>
+    <li><strong>期限のある連絡</strong><span>定例待ち、不在、連絡経路の不備 ／ 急ぎの照会先、代替、回答予定</span></li>
+    <li><strong>作り直し</strong><span>指示変更、根拠不足、合意との差 ／ 変更承認、成果物、修正範囲</span></li>
+  </ul>
+</figure>
+
 ## 確認負担が増えたときは、質問と未処理を分ける
 
 代行へ任せた後も社内の仕事が減らない場合は、どの質問が、何の情報や承認を求めているかを整理します。社内担当者に情報がない、権限がない、時間が足りないという場合と、支援側が手順を理解していない、回答を反映していない場合を分けます。

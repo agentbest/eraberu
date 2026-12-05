@@ -24,6 +24,15 @@ related: ["scout-kagaku-kenkyu-bunmen", "scout-kagaku-kenkyu-henshin-go", "scout
 
 三つ目は勤務地の許容です。化学系の研究所は工場の敷地や郊外にあることが多く、転居を前提にするかどうかで、検索の対象が大きく変わります。転居を前提にしない場合は、研究所に通える地域に住む人だけが対象になり、分野を広げないと対象が足りなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検索の前に決める三つのこと</strong><span>検索条件を組む前に、三つのことを研究所と決めておきます。</span></li>
+    <li><strong>第一層：中心の分野と手法で探す</strong><span>最初の層では、分野の中心と手法の言葉で検索します。</span></li>
+    <li><strong>第二層：隣の分野へ広げる</strong><span>第一層の対象が尽きたら、隣の分野へ広げます。</span></li>
+  </ul>
+</figure>
+
 ## 第一層：中心の分野と手法で探す
 
 最初の層では、分野の中心と手法の言葉で検索します。化学系の研究者の経歴には、分野名よりも手法や装置、扱った物質の系統が書かれていることが多いため、分野名だけでなく手法の言葉を組み合わせます。

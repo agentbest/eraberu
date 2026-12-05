@@ -47,6 +47,15 @@ serviceConfirm_helpyou: "対象CMSへの対応、原稿・入力・公開の分�
 
 八つのうち、一と二の決定、三の順番の決定、五の承認、八は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決める」と「回す」を分ける</strong><span>採用サイトの運用を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「求人ページの作成と更新」に「募集終了の差し替え」が入っていることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、終わった募集が残っている、古い社員の話が載っているなど、更新が止まっているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

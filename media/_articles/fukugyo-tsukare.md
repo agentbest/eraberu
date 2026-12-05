@@ -26,6 +26,15 @@ related: ["fukugyo-yasumi", "fukugyo-burnout", "fukugyo-choki", "fukugyo-fukusuu
 
 見分け方の要点は、「休みの日に寝て楽になるか」を最初に見ることです。寝て楽になれば体の疲れで、睡眠と休みで戻ります。寝ても戻らないが、別のことをすると戻るなら頭の疲れで、副業に触れない時間が要ります。寝ても別のことをしても戻らないなら気持ちの疲れで、成果の見え方と相談が要ります。種類を見分ければ、戻し方が決まります。気持ちの疲れが続く場合は[燃え尽きを防ぐ](/media/fukugyo-burnout/)に書いた段階を確認してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜疲れの三種類の見分け方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>体の疲れ</strong><span>眠い、体が重い、朝起きられない、集中が続かない ／ 睡眠時間を戻すと、数日で戻る。休みの日に寝ると楽になる</span></li>
+    <li><strong>頭の疲れ</strong><span>考えがまとまらない、文章が書けない、判断が遅い、同じことを何度も考える ／ 副業のことを考えない時間を取ると戻る。寝ても戻らないが、別のことをすると戻る</span></li>
+    <li><strong>気持ちの疲れ</strong><span>副業の連絡を開くのが重い、意味が見えない、依頼側に会いたくない、「どうせ」と思う ／ 寝ても、別のことをしても戻らない。成果が見えるか、誰かに話すと少し軽くなる</span></li>
+  </ul>
+</figure>
+
 ## 種類ごとの原因と戻し方
 
 三種類の疲れは、原因も戻し方も違います。

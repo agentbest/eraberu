@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 隠すか、書くかの二択なら、書くほうが結果は良くなります。書き方で、返信の減り方を抑えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>転勤ありで起きること</strong><span>転勤がある求人をスカウトで送ると、次のことが起きます。</span></li>
+    <li><strong>文面で示す転勤の中身</strong><span>「転勤あり」ではなく、中身を書きます。</span></li>
+    <li><strong>転勤を受け入れる候補者の層</strong><span>転勤を受け入れられる、あるいは歓迎する候補者はいます。</span></li>
+  </ul>
+</figure>
+
 ## 文面で示す転勤の中身
 
 「転勤あり」ではなく、中身を書きます。

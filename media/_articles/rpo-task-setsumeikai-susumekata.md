@@ -60,6 +60,16 @@ serviceProfile: "operations"
 
 申込の受付とリマインドは、型をつくっておきます。申込を受けたら参加の案内を送り、前日にリマインドを送り、当日の開始前にもう一度案内を送る、という流れです。オンラインの場合は、参加の方法と接続の確認の仕方を案内に入れます。欠席の連絡を受けたら、次の日程を案内します。案内の文面を型にしておけば、担当が変わっても同じ流れで送れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順五：当日の役割分担と進行表をつくる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>司会</strong><span>進行と時間の管理、登壇する人の紹介 ／ 共通</span></li>
+    <li><strong>受付・配信</strong><span>参加者の受付、会場の案内、配信の操作と入室の管理 ／ オンラインでは配信の操作が中心</span></li>
+    <li><strong>説明・登壇</strong><span>会社と仕事の説明、質疑への回答 ／ 共通</span></li>
+    <li><strong>質疑の補助</strong><span>質問の受付と振り分け、回答の記録 ／ オンラインではチャットの確認が中心</span></li>
+  </ul>
+</figure>
+
 ## 手順五：当日の役割分担と進行表をつくる
 
 当日は、役割を分けて進行表をつくります。役割が決まっていないと、司会をしながら受付をし、配信の不具合にも対応する、という状態になり、どれかが抜けます。

@@ -29,6 +29,15 @@ related: ["fukugyo-hasshin-hindo", "fukugyo-hasshin-neta", "fukugyo-hasshin-ngli
 
 違いの要点は、「仮名は後から実名にできるが、実名は後から仮名に戻せない」ことです。迷っているなら仮名から始め、本業に伝えた後や、独立の見込みが出た後に、実名に切り替える順番が安全です。仮名で書ける内容は実名と変わらず、依頼側と候補者の情報を書かないという線は同じです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決めるための三つの判断軸</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本業に副業を伝えているか</strong><span>伝えていて、発信も含めて問題ないと確認している ／ 伝えていない。または、発信については確認していない</span></li>
+    <li><strong>依頼側と契約する名前</strong><span>本名で契約し、公開する名前も本名 ／ 契約は本名だが、公開する名前を分けたい</span></li>
+    <li><strong>発信の内容</strong><span>判断の仕方、型の話に絞れる。案件や依頼側の話を書かない自信がある ／ 案件で起きたことを書きたくなりそう。線を守れるか分からない</span></li>
+  </ul>
+</figure>
+
 ## 決めるための三つの判断軸
 
 三つの軸に自分の状況を当てはめると、実名か仮名かは決まります。

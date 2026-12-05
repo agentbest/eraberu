@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「合意した時期より早く連絡してしまう」状態がいつから起きたかを調べます。最終正常時点以降の記録を「候補者が示した時期と希望する連絡手段」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>合意した時期より早く連絡してしまう</span></li>
+    <li><strong>状況の照合</strong><span>候補者が示した時期と希望する連絡手段</span></li>
+    <li><strong>復旧した状態</strong><span>再連絡日と確認済みの条件を同時に見られる</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「再連絡の可否を確かめて担当者の予定に登録する」を行い、処理結果を確認してから範囲を広げます。

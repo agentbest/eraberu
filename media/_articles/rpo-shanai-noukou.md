@@ -44,6 +44,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **このうち、二番目と三番目が残りにくい**。形のあるものは受け取れば残りますが、判断と経験は書いてもらわないと消えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何がノウハウにあたるか</strong><span>「ノウハウ」は曖昧な言葉なので、残すものを具体的に並べます。</span></li>
+    <li><strong>契約に入れる四つ</strong><span>作られた原稿、文面、条件、テンプレートの権利が自社に帰属すること。</span></li>
+    <li><strong>運用で言語化する</strong><span>契約に書いても、日々の運用で記録されなければ残りません。</span></li>
+  </ul>
+</figure>
+
 ## 契約に入れる四つ
 
 **一.成果物の帰属**。作られた原稿、文面、条件、テンプレートの権利が自社に帰属すること。書いていないと、契約終了後に使えないことがあります。権利の考え方は[代行が作ったマニュアルの権利は誰のものか](/media/rpo-manual-kizoku/)にまとめています。

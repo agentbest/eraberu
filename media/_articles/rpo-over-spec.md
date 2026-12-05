@@ -22,6 +22,16 @@ related: ["rpo-igyoushu-oubo", "rpo-souteigai", "rpo-toshishita-joushi", "rpo-an
 
 心配の中身を書き出すと、確かめるべきことが見えてきます。心配のままにして見送るのではなく、確かめてから判断することが大切です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：心配と確かめること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事が物足りなくて辞める</strong><span>なぜこの募集に応募したか、仕事に何を求めているか ／ 応募の理由と、次の仕事に求めることを聞く</span></li>
+    <li><strong>周りとの関係が難しくなる</strong><span>立場の違いをどう受け止めているか ／ 上司が年下や経験の浅い人になることへの考えを聞く</span></li>
+    <li><strong>給与の希望が合わない</strong><span>給与の希望と、その理由 ／ 選考の早い段階で希望と募集の条件をすり合わせる</span></li>
+    <li><strong>別のことを求めている</strong><span>本人の長い目で見たキャリアの考え ／ 数年後にどうなっていたいかを聞く</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：心配と確かめること
 
 求める水準を超える応募者についての心配を、次のように分けて確かめます。

@@ -51,6 +51,16 @@ related: ["rpo-rigaku-ryouhoushi-agent", "rpo-rigaku-ryouhoushi-casual", "rpo-ri
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜歓迎条件と、入職後に補う項目を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>他の病期の経験</strong><span>病期をまたいだ関わりができる ／ 異動や兼務で経験してもらう</span></li>
+    <li><strong>多職種との会議の経験</strong><span>会議で意見を出せる ／ 先輩の会議に同席して覚える</span></li>
+    <li><strong>電子カルテや記録の仕組み</strong><span>記録の時間を短くできる ／ 入職時の研修で覚える</span></li>
+    <li><strong>地域の事業所との連携</strong><span>退院後の調整に関われる ／ 担当者と一緒に動いて覚える</span></li>
+  </ul>
+</figure>
+
 ## 歓迎条件と、入職後に補う項目を分ける
 
 必須から外した項目は、歓迎条件と、入職後に補う項目に分けます。歓迎条件は「あれば選考で評価する」もの、入職後に補う項目は「無くても採用し、職場で身につけてもらう」ものです。この二つを分けておくと、面接で何を評価し、入職後に何を教えるかが決まります。

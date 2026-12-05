@@ -22,6 +22,15 @@ related: ["rpo-startup-seed-taisei", "rpo-startup-seed-hiyou", "rpo-startup-seed
 
 作業とは、候補者を探す、日程を調整する、連絡を送る、といった手を動かす部分です。シード期は、この作業を外に残したまま、持ち物だけを先に自社に戻す、という進め方ができます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>シード期の内製化で、何を自社に戻すのか</strong><span>採用の内製化というと、採用の作業をすべて社員が担う状態を想像しがちです。</span></li>
+    <li><strong>戻す順番一：判断基準を言葉にして持つ</strong><span>最初に自社に戻すのは、判断基準です。</span></li>
+    <li><strong>戻す順番二：候補者の記録を自社の置き場に集める</strong><span>紹介会社や外部の担当者が候補者の情報を管理していると、契約が終わったときに、誰と会い、どこまで話が進み、なぜ見送ったかが分からなくなります。</span></li>
+  </ul>
+</figure>
+
 ## 戻す順番一：判断基準を言葉にして持つ
 
 最初に自社に戻すのは、判断基準です。シード期の採用は、紹介会社や外部の担当者に「こういう人がほしい」と口頭で伝えて進めていることが多く、何を見て合否を決めたかが社内に残っていないことがあります。

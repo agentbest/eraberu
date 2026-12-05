@@ -41,6 +41,15 @@ serviceConfirm_neo: "紹介会社の数、推薦の整理・結果連絡・日�
 
 紹介会社は、契約すれば推薦が来る、という単純なものではありません。自社を理解した会社が、合う候補者を推薦してくるものです。十社に薄く理解されるより、三社に深く理解されるほうが、推薦の質は上がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社が多すぎる会社で起きていること</strong><span>紹介会社が多すぎる会社では、次のことが起きています。</span></li>
+    <li><strong>棚卸しの手順</strong><span>契約している紹介会社を、全部書き出す。</span></li>
+    <li><strong>絞る基準</strong><span>棚卸しの表を見て、残す会社と絞る会社を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 棚卸しの手順
 
 絞る前に、何があるかを把握します。

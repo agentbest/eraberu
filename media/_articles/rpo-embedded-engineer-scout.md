@@ -22,6 +22,15 @@ related: ["rpo-embedded-engineer-boshuudan", "rpo-embedded-engineer-rpo", "rpo-e
 
 三つ目は、実機と開発の環境です。試作の機器や測定の道具が十分にあるか、確かめる環境が整っているかは、仕事のしやすさに直結します。四つ目は、働き方です。出社の頻度、在宅で行える工程の範囲、残業の傾向などを気にする人も少なくありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>組み込みエンジニアが転職で気にすること</strong><span>訴求を選ぶ前に、組み込みエンジニアが転職のときに何を気にするかを整理します。</span></li>
+    <li><strong>刺さる訴求と、外す訴求</strong><span>候補者が気にする点ごとに、響きやすい書き方と、外しやすい書き方を並べます。</span></li>
+    <li><strong>守秘を守りながら具体的に書く</strong><span>組み込みの文面で難しいのが、開発中の製品の情報を伏せながら、仕事の中身を具体的に伝えることです。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と、外す訴求
 
 候補者が気にする点ごとに、響きやすい書き方と、外しやすい書き方を並べます。

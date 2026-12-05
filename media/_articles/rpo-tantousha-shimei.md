@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **だから、氏名で指名する形は通りにくい**。ただ、発注側が本当に知りたいのは氏名ではなく、その人が何をやってきたかです。ここに手はあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>指名が難しい構造的な理由</strong><span>誰を業務に充てるかは、受託者側が自らの裁量で決めるという建て付けになっています。</span></li>
+    <li><strong>指名の代わりに使える三つの手</strong><span>氏名を約束させるのではなく、担当者が満たすべき条件を書きます。</span></li>
+    <li><strong>経歴で何を見るか</strong><span>経歴を出してもらったとき、見るところは決まっています。</span></li>
+  </ul>
+</figure>
+
 ## 指名の代わりに使える三つの手
 
 **一.条件で書く**。氏名を約束させるのではなく、担当者が満たすべき条件を書きます。

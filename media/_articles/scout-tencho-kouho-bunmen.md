@@ -26,6 +26,15 @@ related: ["scout-tencho-kouho-henshin-go", "scout-tencho-kouho-kensaku", "scout-
 
 どの組み合わせでも避けたいのは、「幹部候補」「急募」「好待遇」のような、どの会社でも使える言葉だけで件名を作ることです。こうした言葉を使う場合でも、経歴か役割のどちらかを一緒に入れると、自分宛てだと伝わりやすくなります。件名全般の考え方は[スカウトの件名](/media/scout-kenmei/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名は三つの要素から二つを選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経歴＋役割</strong><span>副店長でのシフト作成のご経験を、店長候補として ／ 同業態で副店長・店長代理の人</span></li>
+    <li><strong>役割＋条件</strong><span>〇〇業態の店長候補｜配属は通える範囲の店舗から ／ 異動を気にしそうな人</span></li>
+    <li><strong>経歴＋条件</strong><span>接客リーダーのご経験を活かして｜店長までの道筋をご説明します ／ 異業種の接客経験者</span></li>
+  </ul>
+</figure>
+
 ## 本文の型と差し替える箇所
 
 本文は、毎回ゼロから書くのではなく、型を決めて、相手ごとに差し替える箇所をはっきりさせておくと、質をそろえやすくなります。次の例は、副店長の経験がある人に送る場合の型です。【】の中が差し替える箇所です。

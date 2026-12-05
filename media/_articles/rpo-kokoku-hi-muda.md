@@ -42,6 +42,16 @@ serviceConfirm_caster: "対象媒体・管理環境、受付と返信の範囲�
 
 構造の大半は、「経路ごとに費用と結果を並べていない」ことです。並べれば、感覚は判断に変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜無駄の正体の分け方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、応募が来ない経路</strong><span>費用を払っているが、応募がほぼ無い ／ 経路の見直し（止める）、または求人票の見直し</span></li>
+    <li><strong>二、応募は来るが、面接に進まない経路</strong><span>応募は多いが、要件に合わない人ばかり。対応の手間だけかかる ／ 求人票の要件の書き方、経路の利用者の層の確認、止めるか絞るか</span></li>
+    <li><strong>三、面接に進むが、内定に至らない</strong><span>経路の問題ではなく、面接や条件の問題 ／ 面接の観点、条件、速さ。経路は続ける</span></li>
+    <li><strong>四、採れているが、費用が高い</strong><span>一人採るのにかかった費用が、他の経路より極端に高い ／ 費用の交渉、他の経路への集中、費用の形の見直し</span></li>
+  </ul>
+</figure>
+
 ## 無駄の正体の分け方
 
 「無駄」を、四つに分けます。分けると、直す先が変わります。

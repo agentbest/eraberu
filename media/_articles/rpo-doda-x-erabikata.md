@@ -74,6 +74,15 @@ doda Xの運用代行会社選びで多い思い込みは、**ハイクラス採
 
 同じ料金でも、結果が分かれるのは、doda Xの仕組みに合わせて運用を組み立てられる担当者かどうかです。会社の実績より、担当する人がdoda Xをどう運用するかを聞いてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ヘッドハンター経由との分担を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社の言葉で魅力を伝えられる</strong><span>自社のスカウト（代行を含む）</span></li>
+    <li><strong>秘匿性が高く、公にしにくい</strong><span>ヘッドハンター経由</span></li>
+    <li><strong>条件の交渉が複雑</strong><span>ヘッドハンター経由</span></li>
+  </ul>
+</figure>
+
 ## ヘッドハンター経由との分担を決める
 
 doda Xのヘルプによれば、doda Xでは「ヘッドハンティングサービス」と「企業スカウトサービス」を提供しているとされています。代行会社を選ぶ前に、どのポジションを自社のスカウト（代行を含む）で採り、どのポジションをヘッドハンターに任せるかを決めておくと、代行会社に頼む範囲がはっきりします。

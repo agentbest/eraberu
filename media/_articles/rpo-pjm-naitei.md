@@ -24,6 +24,16 @@ related: ["rpo-pjm-agent", "rpo-pjm-casual", "rpo-pjm-hiyou", "rpo-pjm-kyujin"]
 
 三つ目は、権限の実態への不安です。面接で「裁量があります」と聞いていても、具体的にどこまで決められるのかが分からないまま内定が出ると、入社後に思っていた役割と違うのではないかという不安が残ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の段階ごとに確かめておくこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次面接</strong><span>現職のプロジェクトの状況と、区切りの見通し ／ 自社のプロジェクトの型と規模、最初に担当する予定のプロジェクト</span></li>
+    <li><strong>二次面接</strong><span>並行している他社の型と、比べている点 ／ 権限の範囲（計画・体制・予算・優先順位を誰が決めるか）</span></li>
+    <li><strong>最終面接</strong><span>残っている不安と、入社を決めるために必要な情報 ／ 関係者の顔ぶれと、入社後の最初の数か月の流れ</span></li>
+    <li><strong>内定の前後</strong><span>入社時期の希望と、現職での引き継ぎの段取り ／ 条件と役割を書面で、入社時期の調整の余地</span></li>
+  </ul>
+</figure>
+
 ## 選考の段階ごとに確かめておくこと
 
 三つの迷いは、内定の後に聞いても遅いことが多く、選考の途中で確かめておく必要があります。段階ごとに、何を確かめ、何を渡すかを決めておきます。

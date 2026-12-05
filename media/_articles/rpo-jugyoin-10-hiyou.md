@@ -36,6 +36,15 @@ sources:
   <a href="/compare/">採用代行・RPOを比較する</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>この段階で採用に割ける時間</strong><span>従業員10名以下の会社では、採用を担うのは社長か、創業メンバーの誰かです。</span></li>
+    <li><strong>次に採る人数から上限を置く</strong><span>従業員10名以下の会社の採用費の上限は、次の手順で出せます。</span></li>
+    <li><strong>10人の区切りまでに整える決まり</strong><span>従業員10名以下の会社が採用を進めると、10人の区切りが近づきます。</span></li>
+  </ul>
+</figure>
+
 ## 次に採る人数から上限を置く
 
 従業員10名以下の会社の採用費の上限は、次の手順で出せます。

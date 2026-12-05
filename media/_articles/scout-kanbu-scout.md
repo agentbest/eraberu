@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらの特徴に合わせて、アプローチの全部を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>幹部クラスの候補者の特徴</strong><span>幹部・役員クラスの候補者は、通常の候補者と、次の点で違います。</span></li>
+    <li><strong>経営者が直接声をかける</strong><span>幹部クラスへの最初の声かけは、代行の担当者ではなく、経営者本人が行います。</span></li>
+    <li><strong>経営の課題から入る文面</strong><span>幹部クラスへの文面は、役割の説明ではなく、経営の課題から入ります。</span></li>
+  </ul>
+</figure>
+
 ## 経営者が直接声をかける
 
 幹部クラスへの最初の声かけは、代行の担当者ではなく、経営者本人が行います。

@@ -41,6 +41,16 @@ CADオペレーターからの返信は、いくつかの種類に分かれま�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の種類ごとに返し方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>話を聞いてみたい</strong><span>面談で話す内容、出る人、長さ、日程の候補 ／ 面談の日程を決める</span></li>
+    <li><strong>図面やソフトの質問付き</strong><span>質問への短い答えと、詳しくは面談で話すこと ／ 面談の日程を決める</span></li>
+    <li><strong>条件の確認</strong><span>答えられる範囲の答えと、確認に時間がかかる点 ／ 答えを返した後に面談を案内する</span></li>
+    <li><strong>時期を置きたい</strong><span>了解したことと、改めて連絡してよい時期の確認 ／ 決めた時期に連絡する</span></li>
+  </ul>
+</figure>
+
 ## 面談の前に、仕事の中身が分かる情報を渡す
 
 面談の日程が決まったら、面談の前に仕事の中身が分かる情報を候補者に渡します。会社の紹介資料より、扱う図面の種類、使うソフト、指示の受け方、一日の流れを短くまとめたものが役に立ちます。候補者は面談の前に読んで、聞きたいことを考えておけます。

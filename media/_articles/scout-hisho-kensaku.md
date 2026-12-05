@@ -36,6 +36,15 @@ serviceProfile: "scout"
 
 言葉ごとに出てきた候補者の数と返信の状況を記録しておくと、自社の秘書の仕事に合う人を見つけやすい言葉が分かってきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜層を分けて送る順を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>秘書の経験者</strong><span>職種の欄が秘書、または経歴に秘書の業務がある ／ 最初に送る。役員との働き方を厚く書く</span></li>
+    <li><strong>予定と資料を管理してきた人</strong><span>営業アシスタント、部署の庶務など ／ 次に送る。前職との接点と教わる体制を書く</span></li>
+    <li><strong>要人の対応をしてきた人</strong><span>ホテルのフロント、受付など ／ 来客の対応が多い秘書の場合に送る</span></li>
+  </ul>
+</figure>
+
 ## 層を分けて送る順を決める
 
 候補者を広げたら、層に分けて送る順を決めます。層ごとに文面も変えるため、条件を別々に保存しておきます。

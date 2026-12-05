@@ -41,6 +41,16 @@ serviceCheckedAt: "2026-11-15"
 
 複数店舗では、共通の書式と店舗別の差分を分けて管理できます。「全店で募集」と伝える場合も、候補者が勤務地と条件を確かめられるようにします。店舗別の文面に分けることだけで応募や返信が増えるとは判断しません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜対象は、確認できる経験と希望から選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当した作業と経験</strong><span>今回の仕事と関係する記載を示し、詳しく聞きたい点を伝える</span></li>
+    <li><strong>店舗管理や育成の経験</strong><span>管理範囲や役割を確認し、今回任せる業務との違いを示す</span></li>
+    <li><strong>勤務地・時間等の希望</strong><span>記載があれば今回の条件と照合し、不明なら本人に確認する</span></li>
+    <li><strong>未経験の作業</strong><span>必要な技能と教育内容を説明し、確認する方法を決める</span></li>
+  </ul>
+</figure>
+
 ## 対象は、確認できる経験と希望から選ぶ
 
 媒体で利用できる検索項目と規約、今回の販売職・雇用形態への対応を確認します。外部担当者に運用を頼む場合は、利用可否と権限も照合します。検索条件として使える項目でも、職務に必要な基準かを確認してから使います。

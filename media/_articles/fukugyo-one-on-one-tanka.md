@@ -37,6 +37,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作業の時間から単価を組み立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>準備</strong><span>前回の記録を読み返し、話すことを考える ／ 面談の相手の数で変わる</span></li>
+    <li><strong>面談</strong><span>社員と一対一で話す ／ 面談の長さと回数で決まる</span></li>
+    <li><strong>記録</strong><span>話した内容と、次に話すことを残す ／ 記録の詳しさで変わる</span></li>
+    <li><strong>会社への報告</strong><span>決めた範囲で、全体の傾向や会社への提案をまとめる ／ 報告の頻度と形で変わる</span></li>
+  </ul>
+</figure>
+
 ## 1回・月額・期間のどれで受けるか
 
 1on1・メンタリングの料金の形は、主に次の三つです。

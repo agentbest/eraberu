@@ -20,6 +20,16 @@ related: ["fukugyo-iryou-jinji-fukugyo", "fukugyo-iryou-jinji-hajimekata", "fuku
 
 提案を書く前に、依頼主の話からずれの場所を一つに絞ります。管理者は「人が来ない」と言うことが多いのですが、話を聞くと、見学までは来るのに決まらない、決まっても早く辞める、という場合も少なくありません。最近辞めた人や辞退した人が何を理由にしていたかを、個人が特定されない範囲で聞くと、ずれの場所の見当がつきます。聞き取りの型は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を、提案に書ける型と書かない情報に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>夜勤や休みの取り方を説明してきた</strong><span>働き方の条件を、入職前に具体的に伝える資料の作り方 ／ 本業の勤務の組み方、人員の配置</span></li>
+    <li><strong>見学を受け入れてきた</strong><span>見学で誰が何を見せ、何を説明するかを決める手順 ／ 本業の施設の内部の事情</span></li>
+    <li><strong>応募にすぐ連絡してきた</strong><span>管理者が現場にいても連絡が止まらない流れ ／ 本業の応募の数、応募者の情報</span></li>
+    <li><strong>入職後の不安を現場と相談してきた</strong><span>入職後の時期ごとに、誰が声をかけるかを決める型 ／ 本業の離職の状況、個人の事情</span></li>
+  </ul>
+</figure>
+
 ## 経験を、提案に書ける型と書かない情報に分ける
 
 ずれの場所が見えたら、自分の経験から使えるものを選び、提案に書ける型と、本業の法人に属する情報に分けます。

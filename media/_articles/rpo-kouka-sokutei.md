@@ -42,6 +42,15 @@ serviceConfirm_bsearch: "対象媒体、原稿・配信の変更記録、広告�
 
 構造の大半は、「同時に変える」と「記録が無い」の二つです。この二つを直せば、測れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>効果が測れない構造</strong><span>施策の効果が測れないのは、次の構造で起きます。</span></li>
+    <li><strong>測る前に決めること</strong><span> 「今月は、求人票の一行目を変える」。</span></li>
+    <li><strong>「一つ変えて一つ見る」の型</strong><span>型の要点は、「三、他は変えない」です。</span></li>
+  </ul>
+</figure>
+
 ## 測る前に決めること
 
 測る前に、三つを決めます。

@@ -58,6 +58,16 @@ related: ["rpo-soumu-naitei", "rpo-soumu-agent", "rpo-soumu-hiyou", "rpo-soumu-k
 
 三つ目の一週間の仕事の流れは、総務の面談の中心になる部分です。「月曜は週末の問い合わせの処理と来客の準備、月末は備品の発注と請求書の確認」のように、実際の予定に沿って話すと、候補者は自分の今の仕事と比べやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出やすい質問と答え方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>前任者はなぜ辞めたのか</strong><span>個人の事情は伏せ、業務の上で起きていたことと、それを踏まえて変えていることを話す</span></li>
+    <li><strong>一人で抱えることにならないか</strong><span>体制、相談先、休みのときの代わりを具体的に話す</span></li>
+    <li><strong>総務から提案や改善はできるか</strong><span>最近の改善の例を一つ挙げ、誰がどう決めたかを話す</span></li>
+    <li><strong>急な対応はどのくらいあるか</strong><span>頻度の感覚と、時間外になる場合の扱いを話す</span></li>
+  </ul>
+</figure>
+
 ## 出やすい質問と答え方
 
 総務の候補者から出やすい質問と、答えるときの考え方を表にまとめます。

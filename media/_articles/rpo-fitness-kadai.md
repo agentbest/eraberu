@@ -22,6 +22,15 @@ related: ["rpo-fitness-boshuudan", "rpo-fitness-jirei", "rpo-fitness-kyujin", "r
 
 三つ目の視点は時間帯です。早朝、日中、夕方から夜、深夜といった時間帯ごとに、シフトが埋まっているかを確かめます。夕方から夜は人が集まりやすく、早朝や深夜は集まりにくい、といった偏りがあれば、時間帯に合わせた募集が必要になります。三つの視点を重ねると、不足の場所がかなり具体的になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：職種・店舗・時間帯の三つで見る</strong><span>店舗スタッフ、トレーナー、インストラクター、店長のそれぞれについて、直近の募集の応募・面接・入社と、入社後の在籍の状況を書き出します。</span></li>
+    <li><strong>原因の切り分け：確かめる順番</strong><span>不足の場所が分かったら、その場所について原因を次の順番で確かめます。</span></li>
+    <li><strong>原因ごとの打ち手</strong><span>入社後のずれがある場合は、営業の役割と評価の仕組みを、求人票と面接で具体的に伝えます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：確かめる順番
 
 不足の場所が分かったら、その場所について原因を次の順番で確かめます。入社後のずれから確かめるのは、そこに原因があるまま応募を増やしても、同じ理由で辞める人が増えるからです。

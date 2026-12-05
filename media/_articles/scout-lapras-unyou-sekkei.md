@@ -53,6 +53,15 @@ LAPRASの運用設計は、自分で決められる余地がほかの媒体よ�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜1か月目：初回の曜日と自動再送をセットで組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>初回</strong><span>任意（0:00〜6:00を除く） ／ 企業 ／ 曜日と時間帯</span></li>
+    <li><strong>1回目の再送</strong><span>翌週月曜日 ／ システムが自動 ／ 初回の曜日で間隔が決まる</span></li>
+    <li><strong>2回目以降</strong><span>3か月〜半年後 ／ 企業が手動 ／ 再送までに用意する材料</span></li>
+  </ul>
+</figure>
+
 ## 1か月目：初回の曜日と自動再送をセットで組む
 
 1か月目に決めるのは、送る曜日と時間帯です。LAPRASでは、追客の最初の一回をシステムが担います。ヘルプセンターの再送ガイドラインによると、1回目の再送は「スカウトメッセージを初めて送信された翌週月曜日に、システムにより自動でリマインド再送される仕様」で、候補者から返信がなかった場合のみ行われます。2回目以降は手動で、「期間は3ヶ月～半年ほど空けていただく事をおすすめします」とされています。

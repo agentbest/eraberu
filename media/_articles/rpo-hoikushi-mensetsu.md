@@ -50,6 +50,16 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜確かめたいこと3：複数担任とチームでの動き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>保育の考え方</strong><span>散歩の途中で虫に夢中になった子がいたら、どうしますか ／ 園の方針と同じ考え方が、具体的な関わり方に表れているか</span></li>
+    <li><strong>保護者とのやりとり</strong><span>保護者から園の対応に意見をもらったとき、どう対応しましたか ／ 受け止め方、事実の伝え方、園の中で誰に相談したか</span></li>
+    <li><strong>チームでの動き方</strong><span>複数担任で意見が違ったとき、どうしましたか ／ 自分の考えの伝え方と、相手の考えの受け止め方</span></li>
+    <li><strong>働き方の希望</strong><span>行事の準備や書類の作業は、これまでどう進めていましたか ／ 園の働き方（持ち帰りの有無など）と希望が合うか</span></li>
+  </ul>
+</figure>
+
 ## 確かめたいこと3：複数担任とチームでの動き方
 
 保育の現場では、一つのクラスを複数の保育士で担当することがよくあります。乳児クラスでは特にそうです。複数担任では、保育の進め方を話し合い、役割を分け、互いに気づいたことを伝え合う必要があります。保育の考え方が合っていても、チームで動くことが苦手だと、クラスの運営がうまくいきません。

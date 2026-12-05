@@ -30,6 +30,16 @@ serviceProfile: "attraction"
 
 表は、候補者が比べる情報と、書かないと起きることを並べたものです。サロンの形と客層、メニューは、求人票の最初のほうに書くと、候補者が早く判断できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者は、まず「どんなサロンか」を見分けようとする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>サロンの形</strong><span>個人サロンかチェーンか、店舗の数、異動の有無 ／ 働き方の想像がつかず、応募を見送られる</span></li>
+    <li><strong>客層</strong><span>多い年代、新規と常連の割合の傾向 ／ 接客の向き不向きを判断できない</span></li>
+    <li><strong>メニュー</strong><span>中心のメニュー、施術の時間、使う機器 ／ 経験が活かせるか判断できない</span></li>
+    <li><strong>給与の決まり方</strong><span>基本給、歩合や手当の条件 ／ 条件の提示で思い違いが表に出る</span></li>
+  </ul>
+</figure>
+
 ## 給与の決まり方を、分けて書く
 
 エステティシャンの給与は、基本給に加えて、指名や売上に応じた歩合、技術や役職の手当がつくなど、サロンによって決まり方が違います。求人票に給与の幅だけを書くと、候補者は上限の金額を期待して応募し、条件の提示で思い違いが表に出ることがあります。

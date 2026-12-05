@@ -26,6 +26,16 @@ related: ["fukugyo-skill-henshin-taiou", "fukugyo-skill-kensaku", "fukugyo-skill
 
 印象で決めた見極めは、返信の結果と結びつきません。「上」と付けた人から返信が来ず、「中」から来る。それが続くなら、見極めの基準が印象に流れています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜読む順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>職歴の並び ／ 会社の型（規模・業態）の変遷、在籍の長さ、直近の動き。ターゲット像の「いまどこで何をしているか」と照らす</span></li>
+    <li><strong>二</strong><span>各職歴で担った仕事の中身 ／ 何を、どの範囲で、一人でか。必須と照らすのはここ</span></li>
+    <li><strong>三</strong><span>自己PR ／ 本人が強みと思っていること。「動く理由」の手がかり。根拠にはしない</span></li>
+    <li><strong>四</strong><span>希望条件 ／ 職種・働き方・転職の時期。依頼側の条件と大きく外れていないか</span></li>
+  </ul>
+</figure>
+
 ## 読む順番
 
 | 順 | 見るところ | 読み取ること |

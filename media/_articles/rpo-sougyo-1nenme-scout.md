@@ -30,6 +30,16 @@ serviceProfile: "scout"
 
 表のうち、上の二つに絞ってスカウトを使うと、送る相手の範囲が狭くなり、候補者を探す時間も減ります。職種を広げるのは、運用が回り始めてからで構いません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜スカウトを使う職種と使わない職種を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の中核を担う経験者</strong><span>高い ／ 事業の説明を一人ずつ届ける必要がある ／ 知人の紹介</span></li>
+    <li><strong>社内に前例のない職種</strong><span>高い ／ 求人票だけでは仕事の中身が伝わりにくい ／ 業務委託での試用</span></li>
+    <li><strong>応募が見込める実務職</strong><span>低い ／ 求人の掲載で母集団が集まりやすい ／ 求人の掲載</span></li>
+    <li><strong>短時間や業務委託で足りる役割</strong><span>低い ／ 雇用の採用工程をかける必要が薄い ／ 業務委託の募集</span></li>
+  </ul>
+</figure>
+
 ## 作業を週一回のまとまりにする
 
 創業1年目のスカウトが止まる理由の多くは、作業が細切れになっていることです。空いた時間に数通ずつ送ると、どこまで送ったかの記録が残らず、忙しい週が来ると再開のきっかけを失います。

@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 推薦の偏りを直すには、担当者が登録情報を読むときの手がかりを増やす必要があります。どんな分野の文書を訳してきたか、どんな会議で通訳をしてきたかといった実務の経験を、担当者が候補者に確かめられるように、会社の側から具体的な情報を渡します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜訳す場面の一覧を渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>海外子会社との定例会議</strong><span>日本語と英語の双方向 ／ 週に一、二回 ／ 経営企画、子会社の管理職</span></li>
+    <li><strong>製品の仕様書の翻訳</strong><span>日本語から英語 ／ 月に数件 ／ 開発部門、海外の代理店</span></li>
+    <li><strong>顧客からの問い合わせ対応</strong><span>英語から日本語 ／ 随時 ／ 営業部門、海外の顧客</span></li>
+  </ul>
+</figure>
+
 ## 訳す場面の一覧を渡す
 
 人材紹介会社に渡す情報の中心は、訳す場面の一覧です。求人票とは別に、社内で通訳・翻訳が必要になる場面を一覧にして渡します。一覧には、次の項目を入れます。

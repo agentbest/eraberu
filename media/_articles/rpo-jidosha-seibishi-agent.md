@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 つまり、推薦が来ないときは、紹介会社の候補者が少ないことに加えて、自社の求人が「説明しにくい求人」になっている可能性があります。紹介会社が候補者に話せる材料を増やすことが、推薦を増やす第一歩です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社から見た、整備士の求人の難しさ</strong><span>紹介会社の担当者の立場で考えると、整備士の求人には説明しにくい点がいくつかあります。</span></li>
+    <li><strong>依頼のときに渡す工場の情報</strong><span>依頼のときは、求人票に加えて、紹介会社が候補者に話すための資料を渡します。</span></li>
+    <li><strong>選考の段階ごとに、何を返すか</strong><span>推薦を受けた後は、選考の段階ごとに結果と理由を返します。</span></li>
+  </ul>
+</figure>
+
 ## 依頼のときに渡す工場の情報
 
 依頼のときは、求人票に加えて、紹介会社が候補者に話すための資料を渡します。資料は、候補者が整備士として比べたい点に沿ってまとめます。

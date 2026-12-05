@@ -37,6 +37,15 @@ serviceConfirm_bsearch: "取材と原稿修正、対象媒体、社内承認、�
 
 直近の応募を、三つに振り分けます。一が多いなら要件か原稿の要件の記述、二が多いなら原稿の役割の記述、三が多いなら原稿の条件の記述か、条件そのもの。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「合わない」の三つの中身</strong><span>「質が合わない」を、三つに分けます。</span></li>
+    <li><strong>要件と原稿、どちらが原因か</strong><span>三つの中身を見たうえで、要件と原稿のどちらを直すかを見分けます。</span></li>
+    <li><strong>要件を直す</strong><span>要件が原因なら、要件を実態から作り直します。</span></li>
+  </ul>
+</figure>
+
 ## 要件と原稿、どちらが原因か
 
 三つの中身を見たうえで、要件と原稿のどちらを直すかを見分けます。

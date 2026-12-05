@@ -26,6 +26,15 @@ related: ["fukugyo-one-on-one-fukugyo", "fukugyo-one-on-one-shigoto", "fukugyo-o
 
 どちらから始めるかは、会社の状態で決めます。上司の1on1が無い会社では、管理職の型から。上司の1on1はあり、それとは別の第三者の場を置きたい会社では、外部メンターの型を条件付きで。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：外部メンターの型から始めるか、管理職の1on1の型から始めるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>管理職の1on1の設計と練習</strong><span>向く ／ 自分は部下と話さない。中身を扱わない。会社の管理職の力になる形で、上司との関係を強める</span></li>
+    <li><strong>外部メンターとしての1on1</strong><span>条件が揃えば ／ 守秘の範囲、専門の窓口、本人の同意が揃わないと、事故が起きる。会社が「中身を聞かない」と決められるかが鍵</span></li>
+    <li><strong>案内と同意と記録の型作り</strong><span>向く ／ 中身を扱わず、社内の人事が第三者の場を持つための型を渡す</span></li>
+  </ul>
+</figure>
+
 ## 経験を棚卸しする：守秘・問い・窓口
 
 依頼側が読むのは、「聞くのがうまいか」ではなく、「社員が自分で決めて動き、上司との関係にも戻り、会社が傾向を活かせる形を、守秘を守って作れるか」です。社内の経験を三つに分けて書き出します。

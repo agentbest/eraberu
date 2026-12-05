@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 そのため、カスタマーサクセスの受け入れ準備の中心は、顧客の引き継ぎの準備です。採用の段階で、誰の顧客をいつ引き継ぐのかを決めておくと、前任者が引き継ぎの資料をつくる時間を確保できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上がりで難しいのは顧客との関係の引き継ぎ</strong><span>カスタマーサクセスの入社者が覚えることは、商材の使い方、顧客ごとの状況、社内の連携の仕方の三つです。</span></li>
+    <li><strong>入社前に決める：最初に担当する顧客</strong><span>最初に担当する顧客は、入社前に決めておきます。</span></li>
+    <li><strong>顧客の引き継ぎ資料に入れるもの</strong><span>引き継ぐ顧客ごとに、引き継ぎの資料を用意します。</span></li>
+  </ul>
+</figure>
+
 ## 入社前に決める：最初に担当する顧客
 
 最初に担当する顧客は、入社前に決めておきます。決め方には、前任者の顧客をまとめて引き継ぐ形、新しく契約した顧客を最初から担当する形、少数の顧客から始めて段階的に増やす形があります。

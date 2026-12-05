@@ -22,6 +22,15 @@ related: ["rpo-keibi-gyokai-boshuudan", "rpo-keibi-gyokai-jirei", "rpo-keibi-gyo
 
 この二つを並べると、課題の形が見えてきます。たとえば、夜勤の施設警備は応募自体が少ない、交通誘導は応募は多いが定着しない、というように、区分ごとに課題の形が違うことも少なくありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：何が足りないのかを具体にする</strong><span>最初に、足りない人を業務区分と勤務帯で書き出します。</span></li>
+    <li><strong>原因の切り分け：確かめる順番</strong><span>原因は、次の順番で確かめると整理しやすくなります。</span></li>
+    <li><strong>原因ごとの打ち手</strong><span>区分が混ざっている場合は、足りない区分ごとに求人を分け、勤務帯、勤務場所、給与の支払い方、休みの取り方を具体的に書きます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：確かめる順番
 
 原因は、次の順番で確かめると整理しやすくなります。足りない区分の求める人がはっきりしているかを確かめ、次に入社後の定着、入社前の手続き、面接、応募の順に見ていきます。

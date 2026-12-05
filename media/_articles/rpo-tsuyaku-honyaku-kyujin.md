@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 求人票を直すときは、まず今の応募者を振り返ります。語学の資格は十分なのに実務が合わない人が多いなら、仕事の場面が伝わっていません。そもそも経験者からの応募が少ないなら、働き方と体制の情報が足りていない可能性があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜訳す場面を三つの軸で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>言語の方向</strong><span>英語の通訳・翻訳 ／ 日本語から英語への翻訳が中心、英語から日本語は確認用の訳</span></li>
+    <li><strong>通訳と翻訳の割合</strong><span>通訳・翻訳業務全般 ／ 翻訳が七割ほど、通訳は週に数回の会議</span></li>
+    <li><strong>訳す相手</strong><span>社内外の関係者 ／ 海外子会社との定例会議と、経営層向けの報告資料</span></li>
+    <li><strong>分野</strong><span>ビジネス文書 ／ 製造設備の仕様書と保守マニュアル</span></li>
+  </ul>
+</figure>
+
 ## 訳す場面を三つの軸で書く
 
 通訳・翻訳の仕事の中身は、三つの軸で書くと伝わりやすくなります。一つ目は言語の方向で、日本語から英語へ訳すことが多いのか、英語から日本語が多いのか、両方向なのかを書きます。同じ英語の担当でも、外へ向けて書く力と、内へ向けて読み解く力は別の力として受け止められます。

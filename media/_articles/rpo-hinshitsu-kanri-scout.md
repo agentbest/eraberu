@@ -43,6 +43,15 @@ serviceCheckedAt: "2026-11-15"
 
 大手メーカー出身だから裁量を求める、検査職だから品質改善へ進みたい、監査担当だから一社に腰を据えたい、といった動機も決め付けません。経歴で確認できた作業を起点に、本人の希望は会話で確かめます。必要技能の整理は[品質管理職の要件定義](/media/rpo-hinshitsu-kanri-youken/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>対象は肩書より担当作業と必要技能で確認する</strong><span>最初に、今回の製品工程と担当作業を整理します。</span></li>
+    <li><strong>文面には判断に使える情報を入れる</strong><span>すべてを長文で詰め込むのではなく、今回の仕事を判断するうえで必要な要点と、詳細を確認できる案内先を用意します。</span></li>
+    <li><strong>文面例は自社の事実に置き換えて使う</strong><span>次は構成を検討するための架空の例です。</span></li>
+  </ul>
+</figure>
+
 ## 文面には判断に使える情報を入れる
 
 送信前に、次の情報を確認します。すべてを長文で詰め込むのではなく、今回の仕事を判断するうえで必要な要点と、詳細を確認できる案内先を用意します。

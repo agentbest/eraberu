@@ -49,6 +49,15 @@ related: ["fukugyo-skill-kensaku", "fukugyo-skill-scout-bunmen", "fukugyo-skill-
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜優先度を三段階で付ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上</strong><span>必須が全部○。ターゲット像の「いまどこで何をしているか」に近い ／ 個別に文面を書いて先に送る</span></li>
+    <li><strong>中</strong><span>必須に△が一つか二つ。会社の型は近い ／ 型の文面に一段落足して送る</span></li>
+    <li><strong>下</strong><span>必須に×がある。または会社の型が遠い ／ 送らない。理由を残す。要件が変わったら見直す</span></li>
+  </ul>
+</figure>
+
 ## 優先度を三段階で付ける
 
 | 優先度 | 基準 | 扱い |

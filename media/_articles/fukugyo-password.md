@@ -29,6 +29,16 @@ related: ["fukugyo-account-kanri", "fukugyo-ai-bunmen", "fukugyo-ai-katsuyou", "
 
 理由の要点は、「問題が起きたときに、自分がやったことにされる」ことです。外部の担当者は、社内の人より疑われやすい立場にあります。共有アカウントで何かが起きれば、記録で区別できないので、外部の担当者が疑われます。自分専用のアカウントなら、自分の操作だけが記録に残り、それが自分を守ります。外部の立場の考え方は[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜自分専用の発行を頼む言い方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「操作の記録を私のものと分けておくと、後で御社の確認が楽になります」</strong><span>依頼側の管理の利益として伝えている</span></li>
+    <li><strong>「契約が終わったときに、私のアカウントだけを止めていただければ済みます」</strong><span>終了時の依頼側の手間が減る</span></li>
+    <li><strong>「私の稼働の記録として、送信数などを報告に載せたいので」</strong><span>報告の質が上がる、という形</span></li>
+    <li><strong>「発行の手続きが面倒なら、その間だけ共有で使い、発行されたら切り替えます」</strong><span>断るのではなく、移行の形で</span></li>
+  </ul>
+</figure>
+
 ## 自分専用の発行を頼む言い方
 
 共有アカウントを渡されたときに、断り方を間違えると、面倒な人だと思われます。依頼側の利益として頼みます。

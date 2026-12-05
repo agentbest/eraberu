@@ -43,6 +43,15 @@ serviceConfirm_herphire: "必要機能の提供プラン、現場・外部担当
 
 **五番目が、代行を使う場合の理由になります**。情報を自社に集約し、権限で渡す形にすると、契約終了時の負担が下がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>そもそも必要か</strong><span>応募者の情報が複数の場所に散らばっている（媒体、メール、表計算）</span></li>
+    <li><strong>見るべき機能</strong><span>重複の判定は、複数の媒体を使う場合に効きます。</span></li>
+    <li><strong>選考フローの確認</strong><span>自社のフローが再現できるかを確認します。</span></li>
+  </ul>
+</figure>
+
 ## 見るべき機能
 
 **応募者の管理**。情報の登録、検索、重複の判定。**重複の判定は、複数の媒体を使う場合に効きます**。

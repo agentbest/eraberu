@@ -47,6 +47,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kanri", "fukugyo-ski
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出る人</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>主</strong><span>依頼側の窓口（人事） ／ 今月の優先を伝える。条件や契約の質問に答える（範囲内で）</span></li>
+    <li><strong>進行と記録</strong><span>副業の担当者 ／ 一枚を用意し、順に進め、記録を残す</span></li>
+    <li><strong>必要なとき</strong><span>現場の責任者 ／ 要件のずれが大きいとき、任せる仕事を直接説明する</span></li>
+    <li><strong>紹介会社</strong><span>担当者（できれば固定） ／ 推薦の状況、候補者の反応、依頼書への質問</span></li>
+  </ul>
+</figure>
+
 ## 出る人
 
 | 役割 | 誰が | やること |

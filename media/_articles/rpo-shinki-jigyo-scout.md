@@ -20,6 +20,16 @@ related: ["rpo-shinki-jigyo-keikaku", "rpo-shinki-jigyo-shippai", "rpo-shinki-ji
 
 一方で、責任者の時間は限られています。検索、送信、返信対応、日程調整のすべてに責任者が関わると、事業の立ち上げが遅れます。スカウトの運用を設計するときは、まず責任者にしかできないことと、他の人でもできることを分けます。責任者にしかできないのは、事業の説明と、候補者が仕事に合うかの見極めです。検索や送信、日程調整は、社内の別の人や外部に任せられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜公開できる情報の線を、送る前に決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の領域と解きたい課題</strong><span>書く ／ 詳しく話す ／ ―</span></li>
+    <li><strong>任せたい仕事</strong><span>書く ／ 詳しく話す ／ ―</span></li>
+    <li><strong>事業の具体的な仕組みや取引先</strong><span>書かない ／ 概要だけ話す ／ 秘密保持の取り決めのうえで話す</span></li>
+    <li><strong>事業の計画の数字や時期</strong><span>書かない ／ 方向性だけ話す ／ 必要に応じて話す</span></li>
+  </ul>
+</figure>
+
 ## 公開できる情報の線を、送る前に決める
 
 新規事業のスカウトで迷いやすいのは、事業のことをどこまで書いてよいかです。立ち上げ期の事業は、まだ公にしていない情報を多く含みます。文面に書きすぎると情報が外に出るおそれがあり、書かなすぎると何の仕事か伝わりません。送る前に、情報の線を決めておきます。

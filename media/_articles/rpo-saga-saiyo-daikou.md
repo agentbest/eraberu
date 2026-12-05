@@ -52,6 +52,15 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
 
 この特徴は、県の倍率だけを見ていると気づきません。全数と正社員の二つの倍率を並べて初めて分かることなので、代行会社がこの点に触れるかどうかは、資料を読み込んでいるかの目安にもなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>全数と正社員の倍率がほぼ同じ、という佐賀県の特徴</strong><span>まず県計の倍率を、前月と前年同月と並べて確認します。</span></li>
+    <li><strong>新規求人の減少と、埋まらずに残る求人</strong><span>次に、求人と求職の実数の動きを前年同月と比べます。</span></li>
+    <li><strong>鹿島だけが前年を上回った安定所別の倍率</strong><span>佐賀労働局は安定所別の有効求人倍率も公表しています。</span></li>
+  </ul>
+</figure>
+
 ## 新規求人の減少と、埋まらずに残る求人
 
 次に、求人と求職の実数の動きを前年同月と比べます。ここで目を引くのは、新規求人の落ち込みと有効求人の落ち込みの大きさが違うことです。

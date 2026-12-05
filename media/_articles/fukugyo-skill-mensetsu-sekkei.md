@@ -71,6 +71,16 @@ related: ["fukugyo-skill-hyouka-sheet", "fukugyo-skill-kouzou-mensetsu", "fukugy
 
 一枚は求人ごとに作り、段ごとに一枚です。面接官が替わっても同じ一枚を渡します。候補者の氏名と経歴の全文は載せず、媒体のIDか応募の番号と、前の段の記録の要約だけにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜記録の形：事実と判断を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>確かめる項目一</strong><span>「〇〇の案件で、〇〇部門と対立し、〇〇して合意まで持っていった」 ／ 通す（基準：他部門との合意の場面を具体に語れる）</span></li>
+    <li><strong>確かめる項目二</strong><span>「前職では上司の指示で動いていたことが多い」 ／ 迷う（基準：決まりの無いことを自分で決めた場面）</span></li>
+    <li><strong>確かめる項目三</strong><span>語れなかった ／ 通さない</span></li>
+    <li><strong>候補者の質問と迷い</strong><span>「リモートの頻度」「次の転職での見え方」 ／ （判断は書かない。次の段への引き継ぎ）</span></li>
+  </ul>
+</figure>
+
 ## 記録の形：事実と判断を分ける
 
 | 項目 | 事実（候補者が語った場面） | 判断（基準に照らして） |

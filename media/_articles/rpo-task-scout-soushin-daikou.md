@@ -47,6 +47,15 @@ serviceConfirm_agentbest: "対応媒体と職種、選定と文面の承認、�
 
 八つのうち、一の最終決定、六の面談、八の決まりは会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「送る」の中にある工程</strong><span>スカウトの送信を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「経歴の読み取りと選定」が外に出せるが、「基準」は会社が持つことです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、社内で送る時間が取れず、月の送信数が計画に届いていないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

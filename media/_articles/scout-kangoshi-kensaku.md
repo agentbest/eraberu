@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「夜勤可」を一律に必須にして、日勤の枠を設けないときです。対象が大きく狭まり、潜在看護師と子育て中の層が全部漏れます。決め方は[看護師の採用要件の作り方](/media/rpo-kangoshi-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「業態と病棟」「業務」「勤務地」「夜勤の方針」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業態と病棟</strong><span>急性期と療養と訪問は、業務の中身と働き方が違う。業態は絞る</span></li>
+    <li><strong>業務</strong><span>受け持ちが主なら病棟の経験者。リーダーを任せるならリーダーの経験者</span></li>
+    <li><strong>勤務地</strong><span>通える範囲の人。看護師は勤務地で生活が決まる</span></li>
+    <li><strong>夜勤の方針</strong><span>夜勤の枠だけなら夜勤ができる人。日勤の枠を設けるなら潜在看護師と子育て中の層が対象に入る</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組み、夜勤の枠と日勤の枠を分ける
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。資格は前提なので入れますが、認定や年数は歓迎にします。夜勤の可否は、枠ごとに分けます。

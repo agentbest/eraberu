@@ -22,6 +22,16 @@ related: ["rpo-busho-yuusen", "rpo-saiyo-tomatta-go", "rpo-tomeru-handan", "rpo-
 
 直近の募集で、どの形が起きたかを振り返ると、どこで決め事が足りなかったかが分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：何が決まっていなかったか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内と外部のどちらを先に見るか</strong><span>外部の募集を出した後に社内の希望が出てくる ／ ポジションごとの進め方（社内優先・同時・外部のみ）</span></li>
+    <li><strong>社員と外部の候補者を何で比べるか</strong><span>基準がそろわず、選ぶ理由が説明できない ／ 同じ採用要件と評価の項目</span></li>
+    <li><strong>異動元の部署の了解の取り方</strong><span>選んだ後に異動元が反対する ／ 応募の時点での異動元との調整の流れ</span></li>
+    <li><strong>社内の応募者への結果の伝え方</strong><span>外部の候補者を選んだとき、社員が理由を知らずに不満を持つ ／ 結果と理由を伝える人と時期</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：何が決まっていなかったか
 
 ぶつかる原因の多くは、募集の前に決めておくべきことが決まっていないことです。次の点を確かめます。

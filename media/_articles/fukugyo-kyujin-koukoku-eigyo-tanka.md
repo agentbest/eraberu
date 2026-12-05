@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企業から仕事の中身を聞き出してきた</strong><span>経営者や現場からの聞き取りと、求人原稿の書き直し ／ 職種が多い</span></li>
+    <li><strong>職種や地域に合う媒体を選んできた</strong><span>有料・無料の経路を含めた、媒体の組み合わせの提案 ／ 地域が広い、職種が多い</span></li>
+    <li><strong>掲載後の応募の数を見て直してきた</strong><span>掲載後の数字の見方と、原稿の見直しの手順 ／ 掲載している媒体が多い</span></li>
+    <li><strong>多くの業種の求人を見てきた</strong><span>同じ地域・職種の求人と比べた、条件と伝え方の見直し ／ 比べる求人が少ない</span></li>
+  </ul>
+</figure>
+
 ## 中立の立場で値付けする
 
 副業の担当者として依頼先に信頼されるには、特定の媒体に寄らない立場で助言することが大切です。本業で扱っている媒体を勧めたくなる場面もありますが、依頼先にとっては、ハローワークなど無料の経路も含めて、費用と効果を比べた提案のほうが役に立ちます。

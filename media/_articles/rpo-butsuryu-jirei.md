@@ -62,6 +62,15 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜実態の箱：時間帯と免許の区分を、専門家の確認を経て書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>必要な免許</strong><span>担当業務と必要な資格区分 ／ 取得状況・限定等を確認し、不明・不一致は責任者へ</span></li>
+    <li><strong>取得支援</strong><span>実施する内容・条件、取得までの担当業務 ／ 本人の希望と取得状況を確認。運転・配置の判断を別に行う</span></li>
+    <li><strong>歓迎条件</strong><span>必須と区別した技能・経験等 ／ 有無を記録し、基準に沿って評価する</span></li>
+  </ul>
+</figure>
+
 ## 実態の箱：時間帯と免許の区分を、専門家の確認を経て書く
 
 実態の箱には、「時間帯や休日が聞いていた話と違った」という声が入っていました。求人票には「働きやすい」「未経験歓迎」とだけあり、実態は面接で話すものとされていました。面接で聞いて辞退する人はまだよく、聞かずに入った人が現場で知って離れていました。

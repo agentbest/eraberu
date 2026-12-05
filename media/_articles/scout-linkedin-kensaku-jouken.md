@@ -61,6 +61,15 @@ LinkedIn Recruiterの検索条件には、国内媒体にない変数が一つ�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の分岐：その人に、クレジットを使わずに送れるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>無料InMail</strong><span>1次のつながり、OpenProfileを有効にしている人、応募者 ／ 消費しない ／ 最初に洗い、条件を多少広げてでも送る</span></li>
+    <li><strong>InMailクレジットが必要</strong><span>2次・3次のつながり、ネットワーク外のメンバー ／ 消費する ／ 次の分岐（スポットライト）で順番を付けてから送る</span></li>
+    <li><strong>メールで送信</strong><span>プロフィールにメールアドレスが記載されている人 ／ InMailとは別の経路 ／ Email Connectが使える契約かを先に確かめる</span></li>
+  </ul>
+</figure>
+
 ## 無料の層が尽きたら：スポットライトの区分で送る順番を付ける
 
 無料で送れる人に一通り声をかけたら、次はクレジットを使う層です。ここでは条件を細かく積むより、スポットライトの区分で優先順位を付けるほうが通数の使い道が絞れます。ヘルプは、Recruiterで使えるスポットライトとして六つの区分を挙げています。Recruiter Liteで使えるのは、このうち「会社のつながり」と「あなたの会社に関心あり」の二つとされています。

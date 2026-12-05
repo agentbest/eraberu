@@ -45,6 +45,14 @@ serviceConfirm_caster: "媒体の受託可否、直接・紹介経路の分担�
 
 どちらが安いかは、採りたい人数と、社内に割ける時間で変わります。一人だけを採るなら、採用が決まるまで費用が出にくい紹介の経路のほうが読みやすいことがあります。同じ職種を複数名採るなら、直接送る経路のほうが一人あたりが下がる可能性があります。費用の分け方そのものの考え方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜同じ媒体に二つの経路がある</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企業が直接送る</strong><span>媒体の利用料（金額は非公開）＋自社の工数または代行費 ／ 条件設計、レジュメを読む、文面、送信、返信対応</span></li>
+    <li><strong>人材紹介会社を介する</strong><span>紹介手数料（各社の条件による） ／ 要件を渡す、推薦に返答する、面接する</span></li>
+  </ul>
+</figure>
+
 ## 媒体側に聞く項目
 
 公開されていない項目が多いので、商談の前に聞くことを一覧にしておきます。

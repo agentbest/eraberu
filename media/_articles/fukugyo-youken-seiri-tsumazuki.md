@@ -39,6 +39,16 @@ related: ["fukugyo-youken-seiri-fukugyo", "fukugyo-youken-seiri-hajimekata", "fu
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜中身のつまずき：条件が膨らみ、入れてはいけない条件が混ざる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>情報</strong><span>配属先の責任者に会えない ／ 聞く相手と、その人の時間の確保</span></li>
+    <li><strong>合意</strong><span>現場・人事・経営の考えが食い違う ／ 要件を承認する人、違いを決める場</span></li>
+    <li><strong>中身</strong><span>条件が膨らむ、不適切な条件が混ざる ／ 必須と望ましい条件の分け方、入れない条件の確認</span></li>
+    <li><strong>その後</strong><span>「この要件で人が来ない」と言われる ／ 成果物の範囲、見直しの扱い</span></li>
+  </ul>
+</figure>
+
 ## 中身のつまずき：条件が膨らみ、入れてはいけない条件が混ざる
 
 話を聞いていると、必須の条件が少しずつ増えていきます。「この経験もあると助かる」「この資格も持っていてほしい」と足されるうちに、全部を満たす人がほとんどいない要件になります。条件が増えるのは、関係者それぞれが欲しいものを足すからで、誰も削る役を持っていないことが原因です。整理の段階で、必須の条件と、あると望ましい条件と、入社後に身につけてもらう条件を分けて示し、必須を絞るかどうかを会社に判断してもらいます。

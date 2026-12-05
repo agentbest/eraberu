@@ -32,6 +32,15 @@ related: ["fukugyo-sns-unyou-fk-fukugyo", "fukugyo-sns-unyou-fk-hajimekata", "fu
 
 止まりやすいのは、「まず何本か投稿してみてください」で始めるときです。発信しない情報と承認と批判の流れだけは、投稿の前に決めます。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、見積もりの出し方は[見積もりの出し方](/media/fukugyo-mitsumori/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：決めておくこと</strong><span>採用SNSは、毎週、会社の名前で世に出ます。</span></li>
+    <li><strong>第1週：投稿しない週</strong><span>五つの確認と、月の予定表と、投稿の型と、聞き出しの質問と、素材の置き場と、記録の表を整えます。</span></li>
+    <li><strong>第2週以降：聞き出し・作成・承認・予約・一次対応・記録</strong><span>ここからは、週の頻度で同じ流れを回します。</span></li>
+  </ul>
+</figure>
+
 ## 第1週：投稿しない週
 
 第1週は、投稿を始めません。五つの確認と、月の予定表と、投稿の型と、聞き出しの質問と、素材の置き場と、記録の表を整えます。準備の無いまま始めた運用は、素材が尽きて止まります。

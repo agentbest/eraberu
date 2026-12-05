@@ -55,6 +55,16 @@ Geeklyの運用を代行に出したあとでつまずく原因の多くは、�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最も戻しにくいのは、枠を超えて面接を確約すること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送信して返信待ち</strong><span>まだ使っていないが、使う見込みがある ／ 返信待ちの件数も残り枠から差し引いて見る</span></li>
+    <li><strong>返信があった</strong><span>一枠使う ／ その週の残り枠を代行会社に共有する</span></li>
+    <li><strong>日程が翌月にずれた</strong><span>翌月の枠を使う ／ 翌月の送信上限から先に差し引く</span></li>
+    <li><strong>紹介経由の面接が入った</strong><span>同じ枠を使う ／ スカウトの送信上限を下げる</span></li>
+  </ul>
+</figure>
+
 ## 最も戻しにくいのは、枠を超えて面接を確約すること
 
 公式の料金体系には「求職者スカウト無料」の項目があり、データサービスから直接求職者を探せること、レジュメの確認ができること、無料で直接アプローチできることが並びます。そのうえで「※一次面接確約が条件です」と注記されています。一通送ることは、一次面接を一枠確約することにほぼ等しくなります。送信数を目標にすると、返信が集中した週に面接の枠が足りなくなります。

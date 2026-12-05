@@ -43,6 +43,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「変えたものと、見る単位が対応していない」ことです。対応させれば、数字は理由を語ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜検証の四つの軸</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割</strong><span>募集している職種・ポジション ／ どの役割が取れていて、どの役割が取れていないか</span></li>
+    <li><strong>候補者の層</strong><span>経験の深さ、現職の業種、年代の幅、転職の意欲の見え方 ／ 同じ文面でも、どの層に効き、どの層に効かないか</span></li>
+    <li><strong>文面の型</strong><span>件名の型、一段落目の型、材料、次の一歩の型 ／ 文面の何が効いているか</span></li>
+    <li><strong>媒体</strong><span>送っている媒体 ／ 媒体ごとの相性。ただし媒体の仕様や費用は公式の案内で確認</span></li>
+  </ul>
+</figure>
+
 ## 検証の四つの軸
 
 スカウトの効果を切る軸は、四つです。

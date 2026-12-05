@@ -27,6 +27,16 @@ related: ["fukugyo-kaiyaku-sareta", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo
 
 四つの要点は、「一の型は、副業の途中から作っておく」ことです。終わりが決まってから型を作ると、時間が足りません。三か月目に型にして渡す設計にしておけば、引き継ぎの型はすでにある状態で終われます。[稼働開始から九十日の設計](/media/fukugyo-shoki-90nichi/)を参照してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜引き継ぎで残す四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一 型</strong><span>直した仕組みの手順、文面の雛形、見る数、崩れたときの見方。役割名で ／ 担当、次の担当</span></li>
+    <li><strong>二 いまの状態</strong><span>進行中の応募者の段階と次の対応（依頼側の環境の中の表で）、直近の数 ／ 担当</span></li>
+    <li><strong>三 未完了の一覧</strong><span>残った課題、判断待ち、途中の作業。どこまでやって、次に何をすればよいか ／ 担当、判断する人</span></li>
+    <li><strong>四 連絡と権限の整理</strong><span>返した権限、止めたアカウント、自分の側に残っていないことの確認、以後の連絡先（あれば） ／ 担当</span></li>
+  </ul>
+</figure>
+
 ## 終わりが決まってからの手順
 
 終わりが決まってから、最後の稼働までの手順を番号付きで整理します。二〜四週間の目安です。

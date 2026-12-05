@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜段階に分けて値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>調査</strong><span>今の処遇の実態、社員の声、経営者の考えを聞き取る ／ 社員が多い、記録が少ない</span></li>
+    <li><strong>設計</strong><span>等級・評価・報酬の考え方と、移行の方法を決める ／ 職種が多い、雇用の形が多い</span></li>
+    <li><strong>導入</strong><span>管理職や社員への説明、評価者の研修 ／ 拠点が多い、説明の回数が多い</span></li>
+    <li><strong>運用</strong><span>最初の評価の時期の伴走、見直し ／ 評価の時期が年に複数回ある</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとに単価を組み立てる
 
 単価は、段階ごとに時間を見積もって組み立てます。

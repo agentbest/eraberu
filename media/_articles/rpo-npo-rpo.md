@@ -22,6 +22,16 @@ NPO法人では、採用を専任で担う職員を置いていないことが�
 
 外注を検討する出発点は、採用のどの作業に、誰の時間がどれだけ使われているかを書き出すことです。書き出してみると、判断に使っている時間より、連絡や調整に使っている時間のほうが長い、ということが分かる場合があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に外に出す業務の候補</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次連絡・日程調整</strong><span>応募者を待たせる時間が短くなる ／ 連絡の文面の型、面談に使える時間の枠</span></li>
+    <li><strong>書類の整理</strong><span>面談前の確認が速くなる ／ 書類で見る基準、記録の置き場所</span></li>
+    <li><strong>求人の掲載・更新</strong><span>掲載の手間が減る ／ 求人の元になる文章、条件の承認者</span></li>
+    <li><strong>記録と報告</strong><span>進み具合が見える ／ 報告してほしい項目と頻度</span></li>
+  </ul>
+</figure>
+
 ## 最初に外に出す業務の候補
 
 予算の限られたNPO法人が最初に外部へ出すなら、範囲を小さく区切れて、効果を確かめやすい業務が向いています。候補になるのは次のようなものです。

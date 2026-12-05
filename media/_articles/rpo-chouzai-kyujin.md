@@ -28,6 +28,15 @@ related: ["rpo-chouzai-boshuudan", "rpo-chouzai-rpo", "rpo-chouzai-shinsotsu", "
 
 言葉を消す必要はありません。初めて出てくる場所に一行の説明を添えるだけで、業界の外の人も読み進められるようになります。とくに「一人薬剤師」と「応援あり」は、働き方の負担に関わるため、説明がないと面接や入社後に初めて知って驚く人が出やすい言葉です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業界の中の言葉に、説明を添える</strong><span>まず、今の求人票から、業界の中の言葉を拾い出します。</span></li>
+    <li><strong>店舗の性格を、医療機関と患者さんで書く</strong><span>調剤薬局は、近くの医療機関や地域によって、来局する患者さんも、扱う薬も、仕事の速さも大きく変わります。</span></li>
+    <li><strong>職種ごとに、一日の流れを書く</strong><span>調剤薬局には、薬剤師と、受付や会計、レセプトの作成などを担う調剤事務の職員がいます。</span></li>
+  </ul>
+</figure>
+
 ## 店舗の性格を、医療機関と患者さんで書く
 
 調剤薬局は、近くの医療機関や地域によって、来局する患者さんも、扱う薬も、仕事の速さも大きく変わります。業界の外の人や業態の違う薬剤師は、この違いを知らないため、店舗の性格が分かる書き方が必要です。

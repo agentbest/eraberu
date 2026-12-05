@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「同じ応募が媒体と採用サイトの双方に計上される」状態がいつから起きたかを調べます。最終正常時点以降の記録を「ATSの応募IDと流入元の記録」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>同じ応募が媒体と採用サイトの双方に計上される</span></li>
+    <li><strong>状況の照合</strong><span>ATSの応募IDと流入元の記録</span></li>
+    <li><strong>復旧した状態</strong><span>媒体別内訳と応募数合計を照合できる</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「流入元の集計ルールを統一して重複候補を確認する」を行い、処理結果を確認してから範囲を広げます。

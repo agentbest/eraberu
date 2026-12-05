@@ -20,6 +20,16 @@ related: ["rpo-tsushin-boshuudan", "rpo-tsushin-jirei", "rpo-tsushin-kyujin", "r
 
 あわせて、離れた候補者の理由を集めます。辞退の連絡に理由が書かれていればそれを使い、書かれていなければ、可能な範囲で短く聞きます。紹介会社を使っているなら、担当者から辞退の理由や、候補者が比べていた会社の種類を聞くこともできます。数と理由がそろうと、どの職種がどの段で、何と比べて離れているかが見えてきます。辞退の理由の集め方は[辞退の理由を把握する](/media/rpo-jitai-riyuu/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：四つの負け方に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>比較で負ける</strong><span>ネットワーク・クラウドの技術者 ／ 返事が少ない、内定後に他社を選ぶ ／ 仕事の中身と条件の伝わり方</span></li>
+    <li><strong>速さで負ける</strong><span>ショップ、コールセンター ／ 応募後に連絡がつかない、面接に来ない ／ 一次連絡と日程までの時間</span></li>
+    <li><strong>伝え方で負ける</strong><span>工事の施工管理、設備保守 ／ 面接で辞退、資格の行き違い ／ 勤務地・移動・資格の説明</span></li>
+    <li><strong>入社後に負ける</strong><span>ショップ、コールセンター ／ 採れても早く辞める ／ 研修と実態、求人との差</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：四つの負け方に分ける
 
 集めた数と理由を、四つの負け方に分けます。どの負け方かによって、打つ手がまったく違います。

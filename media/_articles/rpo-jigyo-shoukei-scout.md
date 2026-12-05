@@ -23,6 +23,16 @@ serviceProfile: "scout"
 
 反対に、応募が見込める職種は、求人の掲載で足ります。承継直後は採用に使える手間に限りがあるため、スカウトは急ぎで、かつ応募が集まりにくい職種に集中させます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜文面では、承継の事実を短く書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>承継の事実</strong><span>経営者が替わったことを一、二文で書く ／ 触れずに送ること</span></li>
+    <li><strong>事業の継続</strong><span>続けている事業と取引の関係を書く ／ 経営の数字を根拠なく書くこと</span></li>
+    <li><strong>変化</strong><span>新しく取り組み始めたことを書く ／ 決まっていない構想を確定のように書くこと</span></li>
+    <li><strong>任せたい仕事</strong><span>欠員や引き継ぎの中で担ってほしい役割 ／ 前任者の退職理由に触れること</span></li>
+  </ul>
+</figure>
+
 ## 文面では、承継の事実を短く書く
 
 承継直後の会社がスカウトの文面で迷うのは、経営者が替わったことを書くかどうかです。書かずに送っても、候補者が会社を調べたり、面談で話を聞いたりすれば分かることです。後から知られると、なぜ最初に言わなかったのかと受け取られることがあります。

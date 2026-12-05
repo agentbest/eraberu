@@ -27,6 +27,16 @@ related: ["rpo-cloud-engineer-kyujin", "rpo-cloud-engineer-agent", "rpo-cloud-en
 
 表の症状のうち、自社に一番近いものから見直します。記録が少ない場合は、ここ数か月の応募者の経歴を、クラウドの担当者と一緒に十件ほど見るだけでも、どの症状に近いかが分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜症状から見直す場所を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募もスカウトの返信も少ない</strong><span>仕事の中身が伝わっていない ／ 求人票の冒頭と仕事の進め方の記載</span></li>
+    <li><strong>応募はあるが、サーバーの運用の経験者が多い</strong><span>仕事の型が曖昧で、運用の仕事と受け取られている ／ 求人票の冒頭の書き方</span></li>
+    <li><strong>応募はあるが、開発者が多い</strong><span>職種名から開発の仕事と受け取られている ／ 担う範囲と、開発との境目の記載</span></li>
+    <li><strong>面接の後で辞退が多い</strong><span>面接での説明と求人票が食い違っている ／ 面接での説明の中身</span></li>
+  </ul>
+</figure>
+
 ## 一番目：求人票の冒頭で仕事の型が分かるか
 
 最初に見直すのは、求人票の冒頭です。クラウドエンジニアの求人票は、冒頭に会社の紹介や事業の説明が長く続き、仕事の中身が後ろに回っているものが多くあります。候補者は、冒頭で自分に関係があるかを判断するため、仕事の型が後ろにあると、読まれる前に判断されてしまいます。

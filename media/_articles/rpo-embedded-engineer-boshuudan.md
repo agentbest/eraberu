@@ -45,6 +45,16 @@ related: ["rpo-embedded-engineer-kyujin", "rpo-embedded-engineer-rpo", "rpo-embe
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す順番の三番目：出し先</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人媒体への掲載</strong><span>転職を考えている幅広い層 ／ 職種名と検索の言葉が、組み込みの経験者の使う言葉と合っているか</span></li>
+    <li><strong>スカウト</strong><span>経歴を公開している経験者 ／ 製品の領域と担う層で条件を組んでいるか</span></li>
+    <li><strong>紹介会社</strong><span>経歴の深い経験者、勤務地の近くの人 ／ 担当者に、領域と層と勤務地の条件を具体的に伝えているか</span></li>
+    <li><strong>社員の紹介</strong><span>社員の前職のつながり ／ 開発チームに求める経験を具体的に伝えているか</span></li>
+  </ul>
+</figure>
+
 ## 見直す順番の三番目：出し先
 
 求人票と勤務地の伝え方を直したら、出し先を見直します。出し先ごとに、届く層と、見直すときの観点が違います。

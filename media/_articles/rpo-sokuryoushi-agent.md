@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 紹介会社との組み方の全体は[人材紹介会社からの推薦の質を上げる](/media/rpo-agent-shitsu/)で整理しています。この記事では、測量士の採用に絞って伝え方を扱います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社の担当者が迷っている点</strong><span>測量士の求人を受けた紹介会社の担当者は、いくつかの点で迷います。</span></li>
+    <li><strong>依頼の最初の打合せで話すこと</strong><span>紹介会社に求人を依頼したら、最初に担当者と打合せの場を持ちます。</span></li>
+    <li><strong>資格と経験の扱いを、場面で伝える</strong><span>資格の扱いは、「測量士の資格があれば歓迎」のような一行では伝わりきりません。</span></li>
+  </ul>
+</figure>
+
 ## 依頼の最初の打合せで話すこと
 
 紹介会社に求人を依頼したら、最初に担当者と打合せの場を持ちます。求人票を送るだけで済ませず、担当者が候補者に説明できるだけの情報を話します。次の表は、打合せで話したいことの例です。

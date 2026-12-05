@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 これらの理由から、インフラエンジニアの面接では、経歴書の言葉を確かめるだけでなく、具体的な場面を聞いて中身を掘る質問が欠かせません。経歴書で分かることと分からないことの整理は[インフラエンジニアの採用要件](/media/rpo-infra-engineer-youken/)の考え方とつなげておくと、質問がぶれにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜障害対応を一つ選んで時系列で聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>気づき</strong><span>その障害には、どうやって気づきましたか ／ 監視の仕組みを理解しているか</span></li>
+    <li><strong>切り分け</strong><span>最初に何を確かめ、どう原因を絞りましたか ／ 順序立てて切り分けているか、当て推量で動いていないか</span></li>
+    <li><strong>連携</strong><span>誰に、どの時点で連絡しましたか ／ 自分の判断の範囲と、上げるべき判断を分けているか</span></li>
+    <li><strong>再発防止</strong><span>その後、同じことが起きないように何をしましたか ／ 対応で終わらず、仕組みを変えたか</span></li>
+  </ul>
+</figure>
+
 ## 障害対応を一つ選んで時系列で聞く
 
 インフラエンジニアの力量が最もよく表れるのは、障害への対応です。候補者が経験した障害を一つ選んでもらい、気づいてから収まるまでを時系列で聞きます。

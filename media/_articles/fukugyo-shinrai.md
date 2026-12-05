@@ -29,6 +29,15 @@ related: ["fukugyo-hyouka-sareru", "fukugyo-teian-timing", "fukugyo-tsuzukanai",
 
 仕組みの要点は、「成果より先に、五つの行動が見えている」ことです。担当者は、成果が出るまでの数か月、五つの行動で外部の担当者を判断しています。五つが揃っていれば、成果が出る前から「任せて大丈夫」になり、成果が出れば「やはり」になります。五つが欠けていると、成果が出ても「今回は運がよかった」で終わります。担当者の社内の立場は[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>信頼が決まる仕組み</strong><span>依頼側の担当者が外部の担当者を信頼するかどうかは、何で決まっているかを見ます。</span></li>
+    <li><strong>信頼を積む六つの小さな行動</strong><span>五つの見られているものに対応する、具体の行動です。</span></li>
+    <li><strong>最初の一か月でやること</strong><span>信頼は最初の一か月で差がつくので、この時期にやることを決めておきます。</span></li>
+  </ul>
+</figure>
+
 ## 信頼を積む六つの小さな行動
 
 五つの見られているものに対応する、具体の行動です。どれも一日の中で数分でできます。

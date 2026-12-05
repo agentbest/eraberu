@@ -22,6 +22,16 @@ related: ["rpo-gyaku-mensetsu", "rpo-inshou-chigau", "rpo-setsumei-bakari", "rpo
 
 面接官の答えを並べると、どの質問に答えられていないかが見えます。制度の名前や手順は説明できても、評価の基準と反映の仕方が説明できていない、という形が多くあります。面接官によって説明が違う場合も、候補者の不安につながります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：説明できない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>説明の材料が無い</strong><span>面接官が制度の中身を知らず、自分の経験で話している ／ 候補者向けの説明を一枚にまとめる</span></li>
+    <li><strong>制度の手順だけを説明している</strong><span>評価の時期や面談の流れは話すが、何をすれば評価されるかが伝わらない ／ 評価の基準と反映の仕方を具体例で話す</span></li>
+    <li><strong>制度そのものが整っていない</strong><span>評価の基準が言葉になっていない、運用が部署ごとに違う ／ 整っていない部分を正直に伝える</span></li>
+    <li><strong>社内の言葉で説明している</strong><span>等級や評価の項目の名前が、候補者に通じない ／ 候補者の言葉に置き換える</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：説明できない理由
 
 評価制度を説明できない理由は、次のどれかであることが多くあります。

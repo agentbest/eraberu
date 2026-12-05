@@ -28,6 +28,16 @@ serviceProfile: "newgrad"
 
 学生は、実習で複数の園を見ているため、園ごとの違いに敏感です。説明会で語る内容が、実習や見学で見た園の日常とずれていると、学生はすぐに気づきます。説明の言葉より、実際の園の日常を見せることが大切です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜保育を学ぶ学生は、何で園を比べているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一年目の担任</strong><span>いきなり一人で担任を持つことへの不安 ／ 説明会、見学</span></li>
+    <li><strong>教わる相手</strong><span>実習で見た先輩との関係の差 ／ 見学、若手保育士との座談会</span></li>
+    <li><strong>行事・書類の負担</strong><span>実習で見た準備の大変さ ／ 説明会、面接</span></li>
+    <li><strong>保育方針</strong><span>学校で学んだ保育観との一致 ／ 実習、見学</span></li>
+  </ul>
+</figure>
+
 ## 実習と見学で、園の日常を見せる
 
 保育の新卒採用で、実習は最も大きな接点です。実習で学生を丁寧に受け入れた園は、学生にとって働く場所の候補になります。実習の受け入れは採用のための場ではありませんが、学生が園の日常を知る機会であることは確かです。

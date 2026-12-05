@@ -68,6 +68,16 @@ related: ["fukugyo-ats-skill", "fukugyo-data-skill", "fukugyo-fasiritation", "fu
 
 型の要点は、「一」と「二」は毎月、「三」と「四」は余裕があれば、という優先です。多くの月は、「一」と「二」で新しいものが無く、短時間で終わります。「三」と「四」は、案件の稼働に余裕がある月だけ見ます。稼働が忙しい月は、「一」と「二」だけで十分です。月に一度の習慣は[改善を回す](/media/fukugyo-kaizen/)と同じ日に置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一次情報の場所の決め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体の変更</strong><span>自分が運用している媒体の、公式のお知らせのページ。管理画面の通知 ／ 運用している媒体だけ。使っていない媒体は追わない</span></li>
+    <li><strong>法改正</strong><span>採用と労働に関わる省庁の、改正の案内のページ ／ 一つか二つの省庁の、改正の案内の一覧。解説のサイトは入口にとどめる</span></li>
+    <li><strong>業界の動き</strong><span>公的な統計の公開のページ。依頼側の業界の団体の公開情報 ／ 依頼側の業界に絞る。全業界は追わない</span></li>
+    <li><strong>型の改良の材料</strong><span>同じ立場の人の発信（判断の仕方を書いている人）。実務の書籍 ／ 自分の型に近い範囲の人に絞る。多くフォローしない</span></li>
+  </ul>
+</figure>
+
 ## 一次情報の場所の決め方
 
 四つの種類ごとに、見る場所を最初に決めておきます。決めておけば、毎月探さずに済みます。

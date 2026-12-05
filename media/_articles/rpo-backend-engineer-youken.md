@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 この三つを区別しないまま並べると、面接官によって重視する軸が変わり、同じ候補者への評価が割れます。また、言語の条件だけを厳しくして、設計や運用の条件が曖昧なまま、という偏った要件にもなりがちです。まず三つの軸に分けて書き直すことから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜軸ごとに必須と歓迎を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>言語</strong><span>型のある言語でのサーバーサイド開発の経験 ／ 社内で使っている言語そのものの経験</span></li>
+    <li><strong>設計</strong><span>既存の設計を読み、機能を追加するときにデータの持ち方を考えた経験 ／ システムを分割したり、新しく全体を設計したりした経験</span></li>
+    <li><strong>運用</strong><span>自分が作った機能の不具合を調べて直した経験 ／ 当番として障害対応を担った経験、監視の仕組みを整えた経験</span></li>
+  </ul>
+</figure>
+
 ## 軸ごとに必須と歓迎を分ける
 
 三つの軸それぞれについて、入社直後の仕事に何が要るかを考え、必須と歓迎を分けます。以下は、自社サービスの機能開発を担う人を想定した例です。

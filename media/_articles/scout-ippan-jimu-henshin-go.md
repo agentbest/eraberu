@@ -28,6 +28,15 @@ related: ["scout-ippan-jimu-bunmen", "scout-ippan-jimu-kensaku", "scout-backend-
 
 見分けがつかない返信もあります。その場合は、面談の提案とあわせて「事前に確かめておきたいことがあれば、先にお答えします」と一言添えると、候補者が質問を出しやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の三つの種類を見分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>興味がある</strong><span>「ぜひお話を伺いたいです」 ／ 面談の候補日を出し、面談の長さと形式を伝える</span></li>
+    <li><strong>質問がある</strong><span>「在宅勤務はありますか」「残業はどのくらいですか」 ／ 質問に先に答え、そのうえで面談を提案する</span></li>
+    <li><strong>条件を知りたい</strong><span>「給与の幅を教えてください」 ／ 答えられる範囲で答え、答えにくい点は面談で話すと伝える</span></li>
+  </ul>
+</figure>
+
 ## 返信を受けた当日：最初の返事の中身
 
 最初の返事は、返信を受けた当日のうちに返すのが望ましいと考えます。事務の候補者は、在職中で日中は仕事をしていることが多く、昼休みや仕事の後に返信を見ます。夕方に届いた返信に翌日の昼に返事をすると、候補者が次に見られるのは翌日の夜になり、やり取りが一往復するだけで丸一日以上かかります。

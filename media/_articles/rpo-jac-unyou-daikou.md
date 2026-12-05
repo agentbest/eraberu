@@ -51,6 +51,15 @@ JAC Recruitmentについて「運用代行」を調べている場合、言葉�
 
 埋まるのは候補者の探索と動機づけです。累計43万件以上の採用を支援し、約14,000社の採用課題に応えてきたとされる体制で、国内13ヵ所の拠点と海外10ヵ国に拠点があります。つまり、接点を作る部分が強い一方、自社の中で決める工程はそのまま残ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程を並べて、紹介が埋める部分を見る</strong><span>採用の工程を十に分けて、紹介で埋まるかどうかを並べます。</span></li>
+    <li><strong>紹介では埋まらない工程</strong><span>表で「埋まらない」とした工程を見ると、共通点があります。</span></li>
+    <li><strong>JAC RPO はどこを埋めるか</strong><span>同社はJAC RPOという採用代行のサービスを持っています。</span></li>
+  </ul>
+</figure>
+
 ## 紹介では埋まらない工程
 
 表で「埋まらない」とした工程を見ると、共通点があります。どれも自社の判断か、自社の中の作業です。

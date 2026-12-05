@@ -121,6 +121,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 扱いの要点は、「求人票とスカウトには状況の種類まで、詳細は面接で秘密保持のもとで」ということです。代行に出す情報も、求人票とスカウトに書く範囲にとどめます。詳細を代行に渡す場合は、代行との秘密保持の契約を確認します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>財務か経理か、状況、任せる範囲、経営との関係、経理との分担を経営者が出す ／ 聞き取って候補者に伝わる言葉にする。一行目の案。機微な情報を含めない書き方</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断。社外取締役や顧問への紹介の相談 ／ 状況に合わせた転向層を含めた経路の提案、運用、数の整理</span></li>
+    <li><strong>スカウト</strong><span>状況と範囲の確定 ／ 状況で分けた検索、一行目の個別化、送信、一次対応</span></li>
+    <li><strong>面接</strong><span>経営者と財務の分かる人の面接の枠、判断の質の評価、委ねる範囲と情報の説明 ／ 一次返信、日程調整、転向元と状況の分類、進捗の管理</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

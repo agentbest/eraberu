@@ -31,6 +31,16 @@ related: ["rpo-task-kyougou-chousa-daikou", "rpo-task-kyougou-chousa-hikitsugi",
 
 この表は、問いが変われば比べる相手も変わることを示しています。一つの調査で全部の問いに答えようとすると、比べる相手が広がりすぎて、どの問いにも答えられなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜調査の失敗は、調べる前に決まっている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見られているのに応募されない</strong><span>同じ媒体で同じ職種名を出している求人 ／ 冒頭の文、仕事の中身の書き方、条件の見せ方</span></li>
+    <li><strong>合わない人の応募が多い</strong><span>求める経験が近い求人 ／ 求める経験の書き方、歓迎の条件、仕事の範囲</span></li>
+    <li><strong>内定を出しても辞退される</strong><span>内定辞退者が選んだ会社に近い求人 ／ 給与の範囲、働き方、成長の機会の示し方</span></li>
+    <li><strong>求人を見られていない</strong><span>同じ検索条件で上位に出る求人 ／ 職種名、検索に使われる言葉、更新の頻度</span></li>
+  </ul>
+</figure>
+
 ## 比べる相手を選び違える失敗
 
 二つ目の失敗は、比べる相手の選び違いです。社名を知っている大手や、同じ業界の有名企業を比べる相手に選びがちですが、候補者が実際に比べている相手とは限りません。候補者は、同じ媒体で同じ職種名を検索したときに並ぶ求人を比べています。それは業界の違う会社や、知名度の低い会社であることも多いものです。

@@ -30,6 +30,16 @@ serviceProfile: "operations"
 | 外に出しやすい部分 | 連絡と日程調整 | 連絡・日程調整に加えて母集団づくり |
 | 社内に残す部分 | 技術の見極め | 事業の方向と合うかの最終判断 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜大学発ベンチャーの採用に割ける時間</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>主な探し方</strong><span>研究室・学会・共同研究のつながり ／ 媒体、スカウト、紹介会社</span></li>
+    <li><strong>見極めの難しさ</strong><span>創業者が専門の目で見極められる ／ 創業者に見極めの経験が少ないことがある</span></li>
+    <li><strong>外に出しやすい部分</strong><span>連絡と日程調整 ／ 連絡・日程調整に加えて母集団づくり</span></li>
+    <li><strong>社内に残す部分</strong><span>技術の見極め ／ 事業の方向と合うかの最終判断</span></li>
+  </ul>
+</figure>
+
 ## 最初に出す業務：候補者との連絡と日程調整
 
 最初に外に出すのは、候補者との連絡と日程調整です。応募への返信、面接の日程の調整、選考状況の連絡、選考の記録は、手順を決めれば外部が回せます。創業者が研究や資金の仕事の合間にやっていると、返事が数日遅れることも珍しくありません。候補者は他の会社の選考も進めているため、返事の遅れはそのまま辞退につながります。

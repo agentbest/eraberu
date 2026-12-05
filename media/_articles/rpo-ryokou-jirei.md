@@ -20,6 +20,16 @@ related: ["rpo-ryokou-kadai", "rpo-ryokou-rpo", "rpo-ryokou-boshuudan", "rpo-ryo
 
 この想定例では、二つの進み方を比べます。一つは、職種ごとの要件と評価の方法、再開の優先順位を社内で決めてから依頼した場合です。もう一つは、「旅行の仕事ができる人を集めてほしい」という依頼で始めた場合です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜機能する場合：職種ごとに依頼を分けている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種ごとの仕事の中身</strong><span>職種ごとに求人と媒体を分けられる</span></li>
+    <li><strong>評価で見る経験の項目</strong><span>初回連絡で必要な情報を聞き取れる</span></li>
+    <li><strong>再開の優先順位</strong><span>どの職種の募集から始めるかを迷わない</span></li>
+    <li><strong>合否の判断者と期限</strong><span>応募者に結果の時期を伝えられる</span></li>
+  </ul>
+</figure>
+
 ## 機能する場合：職種ごとに依頼を分けている
 
 前者では、手配とオンライン販売で求人を分け、それぞれの仕事の中身と、評価で見る経験を外部に渡しています。手配であれば扱う旅行の種類と使うシステムの経験、オンライン販売であれば問い合わせ対応の経験とシフトの条件です。外部の担当者は、職種ごとに媒体と文面を分け、応募者への初回連絡で、評価に必要な情報をあらかじめ聞き取ります。

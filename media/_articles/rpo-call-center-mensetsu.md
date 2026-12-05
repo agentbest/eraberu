@@ -42,6 +42,16 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜短い応対の練習で、聞き取りと記録を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>注文の受付</strong><span>商品の数と届け先を伝え、途中で一つ変更する ／ 聞いた内容を復唱して確かめるか、変更を正しく記録できるか</span></li>
+    <li><strong>問い合わせ窓口</strong><span>手続きの方法を尋ね、説明の途中で別の質問をはさむ ／ 質問の順番を整理して答えるか、分からないことを保留にできるか</span></li>
+    <li><strong>技術的なサポート</strong><span>機器がうまく動かないと、要領を得ない説明で伝える ／ 状況を一つずつ聞き取り、相手の言葉で確かめられるか</span></li>
+    <li><strong>案内の電話をかける窓口</strong><span>案内を始めた途中で「忙しい」と言われる ／ 相手の都合を受け止め、引き際をわきまえられるか</span></li>
+  </ul>
+</figure>
+
 ## 短い応対の練習で、聞き取りと記録を確かめる
 
 面接では、実際の窓口に近い短い応対の練習を行うと、聞き取りと記録の力を確かめられます。面接官がお客様の役になり、候補者に応対してもらいます。練習の場面は、配属する窓口の種類に合わせて選びます。

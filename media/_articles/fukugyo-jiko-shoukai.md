@@ -28,6 +28,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 要素の要点は、「五つとも一文で言える」ことです。一文で言えない要素は、まだ決まっていない要素です。業務が二つあると一文にならず、時間が「応相談」だと一文にならない。五つを一文ずつ書けた時点で、自己紹介文の骨格はできています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>骨格になる五つの要素</strong><span>自己紹介文の骨格は、五つの要素で作ります。</span></li>
+    <li><strong>場面ごとのテンプレート</strong><span>骨格の五文を、場面ごとに組み替えます。</span></li>
+    <li><strong>骨格を作る手順</strong><span>五つの要素を一文ずつ作る手順を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 場面ごとのテンプレート
 
 骨格の五文を、場面ごとに組み替えます。穴埋めの形で示します。〇〇には自分の要素を入れてください。

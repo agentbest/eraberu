@@ -22,6 +22,16 @@ related: ["rpo-jigyo-tsutawaranai", "rpo-kyuyo-koukai", "rpo-onaji-oubosha", "rp
 
 出せないものと出せるものを書き出してみると、出せないのは一部で、出せることのほうが多いと気づくことがあります。出せないものを理由に、出せることまで抽象的に書いてしまっていないかを確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：求人が書けない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>出せる範囲が決まっていない</strong><span>何を書いてよいか分からず、すべてを伏せている ／ 社内で出せる範囲を決める</span></li>
+    <li><strong>固有の情報に頼った書き方をしている</strong><span>事業の名前を出さないと、仕事を説明できないと思っている ／ 仕事の進め方や役割で説明する</span></li>
+    <li><strong>確認の手順が無い</strong><span>書いた求人を誰が確認するかが決まっておらず、出すのをためらう ／ 確認する人と手順を決める</span></li>
+    <li><strong>伏せた部分の伝え方が無い</strong><span>選考の中でいつ何を伝えるかが決まっていない ／ 選考の段階ごとの開示を決める</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：求人が書けない理由
 
 求人が書けない理由は、次のどれかであることが多くあります。

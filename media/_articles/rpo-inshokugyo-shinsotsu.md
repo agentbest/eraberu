@@ -28,6 +28,16 @@ serviceProfile: "newgrad"
 
 まず自社の説明会や選考で、学生がどの理由で離れているかを確かめます。説明会後のアンケートや、辞退した学生の理由を記録しておくと、どこに力を入れるべきかが見えてきます。理由が分からないまま説明会の内容を変えても、効果が測れません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜学生が飲食を選ばない理由を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>将来の姿が見えない</strong><span>店長の先の役割を知らない ／ 説明会、若手と中堅の社員の話</span></li>
+    <li><strong>働き方が厳しそう</strong><span>アルバイトで見た忙しさ ／ 説明会、面接での勤務の実際の説明</span></li>
+    <li><strong>総合職の仕事が分からない</strong><span>店の運営の仕事を見たことがない ／ インターンシップ</span></li>
+    <li><strong>親や周りの反対</strong><span>業界の一般的なイメージ ／ 内定期の情報提供</span></li>
+  </ul>
+</figure>
+
 ## キャリアの道筋を、役割の名前で見せる
 
 学生が最も不安に思うのは、将来の姿です。店長になった後に何があるのかが分からないと、学生は飲食の仕事を「若いうちしかできない仕事」と受け止めます。説明会では、入社から十年ほどの道筋を、役割の名前と仕事の中身で示します。

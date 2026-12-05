@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 この二つの理由は、どちらも会社の側で手を打てます。前者は連絡の速さで、後者は時点ごとの確かめで減らせます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時点ごとに、確かめることを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募の直後</strong><span>ほかの仕事の連絡が先に来て、そちらに決める ／ 面接の日程を早めに決め、ほかの応募の状況を軽く聞く</span></li>
+    <li><strong>面接の当日</strong><span>現場の場所や時間帯が、思っていたものと違う ／ 生活の流れの中で通えるか、家族の予定との兼ね合い</span></li>
+    <li><strong>内定の連絡</strong><span>家族と相談して、働く時間や日数を変えたい ／ 面接の後に事情が変わっていないか、勤務の希望の再確認</span></li>
+    <li><strong>初出勤まで</strong><span>掛け持ち先の勤務と重なる、別の仕事が見つかる ／ 初出勤の日の段取り、困ったときの連絡先</span></li>
+  </ul>
+</figure>
+
 ## 時点ごとに、確かめることを決める
 
 応募から初出勤までの時点ごとに、何を確かめるかを決めておきます。下の表は、時点ごとに起きやすい辞退の理由と、その時点で確かめることを並べたものです。

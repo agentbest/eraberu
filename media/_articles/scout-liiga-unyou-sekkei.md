@@ -58,6 +58,16 @@ Liigaは現在「外資就活ネクスト」に名称が変わっていて、`li
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜1か月目：面談枠を押さえてから、週の型を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>週の頭</strong><span>条件を見直し、候補の経歴を読む ／ 人事または運用担当</span></li>
+    <li><strong>中日</strong><span>一通ずつ書いて送る。冒頭の一行は現場の材料から書く ／ 人事または運用担当（材料は部門長）</span></li>
+    <li><strong>週の後半</strong><span>返信に対応し、面談の日程を押さえる ／ 人事</span></li>
+    <li><strong>週の終わり</strong><span>開封と返信の状況を記録する ／ 運用担当</span></li>
+  </ul>
+</figure>
+
 ## 1か月目：面談枠を押さえてから、週の型を決める
 
 1か月目に決めるのは、送信本数ではなく面談枠です。外資就活ネクストのサイトは、特徴の一つ目として「トップ企業・厳選エージェントから直接メッセージが届くスカウト」を挙げています。同じ受信箱に、企業からのスカウトとエージェントからのスカウトが並ぶということです。エージェントは複数の求人をまとめて提示できるので、一社の案内として送る企業側は情報量では勝てず、勝てるのは現場の具体と意思決定の速さになります。

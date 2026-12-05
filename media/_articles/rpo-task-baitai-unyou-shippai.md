@@ -64,6 +64,14 @@ related: ["rpo-task-baitai-unyou-daikou", "rpo-task-baitai-unyou-hikitsugi", "rp
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗が担当者を替えても繰り返される理由</strong><span>媒体運用は、原稿を載せる、応募を受ける、反応を見て直す、という作業の繰り返しです。</span></li>
+    <li><strong>外注する場合に加えて確かめること</strong><span>外注している場合は、上の失敗に加えて、報告の中身を確かめます。</span></li>
+  </ul>
+</figure>
+
 ## 外注する場合に加えて確かめること
 
 外注している場合は、上の失敗に加えて、報告の中身を確かめます。代行の報告が「掲載本数」「更新回数」などの作業量だけになっていないか、媒体ごとの応募から通過までの数字が含まれているかを見ます。作業量の報告だけでは、運用がうまくいっているかを判断できません。

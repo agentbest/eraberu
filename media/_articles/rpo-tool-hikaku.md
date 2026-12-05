@@ -37,6 +37,15 @@ serviceConfirm_hrmos: "必要な管理・分析機能とプラン、指標の定
 
 **このうち、一番目が中心になります**。他のツールは、ここと繋がるかどうかで価値が変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>四つの種類</strong><span>応募者の情報、選考の履歴、評価を管理する。</span></li>
+    <li><strong>選定の基準</strong><span>いま使っている選考フロー、判断の流れ、記録の粒度。</span></li>
+    <li><strong>機能で選ばない</strong><span>機能が多いほど良いわけではありません。</span></li>
+  </ul>
+</figure>
+
 ## 選定の基準
 
 **自社の工程と合うか**。いま使っている選考フロー、判断の流れ、記録の粒度。**ツールに合わせて運用を変えると、負担が増えます**。

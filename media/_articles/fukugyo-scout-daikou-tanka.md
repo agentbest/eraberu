@@ -30,6 +30,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウト代行が副業で切り出されやすい理由</strong><span>スカウト代行が副業で頼まれやすいのは、採用の仕事の中でも手順が決まっていて、場所を選ばずに進められるからです。</span></li>
+    <li><strong>作業の時間から単価を組み立てる</strong><span>スカウト代行の作業は、次のように分けられます。</span></li>
+    <li><strong>1案件の流れ</strong><span>スカウト代行の1案件は、おおむね次の流れで進みます。</span></li>
+  </ul>
+</figure>
+
 ## 作業の時間から単価を組み立てる
 
 スカウト代行の作業は、次のように分けられます。

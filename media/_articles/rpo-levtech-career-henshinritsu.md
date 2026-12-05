@@ -53,6 +53,15 @@ serviceConfirm_proscout: "対象機能と権限、条件別の実数と集計、
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜切り分けの入口は、どのサービスの数字か</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信が全体に少ない</strong><span>送る相手の条件の組み合わせ ／ 使った職種・スキル・こだわり条件と返信の有無を並べる</span></li>
+    <li><strong>条件を絞っても返信が増えない</strong><span>文面の情報量 ／ 求人情報と文面を並べ、書かれている項目を比べる</span></li>
+    <li><strong>返信が特定の職種だけ極端に少ない</strong><span>確約の付け方と件名 ／ 確約の有無と件名の書き方を職種ごとに見る</span></li>
+  </ul>
+</figure>
+
 ## 次に、送った相手の条件の組み合わせを確かめる
 
 最初に疑うのは、送る相手の選び方です。レバテックダイレクトでは約60の職種、90のスキルで検索でき、副業可・リモートワーク可などのこだわり条件も豊富だとされています。組み合わせの数が多いので、どの組み合わせが自社の募集に合うのかは、試した記録を残さないと分かりません。職種だけで広く出した一覧から送っていると、相手の経歴と募集の重なりが薄くなり、返信が来ないのは自然な結果です。

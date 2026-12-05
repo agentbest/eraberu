@@ -44,6 +44,15 @@ serviceConfirm_ikkatsu: "連絡する会社と社数、伝える情報の範囲�
 
 「一式」という単位には特に注意が向きます。一式の中身が書かれていない見積もりは、後から範囲の解釈が分かれます。何が含まれて何が含まれないのかを、この段階で聞いておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>金額より先に単位を見る</strong><span>見積書を開いたら、最初に見るのは金額ではなく単位です。</span></li>
+    <li><strong>項目名が同じでも中身は違う</strong><span>採用代行の見積書に並ぶ項目名は似ています。</span></li>
+    <li><strong>相見積もりの依頼文に書くこと</strong><span>各社に同じ内容を渡すために、依頼文には次を書きます。</span></li>
+  </ul>
+</figure>
+
 ## 項目名が同じでも中身は違う
 
 採用代行の見積書に並ぶ項目名は似ています。しかし、同じ言葉が指している範囲は会社によって違います。

@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらは、始めてから直すより、始める前に線引きするほうがはるかに楽です。すでに別々に始めている場合は、記録の一本化から手をつけます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>拠点ごとに始めると何が起きるか</strong><span>各拠点が別々に代行を契約し、別々に運用を始めると、次のことが起きます。</span></li>
+    <li><strong>共通に持つもの</strong><span>会社として一本にするのは、次の四つです。</span></li>
+    <li><strong>拠点ごとに分けるもの</strong><span>拠点に任せるのは、拠点の実情が要るものです。</span></li>
+  </ul>
+</figure>
+
 ## 共通に持つもの
 
 会社として一本にするのは、次の四つです。

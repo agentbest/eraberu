@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「美容師免許」でスタイルとポジションを決めないときです。一覧が混ざり、作品を見ずに送ることになります。決め方は[美容師の採用要件の作り方](/media/rpo-biyoshi-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「スタイルと客層と単価」「ポジション」「勤務地」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スタイルと客層と単価</strong><span>得意なスタイルが合わない人は自分の技術を活かせない。低単価で回転の速いサロンと高単価のサロンは働き方が違う</span></li>
+    <li><strong>ポジション</strong><span>スタイリストなら得意と指名の有無で。アシスタントなら段階（何年目、デビューまでの距離）で</span></li>
+    <li><strong>勤務地</strong><span>通える範囲の人。美容師は勤務地で生活と指名客の維持が決まる</span></li>
+  </ul>
+</figure>
+
 ## 免許や年数ではなく経験で組む
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。免許は前提なので入れますが、年数と有名サロンは歓迎にします。

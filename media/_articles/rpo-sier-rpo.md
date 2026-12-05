@@ -37,6 +37,15 @@ SIer業界の会社が採用代行を検討するとき、動機は「案件が�
 
 三つのうち、代行で解決できるのは母集団形成と速さで、役割の切り分けと案件との照合は社内の関わりが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜SIer業界の採用が難しい三つの理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割の幅が広い</strong><span>同じ「SE」でも、要件定義・設計・実装・テスト・運用のどこを担うか、常駐か持ち帰りか、で仕事が違う ／ 「SE」の要件では対象が絞れない。担う工程で要件を切る必要がある</span></li>
+    <li><strong>候補者の層が「SIerからの転職」と重なる</strong><span>SIerで働く人の一部は、自社開発やコンサルへの転職を考えている。同業のSIerに転職する動機を、文面で示す必要がある ／ 「SIerだから」の訴求では返信が来ない。役割と案件の実態で動く理由を作る</span></li>
+    <li><strong>人数と時期が案件で動く</strong><span>受注が決まってから急いで採る。要る人数と時期が事業の都合で変わる ／ 急ぐほど、要件が曖昧なまま募集が始まる。計画と紐づかない採用になる</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 任せられるか | 理由 |

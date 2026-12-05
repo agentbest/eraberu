@@ -28,6 +28,16 @@ related: ["fukugyo-honngyou-eikyou", "fukugyo-ryouritsu", "fukugyo-shippai-9", "
 
 整理の要点は、「使えるかどうか」と「副業の許可の条件に触れないか」は別だということです。有給の使い道が自由でも、副業の許可の条件に「本業に支障がないこと」があれば、有給を副業で使い続けて本業に支障が出た時点で、許可の前提が崩れます。使えるかではなく、許可の条件と本業への影響で判断します。ここに書いた整理は一般的なもので、会社の規則と個別の状況で変わるため、会社と専門家にご確認ください。許可の条件は[副業許可の申請の出し方](/media/fukugyo-kyoka-shinsei/)に、本業に知られる経路は[副業は会社にばれるか](/media/fukugyo-qa-1/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜使う前に見る四つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、副業の許可の条件</strong><span>許可の条件に「本業に支障がないこと」「勤務時間外で行うこと」などがあるか ／ 有給を使うことが、条件の「本業に支障」と見なされる可能性がある</span></li>
+    <li><strong>二、使う頻度</strong><span>月に何日、年に何日を副業に使うことになるか ／ 月に何度も使う。年の有給の多くが副業で消える</span></li>
+    <li><strong>三、本業の繁忙期との重なり</strong><span>使う日が、本業の繁忙期、締め切り、重要な会議と重なっていないか ／ 重なっている。本業の同僚に負担がかかる</span></li>
+    <li><strong>四、有給が消えたときの休み</strong><span>副業で有給を使った分、自分の休みは残るか。体調や家族の予定のための有給が残るか ／ 副業で使うと、体調や家族のための有給が残らない</span></li>
+  </ul>
+</figure>
+
 ## 使う前に見る四つのこと
 
 有給を副業に使う前に、四つを見ます。

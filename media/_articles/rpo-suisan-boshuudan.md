@@ -26,6 +26,15 @@ related: ["rpo-suisan-kyujin", "rpo-suisan-shinsotsu", "rpo-suisan-jirei", "rpo-
 
 どの段差が大きいかは、会社の立地と仕事の種類によって違います。港の近くの加工場で、周りに住む人が少ない会社では、距離と住まいの段差が大きくなります。漁や水揚げに合わせて早朝から働く仕事では、仕事の環境の段差が大きくなります。自社にとって最も大きい段差から手をつけます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外の人がためらう段差を、三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>距離と住まい</strong><span>通えるか、住む場所はあるか、移り住んだ後の生活はどうか ／ 通勤の手段、住まいの支援、地域の暮らしの様子</span></li>
+    <li><strong>仕事の環境</strong><span>寒さ、水、におい、早朝の勤務、体力の負担 ／ 作業場の温度や服装、勤務の時間帯、体力の負担を減らす工夫</span></li>
+    <li><strong>季節</strong><span>時期によって仕事があるか、忙しさの波はどうか ／ 一年の仕事の流れ、閑散期の働き方、通年の雇用か季節の雇用か</span></li>
+  </ul>
+</figure>
+
 ## 距離と住まいの段差を下げる
 
 周りに住む人が少ない地域の会社では、地域の外から人を呼ぶ必要があります。地域の外の人にとって、通えるかどうか、住む場所があるかどうかは、応募を考える前の条件です。

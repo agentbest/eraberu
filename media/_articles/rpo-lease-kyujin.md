@@ -42,6 +42,15 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとに「誰と会い、何を見て、何を決めるか」を書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業</strong><span>設備を入れたい会社の経営者や購買の担当者、設備の販売会社 ／ お客様の設備計画、導入したい物件の見積もり ／ どの期間・条件で提案するか</span></li>
+    <li><strong>審査</strong><span>営業の担当者、必要に応じてお客様の経理の担当者 ／ 決算書、取引の履歴、業界の状況 ／ 取引を進めてよいか、どんな条件なら進められるか</span></li>
+    <li><strong>契約・物件管理</strong><span>社内の営業と経理、物件を引き取る業者 ／ 契約の台帳、支払いの状況、物件の状態 ／ 期間満了の物件をどう扱うか、遅れた支払いにどう対応するか</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとに「誰と会い、何を見て、何を決めるか」を書く
 
 仕事内容は、名詞を並べるのではなく、一日や一週間の動きで書きます。どの職種でも、「誰と会うか」「何を見るか」「何を決めるか」の三点を入れると、仕事の手触りが伝わります。下の表は、職種ごとに書き込む中身の例です。

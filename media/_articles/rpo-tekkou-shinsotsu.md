@@ -22,6 +22,15 @@ related: ["rpo-tekkou-boshuudan", "rpo-tekkou-jirei", "rpo-tekkou-kadai", "rpo-t
 
 接点も分けます。技術系の学生とは、研究室や学校の就職担当とのつながりが大きな接点になります。事務系の学生とは、合同説明会や仕事体験の場が接点になります。学校との関係づくりは[大学との連携の進め方](/media/rpo-daigaku-renkei/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>専攻ごとに、接点と伝える中心を分ける</strong><span>素材・鉄鋼の会社の新卒採用では、金属や材料、化学、機械、電気などを学ぶ技術系の学生と、営業や管理の仕事に就く事務系の学生、工場の現場で働く高校や専門学校の学生など、さまざまな学生を迎えます。</span></li>
+    <li><strong>身の回りの製品から、素材をたどる</strong><span>業界の仕事を学生に伝えるとき、工程や設備から説明すると、学生には遠い話になります。</span></li>
+    <li><strong>工場見学と仕事体験で、設備と人の両方に触れてもらう</strong><span>素材・鉄鋼の工場は、学生にとって強い印象を残す場所です。</span></li>
+  </ul>
+</figure>
+
 ## 身の回りの製品から、素材をたどる
 
 業界の仕事を学生に伝えるとき、工程や設備から説明すると、学生には遠い話になります。学生が毎日使っているもの、たとえばスマートフォン、自転車、電車、建物、台所の道具などから出発し、その中に使われている素材をたどる形で見せると、仕事が身近になります。

@@ -26,6 +26,15 @@ related: ["rpo-task-nittei-chousei-shippai", "rpo-task-nittei-chousei-hiyou", "r
 | 確定済みで切り替え日以降に行う面接 | 新担当 | 接続先・会場・連絡先が旧担当に紐づいていないか |
 | 切り替え日の時点で調整中の面接 | 新担当 | 候補者とのやり取りの経緯と、提示済みの候補日 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜切り替え日を決めて、面接を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>切り替え日より前に行う面接</strong><span>旧担当 ／ 面接後の連絡を誰が行うか</span></li>
+    <li><strong>確定済みで切り替え日以降に行う面接</strong><span>新担当 ／ 接続先・会場・連絡先が旧担当に紐づいていないか</span></li>
+    <li><strong>切り替え日の時点で調整中の面接</strong><span>新担当 ／ 候補者とのやり取りの経緯と、提示済みの候補日</span></li>
+  </ul>
+</figure>
+
 ## 確定済みの面接の接続先と連絡先を移す
 
 二つ目の区分の面接は、一件ずつ確かめます。オンライン面接の接続先が旧担当のアカウントで発行されている場合、旧担当の権限が外れると使えなくなることがあります。代行から社内に戻すときに、代行のアカウントで発行した接続先が使えなくなる、という事故が典型です。

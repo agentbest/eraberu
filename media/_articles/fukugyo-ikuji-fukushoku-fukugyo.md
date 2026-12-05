@@ -29,6 +29,15 @@ related: ["fukugyo-ikuji-fukushoku-tanka", "fukugyo-chuushoukigyou-shindanshi-fu
 
 売れるものの要点は、「離れる前の工程と判断の経験は、数年で消えない」ことです。道具は変わりますが、「求人票は仕事の中身を先に書く」「面接の前に評価の観点を揃える」という型と判断は、道具に関係なく使えます。空白を気にして経験を小さく見せると、依頼側にも小さく見えます。離れる前の工程を、そのまま棚卸しします。棚卸しの仕方は[副業用の職務経歴書](/media/fukugyo-shokumu-keirekisho/)に、プロフィールの書き方は[プロフィールの書き方](/media/fukugyo-profile/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜売りにくい点とその扱い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>空白の期間</strong><span>「感覚が鈍っているのでは」「すぐに動けるか」 ／ 空白の理由を長く説明しない。「〇年まで人事で△△を担当。育児で離れ、〇年から副業で再開」と一行で。その後に、今できる工程を並べる</span></li>
+    <li><strong>最新の道具を知らない</strong><span>「今の採用管理の仕組みやスカウト媒体を使えるか」 ／ 道具は依頼側のものに合わせると伝える。「道具は御社のものに合わせます。工程と判断は持っています」。始める前に、主要な道具の画面を一度見ておく</span></li>
+    <li><strong>稼働の枠が小さく、時間帯が読めない</strong><span>「突発で止まるのでは」「日中に動けないのでは」 ／ 枠と時間帯を先に示す。「早朝と、火・木の夜。週〇時間。子どもの体調で止まる日は朝に連絡し、翌稼働日に再開」。止まる前提で受けられる工程を選ぶ</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点とその扱い
 
 育児からの復職で売りにくい点は三つあり、それぞれ扱い方があります。

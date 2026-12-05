@@ -27,6 +27,15 @@ serviceProfile: "scout"
 | 担当範囲 | 計画の立案から関われるか | 計画・手配・進捗のどこを担うか |
 | 生産の形態 | 経験が生かせるか | 量産か受注生産か、製品の種類 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜生産管理の候補者の返信に多い問い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>残業や忙しさ</strong><span>計画の変更や繁忙の波にどれくらい追われるか ／ 忙しくなる時期と落ち着く時期</span></li>
+    <li><strong>担当範囲</strong><span>計画の立案から関われるか ／ 計画・手配・進捗のどこを担うか</span></li>
+    <li><strong>生産の形態</strong><span>経験が生かせるか ／ 量産か受注生産か、製品の種類</span></li>
+  </ul>
+</figure>
+
 ## 最初の返事に一週間の流れを添える
 
 最初の返事では、日程の案内より先に、候補者の問いに答えます。答えるときに、生産管理の一週間の流れを短く添えると、三つの問いにまとめて答えられます。

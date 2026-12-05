@@ -42,6 +42,15 @@ serviceConfirm_caster: "対象媒体と工程、原稿・権限の準備、実�
 
 **それぞれの期間は、自社の過去の実績から出してください**。一般的な目安より、自社の数字のほうが正確です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>逆算の起点を決める</strong><span>入社日から、次を差し引いていきます。</span></li>
+    <li><strong>自社の要因による波</strong><span>予算が確定する時期、消化を判断する時期。</span></li>
+    <li><strong>市場の動きをどう扱うか</strong><span>職種によって、市場の動きは違います。</span></li>
+  </ul>
+</figure>
+
 ## 自社の要因による波
 
 **事業計画のタイミング**。期の始まり、事業の立ち上げ。**採用の必要が生じる時期**です。

@@ -40,6 +40,15 @@ serviceIds: ["marugoto", "helpyou", "fujiko"]
 
 一人人事の問題は、人事を責めても、人事が頑張っても、解決しません。載せている仕事の量を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一人人事で起きていること</strong><span>人事が一人の会社では、次のことが起きています。</span></li>
+    <li><strong>抱えている仕事の棚卸し</strong><span>最初にやるのは、人事が何をどれだけ抱えているかの棚卸しです。</span></li>
+    <li><strong>採用の工程を減らす</strong><span>棚卸しの後、採用の工程で「減らせるもの」を減らします。</span></li>
+  </ul>
+</figure>
+
 ## 抱えている仕事の棚卸し
 
 最初にやるのは、人事が何をどれだけ抱えているかの棚卸しです。

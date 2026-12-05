@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 問題なく進む例、情報が欠けた例、直前に変更が入った例を一件ずつ用意します。「夜間に扱える作業と日中の連絡責任者」はテスト用に作り、実在の候補者や依頼先に通知が飛ばない経路で試します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜試行から本番までの流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>テスト用に用意</strong><span>夜間に扱える作業と日中の連絡責任者</span></li>
+    <li><strong>試行で実施</strong><span>緊急連絡の一次対応を依頼主に残す</span></li>
+    <li><strong>本番前の確認</strong><span>日中に止められない作業と夜間作業を見分けられる</span></li>
+  </ol>
+</figure>
+
 ## 試行の記録を残す
 
 各ケースで「緊急連絡の一次対応を依頼主に残す」を実施し、期待した結果と実際の結果を並べます。手順を聞かなければ進めなかった箇所も未合格とし、記録した担当者以外にもう一度試してもらいます。

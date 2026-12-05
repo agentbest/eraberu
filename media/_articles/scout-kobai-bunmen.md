@@ -24,6 +24,16 @@ related: ["scout-kobai-kensaku", "scout-kobai-henshin-go", "scout-backend-engine
 
 この四つのうち一つでも欠けると、候補者は「入ってみないと分からない」と受け取ります。転職を急いでいない人が多い職種なので、分からないものは後回しにされます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名は「品目」と「任せる範囲」で作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ品目を扱ってきた人</strong><span>〇〇（品目）の購買をされてきた方へ｜当社でも〇〇の取引先選定から ／ 自分の経験がそのまま使えると分かる</span></li>
+    <li><strong>取引先の開拓や切り替えをしてきた人</strong><span>取引先の切り替えを進めてきたご経歴へ｜〇〇（品目）の調達先の見直しを任せたい ／ 何を期待されているかが一行で分かる</span></li>
+    <li><strong>海外調達の経験がある人</strong><span>〇〇（地域）からの調達をされた方へ｜当社の海外取引先の窓口として ／ 経験の希少な部分に触れている</span></li>
+    <li><strong>間接材の購買をしてきた人</strong><span>間接材の集約をされた方へ｜〇〇拠点の発注のまとめ役として ／ 直接材の話ではないと最初に分かる</span></li>
+  </ul>
+</figure>
+
 ## 件名は「品目」と「任せる範囲」で作る
 
 件名で見られるのは、自分の経歴を読んだうえで送ってきたか、自分が扱える品目の話か、の二点です。形容詞を足しても開封の判断には効きません。次の表は、件名の組み方を候補者の経歴の型ごとに分けたものです。

@@ -28,6 +28,15 @@ related: ["fukugyo-mensetsu-shitsumon", "fukugyo-jisseki-shimeshikata", "fukugyo
 
 副業案件の面談は、「選考」というより「打ち合わせ」に近い。依頼側は、課題を話し、受ける側は、進め方を話す。合えば条件の話に進み、合わなければ終わる。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>転職の面接との違い</strong><span>副業案件の面談は、転職の面接と、確かめられることが違います。</span></li>
+    <li><strong>よく聞かれる六つ</strong><span>副業案件の面談で、よく聞かれることは六つです。</span></li>
+    <li><strong>それぞれへの答え方</strong><span> 依頼側の話を聞いて、「返信が来ないなら、対象か文面か条件のどれか。</span></li>
+  </ul>
+</figure>
+
 ## よく聞かれる六つ
 
 副業案件の面談で、よく聞かれることは六つです。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「依頼がチャットに分散し認識していない案件が残る」兆候がある場合、処理中の全案件を一律に止める前に、対象IDと影響範囲を特定します。関連案件の候補が複数あるときは「作業依頼と必要な入力資料」で照合します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜例外が出たときの判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>例外の兆候</strong><span>依頼がチャットに分散し認識していない案件が残る</span></li>
+    <li><strong>判断材料</strong><span>作業依頼と必要な入力資料</span></li>
+    <li><strong>再開前の確認</strong><span>納品予定と依頼一覧を週末に照合できる</span></li>
+  </ul>
+</figure>
+
 ## 判断表に三つの行を置く
 
 確認済みなら担当が続行、情報不足なら不足項目の所有者へ照会、本来の判断権限を超える場合は承認者へ保留を依頼します。照会には「週初に受付一覧を確定し、遅れて来た依頼の扱いを決める」に必要な事実と回答期限を添えます。

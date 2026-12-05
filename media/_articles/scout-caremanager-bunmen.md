@@ -27,6 +27,15 @@ serviceProfile: "scout"
 
 件名に「急募」「高収入」「残業なし」だけを入れる形は避けます。ケアマネジャーは、こうした言葉が並ぶ件名を一斉送信と受け取りやすく、開いても事業所の実態が書かれていないことを経験的に知っているためです。件名の失敗の型は[件名でやりがちな失敗](/media/scout-kenmei-ng/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名で伝えるのは方針か担当の持ち方のどちらか一つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験＋方針</strong><span>居宅でのご経験を拝見しました｜併設サービスにこだわらず計画を立てる事業所です ／ 方針の違いで転職を考える人</span></li>
+    <li><strong>経験＋担当の持ち方</strong><span>施設ケアマネのご経験を拝見しました｜居宅は少ない担当から同行付きで始められます ／ 施設から居宅に移りたい人</span></li>
+    <li><strong>希望＋働き方</strong><span>日中中心で働きたい方へ｜夜間の連絡は当番制、当番の日以外は受けません ／ 連絡の負担を減らしたい人</span></li>
+  </ul>
+</figure>
+
 ## 本文の骨組みと、段落ごとの役割
 
 本文は七つの段落で組みます。段落ごとに役割を決めておくと、層によって差し替える段落も分かりやすくなります。

@@ -29,6 +29,15 @@ related: ["fukugyo-shippai-8", "fukugyo-yuukyuu", "fukugyo-account-kanri", "fuku
 
 範囲の要点は、「会社名と具体の成果は許可が要り、型と構造は要らないことが多い」ということです。許可を取る前に、会社名を出さない形で書けるかを考えると、許可が要る部分は小さくなります。契約書の秘密保持と成果物の帰属の条項を読み、迷えば専門家に確認します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜頼む前に決めておく三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を出すか</strong><span>会社名だけか、業務の範囲も出すか、成果の具体も出すか ／ 出したいものの最小にする。会社名と業務の範囲だけにし、成果の数字は出さない形が通りやすい</span></li>
+    <li><strong>どこに出すか</strong><span>登録先のプロフィール、自分のサイト、SNS、名刺、面談で口頭 ／ 場所ごとに依頼側の受け取り方が違う。SNSは広がるので断られやすく、登録先のプロフィールは閉じているので通りやすい</span></li>
+    <li><strong>いつまで出すか</strong><span>契約中だけか、終了後も出すか、期限を切るか ／ 「契約中と終了後一年まで」のように区切ると、依頼側は判断しやすい</span></li>
+  </ul>
+</figure>
+
 ## 頼む前に決めておく三つのこと
 
 依頼側の担当者に「実績として書いてよいですか」とだけ聞くと、担当者は判断できず、返事が来ません。何を、どこに、いつまで出すかを、自分で決めてから頼みます。

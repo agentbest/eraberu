@@ -65,6 +65,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書く四つと書かない四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、会社の段階</strong><span>何の事業を、どの規模で、いまどの段階か。一文 ／ 「〇〇の事業を△△の規模で行い、いま□□の段階です」</span></li>
+    <li><strong>二、この役割の位置</strong><span>この役割が、会社にとってどういう位置か。なぜ今か。一文 ／ 「この役割は、次の一年で最も力を入れる領域です」</span></li>
+    <li><strong>三、一緒に働く人</strong><span>誰と働くか。責任者か、チームか。一文 ／ 「事業責任者の〇〇（△△の経験）と、□□の二名と一緒に」</span></li>
+    <li><strong>四、働き方の実態</strong><span>制度ではなく実態。一文 ／ 「リモート中心で、週に一度の出社です」</span></li>
+  </ul>
+</figure>
+
 ## 書く四つと書かない四つ
 
 三段落目に書く四つと、書かない四つです。

@@ -56,6 +56,16 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜4年分を並べると、動いたのは求人の側だけ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>令和4年度</strong><span>49,780人 ／ 35,679人 ／ 1.40倍 ／ 17,588人 ／ 7,900人 ／ 2.23倍</span></li>
+    <li><strong>令和5年度</strong><span>48,641人 ／ 36,246人 ／ 1.34倍 ／ 17,010人 ／ 8,061人 ／ 2.11倍</span></li>
+    <li><strong>令和6年度</strong><span>44,912人 ／ 36,412人 ／ 1.23倍 ／ 15,722人 ／ 7,865人 ／ 2.00倍</span></li>
+    <li><strong>令和7年度</strong><span>41,943人 ／ 36,420人 ／ 1.15倍 ／ 14,665人 ／ 7,606人 ／ 1.93倍</span></li>
+  </ul>
+</figure>
+
 ## 足元の月次は、年度とは違う理由で下がっている
 
 年度の推移と、直近の月の動きは分けて見ます。令和8年7月分の季節調整値では、有効求人数が41,339人で前月比0.8％増（2か月連続の増加）、有効求職者数が36,770人で1.6％増（2か月ぶりの増加）でした。新規求人数は14,576人で0.9％増、新規求職申込件数は7,812件で2.2％増と、どちらも2か月連続で増えています。

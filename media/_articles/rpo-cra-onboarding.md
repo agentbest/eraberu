@@ -27,6 +27,15 @@ serviceProfile: "operations"
 
 四つ目は、未経験者の場合の同行の組み方です。先輩に同行する期間が長すぎても短すぎても、独り立ちが遅れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の担当の試験と医療機関を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験に近い領域の試験</strong><span>早く一人で担当できる範囲をつくりたいとき ／ 社内の手順の違いは別に伝える</span></li>
+    <li><strong>進行が安定している試験</strong><span>社内の手順や仕組みに落ち着いて慣れてほしいとき ／ 問題への対応の経験は積みにくい</span></li>
+    <li><strong>立ち上げの段階の試験</strong><span>医療機関との関係を最初から築いてほしいとき ／ 立ち上げの手順の研修を先に済ませる</span></li>
+  </ul>
+</figure>
+
 ## 最初の担当の試験と医療機関を決める
 
 立ち上がりを早くするには、採用の段階で、最初に担当する試験と医療機関を決めておきます。経験者であれば、選考で聞いた経験に近い領域や段階の試験を選ぶと、本人が経験を生かしやすくなります。

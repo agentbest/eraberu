@@ -26,6 +26,16 @@ related: ["fukugyo-skill-hyouka-sheet", "fukugyo-skill-kouzou-mensetsu", "fukugy
 
 どれも候補者の側ではなく、依頼側の側の構造です。担当者が変えられるのは、この構造です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの原則</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に枠を預かる</strong><span>面接官から、週の中で面談に使える枠を先にもらっておく ／ 候補者に聞く前に、出せる候補がある</span></li>
+    <li><strong>候補を三つ以上出す</strong><span>曜日と時間帯を散らして三つ以上。「この中で合う日を」 ／ 一往復で決まる確率が上がる</span></li>
+    <li><strong>一往復で決める</strong><span>候補者が選んだら、面接官に確認せず確定する（枠を預かっているので） ／ 社内で止まる日数がゼロ</span></li>
+    <li><strong>確定を即日返す</strong><span>候補者の返信を見たその日に、確定と当日の案内を返す ／ 候補者が他社を入れる前に固める</span></li>
+  </ul>
+</figure>
+
 ## 四つの原則
 
 | 原則 | 中身 | 効果 |

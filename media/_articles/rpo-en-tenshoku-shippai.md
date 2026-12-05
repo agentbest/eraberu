@@ -53,6 +53,15 @@ serviceConfirm_enbsearch: "媒体側との連絡窓口、制作・配信・応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失敗一：デイリースカウトの枠を使い残す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>週の前半に送らず、枠が消える</strong><span>送る作業を週に一度まとめて行っている ／ 毎日の送信を、誰がいつ行うかを決める</span></li>
+    <li><strong>休み明けに送れる数が足りない</strong><span>休みの日の枠を使っていない ／ 休みの日の扱いを、代行の範囲に入れるか決める</span></li>
+    <li><strong>枠の残りが把握されていない</strong><span>送信数の記録がない ／ 日ごとの送信数を報告に入れる</span></li>
+  </ul>
+</figure>
+
 ## 失敗二：媒体側のスカウト代行と外部代行が重なる
 
 二つ目は、支援の重なりです。エン転職の解説記事によれば、「スカウト代行サービス」は、デイリースカウトの文面作成や配信などの業務をエン転職側が代行するオプションで、文面や配信条件は最大6回まで変更でき、土日も配信できるとされています。スタンダードプランとバリュープランの二つがあり、バリュープランでは一度送った求職者に再送できるとされています。

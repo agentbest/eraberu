@@ -29,6 +29,15 @@ related: ["fukugyo-eigo", "fukugyo-honngyou-hanei", "fukugyo-jirei-ryuuyou", "fu
 
 空回りの要点は、「自分の範囲で何が止まっているかを見ずに、学ぶ対象を決めている」ことです。何が止まっているかが分かれば、学ぶ対象は一つに絞れ、学んだことはその工程の型に変わります。分からないまま学ぶと、対象が広がり、型に変わらず、時間だけが消えます。止まっている場所の見つけ方は[課題を構造化する](/media/fukugyo-kouzou-ka/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>学び直しが空回りする理由</strong><span>学び直しを始めても、副業に活きないことがあります。</span></li>
+    <li><strong>範囲から逆算して対象を絞る</strong><span>学ぶ対象は、自分の範囲の工程のうち、止まっている一つから逆算します。</span></li>
+    <li><strong>学ぶ手段の選び方</strong><span>学ぶ手段は、対象に合わせて選びます。</span></li>
+  </ul>
+</figure>
+
 ## 範囲から逆算して対象を絞る
 
 学ぶ対象は、自分の範囲の工程のうち、止まっている一つから逆算します。手順です。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 週の開始時点で扱っていた件数と、週内に新たに入った件数を分けます。「停止の意思表示と該当する送信範囲」を起点とし、同じ案件が複数回更新されても案件数には一回だけ含めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜週次確認で見るポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>集計の起点</strong><span>停止の意思表示と該当する送信範囲</span></li>
+    <li><strong>滞留時の対応</strong><span>運用ルールに沿って停止を記録し配信対象を更新する</span></li>
+    <li><strong>翌週も追う状態</strong><span>配信直前に停止対象を検索できる</span></li>
+  </ul>
+</figure>
+
 ## 滞留の内訳を読む
 
 たとえば10件のうち完了6件、期限内の処理中2件、期限超過2件なら、期限超過の2件を会議に持ち込みます。「運用ルールに沿って停止を記録し配信対象を更新する」に必要な時間と、途中で判断を待った時間を区別します。

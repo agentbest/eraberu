@@ -91,6 +91,16 @@ serviceConfirm_leggenda: "設計のテーマ、必要データ、運用の有無
 
 最初にやるべきは、要件を1枚に落とすことです。必須と歓迎を分け、なぜその条件なのかを書き、落とす理由を3つ挙げる。ここまで作れば、あとは母集団形成と日程調整を外に出すだけで、社内の負荷は半分以下になります。**外注の範囲は、要件の固まり具合で決める**というのが実務的な考え方です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人材紹介・派遣・コンサルとの違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>提供されるもの</strong><span>採用業務の遂行 ／ 候補者の紹介 ／ 労働力 ／ 設計・助言</span></li>
+    <li><strong>費用の性質</strong><span>業務委託費（月額・時間単価・成果報酬） ／ 成功報酬（理論年収の一定割合） ／ 派遣料金（時間単位） ／ コンサルティングフィー</span></li>
+    <li><strong>指揮命令</strong><span>受託者側 ／ — ／ 派遣先（自社） ／ —</span></li>
+    <li><strong>成果の測り方</strong><span>業務が回っているか、採用が進んだか ／ 採用決定 ／ 稼働 ／ 提言の実行</span></li>
+  </ul>
+</figure>
+
 ## 人材紹介・派遣・コンサルとの違い
 
 | | 採用代行 | 人材紹介 | 人材派遣 | 採用コンサル |

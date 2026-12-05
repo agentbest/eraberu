@@ -30,6 +30,15 @@ related: ["rpo-iyakuhin-jirei", "rpo-iyakuhin-kadai", "rpo-iyakuhin-boshuudan", 
 
 表の三行目のように、規制そのものが仕事の中身になる職種では、経験の評価に専門的な判断が欠かせません。外部の担当者が書類の一次整理を行う場合でも、どこまでを機械的に分け、どこからを社内の専門家が見るかの線を決めておきます。職種別の考え方は[MRの採用代行](/media/rpo-mr-rpo/)、[薬事の採用代行](/media/rpo-yakuji-rpo/)、[CRAの採用代行](/media/rpo-cra-rpo/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>医薬品業界は「業界の中で人が動く」採用</strong><span>医薬品の専門職は、業界の外から未経験で迎えることが難しい職種が多く、候補者は業界の中で会社を移ることが中心になります。</span></li>
+    <li><strong>詰まりやすい三つの場面</strong><span>医薬品の採用で詰まりやすい場面の一つ目は、求人の中身が他社との比較に耐えないことです。</span></li>
+    <li><strong>打ち手の順番：書ける範囲、比べられる項目、判断の速さ</strong><span>打ち手は、次の順に進めると手戻りが少なくなります。</span></li>
+  </ul>
+</figure>
+
 ## 詰まりやすい三つの場面
 
 医薬品の採用で詰まりやすい場面の一つ目は、求人の中身が他社との比較に耐えないことです。担当する領域、開発の段階、チームの体制、裁量の範囲が書かれていないと、候補者は他社の求人と比べる材料がなく、応募を見送ります。

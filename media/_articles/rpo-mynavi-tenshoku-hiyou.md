@@ -49,6 +49,15 @@ serviceConfirm_caster: "媒体・機能別対応、媒体側と社内の作業�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜媒体の費用は三つの形がある</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>マイナビ転職（求人広告掲載）</strong><span>掲載料金 ／ 20万円（税抜）から</span></li>
+    <li><strong>マイナビ転職フェア（中途合同企業説明会）</strong><span>出展料金 ／ 30万円（税抜）から</span></li>
+    <li><strong>成果報酬型サービス</strong><span>入社確定後にのみ請求 ／ 求人広告掲載の成果報酬型（マイナビ転職AGENT Booster）と人材紹介（マイナビ転職AGENT）</span></li>
+  </ul>
+</figure>
+
 ## 費用の形で、外部に頼む範囲が変わる
 
 媒体の費用の形によって、外部の代行会社に頼む範囲は変わります。

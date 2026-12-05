@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 三つ目は、採用の判断に役員本人が関わることです。秘書は特定の役員と密に働くため、役員本人との相性が採用の大きな判断材料になります。役員の予定は埋まっていることが多く、面接の日程調整に時間がかかります。これらの特徴が、代行に出すかどうかの判断に関わってきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行に出すかを決める問い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人を公開せずに探したいか</strong><span>社内外に採用を知られたくない ／ 会社名や役員名を伏せた形での候補者探し</span></li>
+    <li><strong>社内に秘書採用の手順が残っているか</strong><span>前回の採用から時間が経ち、手順が分からない ／ 選考の流れの設計と、面接で確かめる項目の整理</span></li>
+    <li><strong>役員の予定に合わせた調整が負担か</strong><span>候補者と役員の日程が合わず、選考が長引く ／ 日程調整の窓口を一本化し、速く回す</span></li>
+    <li><strong>経験者が応募で集まるか</strong><span>公開の求人では経験の浅い人が中心になる ／ スカウトや人脈を使った経験者への声かけ</span></li>
+  </ul>
+</figure>
+
 ## 代行に出すかを決める問い
 
 秘書の採用を代行に出すかどうかは、次の問いで判断すると整理しやすくなります。

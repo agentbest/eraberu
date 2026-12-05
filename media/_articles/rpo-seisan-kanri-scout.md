@@ -22,6 +22,15 @@ related: ["rpo-seisan-kanri-boshuudan", "rpo-seisan-kanri-rpo", "rpo-seisan-kanr
 
 この視点に答える材料が文面にあれば、候補者は返信するかどうかを考えられます。材料がなければ、どれだけ丁寧な文面でも「会ってみないと分からない」と後回しにされます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>生産管理の経験者がスカウトを読むときの視点</strong><span>生産管理の経験者がスカウトを読むとき、まず気にするのは「次の会社でも板挟みになるか」です。</span></li>
+    <li><strong>刺さる訴求と、外す訴求</strong><span>同じことを伝えようとしても、書き方によって刺さる訴求にも外す訴求にもなります。</span></li>
+    <li><strong>経歴の型ごとに訴求を変える</strong><span>同じ生産管理の経験者でも、経歴の型によって響く訴求が違います。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と、外す訴求
 
 同じことを伝えようとしても、書き方によって刺さる訴求にも外す訴求にもなります。表は、生産管理向けのスカウトでよく使われる訴求を、外す書き方と刺さる書き方に分けて並べたものです。

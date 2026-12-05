@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「労務経験者」で分担を決めないときです。一覧が混ざり、文面も混ざります。決め方は[労務の採用要件の作り方](/media/rpo-roumu-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「分担」「重心」「規模」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分担</strong><span>給与計算を社内で持つなら給与計算を回した人。社労士に出すなら手続きと勤怠の人</span></li>
+    <li><strong>重心</strong><span>手続きなら正確に回してきた人。規程なら作った・改定した人。相談なら窓口を担った人</span></li>
+    <li><strong>規模</strong><span>大企業の分業の一部と、小さな会社の一人労務は、必要な力が違う</span></li>
+  </ul>
+</figure>
+
 ## 資格や年数ではなく経験で組む
 
 条件に入れるのは、資格や年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（労務、人事労務、総務、経理、事務、社労士事務所）を入れるか、入れずにプロフィールの言葉で読みます。

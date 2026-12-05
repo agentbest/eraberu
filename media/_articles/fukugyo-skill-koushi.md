@@ -26,6 +26,16 @@ related: ["fukugyo-skill-kensyu", "fukugyo-skill-1on1", "fukugyo-skill-engagemen
 
 講師が話すほど、受講者は聞く側になります。受講者が試すほど、行動になります。当日の時間の使い方を、説明から演習に移すのが講師の型です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜当日の四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の五分</strong><span>「この研修で翌週に変わる行動は〇〇です」「今日は、その行動を自分の場面で試します」。上司から事前に聞いている内容と揃える ／ 短く。会社紹介や自己紹介を長くしない</span></li>
+    <li><strong>演習を回す</strong><span>型を短く説明→受講者が自分の場面で試す→互いに見て一つ気づきを言う→講師は回って一言 ／ 全体の半分以上</span></li>
+    <li><strong>質問に受講者に答えさせる</strong><span>「〇〇の場合はどうすれば」に、講師が答えず「同じ場面の方はいますか。どうしていますか」と返す ／ 講師の答えは最後に短く</span></li>
+    <li><strong>翌週の一つで終える</strong><span>「翌週、どの場面で、何をしますか」を各自が一行書く。上司に伝えることを案内 ／ 最後の数分</span></li>
+  </ul>
+</figure>
+
 ## 当日の四つ
 
 | 段 | 中身 | 時間の考え方 |

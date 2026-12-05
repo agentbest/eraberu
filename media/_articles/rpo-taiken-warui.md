@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "承認済み文面と手順、対応手段と時間帯�
 
 候補者体験は、採用の「事務」ではなく、「候補者が会社を判断する材料」です。求人票と面接と同じ重さです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者体験が悪いまま放置される構造</strong><span>候補者体験が悪いまま放置されるのは、次の構造で起きます。</span></li>
+    <li><strong>接点ごとの悪い体験</strong><span>応募から内定までの接点で、候補者が「悪い」と感じることを整理します。</span></li>
+    <li><strong>三つの原則</strong><span>候補者体験の最小の原則は、三つです。</span></li>
+  </ul>
+</figure>
+
 ## 接点ごとの悪い体験
 
 応募から内定までの接点で、候補者が「悪い」と感じることを整理します。

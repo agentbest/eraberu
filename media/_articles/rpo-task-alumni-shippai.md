@@ -72,6 +72,14 @@ serviceProfile: "general"
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗は三つの段階に分かれる</strong><span>アルムナイ採用の失敗は、起きる時期で三つに分けると整理しやすくなります。</span></li>
+    <li><strong>失敗を防ぐために先に決めること</strong><span>ここまでの失敗は、いずれも始める前に決めておけば避けやすいものです。</span></li>
+  </ul>
+</figure>
+
 ## 失敗を防ぐために先に決めること
 
 ここまでの失敗は、いずれも始める前に決めておけば避けやすいものです。決める順番は、目的、対象、情報の扱い、連絡の担当、再入社の処遇、の順がよいと考えます。目的が決まれば対象が決まり、対象が決まれば集める情報と連絡の内容が決まるからです。

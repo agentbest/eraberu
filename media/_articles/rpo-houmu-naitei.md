@@ -22,6 +22,15 @@ related: ["rpo-houmu-mensetsu", "rpo-houmu-agent", "rpo-houmu-casual", "rpo-houm
 
 三つ目は、条件の示し方です。法務の候補者は、口頭で伝えられた条件より、書面で示された条件を信頼します。条件の書面が届くのが遅い、書面の内容が口頭の説明と違う、といったことがあると、候補者は会社の文書の扱いに不安を持ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考中に確かめることと伝えること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>法務の意見の扱い</strong><span>候補者が法務の役割をどう考えているか ／ 法務の意見がこれまでどう扱われ、これからどう扱いたいか</span></li>
+    <li><strong>職務の範囲</strong><span>候補者が担いたい領域と、担いたくない領域 ／ 担う領域とその比重、外部の弁護士との分担</span></li>
+    <li><strong>条件の示し方</strong><span>判断のために書面で確かめたい点 ／ 条件の書面を出す時期と、質問を受け付ける窓口</span></li>
+  </ul>
+</figure>
+
 ## 選考中に確かめることと伝えること
 
 三つの理由ごとに、選考中に確かめることと、会社が伝えることを表にまとめます。

@@ -25,6 +25,14 @@ related: ["fukugyo-kokyaku-tool", "fukugyo-ats-skill", "fukugyo-spreadsheet", "f
 
 分ける要点は、「依頼側と候補者の情報は、依頼側が提供するツールの中だけで扱う」ことです。自分で持つツールに依頼側の情報を置くと、案件の終了時に消す作業が要り、置き忘れると守秘の問題になります。依頼側の情報は依頼側のツール、自分の管理は自分のツール、と分ければ、終了時はアカウントの停止だけで済みます。情報の分け方は[案件ごとの情報の分け方](/media/fukugyo-jouhou-bunri/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つに分ける理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側が提供するもの</strong><span>依頼側 ／ 依頼側と候補者の情報 ／ アカウントを依頼側が停止する。自分の側には残らない</span></li>
+    <li><strong>自分で持つもの</strong><span>自分 ／ 自分の管理の情報（稼働、請求、判断、アカウントの一覧） ／ 残す。依頼側の情報が入っていれば消す</span></li>
+  </ul>
+</figure>
+
 ## 依頼側が提供するツールの種類
 
 依頼側から提供されるツールを、種類ごとに用途と置く情報で整理します。案件によって、有るものと無いものがあります。

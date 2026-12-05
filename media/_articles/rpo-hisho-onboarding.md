@@ -55,6 +55,15 @@ related: ["rpo-hisho-agent", "rpo-hisho-boshuudan", "rpo-hisho-casual", "rpo-his
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の数か月の任せ方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社から最初の数週間</strong><span>来客と電話の対応、決まった手順の手配、予定の入力 ／ 社内の主な人の名前と役割が分かる</span></li>
+    <li><strong>一か月を過ぎたころ</strong><span>社内の予定の調整、会議の準備、経費の精算 ／ 予定の重なりを自分で整理して役員に相談できる</span></li>
+    <li><strong>数か月を過ぎたころ</strong><span>社外との予定の調整、会食や出張の手配、優先順位の提案 ／ 役員から細かい指示が無くても予定を組める</span></li>
+  </ul>
+</figure>
+
 ## 最初の数か月の任せ方
 
 任せる範囲は、段階的に広げます。最初から全ての仕事を任せると、新しい秘書は失敗が重なって自信を失い、役員も不安を感じます。逆に、いつまでも補助の仕事しか任せないと、経験のある秘書は物足りなさを感じます。段階ごとに任せる仕事と、次の段階に進む目安を、役員と合意しておきます。

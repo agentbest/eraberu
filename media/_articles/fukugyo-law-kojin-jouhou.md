@@ -35,6 +35,15 @@ sources:
 
 **実務での効き方。**この区別を押さえると、「どこまでやるべきか」が場面ごとに変わることが分かります。応募者情報をシステムに登録した時点で個人データになり、安全管理措置や第三者提供の制限がかかります。副業で入る側としては、自分がどの段階の情報に触れているかを意識しておくと、判断を間違えにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの言葉を区別する</strong><span>条文を読むときに最初につまずくのが、似た言葉が三つあることです。</span></li>
+    <li><strong>取得・利用・保管・提供の四つ</strong><span>条文を、採用の流れに沿って並べ替えます。</span></li>
+    <li><strong>採用の現場で作るもの</strong><span>個別の適否の判断は弁護士や個人情報保護委員会・ハローワーク・都道府県労働局にご確認ください。</span></li>
+  </ul>
+</figure>
+
 ## 取得・利用・保管・提供の四つ
 
 条文を、採用の流れに沿って並べ替えます。

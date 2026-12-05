@@ -44,6 +44,15 @@ JAC Recruitmentについて返信率を上げる方法を探している場合�
 
 一つ目を直接増やす操作はありません。二つ目と三つ目は社内の運用で動きます。記録の単位としては、推薦ごとに届いた日、返答した日、結果、見送りの理由を残します。この四つを残しておくと、三か月目に何を直すかが決まります。推薦が来ないときの分岐は[検索条件の組み方](/media/scout-jac-kensaku-jouken/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信率の代わりに測る三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>推薦の件数</strong><span>期間内に届いた推薦の数 ／ 間接的（要件の渡し方で変わる）</span></li>
+    <li><strong>返答までの時間</strong><span>推薦を受けて何らかの返答をするまでの日数 ／ 動かせる</span></li>
+    <li><strong>面接への移行率</strong><span>推薦のうち面接に進んだ割合 ／ 動かせる（基準の明確さで変わる）</span></li>
+  </ul>
+</figure>
+
 ## 見直す1点目：要件の渡し方
 
 推薦の件数が少ないとき、最初に見るのは要件です。専門チームが職種や業界の区分で分かれている体制なので、渡した言葉がその区分に翻訳されていないと、担当が決まる段階からずれます。社内の役職名や事業部の略称を使った要件は、外から読むと役割が分かりません。

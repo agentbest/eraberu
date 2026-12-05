@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務を定義し、その職務に人を当ててきた</strong><span>職務記述書（責任・権限・成果の基準）を書き、求人と面接の基準にする ／ 職務が人についていて、言葉になっていない</span></li>
+    <li><strong>成果で評価し、採用の条件とつなげてきた</strong><span>入社後に何を期待するかから、採用の条件と提示の幅を決める ／ 評価の仕組みがない</span></li>
+    <li><strong>採用の意思決定を速く回してきた</strong><span>面接の回数と判断する人を決め、日数で管理する選考の設計 ／ 判断する人が多い、意思決定の流れが決まっていない</span></li>
+    <li><strong>本社の方針を日本の現場に落としてきた</strong><span>経営者の方針を現場が動ける言葉に直し、現場の声を戻す仕組み ／ 経営者と現場の距離が遠い</span></li>
+  </ul>
+</figure>
+
 ## 成果物と時間単価で組み立てる
 
 単価は、成果物ごとに時間を見積もって組み立てます。

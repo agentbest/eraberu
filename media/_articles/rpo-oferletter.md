@@ -31,6 +31,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 会社によっては一つの書面にまとめている場合もあれば、分けている場合もあります。**まず、自社がどの形で運用しているかを確認してください**。分かれていない場合、記載事項の確認がまとめて必要になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書面には性質の違うものが混ざる</strong><span>「オファーレター」と呼ばれるものの中には、性質の違う書面が含まれます。</span></li>
+    <li><strong>代行に任せられる範囲</strong><span>判断が要るものは自社、事務は代行という分け方になります。</span></li>
+    <li><strong>記載内容の確認</strong><span>書面に記載する内容は、自社が確認します。</span></li>
+  </ul>
+</figure>
+
 ## 代行に任せられる範囲
 
 | 作業 | 任せられるか |

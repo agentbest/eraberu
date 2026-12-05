@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>課題を整理して打ち手を示してきた</strong><span>人事の課題の見立てと、打ち手の優先順位づけ ／ 経営陣の考えがそろっていない</span></li>
+    <li><strong>評価や報酬の制度を設計してきた</strong><span>小さい会社が回せる量に絞った評価と報酬の仕組み ／ 職種や雇用の形が多い</span></li>
+    <li><strong>組織の改革を進めてきた</strong><span>組織の形の見直しと、役割の分担の整理 ／ 部署が多い</span></li>
+    <li><strong>経営陣への説明と合意をつくってきた</strong><span>経営者と社員への説明の資料と、説明の場の進行 ／ 説明の回数が多い</span></li>
+  </ul>
+</figure>
+
 ## 成果物の範囲を細かく区切って組み立てる
 
 単価は、成果物の範囲を細かく区切って組み立てます。

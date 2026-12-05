@@ -29,6 +29,15 @@ serviceProfile: "scout"
 
 三つ目の返信も、選考につながる可能性を持っています。今の仕事の区切りや、契約の更新の時期を聞いておけば、その時期に改めて連絡できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の中身を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「話を聞いてみたい」</strong><span>すぐ話したい ／ 面談の目的と日程の候補</span></li>
+    <li><strong>「訳す分野や体制を知りたい」</strong><span>条件を知りたい ／ 質問への答えと、面談で詳しく話す案内</span></li>
+    <li><strong>「今すぐではないが興味はある」</strong><span>今すぐではない ／ お礼と、時期を改めて連絡してよいかの確認</span></li>
+  </ul>
+</figure>
+
 ## 最初の返事：返信の言葉に答える
 
 最初の返事は、返信が来た当日か、遅くとも翌営業日までに送ります。返事の冒頭では、返信へのお礼に続けて、候補者が返信で触れた内容に答えます。「仕様書の翻訳のご経験に関心を持ちました」のように、スカウトを送った理由を一言添えると、候補者は自分の経験を見てもらえていると感じます。

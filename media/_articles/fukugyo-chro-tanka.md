@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の戦略から人と組織の打ち手を決めてきた</strong><span>人事の仕組み全体の見立てと、次の一〜二年の打ち手の優先順位 ／ 事業の計画が固まっていない</span></li>
+    <li><strong>採用・評価・報酬・育成を一つの方針でつないできた</strong><span>人事の方針（どんな人を採り、どう評価し、どう報いるか）の言語化 ／ 経営陣の考えがそろっていない</span></li>
+    <li><strong>経営陣と難しい人の判断をしてきた</strong><span>経営会議での人の判断の相談相手 ／ 判断の数が多い、こじれている</span></li>
+    <li><strong>人事のチームをつくってきた</strong><span>人事の担当者の採用と育成、外部の専門家との役割分担 ／ 人事の担当者がいない</span></li>
+  </ul>
+</figure>
+
 ## 見立てを一括、顧問を月額で組み立てる
 
 人事責任者・CHROの副業は、最初の見立てと、その後の顧問としての伴走に分けて組み立てます。

@@ -20,6 +20,14 @@ related: ["rpo-kyuu-seichou-keikaku", "rpo-kyuu-seichou-rpo", "rpo-kyuu-seichou-
 
 役割が五つ、送り手が三人になれば、確かめる組み合わせはそれだけ増えます。すべての役割を同じやり方で回そうとすると、どの役割も中途半端になります。工数を抑えるには、役割ごとに回し方を変え、手間をかける役割とかけない役割を分けることが出発点になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜役割を「型で回す」と「個別に口説く」に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>型で回す</strong><span>同じ役割を続けて採る職種 ／ 役割ごとの型を固定し、冒頭だけ変える ／ 採用の担当者や外部 ／ 送信と返信対応の速さに使う</span></li>
+    <li><strong>個別に口説く</strong><span>一人だけ採る管理職・専門職 ／ 候補者ごとに書く ／ 経営者や部門の責任者 ／ 候補者の選定と文面に使う</span></li>
+  </ul>
+</figure>
+
 ## 役割を「型で回す」と「個別に口説く」に分ける
 
 役割は、型で回せるものと、個別に口説く必要があるものに分けます。型で回せる役割は、同じ役割を何人も採るもので、候補者の層もはっきりしています。個別に口説く役割は、一人だけ採る管理職や専門職で、候補者の数が少なく、一人ひとりに合わせた連絡が要ります。

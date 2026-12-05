@@ -39,6 +39,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作業の時間から単価を組み立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現状の把握</strong><span>今の評価の進め方、社員と管理職の不満、経営者の考えを聞き取る ／ 聞き取りの相手の数で変わる</span></li>
+    <li><strong>項目と進め方の設計</strong><span>評価の項目、評価の段階、目標の立て方、面談の進め方をつくる ／ 職種や等級の数で変わる</span></li>
+    <li><strong>評価者への説明</strong><span>管理職に評価の進め方を説明し、評価の練習をする ／ 評価者の数で変わる</span></li>
+    <li><strong>最初の評価の立ち会い</strong><span>最初の評価の時期に、評価のばらつきを確かめ、調整を手伝う ／ 含めるかどうかで変わる</span></li>
+  </ul>
+</figure>
+
 ## 報酬とのつながりをどこまで受けるか
 
 評価制度は、評価の結果を昇給や賞与にどう反映するかとつながっています。依頼先から「評価制度だけつくってほしい」と頼まれても、評価の結果が給与にどう効くのかが決まっていないと、社員は評価を真剣に受け止めにくくなります。受ける前に、次の点を確かめてください。

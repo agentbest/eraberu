@@ -22,6 +22,16 @@ related: ["rpo-keieisha-hyouka-gyakuten", "rpo-kouho-hikaku-dekinai", "rpo-mense
 
 面接官の何人かに、基準について聞いてみると、どの段階かが分かります。面接の記録を読み、評価の理由が基準の項目に沿って書かれているかを見るのも、確かめ方の一つです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：基準が届かない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>渡し方が一度きり</strong><span>採用を始めるときに一度共有しただけで、面接のときに手元に無い ／ 面接ごとに渡す</span></li>
+    <li><strong>形が使いにくい</strong><span>文書が長く、面接の前に読み返せない ／ 一枚に要点をまとめる</span></li>
+    <li><strong>記録の形と合っていない</strong><span>基準の項目と、面接の記録の欄が違う ／ 記録の欄を基準の項目にそろえる</span></li>
+    <li><strong>現場が関わっていない</strong><span>人事だけで作り、現場の言葉になっていない ／ 作る段階から現場に関わってもらう</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：基準が届かない理由
 
 基準が現場に届かない、使われない理由は、次のようなものが多くあります。

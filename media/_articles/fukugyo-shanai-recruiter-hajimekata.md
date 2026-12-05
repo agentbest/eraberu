@@ -20,6 +20,16 @@ related: ["fukugyo-shanai-recruiter-fukugyo", "fukugyo-shanai-recruiter-teian", 
 
 守秘の範囲も先に決めます。社内リクルーターは、応募者の個人情報、選考の評価、採用の計画、年収の水準など、外に出せない情報を日常的に扱っています。スカウトの文面や評価表も、本業で作ったものは会社の資料として扱うのが一般的です。副業に持ち込むのは、「どの工程の数字を見るか」「面接官とどう分担するか」といった、会社の情報を含まない進め方だけにします。分け方は[案件ごとの情報の分け方](/media/fukugyo-jouhou-bunri/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「全部できる」を「一か所直せる」に言い換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体とスカウトで応募を集めてきた</strong><span>応募が少ない原因を求人の見え方から探す ／ 求人票の書き直し案</span></li>
+    <li><strong>書類選考と面接の通過を管理してきた</strong><span>どの工程で候補者が減っているかを数字で示す ／ 選考の工程別の通過状況の整理</span></li>
+    <li><strong>現場の面接官と日程を調整してきた</strong><span>面接の日程が延びる原因を見つけて段取りを直す ／ 日程調整の手順書</span></li>
+    <li><strong>内定承諾まで候補者を追ってきた</strong><span>辞退が多い工程の連絡と伝え方を見直す ／ 内定後の連絡の流れと文面の型</span></li>
+  </ul>
+</figure>
+
 ## 「全部できる」を「一か所直せる」に言い換える
 
 社内リクルーターの経歴は、工程が広いぶん、そのまま書くと焦点がぼやけます。依頼側が知りたいのは、自社のどこが詰まっていて、そこを誰が直してくれるかです。経歴を工程ごとに分け、それぞれを一つの成果物の言葉にしておきます。

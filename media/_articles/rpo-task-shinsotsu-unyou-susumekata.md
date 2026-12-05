@@ -91,6 +91,16 @@ serviceConfirm_leggenda: "新卒設計と実務の範囲、時期ごとの体制
 
 止まりやすいのは、「大変なところ」を隠すときです。良いところだけの説明会は学生に見抜かれ、入社後の「聞いていた話と違う」につながります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順五：経路を決めて申込の管理と連絡の型を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>説明会や選考への申込</strong><span>人事 ／ 当日中に受付の連絡</span></li>
+    <li><strong>説明会の前日</strong><span>人事 ／ リマインド</span></li>
+    <li><strong>選考の結果</strong><span>人事 ／ 決まった当日中</span></li>
+    <li><strong>学生からの質問</strong><span>人事（社員に取り次ぐものは翌日まで） ／ 当日中</span></li>
+  </ul>
+</figure>
+
 ## 手順五：経路を決めて申込の管理と連絡の型を作る
 
 経路（新卒向けの媒体、学校の窓口、イベント、インターン、社員の紹介）を、人数と役割に合わせて一つか二つに絞ります。申込の受付、事前の連絡、リマインド、選考の案内、結果の連絡を型にし、学生への連絡は当日中に返します。学生は返信の速さで会社の印象を決めます。

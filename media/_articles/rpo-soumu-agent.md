@@ -22,6 +22,15 @@ related: ["rpo-soumu-casual", "rpo-soumu-hiyou", "rpo-soumu-kyujin", "rpo-soumu-
 
 この三つは、求人票の文字だけでは伝えきれません。紹介会社との打ち合わせの場や、求人票とは別の補足資料で伝えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜自社の総務の範囲を三つの区分で伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担う業務</strong><span>入社後すぐに担当する業務と、その重み ／ 候補者の前職の業務と重なるかを見る</span></li>
+    <li><strong>担わない業務</strong><span>経理や人事、情報システムなど、別の部署や外部が担う業務 ／ 経歴の幅が広すぎる候補者を外す</span></li>
+    <li><strong>これから担ってほしい業務</strong><span>今は無いが、入社後に立ち上げてほしい業務 ／ 経験はあるが今の職場では担えていない候補者を探す</span></li>
+  </ul>
+</figure>
+
 ## 自社の総務の範囲を三つの区分で伝える
 
 紹介会社に伝える情報の中心は、自社の総務の範囲です。業務の名前を並べるのではなく、三つの区分に分けて伝えます。

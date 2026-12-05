@@ -56,6 +56,15 @@ sources:
   <a href="/compare/">採用代行・RPOを比較する</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜37号告示は何を見ているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>イ 業務の遂行に関する指示その他の管理</strong><span>(1) 業務の遂行方法に関する指示 (2) 業務の遂行に関する評価等に係る指示</span></li>
+    <li><strong>ロ 労働時間等に関する指示その他の管理</strong><span>(1) 始業・終業時刻、休憩、休日、休暇等に関する指示（単なる把握は除く） (2) 時間外・休日労働の指示（単なる把握は除く）</span></li>
+    <li><strong>ハ 企業における秩序の維持・確保等のための指示</strong><span>(1) 服務上の規律に関する指示 (2) 労働者の配置等の決定・変更</span></li>
+  </ul>
+</figure>
+
 ## 採用代行の現場で起きやすいこと
 
 告示の言葉は抽象的なので、採用の現場に置き換えます。以下は「これをやると直ちに違法」という話ではなく、**要件を外れる方向に働く行為**の例です。

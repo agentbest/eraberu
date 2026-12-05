@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 だから、引き継ぎは「もの」の受け渡しではなく、「背景」の受け渡しとして設計します。以下、抜けやすい項目を七つに分けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>なぜ「渡したつもり」で抜けるか</strong><span>引き継ぎで渡されるのは、たいてい「もの」です。</span></li>
+    <li><strong>一.文面の「なぜ」</strong><span>文面のルール（使う言葉、段落の構成）は渡されます。</span></li>
+    <li><strong>二.対象の「境界」</strong><span>対象の条件（必須の経験、対象外の線）は渡されます。</span></li>
+  </ul>
+</figure>
+
 ## 一.文面の「なぜ」
 
 文面のルール（使う言葉、段落の構成）は渡されます。抜けるのは、そのルールになった理由です。

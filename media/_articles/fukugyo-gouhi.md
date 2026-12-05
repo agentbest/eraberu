@@ -27,6 +27,16 @@ related: ["fukugyo-marunage", "fukugyo-mensetsu-daikou-chuui", "fukugyo-nensyu-t
 
 四段階の要点は、「三の推奨は、判断ではなく提案」ということです。「通過推奨」は「通します」ではなく「通すことを推奨します。理由はこうです」。依頼側が推奨と違う判断をしてもよい。この一段の違いが、責任の所在を分けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四段階の関わり方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一 記録</strong><span>書類の内容、面接の発言を、事実として型に沿って書く ／ 副業の人 ／ 事実の記録</span></li>
+    <li><strong>二 整理</strong><span>記録を、依頼側の要件（見る点）ごとに、三段階と理由で並べる ／ 副業の人 ／ 要件に対応した整理</span></li>
+    <li><strong>三 推奨</strong><span>整理をもとに、「通過推奨」「要判断」「見送り推奨」の三つに分ける。理由を添える ／ 副業の人 ／ 推奨と理由</span></li>
+    <li><strong>四 確定</strong><span>推奨を見て、通す・見送るを決める ／ 依頼側（担当、面接官、判断する人） ／ 合否</span></li>
+  </ul>
+</figure>
+
 ## なぜ確定を依頼側に残すのか
 
 副業の人が確定まで担うと何が起きるかを、三つの側から整理します。

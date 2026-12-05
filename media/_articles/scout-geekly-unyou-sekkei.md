@@ -100,6 +100,15 @@ Geekly（ギークリー）は、IT・Web・ゲーム業界に特化した転職
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三か月目に、続けるか直すか止めるかを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>続ける</strong><span>紹介に出てこなかった層と面接できている ／ 面接官と相談し、枠を一つ増やすか決める</span></li>
+    <li><strong>条件を直す</strong><span>紹介と同じ人ばかりに行き着く ／ 技術や経験の条件を変え、紹介と違う層に寄せる</span></li>
+    <li><strong>止める</strong><span>面接枠を圧迫し、紹介のほうが回らない ／ 枠を紹介に戻し、アドバイザーに要件を伝え直す</span></li>
+  </ul>
+</figure>
+
 ## 三か月目に、続けるか直すか止めるかを決める
 
 三か月たつと、スカウトという経路を続ける意味があったかを判断できる程度の記録がそろいます。判断の基準は、紹介では会えなかった層と面接できたかどうかです。月に平均40名が紹介される仕組みがある以上、スカウトの価値は数ではなく、紹介の推薦に出てこない候補に届いたかで測ることになります。三つの判断と、その後の三か月でやることを表にしました。

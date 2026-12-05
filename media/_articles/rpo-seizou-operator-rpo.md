@@ -22,6 +22,15 @@ related: ["rpo-seizou-operator-boshuudan", "rpo-seizou-operator-youken", "rpo-se
 
 四つ目は、働く姿を思い描きにくいことです。立ち仕事か座り仕事か、重いものを持つか、クリーンルームか、夜勤があるか。こうした点が分からないまま入社すると、早い時期に辞めてしまうことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製造オペレーター採用が他の職種と違う点</strong><span>製造オペレーターの採用は、専門職の採用と比べて、いくつかの点で性格が違います。</span></li>
+    <li><strong>工程ごとの任せ方</strong><span>採用の工程を、外部が担える範囲と社内が持つ判断に分けて並べます。</span></li>
+    <li><strong>派遣や請負と、採用代行の違いを先に整理する</strong><span>製造の現場で人を確保する方法には、自社で雇う採用のほかに、派遣や請負があります。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの任せ方
 
 採用の工程を、外部が担える範囲と社内が持つ判断に分けて並べます。表にしたのは、工程ごとに速さが効く部分と、社内にしかできない判断の両方を見比べるためです。

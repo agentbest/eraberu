@@ -46,6 +46,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「人事経験者」で役割を決めないときです。一覧が混ざり、文面も混ざります。決め方は[人事の採用要件の作り方](/media/rpo-jinji-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「役割を一つ」「規模」「委ねる範囲」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用</strong><span>要件から経路と選考を設計し、採用を回した ／ 「採用」「要件」「経路」「選考設計」「内定」</span></li>
+    <li><strong>制度と評価</strong><span>評価や等級の仕組みを作り、運用した ／ 「評価制度」「等級」「設計」「運用」「改定」</span></li>
+    <li><strong>労務</strong><span>規程・手続き・勤怠・給与を回した（労務の検索は別に） ／ 「労務」「規程」「勤怠」「給与」「社労士」</span></li>
+    <li><strong>育成・組織開発</strong><span>研修や立ち上がりの仕組みを作った ／ 「育成」「研修」「オンボーディング」「組織開発」</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組む
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（人事、採用担当、人事企画、HR、人事労務、事業企画、人材サービス）を入れるか、入れずにプロフィールの言葉で読みます。

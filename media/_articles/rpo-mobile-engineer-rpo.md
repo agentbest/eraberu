@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 自社のアプリがどの方法で作られているか、今後も同じ方法を続けるのかを確かめ、求める人の像を決めます。両方のOSを一人で担ってほしいと考える場合は、それが現実的かどうかも現場と確かめます。両方を求めると、対象は大きく狭まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初に決めるのは「iOS・Android・クロスプラットフォーム」</strong><span>モバイルアプリエンジニアの採用で、外部に任せる前に決めるべき最初のことは、どのOSを、どの方法で開発する人を探すのかです。</span></li>
+    <li><strong>代行に出す前に社内で決めておくこと</strong><span>OSと開発の方法のほかに、外部に任せる前に社内で決めておくことがあります。</span></li>
+    <li><strong>任せられる工程と、社内に残す工程</strong><span>求める人の像が決まったら、工程ごとに外部と社内の分担を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出す前に社内で決めておくこと
 
 OSと開発の方法のほかに、外部に任せる前に社内で決めておくことがあります。

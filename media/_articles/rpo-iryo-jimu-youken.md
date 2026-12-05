@@ -69,6 +69,16 @@ related: ["rpo-iryo-jimu-rpo", "rpo-iryo-jimu-scout", "rpo-iryo-jimu-agent", "rp
 
 医療事務では、夕方の診療や土曜の診療に合わせた勤務が求められることがあります。勤務の時間帯を要件にする場合は、どの時間帯にどれだけの人数が要るかを先に確かめ、受け入れられる働き方の幅を決めてから書きます。全員に同じ時間帯を求めると、時間帯に制約のある人を外すことになります。常勤とパートを組み合わせて時間帯を埋められるなら、要件に幅を持たせて書けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜要件を選考で確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書類</strong><span>経験した仕事の範囲、使ったシステム ／ 担当していた仕事を具体に書いてもらう</span></li>
+    <li><strong>簡単な課題</strong><span>入力の正確さ、パソコンの操作 ／ 実際の仕事に近い短い入力を試してもらう</span></li>
+    <li><strong>面接</strong><span>患者さんへの対応、他の職種との連携 ／ 行動に置き換えた質問をする</span></li>
+    <li><strong>職場の見学</strong><span>職場の雰囲気と働き方の相性 ／ 受付の様子や忙しい時間帯を見てもらう</span></li>
+  </ul>
+</figure>
+
 ## 要件を選考で確かめる
 
 決めた要件は、選考のどこで確かめるかを決めておきます。

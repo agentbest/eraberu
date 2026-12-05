@@ -36,6 +36,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「自分で納付」を選べる範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>副業が業務委託の報酬（雑所得・事業所得など）</strong><span>「自分で納付」を選べる ／ 文京区・西宮市の案内</span></li>
+    <li><strong>副業も給与（アルバイトなど）</strong><span>一部の給与の分だけを普通徴収にすることは法律上できない ／ 西宮市の案内</span></li>
+    <li><strong>給与以外の所得がマイナスの場合など</strong><span>「自分で納付」を選んでも特別徴収になる場合がある ／ 文京区の案内</span></li>
+    <li><strong>e-Taxで選択欄が使えない場合</strong><span>区の税務課に問い合わせる ／ 文京区の案内</span></li>
+  </ul>
+</figure>
+
 ## 「自分で納付」を選べる範囲
 
 副業の所得にかかる住民税は、給与から差し引く形ではなく、自分で納付書で納める形（普通徴収）を選べる場合があります。文京区の案内では、給与所得以外の所得にかかる住民税を自分で納付したい場合は、確定申告期限内に確定申告書を提出し、第二表の「住民税・事業税に関する事項」にある**「給与、公的年金等以外の所得に係る住民税の徴収方法」で「自分で納付」を選択する**とされています。確定申告をしない人は、市区町村に出す住民税の申告書に同じような欄があります。

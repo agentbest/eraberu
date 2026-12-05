@@ -53,6 +53,15 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜印象の言葉を行動の形に置き換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>気が利く</strong><span>予定の前に必要な資料や移動の手段を先に確かめて準備できる ／ 上司の予定の前に、自分から準備したことを教えてください</span></li>
+    <li><strong>品がある</strong><span>社外の方への電話やメールで、相手と場面に合った言葉を選べる ／ 初めての取引先に連絡したときの進め方を教えてください</span></li>
+    <li><strong>口が堅い</strong><span>知り得た情報を、必要な人以外に伝えない判断ができる ／ 扱った情報について、伝える相手をどう判断していたか教えてください</span></li>
+  </ul>
+</figure>
+
 ## 印象の言葉を行動の形に置き換える
 
 要件に残った印象の言葉は、行動の形に置き換えます。行動の形にすると、面接で確かめる質問も作りやすくなります。

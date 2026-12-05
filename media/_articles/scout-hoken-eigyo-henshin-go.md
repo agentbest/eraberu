@@ -54,6 +54,15 @@ serviceProfile: "scout"
 
 面談では、志望動機や前の仕事の成績を確かめる質問はしません。知り合いの数を聞くことも避けます。知り合いの数を聞かれると、候補者は「やはり知り合いに売り込む仕事なのだ」と受け取るからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の層ごとに、面談の次の場を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>保険業界の経験者</strong><span>今の会社との違い、報酬の決まり方 ／ 営業の管理職との面談で、営業の形と報酬を詳しく話す</span></li>
+    <li><strong>他業界の営業経験者</strong><span>前の経験が生きるか、業界の知識の学び方 ／ 似た経歴で入社した営業担当と話す場</span></li>
+    <li><strong>営業未経験の人</strong><span>自分にできるか、研修についていけるか ／ 会社の説明会や、研修の流れを詳しく聞く場</span></li>
+  </ul>
+</figure>
+
 ## 候補者の層ごとに、面談の次の場を変える
 
 面談で関心が深まったら、次の場に進みます。どんな場が合うかは、候補者の層によって違います。

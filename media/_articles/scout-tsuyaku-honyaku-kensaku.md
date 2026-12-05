@@ -20,6 +20,15 @@ related: ["scout-tsuyaku-honyaku-bunmen", "scout-tsuyaku-honyaku-henshin-go", "s
 
 二つ目は、対象にする経歴の幅です。通訳・翻訳を専門にしてきた人だけを対象にするのか、海外営業や秘書として兼務で通訳・翻訳を担ってきた人まで含めるのかを決めます。経歴の幅の考え方は[通訳・翻訳の母集団形成](/media/rpo-tsuyaku-honyaku-boshuudan/)で扱っています。幅を広げるほど検索結果は増えますが、一人ずつ読む手間も増えるため、最初は狭く始めて、送る相手が尽きたら広げる進め方が扱いやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に決める：主にする仕事と、経歴の幅</strong><span>検索条件を組む前に、二つのことを決めます。</span></li>
+    <li><strong>経験の言葉で条件を組む</strong><span>媒体の職種の分類は、通訳・翻訳の中身までは分けていないことが多いため、フリーワードで経験の言葉を組み合わせて絞ります。</span></li>
+    <li><strong>プロフィールで読む三つの点</strong><span>検索で出てきた人のプロフィールは、三つの点で読みます。</span></li>
+  </ul>
+</figure>
+
 ## 経験の言葉で条件を組む
 
 媒体の職種の分類は、通訳・翻訳の中身までは分けていないことが多いため、フリーワードで経験の言葉を組み合わせて絞ります。下の表は、主にする仕事ごとに使いやすい言葉と、混ざりやすい人を並べたものです。

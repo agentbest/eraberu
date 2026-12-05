@@ -28,6 +28,14 @@ serviceProfile: "attraction"
 
 たとえば、エンジニアの求人票なら主な読者はITの人、コンプライアンスや審査の求人票なら主な読者は金融の人です。主な読者を決めたうえで、もう一方の業界から来る人のための説明を添える、という順番で考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つの読者が、求人票で探しているもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>金融の業界の人</strong><span>事業の仕組み、扱う金融の業務、自分の経験が活きる仕事 ／ 事業の安定性、待遇、金融機関と比べた働き方の違い</span></li>
+    <li><strong>ITの業界の人</strong><span>使っている技術、開発の体制、プロダクトの課題 ／ 規制による開発の制約、意思決定の遅さ、金融の知識の必要性</span></li>
+  </ul>
+</figure>
+
 ## 冒頭で、事業を両方に通じる言葉で説明する
 
 フィンテック企業の事業は、外から見て分かりにくいことが多くあります。求人票の冒頭で「次世代の金融インフラを構築」「決済のDXを推進」のような抽象的な言葉だけを使うと、どちらの読者にも事業の中身が伝わりません。

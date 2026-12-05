@@ -27,6 +27,16 @@ related: ["fukugyo-shitsumon-shikata", "fukugyo-teian-timing", "fukugyo-benchmar
 
 型の要点は、「内容に納得していない」以外は、提案の中身を直しても通らないことです。時期が合わないなら待つ、社内で通せないなら担当者が使える材料を渡す、外部に言われたくないなら踏み込み方を変える。中身の問題は四つのうち一つだけで、他の三つで中身を直しても、通りません。外部の立場で踏み込める線は[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)と[権限がないと動けない場面](/media/fukugyo-kengen-nai/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜通らない理由の四つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>時期が合わない</strong><span>提案の内容は理解しているが、今は社内の別の優先事項がある。予算の期、繁忙期、組織の変更 ／ 「今は」「今回は」という言葉が入る。内容への反論が無い</span></li>
+    <li><strong>社内で通せない</strong><span>担当者は賛成だが、上長や関係部署を説得する材料が足りない。または担当者にその権限が無い ／ 担当者が「上に聞いてみます」と言ったまま返事が来ない</span></li>
+    <li><strong>内容に納得していない</strong><span>根拠が弱い、依頼側の実態と合っていない、リスクが見えていると感じている ／ 具体の反論がある。「それをやると〇〇が困る」</span></li>
+    <li><strong>外部に言われたくない</strong><span>内容ではなく、外部の担当者から社内の決め方に踏み込まれたことへの抵抗 ／ 理由が曖昧で、内容にも時期にも触れない。担当者の態度が硬い</span></li>
+  </ul>
+</figure>
+
 ## 理由を一つ聞く
 
 断られた直後に、理由を聞きます。ただし、聞き方を間違えると、反論に聞こえます。

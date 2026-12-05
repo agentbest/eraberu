@@ -40,6 +40,15 @@ serviceConfirm_marugoto: "任せる実務と社内工数、報告の項目・頻
 
 経営者は、判断する人です。判断の材料が無い報告は、経営者にとって「聞く意味の無い報告」になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>伝わらない構造</strong><span>経営者に採用の状況が伝わらないのは、次の構造で起きます。</span></li>
+    <li><strong>経営者が知りたいこと</strong><span>報告の前に、経営者が知りたいことを整理します。</span></li>
+    <li><strong>月次の報告の型</strong><span>経営者への月次の報告を、一枚の型にします。</span></li>
+  </ul>
+</figure>
+
 ## 経営者が知りたいこと
 
 報告の前に、経営者が知りたいことを整理します。

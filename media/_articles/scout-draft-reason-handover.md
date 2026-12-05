@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 引き継ぎ開始日の朝を基準に、処理済み・作業中・判断待ちを分けます。「プロフィールの該当記述と文面の訴求」は管理元への参照を添え、新しい一覧に必要な項目だけ転記します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜引き継ぎの流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>後任に渡す資料</strong><span>プロフィールの該当記述と文面の訴求</span></li>
+    <li><strong>一件目で試すこと</strong><span>書き手が根拠と訴求をレビューに添える</span></li>
+    <li><strong>引き継ぎ完了</strong><span>承認者がプロフィールと文面を照合できる</span></li>
+  </ol>
+</figure>
+
 ## 後任に一件を渡す
 
 作業中の一件を用意し、次の行動を「書き手が根拠と訴求をレビューに添える」と書きます。次の担当者・期限・確認先を同じ行に置き、前任者の口頭補足がなくても処理できるかを見ます。

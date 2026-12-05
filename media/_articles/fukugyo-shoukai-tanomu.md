@@ -27,6 +27,16 @@ related: ["fukugyo-koe-kake", "fukugyo-nettowaku", "fukugyo-shoukai-ryou", "fuku
 
 仕組みの要点は、「担当者が自分の範囲を一言で言えるか」です。紹介は、担当者が誰かに「こういう人がいる」と言う場面で起きます。そのとき、担当者が自分の範囲を言えなければ、紹介は起きません。頼むこと以前に、担当者が自分の範囲を言える状態になっているかが先です。範囲の一言の作り方は[受ける範囲の決め方](/media/fukugyo-scope/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜紹介が起きる仕組み</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知り合いの人事から「採用の手が足りない」と聞いた</strong><span>「うちで頼んでいる人が、あの範囲なら合いそう」 ／ 自分の範囲を担当者が一言で言えること</span></li>
+    <li><strong>担当者自身が転職し、新しい会社で採用を任された</strong><span>「前の会社で頼んでいた人に、また頼みたい」 ／ 連絡先が分かり、受けられる条件が分かること</span></li>
+    <li><strong>社内の別の部署や関連会社で採用が始まった</strong><span>「うちの採用で使っている人を、あちらにも」 ／ いまの案件で困っていないこと</span></li>
+    <li><strong>担当者が同業の集まりで話題になった</strong><span>「外部の人に頼むなら、こういう人がいる」 ／ 担当者が自分の進め方を説明できること</span></li>
+  </ul>
+</figure>
+
 ## 頼んでよいタイミングの三つ
 
 紹介を頼んでよいのは、担当者が「頼んでよかった」と感じている瞬間です。それは三つの場面で起きます。

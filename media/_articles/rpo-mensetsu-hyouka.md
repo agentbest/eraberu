@@ -37,6 +37,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この二つが、書類と面接の違いです**。判断の材料が揃っているかと、候補者に対して会社を代表するかどうか。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜段階で分けて考える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事前の情報提供・カジュアル面談</strong><span>候補者の関心を高める、状況を聞く ／ 条件を決めれば任せやすい</span></li>
+    <li><strong>一次面接（要件の確認が中心）</strong><span>必須要件を満たすかの確認 ／ 基準を渡せば任せられる場合がある</span></li>
+    <li><strong>二次以降（適性・カルチャーの確認）</strong><span>現場との相性、活躍の見込み ／ 自社が行う</span></li>
+    <li><strong>最終面接</strong><span>意思決定、条件のすり合わせ ／ 自社が行う</span></li>
+  </ul>
+</figure>
+
 ## 段階で分けて考える
 
 面接と一口に言っても、段階によって性質が違います。

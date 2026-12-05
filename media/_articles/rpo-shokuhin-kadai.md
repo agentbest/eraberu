@@ -28,6 +28,15 @@ related: ["rpo-shokuhin-boshuudan", "rpo-shokuhin-jirei", "rpo-shokuhin-kyujin",
 
 退職の理由は、本人が実際に伝えた内容と、現場の推測を分けて記録します。理由が分からない場合は「不明」と書き、推測で埋めません。辞める人の見方は[早期離職の確認](/media/rpo-souki-rishoku/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜症状の確認：「採れない」を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募が来ない</strong><span>製造職、工場の事務、物流 ／ 求人の閲覧数、応募数、応募者の住む地域</span></li>
+    <li><strong>入社してすぐ辞める</strong><span>製造職、短期・繁忙期の採用 ／ 入社からの在籍期間、本人が伝えた退職理由</span></li>
+    <li><strong>専門職に届かない</strong><span>品質管理・品質保証、開発、生産技術 ／ スカウトの返信、応募者の経験の内容、書類の通過</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：上流から順に確かめる
 
 症状ごとに、原因を上流から順に確かめます。上流に問題があると、下流をいくら直しても効果が見えにくいためです。

@@ -28,6 +28,15 @@ related: ["fukugyo-qa-12", "fukugyo-qa-9", "fukugyo-shippai-7", "fukugyo-warukun
 
 理由の要点は、「依頼側も見直す時期」だということです。依頼側の担当者は、更新の前に社内で予算と範囲を確認しています。その時期にこちらの見直しを出せば、担当者は社内の判断に合わせて扱えます。時期を外すと、担当者は社内の手続きをやり直すことになり、それだけで見直しが通りにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す三つの項目と順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>範囲 ／ 最初の契約の範囲と、実際にやっている工程の差。増えた工程、減った工程 ／ 範囲が決まらないと、稼働も単価も決まらない。依頼側も範囲の話なら聞きやすい</span></li>
+    <li><strong>二</strong><span>稼働 ／ 範囲に対して、実際にかかった時間。想定との差。次の期に必要な時間 ／ 範囲が変わっていれば、稼働の差は自然な結果として説明できる</span></li>
+    <li><strong>三</strong><span>単価 ／ 範囲と稼働が決まった後の、月額または時間単価。上げるか、据え置くか ／ 範囲と稼働の結果として出すと、値上げの要求ではなく、実態に合わせる話になる</span></li>
+  </ul>
+</figure>
+
 ## 見直す三つの項目と順番
 
 見直しは、範囲、稼働、単価の順に出します。順番を変えると、話が単価に寄ります。

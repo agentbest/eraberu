@@ -28,6 +28,15 @@ related: ["rpo-kagaku-kadai", "rpo-kagaku-rpo", "rpo-kagaku-boshuudan", "rpo-kag
 
 機能しにくいのは、研究所の担当者が忙しく、一覧を確かめる時間を取れないまま外部に任せきりにする場合です。分野の合わない人への連絡が続くと、返信が少なく、返信があっても書類で落とす人が増えます。研究職の要件の作り方は[化学系の研究職の採用要件の作り方](/media/rpo-kagaku-kenkyu-youken/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条件2：外部に開示できる情報の線が引かれている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究テーマ</strong><span>分野と、使われる製品の種類 ／ テーマの概要と求める経験の背景 ／ 具体的な配合や条件、未公開の計画</span></li>
+    <li><strong>取引先</strong><span>業界の種類 ／ 説明のために必要な範囲の業界名 ／ 個別の取引先名や取引の条件</span></li>
+    <li><strong>工場の条件</strong><span>交代勤務の周期、勤務地、資格の要否 ／ 現場の体制と教育の流れ ／ 設備の詳細な仕様</span></li>
+  </ul>
+</figure>
+
 ## 条件2：外部に開示できる情報の線が引かれている
 
 化学の会社では、研究テーマや取引先、製造の条件などに機密の情報が多く含まれます。外部の担当者に何を渡してよいか、求人やスカウトに何を書いてよいかの線が引かれていないと、外部は確認待ちで作業が止まるか、必要な説明が足りない文面を書くことになります。

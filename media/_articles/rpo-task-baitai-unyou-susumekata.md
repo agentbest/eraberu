@@ -62,6 +62,15 @@ serviceConfirm_caster: "媒体への操作対応、原稿と広告変更の承�
 
 止まりやすいのは、書類の判断を現場や経営者に回して、返事が来ないときです。この場合は、「翌日までに返事が無ければ面接に進める」と決めておきます。判断を待って応募者を放置するより、面接で確かめるほうが失うものが少ない。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順三：媒体ごとの記録の表を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体A</strong><span>四月 ／ ― ／ ― ／ ― ／ ― ／ ― ／ ― ／ ―</span></li>
+    <li><strong>媒体B</strong><span>四月 ／ ― ／ ― ／ ― ／ ― ／ ― ／ ― ／ ―</span></li>
+    <li><strong>媒体C</strong><span>五月 ／ ― ／ ― ／ ― ／ ― ／ ― ／ ― ／ ―</span></li>
+  </ul>
+</figure>
+
 ## 手順三：媒体ごとの記録の表を作る
 
 媒体ごとに、応募、書類で残った数、面接、内定、入社を記録する表を作ります。

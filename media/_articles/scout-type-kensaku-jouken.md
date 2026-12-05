@@ -73,6 +73,16 @@ typeの検索条件を組むときは、運営自身が「経験、スキルを�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜それでも多いとき・少ないときに、次に動かす条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>まだ多い</strong><span>行動の期間を短くする（ログインや検索の日数） ／ スキル・言語は足さない</span></li>
+    <li><strong>適量</strong><span>職務要件との接点を確認する ／ 必要な経験と勤務条件</span></li>
+    <li><strong>少ない</strong><span>行動情報の期間や条件を見直す ／ 職務に必要な経験・能力</span></li>
+    <li><strong>行動の条件を外しても少ない</strong><span>近い職種で同等の経験がないか確認する ／ 実際の職務要件と勤務条件</span></li>
+  </ul>
+</figure>
+
 ## それでも多いとき・少ないときに、次に動かす条件
 
 アクティブ条件を足したあとも、ヒットの件数によって次の手が分かれます。どちらの場合も、一度に複数の条件を動かすと何が効いたのかが分からなくなるので、動かすのは一つずつにします。件数の状態ごとに、次に動かす条件と、動かさずに残す条件を並べました。

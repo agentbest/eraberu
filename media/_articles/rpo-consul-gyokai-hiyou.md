@@ -51,6 +51,16 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出身区分だけで能力・費用や教育期間を決めない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>必要業務と本人の経験</strong><span>経験の有無だけでなく、担当範囲と評価方法</span></li>
+    <li><strong>教育と分担</strong><span>支援担当・期間、給与と教育工数</span></li>
+    <li><strong>募集経路</strong><span>到達と応募選考実績、媒体紹介・委託費</span></li>
+    <li><strong>配置と入社時期</strong><span>本人の意思と手続き、需要の変動と代替策</span></li>
+  </ul>
+</figure>
+
 ## 出身区分だけで能力・費用や教育期間を決めない
 
 同業・事業会社や未経験等の区分は経歴の整理に使えますが、利用する募集経路や個人の能力を一律に示すものではありません。職務との接点と本人が確認できる経験、教育体制から検討します。

@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三つを合わせると、「業態と店舗と業務を決めずに、理想の経験と同じ診療科と管理の経験と店舗の業務すべてを並べ、認定と形容詞を足す」のが、膨らむ構造です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>薬剤師で要件が膨らむ理由</strong><span>薬剤師の要件が膨らむ理由は、三つあります。</span></li>
+    <li><strong>必須と歓迎を分ける基準</strong><span>基準は、「その要件が無いと、任せる業態と店舗と業務を回せないか」です。</span></li>
+    <li><strong>必須を三つに絞る手順</strong><span>一つ目：採る人に任せる業態と店舗と業務を決める。</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 基準は、「その要件が無いと、任せる業態と店舗と業務を回せないか」です。回せないなら必須、あれば早いなら歓迎です。

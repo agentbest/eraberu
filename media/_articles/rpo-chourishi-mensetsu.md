@@ -50,6 +50,15 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜観点3：段取りと原価への関わり</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>調理スタッフ</strong><span>任されていた持ち場、衛生の手順 ／ 一人で仕上げていた料理と、その仕込みの範囲</span></li>
+    <li><strong>二番手の候補</strong><span>段取り、後輩への教え方 ／ 予約が急に増えた日の動き方、後輩に教えたこと</span></li>
+    <li><strong>料理長の候補</strong><span>原価と発注、献立づくり、厨房のまとめ方 ／ 原価を下げるための工夫、献立を考えるときに気にしたこと</span></li>
+  </ul>
+</figure>
+
 ## 観点3：段取りと原価への関わり
 
 厨房の仕事は、限られた時間で多くの料理を仕上げる仕事です。段取りの良さは、営業の流れを左右します。「仕込みの量や順番は、どうやって決めていましたか」「予約が急に増えた日に、どう動きましたか」と聞くと、段取りの考え方が分かります。

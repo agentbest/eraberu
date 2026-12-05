@@ -29,6 +29,16 @@ related: ["fukugyo-chiho-zaiju-jinji-hajimekata", "fukugyo-chiho-zaiju-jinji-tei
 
 ただし、地域の事情を話すときは、自分の経験を地域全体の傾向として断定しないことが大切です。統計の数字を持ち出すなら公的な資料で確認し、確認できないなら「自分が採用してきた中では」という範囲で話します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜地方在住の人事経験者が売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募が少ない中で採用してきた</strong><span>一人ずつの候補者に合わせた連絡や面接の進め方を設計する ／ 応募が少なく、来た応募を取りこぼしている</span></li>
+    <li><strong>地元の学校や地域の団体とつながってきた</strong><span>地域の採用の経路を整理し、依頼側が自分で関係を作る手順を示す ／ どこに声をかければよいか分からない</span></li>
+    <li><strong>地元に戻りたい人の採用をしてきた</strong><span>地元出身者に向けた求人の書き方や伝え方を整える ／ 地元に戻りたい人に情報が届いていない</span></li>
+    <li><strong>地域の働き方の事情を知っている</strong><span>通勤、家族の事情、地域の慣習を踏まえた条件の伝え方を整える ／ 都市部の感覚で書いた求人が地元で響かない</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 地方在住の副業で売りにくいのは、都市部の会社から対面での打ち合わせを求められること、地元の会社が副業人材への依頼に慣れていないこと、狭い地域では本業の取引先や競合と依頼側が重なりやすいことです。

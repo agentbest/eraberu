@@ -58,6 +58,15 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜年齢と職業を掛け合わせた表を開く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>雇用形態</strong><span>常用／常用的パート</span></li>
+    <li><strong>年齢</strong><span>24歳以下／25〜34歳／35〜44歳／45〜54歳／55歳以上</span></li>
+    <li><strong>職業</strong><span>管理職、専門・技術職、事務職、販売職、サービス職、保安職、農林漁業、生産工程、輸送・機械運転、建設・採掘、運搬・清掃・包装等</span></li>
+  </ul>
+</figure>
+
 ## 年齢と職業を掛け合わせた表を開く
 
 拠点の数字を押さえたら、求人・求職バランスシートを開きます。この表は三つの軸を掛け合わせた構成です。多くの県の資料は職業別か年齢別のどちらかで、両方を掛け合わせた表はあまり見かけません。

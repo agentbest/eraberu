@@ -58,6 +58,16 @@ serviceConfirm_proscout: "現在の機能別対応と外部利用条件、種類
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜導入前の6営業日で、面談枠とIDの持ち方を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接官が月に出せる一次面談の枠数</strong><span>面接官本人と人事 ／ 返信が来ても日程を出せず、確約を守れない</span></li>
+    <li><strong>IDを誰に配るか</strong><span>人事の責任者 ／ 送信の判断が人によってばらつく</span></li>
+    <li><strong>返信から初回接触までの目標日数</strong><span>人事 ／ 確約した相手を待たせる</span></li>
+    <li><strong>プラチナスカウトを使う基準</strong><span>採用の責任者と面接官 ／ 特別なスカウトが通常と同じ扱いになる</span></li>
+  </ul>
+</figure>
+
 ## 1か月目は、面談枠から逆算した保守的な送信数で始める
 
 最初の月は、送信数を面談枠から逆算して決めます。一般的な媒体では「送信数から返信率を掛けて面談数」と考えますが、この媒体では返信が来れば会うので、面談枠、許容できる返信数、送信数の順に決めます。返信率は自社の実績が出るまで分からないため、初月は仮の値を保守的に置きます。

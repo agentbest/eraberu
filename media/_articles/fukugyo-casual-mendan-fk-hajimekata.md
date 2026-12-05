@@ -26,6 +26,16 @@ related: ["fukugyo-casual-mendan-fk-fukugyo", "fukugyo-casual-mendan-fk-shigoto"
 
 いちばん差がつくのは三つ目です。「面談後にフォローしていました」ではなく、「翌日の連絡を定型から『二度以上触れたことに触れて次の一歩の選択肢を出す』型に変えたら、面談から応募に進む率が上がった」と、変えたことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見本を作る：流れの設計・記録の型・翌日の連絡の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>流れの設計</strong><span>自己紹介、会社の話（骨格の五項目）、候補者の関心を聞く、質問、次の一歩の説明、の順と時間の配分。選考にしない決まりと戻し方 ／ 経歴の確認から始まる流れにしない</span></li>
+    <li><strong>記録の型</strong><span>関心、二度以上触れたこと、質問、懸念、次の一歩の希望の五つの欄。評価の欄は無し ／ 「印象」「評価」の欄を作らない</span></li>
+    <li><strong>翌日の連絡の型</strong><span>二度以上触れたことに触れる一文→候補者の質問への返事→次の一歩の選択肢→合否と条件に触れない締め ／ 「ご興味があればご応募ください」だけの型にしない</span></li>
+    <li><strong>記入例</strong><span>架空の候補者で、記録の型と翌日の連絡がどう埋まるかを一例 ／ 実在の候補者の情報を使わない。架空と明記</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：流れの設計・記録の型・翌日の連絡の型
 
 カジュアル面談の代行は、面談そのものを見せられないので、「流れの設計」「記録の型」「翌日の連絡の型」の三つを見本にします。会社が特定できない形で、一つの職種について作ります。

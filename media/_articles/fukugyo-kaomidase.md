@@ -68,6 +68,16 @@ related: ["fukugyo-hasshin-hindo", "fukugyo-hasshin-neta", "fukugyo-hasshin-ngli
 
 整えることの要点は、「面談では顔を出す」ことです。公開の場で顔を出さないことと、依頼側との面談で顔を出さないことは別で、後者は依頼側が判断できなくなります。面談でカメラをつけない担当者は、依頼側から見て「どんな人か分からない」まま契約することになり、選ばれにくくなります。面談の進め方は[初回打ち合わせの進め方](/media/fukugyo-shodan/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜名前と顔を別に決める理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>実名・顔あり</strong><span>発信、登録先、名刺がすべて本人と結びつく ／ 本業に伝えていて、独立の見込みがあり、発信を実績として残したい</span></li>
+    <li><strong>実名・顔なし</strong><span>名前で辿れるが、顔では見つからない ／ 本業に伝えているが、候補者との接点が多い工程を担当している</span></li>
+    <li><strong>仮名・顔あり</strong><span>名前では辿れないが、顔で分かる ／ 少ない。仮名の意味が薄れるので、ほとんど選ばれない</span></li>
+    <li><strong>仮名・顔なし</strong><span>名前でも顔でも辿れない。内容で判断される ／ 本業に伝えていない。まず内容で発信したい</span></li>
+  </ul>
+</figure>
+
 ## 名前と顔を別に決める理由
 
 名前を実名にするか仮名にするかと、顔を出すかどうかは、一緒に決めがちですが、別に決めたほうが選択肢が広がります。

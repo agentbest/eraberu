@@ -33,6 +33,15 @@ serviceCheck: "入社後に任せたい役割、教えられる業務、経験�
 
 曖昧なまま応募を受けると、通すべき人を落とし、通した人にも合わない扱いをします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>位置づけが曖昧な会社で起きていること</strong><span>第二新卒の位置づけが決まっていない会社では、次のことが起きています。</span></li>
+    <li><strong>第二新卒とは誰か</strong><span>「第二新卒」の定義は、会社や媒体によって幅があります。</span></li>
+    <li><strong>自社での位置づけの決め方</strong><span>第二新卒を、自社のどこに置くかを決めます。</span></li>
+  </ul>
+</figure>
+
 ## 第二新卒とは誰か
 
 「第二新卒」の定義は、会社や媒体によって幅があります。自社で定義します。

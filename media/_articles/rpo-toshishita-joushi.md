@@ -22,6 +22,16 @@ related: ["rpo-nenshu-sagaru", "rpo-offer-setsumei", "rpo-over-spec", "rpo-shoud
 
 辞退の理由を聞けた場合は、その内容を記録します。選考の中で、上司となる人と候補者がどう話したか、その場の雰囲気がどうだったかも振り返ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：辞退につながる理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割の分担が見えない</strong><span>上司と自分の役割の違いが分からず、指示を受けるだけの立場を想像する ／ 任せる役割と、上司が担う役割を具体的に伝える</span></li>
+    <li><strong>経験が尊重されるか分からない</strong><span>自分の経験を生かす場面があるかが見えない ／ 期待している経験と、それを生かす場面を伝える</span></li>
+    <li><strong>上司との接点が無い、または少ない</strong><span>選考の中で上司と話す機会が無く、想像で判断している ／ 上司となる人と話す場を設ける</span></li>
+    <li><strong>上司の側に戸惑いが見える</strong><span>上司が年上の部下を迎えることに慣れておらず、面接でぎこちない ／ 上司となる人の準備を手伝う</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：辞退につながる理由
 
 年下の上司が辞退につながる理由を、次のように分けて確かめます。

@@ -29,6 +29,16 @@ related: ["fukugyo-kosodate-jinji-hajimekata", "fukugyo-kosodate-jinji-teian", "
 
 もう一つ、子育てしながら働いてきた当事者の目線も、言葉にすると売れます。両立しやすい働き方を求める候補者に、求人で何を書くと伝わるか、面接で何を聞かれると不安になるかを、当事者として知っているからです。ただし、自分の経験を一般化しすぎず、「こういう不安を持つ候補者がいる」という仮説として示すほうが、依頼側は受け止めやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜子育て中の人事経験者が売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票やスカウト文面を書いてきた</strong><span>求人原稿・スカウト文面の作成と改善案 ／ 文面を書く人が社内にいない</span></li>
+    <li><strong>面接の基準や評価表を作ってきた</strong><span>評価の項目と質問例の一式 ／ 面接官ごとに見る点がばらつく</span></li>
+    <li><strong>採用の数字を集計してきた</strong><span>採用の進み具合を一枚で見る表の作成 ／ 数字が担当者の頭の中にしかない</span></li>
+    <li><strong>入社後の受け入れを担ってきた</strong><span>受け入れの手順書と確認の一覧 ／ 入社直後の案内が抜ける</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 子育て中の副業で売りにくいのは、急な対応ができないこと、稼働の時間が読みにくいこと、打ち合わせの時間帯が限られることです。依頼側から見ると「頼んだときに動いてもらえるか」が一番の不安です。

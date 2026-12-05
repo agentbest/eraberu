@@ -29,6 +29,16 @@ related: ["rpo-seisou-staff-agent", "rpo-seisou-staff-casual", "rpo-seisou-staff
 
 表の右の列は、現場の特徴ごとに先に考える打ち手です。同じ「応募が集まらない」でも、現場によって打ち手が違うことが分かります。洗い出しを終えたら、欠員の影響が大きい現場から順に手を打ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜応募が足りない現場を洗い出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通いにくい場所</strong><span>近くに住む人が少なく、通える人が限られる ／ 近隣に絞った経路、通い方の説明</span></li>
+    <li><strong>早朝・深夜だけの勤務</strong><span>時間帯が合う人が限られる ／ その時間帯を選ぶ理由のある人へ届ける</span></li>
+    <li><strong>一人で作業する時間が長い</strong><span>不安を感じる人が応募をためらう ／ 教え方と困ったときの連絡先の説明</span></li>
+    <li><strong>作業の量が多いと思われている</strong><span>実際より大変そうに見えている ／ 作業の中身と時間配分の具体的な説明</span></li>
+  </ul>
+</figure>
+
 ## 原稿で勤務時間と作業の中身を伝える
 
 清掃スタッフの求人で応募が伸びない理由の一つに、原稿から勤務時間と作業の中身が分からないことがあります。「清掃スタッフ募集」「簡単な清掃作業」とだけ書かれていると、どのような場所で、何をするのかが分からず、応募をためらいます。

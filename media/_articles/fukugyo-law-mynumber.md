@@ -35,6 +35,16 @@ sources:
 
 **本人確認。**ガイドラインでは、本人から個人番号の提供を受ける場合には本人確認を義務付けている、とされ、個人番号カードの提示等が必要だと説明されています。国税庁の案内では、番号確認と身元確認が必要で、マイナンバーカードを持っている場合は番号確認と身元確認が1枚でできること、持っていない場合は番号確認書類（通知カード、住民票の写しなど）と身元確認書類（運転免許証、パスポートなど）の組み合わせが必要になること、が説明されています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの安全管理措置</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>組織的</strong><span>責任者の設置、事務取扱担当者の明確化、報告連絡体制の整備</span></li>
+    <li><strong>人的</strong><span>従業者への監督と、定期的な教育の実施</span></li>
+    <li><strong>物理的</strong><span>管理区域の入退室管理、機器の施錠保管、書類の安全な持ち運び</span></li>
+    <li><strong>技術的</strong><span>アクセス制御、認証機能、ファイアウォール、暗号化</span></li>
+  </ul>
+</figure>
+
 ## 四つの安全管理措置
 
 ガイドラインでは、安全管理措置として次の四つが示されています。

@@ -58,6 +58,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜並べ方の実際</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種A</strong><span>高（欠員） ／ 多い ／ 向く ／ 整っている ／ 一</span></li>
+    <li><strong>職種B</strong><span>中（増員） ／ 中程度 ／ 向く ／ 求人票が未整備 ／ 二（求人票を整えてから）</span></li>
+    <li><strong>職種C</strong><span>高（立ち上げ） ／ 少ない ／ 向かない（母数不足） ／ 整っている ／ 別の手法へ</span></li>
+    <li><strong>職種D</strong><span>低（いずれ） ／ 多い ／ 向く ／ 未整備 ／ 三</span></li>
+  </ul>
+</figure>
+
 ## 並べ方の実際
 
 四つの基準を、表にして並べます。

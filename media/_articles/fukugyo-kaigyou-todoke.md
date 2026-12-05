@@ -38,6 +38,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜副業の所得は事業所得か雑所得か</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>収入の規模</strong><span>本業の給与に比べて小さい ／ 生計を支える規模になっている</span></li>
+    <li><strong>時間の使い方</strong><span>本業の合間に受けている ／ 副業に多くの時間を割いている</span></li>
+    <li><strong>帳簿</strong><span>簡単な記録だけ ／ 取引を帳簿に記録し、書類を保存している</span></li>
+    <li><strong>営業の仕方</strong><span>声がかかった案件を受ける ／ 自分で案件を探し、継続的に取引先を増やしている</span></li>
+  </ul>
+</figure>
+
 ## 副業の所得は事業所得か雑所得か
 
 国税庁のタックスアンサーNo.1500は、雑所得の例として**副業に係る所得（原稿料やシェアリングエコノミーに係る所得など）**を挙げています。そして、業務に係るものとは、副業に係る収入のうち営利を目的とした継続的なものをいう、と注記しています。会社員が本業の合間に業務委託で受ける副業は、継続して報酬を得ていても、雑所得として扱われることがあるということです。

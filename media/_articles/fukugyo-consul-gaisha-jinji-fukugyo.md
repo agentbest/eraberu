@@ -29,6 +29,16 @@ related: ["fukugyo-consul-gaisha-jinji-hajimekata", "fukugyo-consul-gaisha-jinji
 
 表の最後の行は、採用より人事制度に近い経験です。評価の考え方の整理は手伝えますが、評価が賃金に結びつき規程の変更を伴う場合は、社会保険労務士の業務と重なることがあります。受ける範囲を考え方の整理にとどめる線を、最初に引いておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜この経歴の何が外で通用するか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>考える力を見る面接を設計してきた</strong><span>課題を使った面接の作り方と、評価の観点の統一 ／ 企画職や経営に近い職種を初めて採る会社</span></li>
+    <li><strong>面接官ごとの評価のずれを減らしてきた</strong><span>評価表と、面接官どうしのすり合わせの場 ／ 面接官によって合否がばらつく会社</span></li>
+    <li><strong>選考を速く回してきた</strong><span>日程調整・評価の回収・連絡の段取り ／ 選考に時間がかかり、辞退が多い会社</span></li>
+    <li><strong>プロジェクト単位の配置と評価を支えてきた</strong><span>期間を区切った仕事の評価の考え方 ／ プロジェクト型の働き方を取り入れ始めた会社</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点：「型が硬すぎる」という懸念
 
 コンサルティング会社の人事の経験は、事業会社から「選考が厳しすぎて、うちの候補者には合わない」と見られることがあります。課題を使った面接や深い掘り下げは、慣れていない候補者には負担が大きく、依頼側の採用市場では応募が減るおそれもあります。

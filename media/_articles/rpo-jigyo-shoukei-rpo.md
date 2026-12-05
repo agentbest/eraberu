@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 この二つの穴があるため、承継直後の採用は「急いで人を探す」前に、「何が空いていて、どう採ってきたか」を確かめるところから始める方が、遠回りに見えて早く進みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の前に、人と仕事の台帳を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担っている仕事</strong><span>日々の作業、取引先との窓口、資格が必要な業務など ／ 求人に書く仕事の中身になる</span></li>
+    <li><strong>退職の見込み</strong><span>本人の意向、時期 ／ 求人を出す順番を決める</span></li>
+    <li><strong>代われる人</strong><span>社内に同じ仕事ができる人がいるか ／ 社内の配置換えで済むかを判断する</span></li>
+    <li><strong>引き継ぎの状況</strong><span>手順が書かれているか、教えられる人がいるか ／ 採った人の受け入れ方を決める</span></li>
+  </ul>
+</figure>
+
 ## 外注の前に、人と仕事の台帳を作る
 
 最初の作業として、社員ごとに担っている仕事と、退職の見込み、その仕事を代われる人の有無を一覧にします。この台帳があると、どの欠員を優先して埋めるか、社内の配置換えで対応できるかが見えてきます。

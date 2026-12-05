@@ -20,6 +20,15 @@ related: ["rpo-doubutsu-byoin-rpo", "rpo-doubutsu-byoin-kadai", "rpo-doubutsu-by
 
 この想定例では、院長が採用の連絡と面接をすべて担ってきたものの、診療が忙しく連絡が遅れがちになり、外部に原稿の作成、媒体の運用、応募者への連絡と日程の調整を任せることを考えています。技術の評価と合否は院長が担います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜立ち上げの時期：院長の言葉をどこまで渡せるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上げ</strong><span>院長が話す時間を取り、外部がそれを原稿にしている ／ 過去の原稿だけを渡し、院の違いが原稿に出ない</span></li>
+    <li><strong>運用</strong><span>返事の時間帯が決まっていて、外部が待たずに動ける ／ 確認が院長のところで止まり、応募者を待たせる</span></li>
+    <li><strong>振り返り</strong><span>職種ごとに、どの工程で止まったかを記録で見ている ／ 採れたかどうかだけで、依頼を続けるかを決める</span></li>
+  </ul>
+</figure>
+
 ## 立ち上げの時期：院長の言葉をどこまで渡せるか
 
 依頼の最初の時期に、外部は院の情報を集めて原稿を作ります。この時期に機能しやすいのは、院長が一度まとまった時間を取り、診療方針、一日の流れ、動物看護師に任せる業務、教え方、職員の雰囲気を話している場合です。外部はその話をもとに原稿を書き、院長が内容を確かめます。

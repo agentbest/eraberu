@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、指標を「アポ数」と書いて、質を見ていることを書かないときです。質を見ているなら書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「分担と指標」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>発掘から商談の設定まで</strong><span>見込み客の状態、設定の基準、フィールドセールスへの渡し方</span></li>
+    <li><strong>初回の商談まで</strong><span>初回で確かめること、その後の分担</span></li>
+    <li><strong>受注まで（オンラインで完結）</strong><span>商談の流れ、単価と期間</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 インサイドセールスが件名で見るのは、「テレアポではないか」「見込み客の質と分担が分かるか」の二つです。

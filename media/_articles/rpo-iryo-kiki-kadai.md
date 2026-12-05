@@ -22,6 +22,16 @@ related: ["rpo-iryo-kiki-jirei", "rpo-iryo-kiki-rpo", "rpo-insatsu-kadai", "rpo-
 
 職種は、営業、サービスエンジニア、開発、薬事・品質保証のように分けて見ます。辞めた理由や辞退の理由は、本人の言葉と社内の推測を分けて記録します。辞める人の見方は[早期離職の確認](/media/rpo-souki-rishoku/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：四つのずれ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事のずれ</strong><span>病院での仕事の中身（手術への立ち会い、訪問の相手）が思っていたものと違う ／ 営業</span></li>
+    <li><strong>働き方のずれ</strong><span>緊急の呼び出し、出張、担当エリアの広さを入社後に知る ／ サービスエンジニア、営業</span></li>
+    <li><strong>学び方のずれ</strong><span>医療の知識や規制に沿った手続きを、どう身につけるかが示されていない ／ 他業界から来た開発職・営業</span></li>
+    <li><strong>評価のずれ</strong><span>医療の現場の経験や他業界の技術が、入社後にどう評価されるかが分からない ／ 医療の現場から来た人、他業界から来た人</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：四つのずれ
 
 逆にたどって見えてきた症状を、四つのずれに分けます。どれも、入社前に候補者が思い描いたことと、入社後の実態の間のずれです。

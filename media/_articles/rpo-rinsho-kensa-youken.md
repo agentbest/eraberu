@@ -22,6 +22,15 @@ related: ["rpo-rinsho-kensa-agent", "rpo-rinsho-kensa-boshuudan", "rpo-rinsho-ke
 
 要件をはっきりさせるには、分野と深さの両方を書く必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「経験者」という要件が伝えていないこと</strong><span>「経験者」という要件は、何の経験を、どこまで求めているかを伝えていません。</span></li>
+    <li><strong>担当する分野ごとに要件を分ける</strong><span>要件づくりは、入職した人に担当してもらう分野を検査部門に挙げてもらうところから始めます。</span></li>
+    <li><strong>経験の深さを三つの段階で書く</strong><span>分野を決めたら、その分野でどの深さの経験を求めるかを、段階で書きます。</span></li>
+  </ul>
+</figure>
+
 ## 担当する分野ごとに要件を分ける
 
 要件づくりは、入職した人に担当してもらう分野を検査部門に挙げてもらうところから始めます。一つの分野に専念してもらうのか、複数の分野を回ってもらうのか。複数なら、最初に担当する分野と、慣れてから広げる分野を分けます。

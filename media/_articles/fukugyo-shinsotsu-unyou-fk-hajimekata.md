@@ -20,6 +20,15 @@ related: ["fukugyo-shinsotsu-unyou-fk-fukugyo", "fukugyo-shinsotsu-unyou-fk-shig
 
 この確認を先にしておくと、プロフィールや提案で「どの時期に、何を持てるか」をはっきり書けます。依頼側にとっては、時期ごとの稼働が分かることが、任せられるかを判断する大きな材料になります。時間の配分は[時間の配分](/media/fukugyo-jikan-haibun/)に、本業との両立は[本業との両立](/media/fukugyo-ryouritsu/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を「仕組み」で書き出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>抜けを防いだ仕組み</strong><span>段階ごとに学生を一覧にし、毎朝その日に連絡すべき学生を拾う手順にした ／ 多くの学生を同時に動かせるか</span></li>
+    <li><strong>連絡を速くした仕組み</strong><span>連絡の文面の型を事前に承認してもらい、名前と日時を入れるだけで返せるようにした ／ 返事を遅らせずに回せるか</span></li>
+    <li><strong>辞退を減らした工夫</strong><span>辞退の理由を集計し、前日の連絡の中身を変えたら、当日の欠席が減った ／ 数字を見て直せるか</span></li>
+  </ul>
+</figure>
+
 ## 経験を「仕組み」で書き出す
 
 新卒採用の経験は、「説明会を何回運営した」「何人の内定者を出した」と数で書きがちです。依頼側が知りたいのは、それを支えた仕組みです。次の三つの組で書き出します。

@@ -55,6 +55,15 @@ related: ["rpo-keibiin-boshuudan", "rpo-keibiin-rpo", "rpo-keibiin-scout", "rpo-
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜検定の資格を必須にするかの決め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格を持つ人が足りず、すぐに配置が要る</strong><span>その現場向けの募集で必須 ／ 資格を持つ人向けの配置と待遇の扱い</span></li>
+    <li><strong>資格を持つ人に余裕がある</strong><span>歓迎 ／ 入社後に資格を取る支援の有無</span></li>
+    <li><strong>長い目で資格を持つ人を増やしたい</strong><span>歓迎にし、入社後の取得を支援 ／ 取得までの流れと、取得後の役割</span></li>
+  </ul>
+</figure>
+
 ## 検定の資格を必須にするかの決め方
 
 警備の検定の資格は、必須にするか歓迎にするかで迷いやすい要件です。現場によっては、資格を持つ人を配置する必要がある場合があり、その場合は、資格を持つ人を一定の数確保しなければなりません。どの現場で資格を持つ人が必要になるかは法令や契約によって決まるため、個別の判断は専門家にご確認ください。

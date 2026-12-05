@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象媒体と職種、集計方法、文面・条件�
 
 **この五つを月ごとに追っていれば、変化に気づけます**。外部の情報を待つより早く分かります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社の数字から読む</strong><span>市場の変化は、自社の数字に先に現れます。</span></li>
+    <li><strong>何と比べるか</strong><span>文面や条件を変えていれば、その影響と混ざります。</span></li>
+    <li><strong>代行会社から引き出せる情報</strong><span>代行会社は複数社の運用を見ています。</span></li>
+  </ul>
+</figure>
+
 ## 何と比べるか
 
 **前年の同じ時期と比べる**。季節の要因を除けます。

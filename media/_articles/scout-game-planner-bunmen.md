@@ -29,6 +29,16 @@ related: ["scout-game-planner-kensaku", "scout-game-planner-henshin-go", "scout-
 
 会社名を件名に入れるかどうかは、会社の知名度や媒体の表示形式によって判断が分かれます。名前で開かれる会社なら前に置き、そうでなければ担当領域を前に出したほうが、中身で判断してもらいやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名に入れる要素の順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>【運営イベント企画】リリース後タイトルの施策担当のご相談</strong><span>担当領域と段階 ／ 候補者との接点</span></li>
+    <li><strong>【バトル仕様】新規開発の立ち上げメンバーとして</strong><span>担当領域と段階 ／ 会社の規模感</span></li>
+    <li><strong>ゲームプランナー募集のご案内</strong><span>職種だけ ／ 何を担当するか、なぜ自分か</span></li>
+    <li><strong>【急募】魅力的なポジションのご紹介</strong><span>ほぼ何も伝わらない ／ すべて</span></li>
+  </ul>
+</figure>
+
 ## 本文を四つの段落で組む
 
 本文は、四つの段落で組むと、読む側が迷わずに済みます。一段落目は接点、二段落目は任せる業務、三段落目はチームと体制、四段落目は次の一歩です。それぞれ三〜四文程度に収めると、全体が長くなりすぎません。

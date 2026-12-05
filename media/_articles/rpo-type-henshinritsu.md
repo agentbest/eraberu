@@ -53,6 +53,15 @@ typeでスカウトメールを送っても反応が少ないとき、送信数�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す点一：送る相手を、今動いている会員に絞る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スキルや言語まで細かく絞る</strong><span>候補が少なく、他社と取り合いになりやすい ／ 外れたら送らない最低限の条件だけにする</span></li>
+    <li><strong>登録時期で絞る</strong><span>今は動いていない会員に送ってしまう ／ 直近の検索やログインなど、今の行動で絞る</span></li>
+    <li><strong>条件を広げすぎる</strong><span>合わない相手に持ち玉を使う ／ 現場が送るかどうかを判断する流れを挟む</span></li>
+  </ul>
+</figure>
+
 ## 見直す点二：開封と応募を分けて、件名と時間帯を見直す
 
 二つ目は、どこで反応が落ちているかです。運営の手引きは、効果の良し悪しを判断する軸として、まず開封率と応募率を把握するよう勧めています。開封されていないのか、開封されても応募されていないのかで、直す場所が違います。

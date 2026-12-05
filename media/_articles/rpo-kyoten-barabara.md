@@ -22,6 +22,15 @@ related: ["rpo-annai-mail", "rpo-baitai-katayori", "rpo-blank-oubo", "rpo-busho-
 
 困りごとを書き出すと、そろえるべき部分が見えてきます。状況が見えないことが困りごとなら、記録の形と数字の取り方をそろえる必要があります。対応の質が困りごとなら、守る決め事をそろえる必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：ばらつきで何が困っているか</strong><span>まず、拠点ごとのばらつきで、実際に何が困っているかを確かめます。</span></li>
+    <li><strong>原因の切り分け：そろえるべき部分、任せる部分</strong><span>拠点ごとの採用の要素を、そろえるべきものと、拠点に任せるものに分けます。</span></li>
+    <li><strong>打ち手1：記録の形と数字の取り方をそろえる</strong><span>最初に、応募者の記録の形と場所をそろえます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：そろえるべき部分、任せる部分
 
 拠点ごとの採用の要素を、そろえるべきものと、拠点に任せるものに分けます。

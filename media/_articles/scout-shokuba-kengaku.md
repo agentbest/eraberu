@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 一方で、見学は準備と社内の時間が要り、見せる実態が魅力でなければ逆効果です。効く相手と職種を選びます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職場見学が効く理由</strong><span>職場見学には、面談に無い効果があります。</span></li>
+    <li><strong>見学が効く相手と職種</strong><span> 返信は来たが、温度が慎重な候補者。</span></li>
+    <li><strong>提案するタイミング</strong><span>見学の提案は、文面ではなく、返信のやり取りで行います。</span></li>
+  </ul>
+</figure>
+
 ## 見学が効く相手と職種
 
 **効く相手。** 返信は来たが、温度が慎重な候補者。「まだ決めていない」「雰囲気を知りたい」「働き方が気になる」。この温度に、面談は重く、見学は軽い。逆に、温度が高く「選考に進みたい」候補者には、見学は遠回りです。

@@ -38,6 +38,15 @@ serviceCheckedAt: "2026-11-09"
 
 媒体変更と運用変更を検討するときは、支出の明細と工程別の実績を合わせます。費用を別々に払うこと自体を目的にせず、何にいくら使い、どの条件でどの結果が出たかを追える状態を目指します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>請求の枚数より、内訳と課金条件を確認する</strong><span>請求がまとまっていても分かれていても、次の三点を確認します。</span></li>
+    <li><strong>名義を自社にする意味</strong><span>契約名義、支払う人、管理画面の権限は別の条件です。</span></li>
+    <li><strong>効果を切り分ける</strong><span>費用の明細と実績の記録をそろえると、次の項目を比較できます。</span></li>
+  </ul>
+</figure>
+
 ## 名義を自社にする意味
 
 契約名義、支払う人、管理画面の権限は別の条件です。名義だけでデータの保存や交代時の対応が決まるとは限りません。次の項目を媒体と委託先の両方に確認します。

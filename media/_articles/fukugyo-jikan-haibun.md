@@ -30,6 +30,15 @@ related: ["fukugyo-choki", "fukugyo-fukusuu-kanri", "fukugyo-honngyou-eikyou", "
 
 典型の要点は、「作業に全部を使う」が、最も多く、最も気づきにくいことです。作業は目に見えて進むので、作業に使うことが正しく感じられます。ただ、連絡と記録が溜まると、依頼側が待ち、次の稼働が思い出しで消え、結果として作業の時間も減ります。作業以外に上限を置きつつ、作業以外をゼロにしない。この配分が、稼働の時間を全部、前に進める時間にします。稼働の記録は[稼働時間の管理と申告](/media/fukugyo-kadou-kanri/)に、連絡の時刻は[連絡の速さをどう担保するか](/media/fukugyo-renraku-sokudo/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>配分が崩れる典型</strong><span>副業の時間配分が崩れる典型を見ます。</span></li>
+    <li><strong>稼働の中の五つの使い道と順番</strong><span>稼働の時間は、五つの使い道に分かれます。</span></li>
+    <li><strong>一稼働の中の型</strong><span>一稼働（たとえば二時間）の中の型を、時刻で決めておきます。</span></li>
+  </ul>
+</figure>
+
 ## 稼働の中の五つの使い道と順番
 
 稼働の時間は、五つの使い道に分かれます。それぞれの役割と、稼働の中の順番です。

@@ -26,6 +26,16 @@ related: ["fukugyo-jinji-kitei-fukugyo", "fukugyo-jinji-kitei-hajimekata", "fuku
 
 集めてみると、同じ扱いが二つの規程で違って書かれていたり、改定されたはずの規程の古い版が社内で使われていたりすることがあります。こうした点は、一覧の段階で印を付けておきます。どの版が正しいか、どちらの記載を採るかは、自分で決めずに論点として残します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ずれの棚卸し：規程ごとに運用を聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>規程の記載</strong><span>該当する規程と箇所、書かれている扱い ／ 自分による要約や解釈</span></li>
+    <li><strong>実際の運用</strong><span>聞き取りで分かった運用の事実 ／ 特定の社員の個別の事情</span></li>
+    <li><strong>ずれが生まれた理由</strong><span>制度の変更、現場の工夫、改定の漏れなど ／ 担当者の責任の評価</span></li>
+    <li><strong>専門家に確かめる点</strong><span>法令に照らした確認が要りそうな点に印 ／ 法令上の結論</span></li>
+  </ul>
+</figure>
+
 ## ずれの棚卸し：規程ごとに運用を聞く
 
 一覧ができたら、規程ごとに、実際の運用を担当者や管理職に聞きます。規程に書いてある手続きが実際に行われているか、規程に書かれていない扱いが運用として定着していないか、制度を変えたときに規程が追いついているかを確かめ、ずれを一覧にします。

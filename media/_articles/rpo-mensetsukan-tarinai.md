@@ -43,6 +43,15 @@ serviceConfirm_neo: "質問・評価シートだけの依頼可否、社内面�
 
 構造を変えなければ、面接官を「増やしたい」と思っても、増えません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面接官が足りない構造</strong><span>面接官が足りないのは、次の構造で起きます。</span></li>
+    <li><strong>段階ごとに面接官を分ける</strong><span>最初に変えるのは、段階ごとの面接官の分け方です。</span></li>
+    <li><strong>観点を絞って、面接官を増やす</strong><span>面接官を増やすには、「経験のある人しか面接できない」状態を変えます。</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとに面接官を分ける
 
 最初に変えるのは、段階ごとの面接官の分け方です。

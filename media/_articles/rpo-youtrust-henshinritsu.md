@@ -71,6 +71,16 @@ YOUTRUSTで返信が来ないとき、送信数を増やす前に見る順番が
 
 自社だけで文面を直していると、どこが悪いのか分からないまま時間が過ぎます。使える支援があるなら、二か月目に一度見てもらう形を予定に入れてください。あわせて、採用活動の業務をAIに任せられるという案内もあります。AIが担う範囲と、人が書く範囲を分けておくと、どちらの効果なのかが読めます。代行に出している場合は、添削サポートを受ける窓口を社内と代行先のどちらにするかも決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送信数を増やす前に見ること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>近い距離でも返信が来ない</strong><span>文面と送る相手の選び方を直す</span></li>
+    <li><strong>通知から送信までの日数が長い</strong><span>確認の頻度を上げ、通知用の文面を用意する</span></li>
+    <li><strong>近い距離は尽きたが返信は来ていた</strong><span>社内の登録を広げて範囲を増やす</span></li>
+    <li><strong>返信から面談まで流れている</strong><span>同じ条件で続け、距離別の記録を残す</span></li>
+  </ul>
+</figure>
+
 ## 送信数を増やす前に見ること
 
 三点を見直したうえで、送信の判断に進みます。

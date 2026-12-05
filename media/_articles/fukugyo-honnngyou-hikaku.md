@@ -32,6 +32,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年収を時給に割った数字は「下限の下」</strong><span>本業の年収を時給に直すには、年収を1年間に実際に働いた時間で割ります。</span></li>
+    <li><strong>足すもの・引くものを並べる</strong><span>年収から割った時給を出発点にして、副業単価に向けて何を調整するかを並べます。</span></li>
+    <li><strong>本業年収が高いほど、副業単価も上げてよいか</strong><span>本業の年収が高いことは、単価を上げる根拠の一つになります。</span></li>
+  </ul>
+</figure>
+
 ## 足すもの・引くものを並べる
 
 年収から割った時給を出発点にして、副業単価に向けて何を調整するかを並べます。金額を決めるための表ではなく、**考え漏れを防ぐための表**です。

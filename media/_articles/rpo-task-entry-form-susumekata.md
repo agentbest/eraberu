@@ -27,6 +27,15 @@ serviceProfile: "attraction"
 6. 届いた情報の流れ先を決める
 7. 運用しながら見直す
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手順の全体</strong><span>自社でフォームを作る手順は、次の七つです。</span></li>
+    <li><strong>手順一：書類選考で見ている情報を書き出す</strong><span>書類選考を担当している人に、実際に何を見て通過と見送りを決めているかを聞きます。</span></li>
+    <li><strong>手順二：今聞く項目と、後で聞く項目に分ける</strong><span>書き出した情報を、応募の時点で必要なものと、選考が進んでから聞けばよいものに分けます。</span></li>
+  </ul>
+</figure>
+
 ## 手順一：書類選考で見ている情報を書き出す
 
 書類選考を担当している人に、実際に何を見て通過と見送りを決めているかを聞きます。求人に書いた要件と、実際に見ている点が違うことはよくあります。たとえば要件には「経験三年以上」と書いていても、実際には「どの規模の案件を担当したか」を見て決めている、ということがあります。

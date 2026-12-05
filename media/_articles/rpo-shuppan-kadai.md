@@ -55,6 +55,15 @@ related: ["rpo-shuppan-rpo", "rpo-shuppan-jirei", "rpo-shuppan-kyujin", "rpo-shu
 
 四つ目と五つ目は、仕事の説明と職種の位置づけです。営業や制作進行は一日の流れと関わる相手を具体的に書き、デジタルの職種は、会社の中でどんな役割を担い、誰と組み、どう評価されるのかを決めてから募集します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注する場合の範囲：言葉にする材料は社内、運ぶ作業は外</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件と評価の観点の決定</strong><span>求人文面の整備、観点に沿った一次整理</span></li>
+    <li><strong>職種の位置づけと条件の決定</strong><span>候補者の探索と声かけ、日程調整</span></li>
+    <li><strong>合否の判断</strong><span>面接記録の回収と一覧化、連絡</span></li>
+  </ul>
+</figure>
+
 ## 外注する場合の範囲：言葉にする材料は社内、運ぶ作業は外
 
 外部に任せる場合、要件と評価の観点を決めること、職種の位置づけを決めることは社内に残します。これらは出版社の編集方針や事業の方向と結びついており、外部の人が決められるものではありません。

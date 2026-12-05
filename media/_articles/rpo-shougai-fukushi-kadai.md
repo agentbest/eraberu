@@ -22,6 +22,15 @@ related: ["rpo-shougai-fukushi-rpo", "rpo-shougai-fukushi-jirei", "rpo-shougai-f
 
 書き出すときは、事業ごとに、応募の数、見学や面接の数、入社の数、早い時期に辞めた人の数と理由を振り返ります。事業によって働く時間や支援の中身が違うため、事業をまたいでまとめると原因が見えにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：二つの採用を分けて書き出す</strong><span>まず、配置に関わる職種の採用と、支援の現場を担う職員の採用を分けて、直近の状況を書き出します。</span></li>
+    <li><strong>原因の切り分け：採用ごとに順番を変えて確かめる</strong><span>症状が分かったら、二つの採用それぞれで、確かめる順番を変えて原因を探します。</span></li>
+    <li><strong>打ち手：配置に関わる職種は「早く知る」、現場の職員は「伝わる形に」</strong><span>配置に関わる職種の採用では、退職や異動の見込みを早く把握する仕組みを整えます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：採用ごとに順番を変えて確かめる
 
 症状が分かったら、二つの採用それぞれで、確かめる順番を変えて原因を探します。配置に関わる職種は、欠員の見込みと探し方から確かめます。現場の職員は、支援の中身が伝わっているかと受け入れの体制から確かめます。

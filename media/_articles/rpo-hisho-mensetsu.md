@@ -22,6 +22,16 @@ related: ["rpo-hisho-agent", "rpo-hisho-boshuudan", "rpo-hisho-casual", "rpo-his
 
 こうした違いは、経歴書の書き方では表れにくいため、面接で具体的な場面を聞いて確かめます。業務の名前を一つずつ「やっていましたか」と聞いても、答えはほぼ「はい」になり、違いは見えません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接で取り上げる四つの場面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>予定が重なったとき</strong><span>役員の予定が重なったとき、最近はどう対応しましたか ／ 役員に判断を仰ぐ前に、自分で何を整理していたか</span></li>
+    <li><strong>急な依頼が来たとき</strong><span>当日に急な依頼が入ったとき、ほかの仕事をどう動かしましたか ／ 優先順位の付け方と、関係者への連絡の順番</span></li>
+    <li><strong>断らなければならないとき</strong><span>役員に代わって面会や依頼を断ったことはありますか ／ 相手との関係を保つ断り方ができるか</span></li>
+    <li><strong>知り得た情報の扱い</strong><span>社内で話せない情報を知ったとき、どう扱っていましたか ／ 情報の線引きを自分で持っているか</span></li>
+  </ul>
+</figure>
+
 ## 面接で取り上げる四つの場面
 
 秘書の面接では、日々の業務の中で判断が必要になる場面を取り上げ、その場面で実際に何をしたかを聞きます。次の表は、取り上げる場面と質問の例、答えから見たいことをまとめたものです。

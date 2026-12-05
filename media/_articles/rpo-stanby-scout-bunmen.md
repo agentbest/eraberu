@@ -42,6 +42,15 @@ serviceConfirm_caster: "利用サイト・ATSと更新の受託可否、原稿�
 
 つまり改善の対象は、スカウトの文面ではなく採用サイトの求人ページです。媒体側の管理画面で文章を書く作業はありません。代行に出す場合も、直す対象は自社サイトになります。任せられる範囲は[運用代行とは](/media/rpo-stanby-unyou-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜文面に当たるのは自社採用サイトの求人票</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検索結果に出る情報</strong><span>連携された求人票の見出しと条件 ／ 自社（採用サイト側）</span></li>
+    <li><strong>クリック後に読まれる本文</strong><span>自社採用サイトの求人ページ ／ 自社（採用サイト側）</span></li>
+    <li><strong>応募の受け皿</strong><span>自社採用サイトの応募フォーム ／ 自社</span></li>
+  </ul>
+</figure>
+
 ## クリック課金なので「クリック後」が費用の分かれ目
 
 費用の仕組みは、クリック課金型です。公式は、求人票を閲覧されて初めて費用が発生し、応募や採用時に成功報酬はないとしています。クリック単価は1クリック20円からとされ、掲載する求人の雇用形態によって下限クリック単価が異なるため問い合わせ時に確認するようにとされています。

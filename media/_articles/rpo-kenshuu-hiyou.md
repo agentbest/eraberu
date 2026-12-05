@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 契約時に確認するのは、**二番目が発生しない担当者が付くかどうか**です。担当者の確認については[担当者を指名できるか](/media/rpo-tantousha-shimei/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>二種類の学習が混ざっている</strong><span>立ち上げ期に発生する学習は、性質の違う二つが混ざっています。</span></li>
+    <li><strong>自社が持つべき学習コスト</strong><span>一番目の学習には、自社側の時間が要ります。</span></li>
+    <li><strong>経験の浅い担当が付いた場合</strong><span>契約後に、経験の浅い担当者が付くことがあります。</span></li>
+  </ul>
+</figure>
+
 ## 自社が持つべき学習コスト
 
 一番目の学習には、自社側の時間が要ります。避けられない負担です。

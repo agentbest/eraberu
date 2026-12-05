@@ -37,6 +37,16 @@ related: ["scout-rigaku-ryouhoushi-bunmen", "scout-rigaku-ryouhoushi-henshin-go"
 
 この中で軸になるのは、キーワードでの病期と疾患の絞り込みです。施設の種類で「病院」と選んでも、急性期か回復期かは分かりません。プロフィールの自由記述に病期や疾患が書かれていることが多いので、キーワードで拾います。言葉の揺れを考え、略語も含めて複数の言葉を入れておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜プロフィールの読み方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当してきた病期と疾患</strong><span>自施設の患者さんと重なるか ／ 重なる一点があれば第一の像として送る</span></li>
+    <li><strong>単独での担当の経験</strong><span>最初から任せられるか ／ 無ければ第二・第三の像として送る</span></li>
+    <li><strong>本人の希望</strong><span>分野・勤務地・働き方の希望 ／ 希望と募集が明らかに違えば送らない</span></li>
+    <li><strong>学びの姿勢</strong><span>研修や勉強会への参加の記述 ／ 学び方の訴求を厚くする材料にする</span></li>
+  </ul>
+</figure>
+
 ## プロフィールの読み方
 
 検索で出てきた人に、すぐ送るのではなく、プロフィールを読んでから送るかどうかを決めます。読むときは、次の四つを順に見ます。

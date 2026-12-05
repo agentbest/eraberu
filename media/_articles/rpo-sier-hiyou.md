@@ -55,6 +55,15 @@ SIerの開発体制は、自社の社員と協力会社の技術者を組み合�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の採用構造：採るか、協力会社に頼むか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>協力会社に頼む</strong><span>早い ／ 案件が続く間、毎月かかる ／ 案件が終われば契約も終わる</span></li>
+    <li><strong>自社で中途採用する</strong><span>時間がかかる ／ 採用時に費用がかかり、その後は給与 ／ 次の案件にも入れる</span></li>
+    <li><strong>自社で新卒を採って育てる</strong><span>戦力になるまで長い ／ 採用費と育成の期間の費用 ／ 長く社内に残りやすい</span></li>
+  </ul>
+</figure>
+
 ## 採用にかけられる額を外注費から逆算する
 
 採用にかけられる額は、協力会社に頼み続けた場合と、自社で採った場合の差から逆算できます。手順は次のとおりです。

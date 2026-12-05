@@ -53,6 +53,16 @@ related: ["fukugyo-headhunter-fukugyo", "fukugyo-headhunter-hajimekata", "fukugy
 
 また、紹介をしないと先に書くことは、売りを弱めるように思えるかもしれません。ただ、依頼主にとっては、後で揉めない相手であることが分かるため、判断を早める材料になると考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜提案に書かないほうがよいこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>幅広い候補者のネットワークがあります</strong><span>前の会社の候補者を連れてくるのでは ／ 層ごとに、どこを探せばよいかを見立てられます</span></li>
+    <li><strong>決まった場合のみの報酬で構いません</strong><span>紹介の手数料と同じ形では ／ 成果物と打ち合わせの回数でお見積もりします</span></li>
+    <li><strong>大手の役員クラスを多数決めてきました</strong><span>自社の規模に合わないのでは ／ 少人数の会社の幹部採用で、要件を詰めた経験があります</span></li>
+    <li><strong>前職の担当企業の事例をご紹介できます</strong><span>守秘を守らない人では ／ 特定の会社を含まない形で、進め方の型をご説明します</span></li>
+  </ul>
+</figure>
+
 ## 提案に書かないほうがよいこと
 
 ヘッドハンターの経歴だからこそ、書くと逆効果になりやすい表現があります。避けたい書き方と、置き換えの例を並べます。

@@ -32,6 +32,15 @@ related: ["fukugyo-20man", "fukugyo-aoiro", "fukugyo-genzei", "fukugyo-invoice"]
 
 十二倍は、「全部がうまくいった場合の上限」です。実際は、そこから何割か下がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>十二倍が外れる理由</strong><span>月の目安を十二倍にした見立てが外れるのは、次の理由です。</span></li>
+    <li><strong>年間の見立ての手順</strong><span>年間の収入は、次の手順で見立てます。</span></li>
+    <li><strong>見立てを外す要因</strong><span>年間の見立ては、次の要因で外れます。</span></li>
+  </ul>
+</figure>
+
 ## 年間の見立ての手順
 
 年間の収入は、次の手順で見立てます。

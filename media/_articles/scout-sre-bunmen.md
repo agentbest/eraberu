@@ -40,6 +40,16 @@ SREにスカウトを送っても返信が来ない。文面を見せていた�
 
 止まりやすいのは、実態は運用担当なのに「SRE」と書くときです。SREの経験者はすぐ見抜き、返信しません。運用が主なら、運用と書いたほうが合う人が来ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「自社でのSREの定義」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>指標を置いて改善する</strong><span>どの指標を見ているか、いまの水準、目標</span></li>
+    <li><strong>障害対応と運用の改善</strong><span>障害の頻度、当番の体制、改善に使える時間</span></li>
+    <li><strong>開発チームに入って信頼性を組み込む</strong><span>開発チームとの関係、リリースへの関わり</span></li>
+    <li><strong>まだ定義が無く、一人目に作ってほしい</strong><span>「定義から任せる」と正直に。いまの状態</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 SREが件名で見るのは、「自分の経験（指標・改善・自動化）を見ているか」「この会社のSREは実態があるか」の二つです。

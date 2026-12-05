@@ -37,6 +37,15 @@ related: ["fukugyo-nyusha-tetsuzuki-fk-shigoto", "fukugyo-nyusha-tetsuzuki-fk-fu
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見本を作る：内定から初日までの一覧と案内文</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定から初日までの一覧</strong><span>時期、作業、担い手、使う書面、渡す相手 ／ 部署をまたぐ段取りを組める。資格に関わる範囲を分けている</span></li>
+    <li><strong>入社する人への案内文</strong><span>必要な書類、出し方、期日、問い合わせ先、初日の流れ ／ 入社する人の立場で書ける</span></li>
+    <li><strong>部署への依頼の文面</strong><span>備品、アカウント、席、初日の予定の依頼 ／ 社内を動かす段取りができる</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：内定から初日までの一覧と案内文
 
 見本は、架空の会社の内定から初日までの一覧と、入社する人への案内文の二つを作ります。一覧は、時期ごとに作業、担い手、使う書面、次に渡す相手を一行ずつ書き、届出に関わる行の担い手は「社会保険労務士または社内の担当者」と書きます。担い手の書き分けがあることで、見る人に「この人は線を持っている」と伝わります。

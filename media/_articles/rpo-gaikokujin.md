@@ -41,6 +41,15 @@ serviceConfirm_worlding: "対象職種と採用ルート、専門家の担当と
 
 構造の大半は、「分けていない」ことです。分ければ、それぞれに対処があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に整理する三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>在留資格</strong><span>採用する役割で、どの在留資格が該当するか。手続きは何か。会社が何を用意するか ／ 専門家（行政書士など）、公的機関の案内</span></li>
+    <li><strong>言語</strong><span>役割で、どの言語が、どの水準で要るか。日本語か、英語か、他の言語か。読む・書く・話す・聞くのどれが要るか ／ 現場の責任者、人事</span></li>
+    <li><strong>受け入れ</strong><span>社内の受け入れの体制。言語の支援、生活の支援、社内の理解、教える型 ／ 現場の責任者、人事、経営者</span></li>
+  </ul>
+</figure>
+
 ## 最初に整理する三つ
 
 外国人採用を考えるとき、最初に三つに分けて整理します。

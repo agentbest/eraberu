@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何もない状態で、最初に何をやるかを決めてきた</strong><span>人事がいない会社で、最初にそろえる仕組みの優先順位を決める ／ 創業者の考えが定まっていない</span></li>
+    <li><strong>創業者と直接やりとりしてきた</strong><span>創業者の「欲しい人」を言葉にし、求人と面接の基準にする ／ 創業者が複数いて意見が違う</span></li>
+    <li><strong>媒体も予算もない中で、紹介や自分で探して採ってきた</strong><span>予算が少ない会社の人の集め方の設計（紹介・スカウト・知人のつながり） ／ 採る職種が多い</span></li>
+    <li><strong>採用と労務と制度を一人で持ってきた</strong><span>一人目の人事を採るまでの、作業の手順と分担の整理 ／ 社内に引き継ぐ人がいない</span></li>
+  </ul>
+</figure>
+
 ## 成果物ごとに単価を組み立てる
 
 スタートアップの依頼先は、資金に限りがあり、何に払うかをはっきりさせたいと考えています。単価は、成果物ごとに時間を見積もって組み立てると説明しやすくなります。

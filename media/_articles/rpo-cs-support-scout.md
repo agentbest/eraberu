@@ -91,6 +91,16 @@ serviceCheckedAt: "2026-11-14"
 
 苦情対応や支援体制を正確に説明することは、仕事を判断する材料になります。ただし、説明したら返信が増える、辞退が減ると保証するものではありません。知ったうえで希望と違うと判断する人もいます。率だけを追わず、何を説明し、どの段階で何が分かったかを残すことが次の見直しにつながります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部支援は工程と確認権限を分けて相談する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>募集整理</strong><span>現場への聞き取り、資料と条件の整理 ／ 職務・待遇・教育の実態と募集条件</span></li>
+    <li><strong>文案・対象</strong><span>公開経験との接点、案と配信候補の作成 ／ 利用する情報、対象と送信内容</span></li>
+    <li><strong>配信と返信</strong><span>承認済み送信、連絡記録と日程調整 ／ 例外回答、説明・面接担当と条件変更</span></li>
+    <li><strong>検証</strong><span>集計と未確認事項、見直し案 ／ 比較条件、変更内容と継続の判断</span></li>
+  </ul>
+</figure>
+
 ## 外部支援は工程と確認権限を分けて相談する
 
 | 工程 | 依頼を検討する内容 | 社内で確認・承認する内容 |

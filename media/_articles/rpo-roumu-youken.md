@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三つを合わせると、「分担を決めずに、手続きの種類を全部並べ、人柄の形容詞を足す」のが、膨らむ構造です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>労務で要件が膨らむ理由</strong><span>労務の要件が膨らむ理由は、三つあります。</span></li>
+    <li><strong>必須と歓迎を分ける基準</strong><span>基準は、「その要件が無いと、分担に応じた社内の労務の役割を回せないか」です。</span></li>
+    <li><strong>必須を三つに絞る手順</strong><span>一つ目：社労士に出しているもの・社内で回すものを一覧にする。</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 基準は、「その要件が無いと、分担に応じた社内の労務の役割を回せないか」です。回せないなら必須、あれば早いなら歓迎です。

@@ -36,6 +36,15 @@ serviceCheckedAt: "2026-11-14"
 
 応募不足・面接辞退や入社後の離職を、原稿の情報不足やSV・初期教育だけで説明しません。本人に確認できた理由と未確認を分け、仕事内容・条件、到達や応募選考、入社後の実態と記録を照合します。複数の原因がある場合や記録で分からない場合もあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職名と応募者の属性だけで判断しない</strong><span>カスタマーサポートという職名でも、電話・メール等のチャネル、顧客と問い合わせ内容、記録入力や社内確認、判断・エスカレーションの範囲は異なります。</span></li>
+    <li><strong>依頼前と初期整理で確認する項目</strong><span>全項目が社内で完成するまで外注できないとはしません。</span></li>
+    <li><strong>提案・社内承認と実務を工程ごとに分担する</strong><span>面接や評価はSV・現場責任者にしかできないとも、外部へ標準で頼めるとも断定しません。</span></li>
+  </ul>
+</figure>
+
 ## 依頼前と初期整理で確認する項目
 
 | 項目 | 確認する内容 |

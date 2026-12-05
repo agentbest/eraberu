@@ -29,6 +29,16 @@ related: ["rpo-editor-writer-casual", "rpo-editor-writer-agent", "rpo-editor-wri
 
 四つ目の社外での執筆の扱いは、編集者・ライターに特有の迷いです。個人の名前で書いてきた人や、別の媒体に寄稿してきた人は、入社後もそれを続けられるかを気にします。会社の規程によって扱いが異なるため、早めに確かめて伝えることが大切です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜編集者・ライターが内定の段階で迷うこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書く仕事の中身</strong><span>自分が書きたい記事を書けるのか、決まったものを量産するのか ／ 一次面接</span></li>
+    <li><strong>確認の体制</strong><span>原稿を読んでくれる人がいるのか、一人で抱えるのか ／ 二次面接・現場との面談</span></li>
+    <li><strong>書く以外の仕事の量</strong><span>社内の調整や数字の管理に時間を取られないか ／ 二次面接</span></li>
+    <li><strong>社外での執筆の扱い</strong><span>これまでの執筆活動や副業を続けられるのか ／ 条件を伝える前</span></li>
+  </ul>
+</figure>
+
 ## 一次面接で確かめること：書きたいものと任せたいもののずれ
 
 一次面接では、候補者がこれから書きたいもの、関わりたい記事を聞きます。そのうえで、会社が任せたい記事との重なりとずれを確かめます。ずれがあること自体は問題ではありませんが、ずれを話さないまま内定を迎えると、候補者は入社後の仕事を楽観的に想像したまま判断することになります。

@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 組み合わせれば、母数は増やしつつ、稼働の分散と重複と判断の曖昧さを抑えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「並べる」と「組み合わせる」の違い</strong><span>媒体を並べるとは、同じ対象、同じ文面、同じ稼働配分で、複数の媒体に送ることです。</span></li>
+    <li><strong>主と従を決める</strong><span>複数の媒体を使うなら、最初に主媒体を一つ決めます。</span></li>
+    <li><strong>候補者層で分ける</strong><span>従媒体の役割は、主媒体で届かない層を補うことです。</span></li>
+  </ul>
+</figure>
+
 ## 主と従を決める
 
 複数の媒体を使うなら、最初に主媒体を一つ決めます。

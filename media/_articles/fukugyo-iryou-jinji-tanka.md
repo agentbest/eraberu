@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格職を夜勤のある職場に採ってきた</strong><span>夜勤や働き方の実態を伝える求人の書き直しと、見学の流れの設計 ／ 事業所が多い、職種が多い</span></li>
+    <li><strong>紹介会社と付き合ってきた</strong><span>紹介会社の選び方と、契約の条件の確かめ方の整理 ／ 紹介会社の数が多い</span></li>
+    <li><strong>入職後の早い時期の離職を防いできた</strong><span>入職後の面談の時期と内容、相談の窓口の設計 ／ 受け入れの仕組みが何もない</span></li>
+    <li><strong>現場の管理者と一緒に採用してきた</strong><span>看護部長や施設長が面接で見る点の手引き ／ 管理者が忙しく、面接の枠がとれない</span></li>
+  </ul>
+</figure>
+
 ## 事業所の数で作業量を見積もる
 
 医療・介護の案件は、事業所の数で作業量が変わります。単価は、共通の成果物と事業所ごとの作業に分けて組み立てます。

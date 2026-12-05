@@ -41,6 +41,15 @@ serviceConfirm_neo: "地域・職種での支援経験と体制、媒体の対�
 
 本社の型は、本社の市場で作られた型です。拠点の市場に合わせて、作り直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地方拠点の採用が進まない構造</strong><span>地方拠点の採用が進まないのは、次の構造で起きます。</span></li>
+    <li><strong>拠点の市場の見方</strong><span>拠点の採用を設計する前に、拠点の市場を見ます。</span></li>
+    <li><strong>地方で効く経路</strong><span>地方の採用で使う経路を、型で整理します。</span></li>
+  </ul>
+</figure>
+
 ## 拠点の市場の見方
 
 拠点の採用を設計する前に、拠点の市場を見ます。

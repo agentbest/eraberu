@@ -29,6 +29,15 @@ related: ["fukugyo-shanai-jinji", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-a
 
 構造の要点は、「現場は、判断の材料と負担の見える化が無いから動かない」ことです。動く意思が無いのではなく、動ける形になっていない。形を作るのは、人事の側の仕事で、副業の人が担当と一緒にできることです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場が動かない構造</strong><span>現場が採用に協力しないとき、現場が悪いわけではありません。</span></li>
+    <li><strong>担当を通す経路の作り方</strong><span>副業の人は、現場に直接頼まず、担当を通します。</span></li>
+    <li><strong>現場に渡す材料の型</strong><span>担当を通して現場に渡す材料を、種類ごとに型で示します。</span></li>
+  </ul>
+</figure>
+
 ## 担当を通す経路の作り方
 
 副業の人は、現場に直接頼まず、担当を通します。経路の作り方を整理します。

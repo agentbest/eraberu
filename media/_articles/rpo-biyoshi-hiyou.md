@@ -50,6 +50,16 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜アシスタントか、スタイリストか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>免許取得前の採用</strong><span>美容の業を担当させず、具体的な担当業務と取得までの計画を確認 ／ 対応できる仕事と支援の範囲、教育・採用の社内時間</span></li>
+    <li><strong>免許を持つアシスタント</strong><span>担当業務と現在の技能、教育担当・内容を確認 ／ 人件費と教育に必要な期間・時間を見込む</span></li>
+    <li><strong>スタイリスト</strong><span>担当できる業務・技能と勤務条件、実際の予約需要を確認 ／ 採用直後の売上を保証せず、立ち上がりと追加費用を想定</span></li>
+    <li><strong>管理美容師を担う人</strong><span>法定の資格条件と店舗の配置体制を確認 ／ 資格・体制の確認と採用実務の費用を分ける</span></li>
+  </ul>
+</figure>
+
 ## アシスタントか、スタイリストか
 
 美容師の採用は、段階によって考え方が違います。

@@ -58,6 +58,16 @@ serviceProfile: "attraction"
 
 応募の条件は、ソフトの名前より、作ってきた動画の種類と担った工程で書く方が、合う人が応募しやすくなります。ソフトの経験を条件に入れる場合は、必須にするか歓迎にするかを現場と確かめて決めます。条件の分け方は[動画クリエイターの採用要件の作り方](/media/rpo-video-creator-youken/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書きすぎない方がよい情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作る本数の目標</strong><span>量だけを求める職場に見え、質を重く見る人が離れる ／ 本数より、動画の種類と進め方を書く</span></li>
+    <li><strong>社内の評価の細部</strong><span>細かい数字の目標が、候補者の負担に見える ／ 評価の考え方を短く書き、詳細は面接で伝える</span></li>
+    <li><strong>未公開の企画</strong><span>社外に出す前の情報が広がる ／ 公開済みの動画と、方向性だけを書く</span></li>
+    <li><strong>将来の担当の約束</strong><span>実現しなかったときに不信につながる ／ 「希望と適性に応じて」のように幅を持たせる</span></li>
+  </ul>
+</figure>
+
 ## 書きすぎない方がよい情報
 
 求人票には、書きすぎない方がよい情報もあります。書きすぎると、候補者に誤った印象を与えたり、社内の事情が外に出たりします。

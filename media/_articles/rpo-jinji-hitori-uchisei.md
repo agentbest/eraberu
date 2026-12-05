@@ -22,6 +22,15 @@ related: ["rpo-jinji-hitori-keikaku", "rpo-jinji-hitori-scout", "rpo-jinji-hitor
 
 こうしたことを防ぐには、内製化を「外部の仕事を人事に戻すこと」と考えないことです。外部の仕事を、減らす、人事に戻す、現場や経営に渡す、外部に残す、の四つに振り分けると考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一人人事の内製化で起きやすいこと</strong><span>一人人事の会社で内製化を進めると、外部の担当者が担っていた作業が、そのまま人事の仕事に加わります。</span></li>
+    <li><strong>戻す前に、採用の工程そのものを減らす</strong><span>内製化を始める前に、外部に任せていた工程を見直し、減らせるものを減らします。</span></li>
+    <li><strong>戻す工程を、人事の時間で選ぶ</strong><span>減らした後に残った工程のうち、どれを人事に戻すかを選びます。</span></li>
+  </ul>
+</figure>
+
 ## 戻す前に、採用の工程そのものを減らす
 
 内製化を始める前に、外部に任せていた工程を見直し、減らせるものを減らします。外部に任せている間は、工程が多くても外部の担当者がこなしていたため、工程の多さが見えにくくなっています。社内で担うと、工程の一つひとつが人事の時間になります。

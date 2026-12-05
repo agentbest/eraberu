@@ -26,6 +26,15 @@ related: ["rpo-shika-boshuudan", "rpo-shika-jirei", "rpo-shika-rpo", "rpo-shika-
 
 この記事では主に、歯科衛生士を目指す学生と、助手や受付として新卒で迎える人を中心に整理します。歯科医師の研修の制度に関わる採用は、制度の内容を確かめたうえで別に検討してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜学校の種類ごとに、採用の流れが違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>歯科衛生士を目指す学生</strong><span>学校に届く求人、実習先、先輩の紹介 ／ 実習で見た医院と比べられる。仕事の任され方を具体的に示す</span></li>
+    <li><strong>歯科技工士を目指す学生</strong><span>学校に届く求人、技工所や医院の見学 ／ 医院の中の技工の仕事の範囲と、学べる技術を示す</span></li>
+    <li><strong>助手・受付として働く人</strong><span>一般の求人媒体、学校の就職の窓口 ／ 医療の現場が初めての人に、仕事の場面と教える体制を伝える</span></li>
+  </ul>
+</figure>
+
 ## 学生は、実習で見た医院と比べている
 
 歯科衛生士を目指す学生は、在学中の臨床の実習で、いくつかの医院や病院を経験します。そこで、患者さんへの接し方、先輩の働き方、医院の雰囲気などを見ています。就職先を選ぶときには、実習で見た医院が比べる基準になります。

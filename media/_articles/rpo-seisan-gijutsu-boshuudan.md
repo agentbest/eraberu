@@ -111,6 +111,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>中身・製品と加工、任せる工程と範囲、裁量、現場との関係、勤務地と実態の開示範囲、工夫を工場長と経営者が出す ／ 聞き取って候補者に伝わる言葉にする。「生産技術業務全般」を消す。裁量と現場との関係を実態の形に</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断。紹介の見返りの設計。設備メーカーや取引先に声をかける判断 ／ 中身と加工に合わせた経路の提案、運用、数の整理。紹介の仕組みと地域の経路の運用</span></li>
+    <li><strong>スカウト</strong><span>中身・加工・工程と任せる範囲の確定 ／ 中身と加工で分けた検索、担当したラインに触れた一行目の個別化、送信、当日の一次対応</span></li>
+    <li><strong>面接</strong><span>工場長が現場の話をし、技術と現場との関わりを聞き、工場を見せ、裁量と実態を話す。合否 ／ 工場長の予定と工場見学の確保、当日の一次対応、中身と経路の分類、内定後の連絡</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

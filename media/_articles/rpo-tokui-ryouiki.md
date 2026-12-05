@@ -37,6 +37,15 @@ serviceConfirm_proscout: "対象媒体・職種と担当経験、検索と文面
 
 **この四つのうち、一番目と二番目が自社との相性を大きく決めます**。職種が合わないと候補者の見方がずれ、体制が合わないと期待する役割がずれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>四つの軸</strong><span>技術職に強い、営業職に強い、管理部門に強い。</span></li>
+    <li><strong>得意領域を読み取る方法</strong><span>設計の話が多いか、処理量の話が多いか、事例が多いか。</span></li>
+    <li><strong>自社の必要と照合する</strong><span>得意領域が分かったら、自社が必要としているものと照合します。</span></li>
+  </ul>
+</figure>
+
 ## 得意領域を読み取る方法
 
 **提案資料の構成を見る**。何に紙幅を割いているか。**設計の話が多いか、処理量の話が多いか、事例が多いか**。ここに、その会社が売りにしているものが出ます。

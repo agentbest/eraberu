@@ -37,6 +37,15 @@ KPIには段階があります。送信数、返信数、面談設定数、面�
 
 「KPIが未達」とひとまとめにせず、どの段階が未達で、その手前の段階は達成しているのかを見ます。手前が達成していて、その段階だけが落ちているなら、原因はその段階にあります。手前から落ちているなら、原因は手前にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>未達の意味を確認する</strong><span>送信数、返信数、面談設定数、面談実施数、内定数。</span></li>
+    <li><strong>KPIの置き方を疑う</strong><span>未達が続くなら、KPIそのものが妥当だったかを疑います。</span></li>
+    <li><strong>段階ごとに落ちた場所を特定する</strong><span>KPIが妥当なら、段階ごとの数字で、どこで落ちたかを見ます。</span></li>
+  </ul>
+</figure>
+
 ## KPIの置き方を疑う
 
 未達が続くなら、KPIそのものが妥当だったかを疑います。

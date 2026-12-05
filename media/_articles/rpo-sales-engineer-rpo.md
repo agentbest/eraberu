@@ -20,6 +20,15 @@ related: ["rpo-sales-engineer-agent", "rpo-sales-engineer-boshuudan", "rpo-sales
 
 二つは、求める経験も、候補者がいる場所も違います。IT製品のプリセールスなら、システム開発やインフラの経験者、ITの営業経験者が対象になります。製造業の技術営業なら、設計や生産技術の経験者、同じ業界の営業経験者が対象になります。代行に出す前に、自社の募集がどちらに近いかを決め、そのうえで扱う製品と、営業の流れのどの場面を担うかを決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「どの場面のセールスエンジニアか」で採用の進め方が変わる</strong><span>セールスエンジニアと呼ばれる仕事には、大きく分けて二つの姿があります。</span></li>
+    <li><strong>採用の持ち主を一つの部門に決める</strong><span>セールスエンジニアは、営業部門に属する会社もあれば、技術部門に属する会社もあります。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>採用の工程ごとに、代行に任せられる部分と、社内に残す部分を分けます。</span></li>
+  </ul>
+</figure>
+
 ## 採用の持ち主を一つの部門に決める
 
 セールスエンジニアは、営業部門に属する会社もあれば、技術部門に属する会社もあります。どちらに属していても、採用では両方の部門が関わるため、判断の持ち主があいまいになりがちです。

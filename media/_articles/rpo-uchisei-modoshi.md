@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **四つのうち、四番目が整っていないなら、戻す前に回収が先です**。回収せずに戻すと、社内で一から作り直すことになります。内製と外注の比較そのものは[採用担当を雇うのと採用代行はどちらが安いか](/media/rpo-shanai-tono-hikaku/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>戻す時期の見分け方</strong><span>内製に戻すのが合理的になるのは、次の条件がそろったときです。</span></li>
+    <li><strong>移行は三つの段階に分ける</strong><span>契約が続いているうちに、成果物とデータを編集できる形式で受け取ります。</span></li>
+    <li><strong>移す順番</strong><span>判断の少ない工程から移すのが原則です。</span></li>
+  </ul>
+</figure>
+
 ## 移行は三つの段階に分ける
 
 一度に戻さず、段階を踏みます。

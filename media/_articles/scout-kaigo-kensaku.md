@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「介護経験者」で業態と介護度を決めないときと、経験者だけを探して競合と同じ人に送るときです。決め方は[介護職の採用要件の作り方](/media/rpo-kaigo-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「業態と介護度」「勤務地」「経験者か未経験か」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業態と介護度</strong><span>重い介護度の施設と自立した方の施設は、身体的負担も業務の中身も違う。経験者は業態と介護度で読む</span></li>
+    <li><strong>勤務地</strong><span>通える範囲の人。介護職は勤務地で生活が決まり、夜勤があれば通勤の負担も大きい</span></li>
+    <li><strong>経験者か未経験か</strong><span>経験者は業態と介護度と夜勤の経験で。未経験は前職と体力と夜勤の希望で。条件も文面も分ける</span></li>
+  </ul>
+</figure>
+
 ## 資格や年数ではなく経験で組む（経験者と未経験で分ける）
 
 条件に入れるのは、資格や年数ではなく、要件の必須に当たる経験です。資格は、配置に法令上必要な場合だけ必須にし、それ以外は歓迎にします。経験者と未経験で条件を分けます。

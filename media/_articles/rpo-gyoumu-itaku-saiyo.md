@@ -42,6 +42,15 @@ serviceConfirm_caster: "この採用経路への受託可否、面談設定・�
 
 業務委託から採用は、設計すれば有効な経路です。設計しなければ、契約と実態のずれが最も大きな問題になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務委託から採用で起きていること</strong><span>業務委託から採用する形を取る会社では、次のことが起きています。</span></li>
+    <li><strong>この形が合う場合と合わない場合</strong><span>業務委託から採用する形が、合う場合と合わない場合があります。</span></li>
+    <li><strong>契約と役割の設計</strong><span>業務委託の契約と、委託する役割を設計します。</span></li>
+  </ul>
+</figure>
+
 ## この形が合う場合と合わない場合
 
 業務委託から採用する形が、合う場合と合わない場合があります。

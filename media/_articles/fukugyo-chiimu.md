@@ -26,6 +26,15 @@ related: ["fukugyo-kyoudou-anken", "fukugyo-burnout", "fukugyo-choki", "fukugyo-
 
 一つ目の場面は、報酬と契約が絡むので、最も丁寧に決める必要があります。二つ目は、依頼側の社員が判断を持ち、自分は工程を担う形が多く、線を先に引いておけば動きやすい場面です。三つ目は、自分の範囲を依頼側に確認しておかないと、他の担当者の工程に踏み込むか、逆に誰もやらない工程が生まれます。外部の立場でできることとできないことは[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)と[権限がないと動けない場面](/media/fukugyo-kengen-nai/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜チームで動く場面は三つある</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>副業の仲間と組んで受ける</strong><span>他の人事経験者。知人や登録先で知り合った人 ／ 依頼側との契約を誰が結ぶか、工程の分け方、報酬の分け方</span></li>
+    <li><strong>依頼側の社内の人事担当と分担する</strong><span>依頼側の社員 ／ 社内でやること・外に出すことの線、判断は誰がするか</span></li>
+    <li><strong>依頼側が複数の外部の担当者を入れている</strong><span>別の副業者や別の会社 ／ 自分の範囲がどこまでか、他の担当者との境目</span></li>
+  </ul>
+</figure>
+
 ## 分担は稼働時間ではなく工程で切る
 
 分担を決めるとき、「週に何時間ずつ」で分けたくなりますが、それでは誰が何に責任を持つかが決まりません。分担は、採用の工程で切ります。

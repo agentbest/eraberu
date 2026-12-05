@@ -22,6 +22,15 @@ related: ["rpo-biyou-gyokai-shinsotsu", "rpo-biyou-gyokai-boshuudan", "rpo-biyou
 
 複数の店舗を持つサロンでは、店舗ごとにも分けて書きます。特定の店舗だけ育成期間中の離職が多い場合は、その店舗の教え方や人間関係に原因がある可能性があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：経歴ごとに人が減る段階を見る</strong><span>最初に、新卒、中途のアシスタント、中途のスタイリスト、業務委託の技術者というように経歴ごとに分けて、直近の募集の応募・見学・面接・入社と、入社後の在籍の状況を書き出します。</span></li>
+    <li><strong>原因の切り分け：確かめる順番</strong><span>人が減っている段階が分かったら、次の順番で原因を確かめます。</span></li>
+    <li><strong>原因ごとの打ち手</strong><span>育成期間中の離職が多い場合は、教え方と練習の環境を見直します。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：確かめる順番
 
 人が減っている段階が分かったら、次の順番で原因を確かめます。入社後の段階から確かめるのは、育成期間中の離職に原因があるまま採用を増やすと、教える側の負担が増え、さらに辞める人が増えることがあるからです。

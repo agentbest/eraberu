@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 件名に入れられる文字数は媒体の表示によって変わります。一覧で途中までしか表示されない場合は、前半に最も伝えたい要素を置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型と例</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>課題を前に出す</strong><span>決済処理の安定化を一緒に設計しませんか ／ 性能や安定性の課題に取り組んできた人</span></li>
+    <li><strong>経歴に触れる</strong><span>非同期処理の設計のご経験を拝見してのご相談 ／ 経歴に特定の取り組みが詳しく書かれている人</span></li>
+    <li><strong>役割を前に出す</strong><span>古い仕組みの分割を主導するバックエンド担当 ／ 設計を主導する立場を求めている人</span></li>
+  </ul>
+</figure>
+
 ## 件名の型と例
 
 件名の型をいくつか用意しておき、候補者の経歴に合わせて使い分けると、毎回一から考える手間を減らせます。以下は架空の会社を想定した例です。

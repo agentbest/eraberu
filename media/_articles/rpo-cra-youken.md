@@ -20,6 +20,15 @@ related: ["rpo-cra-agent", "rpo-cra-boshuudan", "rpo-cra-casual", "rpo-cra-rpo"]
 
 もう一つは、経験者と未経験者を一つの要件で扱おうとすることです。経験者に求めることと、未経験者に求めることは性質が違います。経験者には、任せる試験ですぐに動けるかを求め、未経験者には、育成の期間を経て一人前になれる素養を求めます。この二つを一つの要件表に書くと、どちらの基準もあいまいになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>臨床開発モニターの要件が決まらない理由</strong><span>要件が決まらない理由の一つは、経験の数え方が人によって違うことです。</span></li>
+    <li><strong>要件を「経験者枠」と「育成枠」に分けて作る</strong><span>要件づくりは、募集を経験者枠と育成枠に分けるところから始めます。</span></li>
+    <li><strong>経験者枠：何を必須にするか</strong><span>経験者枠でよく挙がる要件を、必須にする場合と歓迎に回す場合で並べると、次のようになります。</span></li>
+  </ul>
+</figure>
+
 ## 要件を「経験者枠」と「育成枠」に分けて作る
 
 要件づくりは、募集を経験者枠と育成枠に分けるところから始めます。両方を募集する場合も、要件表は別々に作ります。

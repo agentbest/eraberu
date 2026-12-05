@@ -38,6 +38,15 @@ sources:
   <a href="/compare/">採用代行・RPOを比較する</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>この段階の採用の体制</strong><span>外資系企業の日本法人では、人事の人数が少なく、一人が採用・労務・制度を兼ねていることがよくあります。</span></li>
+    <li><strong>ポジションごとに予算を置く</strong><span>外資系企業では、採用の予算がポジションごとに承認されることが多いため、代行の予算もポジションごとに置くと管理しやすくなります。</span></li>
+    <li><strong>日本の労働法を前提に労働条件を示す</strong><span>外資系企業の日本法人であっても、日本で働く人の雇用には日本の労働法が関わります。</span></li>
+  </ul>
+</figure>
+
 ## ポジションごとに予算を置く
 
 外資系企業では、採用の予算がポジションごとに承認されることが多いため、代行の予算もポジションごとに置くと管理しやすくなります。

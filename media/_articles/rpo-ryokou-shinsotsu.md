@@ -43,6 +43,16 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種と働き方の見せ方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>販売・問い合わせ対応</strong><span>お客様との相談、予約の入力、質問への回答 ／ 提案した旅行で喜んでもらえたとき</span></li>
+    <li><strong>法人営業</strong><span>企業や学校との打ち合わせ、見積もりと調整 ／ 大きな団体の旅行を最後までまとめたとき</span></li>
+    <li><strong>企画</strong><span>行き先の調査、仕入れの交渉、価格の検討 ／ 企画した商品が多くの人に選ばれたとき</span></li>
+    <li><strong>手配</strong><span>宿泊や交通の予約、変更への対応 ／ 複雑な行程の手配を正確に終えたとき</span></li>
+  </ul>
+</figure>
+
 ## 職種と働き方の見せ方
 
 説明会では、職種ごとに、一日の仕事の流れと、仕事のやりがいを感じる場面を示します。店頭やオンラインの販売、法人営業、企画、手配、添乗など、会社にある職種を並べ、それぞれの社員に仕事の話をしてもらいます。

@@ -42,6 +42,16 @@ serviceCheckedAt: "2026-11-09"
 
 これらの情報を、利用媒体の表示・文字数等に合わせて整理します。候補者が必要な情報を確認し、興味や質問を返せるようにします。行数や引用の場所を一律の成功条件とは扱いません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜対象選定：実際の検索項目と公開情報を確認する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当した調理・部門や管理業務</strong><span>今回の担当業務と活かせる経験、追加で教える範囲 ／ 店名だけで能力や料理観を判定する</span></li>
+    <li><strong>本人が示した希望職務・地域</strong><span>実際の職務・勤務地と勤務条件 ／ 住所だけで通勤・転居を判断する</span></li>
+    <li><strong>学習・実習等の経験</strong><span>初めに任せる仕事と教育担当・方法 ／ 年齢だけで未経験や学習意欲を決める</span></li>
+    <li><strong>本人が示した将来の希望</strong><span>実在する教育・役割変更や支援の条件 ／ 全員に独立・昇格の意思があると考える</span></li>
+  </ul>
+</figure>
+
 ## 対象選定：実際の検索項目と公開情報を確認する
 
 必要な職務と資格・経験、勤務地・働き方を整理し、媒体の現行機能と利用条件を確認します。送信対象と文面を承認する人、外部担当が操作する範囲・権限も決めます。[調理師採用を代行に出す判断基準](/media/rpo-chourishi-rpo/)も参照できます。

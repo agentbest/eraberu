@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 求人票で仕事の中身を具体的に書くと、合わないと感じた人は応募を見送り、合うと感じた人は自信を持って応募します。応募の数は減るかもしれませんが、書類選考と面接の手間は減り、面接で話がかみ合う人が増えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一般事務の求人が「多すぎる応募」と「合わない応募」を生む理由</strong><span>一般事務は、仕事を探す人の中で希望する人の多い職種です。</span></li>
+    <li><strong>業務を、おおよその割合で書く</strong><span>一般事務の仕事は、いくつもの業務の組み合わせです。</span></li>
+    <li><strong>誰から頼まれ、誰と働くかを書く</strong><span>一般事務の仕事は、ほかの人から頼まれて進めるものが多く、誰から頼まれるかで仕事の進め方が変わります。</span></li>
+  </ul>
+</figure>
+
 ## 業務を、おおよその割合で書く
 
 一般事務の仕事は、いくつもの業務の組み合わせです。業務を並べるだけでなく、おおよその割合を書くと、候補者は一日の仕事の重心を想像できます。

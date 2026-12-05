@@ -59,6 +59,16 @@ related: ["rpo-video-creator-kyujin", "rpo-video-creator-rpo", "rpo-video-creato
 
 作品は、公開されている動画のURLや、まとめたリールで受け付けると、候補者の負担が減ります。前職で作った動画を公開できない人もいるため、公開できない場合は担当した範囲の説明で構わないことや、個人で作った作品でも構わないことを書いておきます。職務経歴書と作品の両方を最初から求めるのではなく、まずは作品か経歴のどちらかで応募を受け付ける形も検討できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つ目：経路の選び方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人媒体</strong><span>職種名で探している人に届けたい ／ 原稿の具体性で差がつく</span></li>
+    <li><strong>スカウト</strong><span>作品を公開している経験者に直接届けたい ／ 作品を見て送ったことが伝わる文面が要る</span></li>
+    <li><strong>社員の紹介</strong><span>制作者のつながりを生かしたい ／ 紹介する側の負担に配慮する</span></li>
+    <li><strong>業務委託からの切り替え</strong><span>仕事ぶりを見たうえで採りたい ／ 本人が雇用を望むかを確かめる</span></li>
+  </ul>
+</figure>
+
 ## 四つ目：経路の選び方
 
 業務範囲、制作環境、応募のハードルを見直したうえで、それでも届く人が少ない場合に、経路を見直します。動画クリエイターに届く経路は、求人媒体だけではありません。

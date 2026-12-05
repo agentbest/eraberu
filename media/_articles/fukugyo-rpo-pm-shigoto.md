@@ -54,6 +54,14 @@ related: ["fukugyo-rpo-pm-fukugyo", "fukugyo-rpo-pm-hajimekata", "fukugyo-rpo-pm
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜週次の運用：数字の回収、止まっている箇所の分類、報告、相談の整理、範囲外の整理</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報告（一枚。数字、止まっている箇所と理由、次に直すこと一つ。会社の決めた相手に）</strong><span>週に一度 ／ 長い。結論が無い</span></li>
+    <li><strong>判断待ちの返し（判断する人に、期限と一緒に。「〇〇の判断が〇日止まっています」）</strong><span>出たとき ／ 自分が判断する</span></li>
+  </ul>
+</figure>
+
 ## 週次の運用：数字の回収、止まっている箇所の分類、報告、相談の整理、範囲外の整理
 
 | やること | 頻度の目安 | 落とし穴 |

@@ -28,6 +28,16 @@ serviceProfile: "team"
 
 表の順番は一つの例で、職場の業務の分け方によって変わります。大切なのは、順番と次に進む目安を決めておくことです。目安がないと、教える人ごとに進め方が違い、新しく入った人は自分がどこまでできていればよいかが分からなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜覚える業務の順番を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初</strong><span>受付での案内、保険証の確認、診察券の扱い ／ 受付の流れを一人で回せる</span></li>
+    <li><strong>次</strong><span>会計、次回の予約、電話での簡単な問い合わせ ／ 会計の間違いが減り、電話の振り分けができる</span></li>
+    <li><strong>その後</strong><span>電子カルテへの入力の補助、レセプトの点検の補助 ／ 職場の請求の流れが分かる</span></li>
+    <li><strong>慣れてから</strong><span>レセプトの作成、問い合わせへの対応 ／ 一人で任せられる範囲を責任者と決める</span></li>
+  </ul>
+</figure>
+
 ## 最初の月初をどう迎えるか
 
 医療事務の職場は、月初にレセプトの作成と提出で事務が忙しくなることが多くあります。入社して最初の月初は、教える人の手が回らず、新しく入った人が何をすればよいか分からないまま過ごすことになりがちです。

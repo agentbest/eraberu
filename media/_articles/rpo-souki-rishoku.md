@@ -37,6 +37,15 @@ serviceConfirm_marugoto: "取材と求人修正、面接資料・案内、社内
 
 直近の早期離職を、時期と理由で並べます。傾向が、直す段階を示します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>早期離職の時期と理由を分ける</strong><span> 入社直後（一か月以内）、三か月以内、半年以内、一年以内。</span></li>
+    <li><strong>採用の五つの段階と、それぞれの原因</strong><span>早期離職の原因は、採用の五つの段階のどこかにあります。</span></li>
+    <li><strong>「聞いていた話と違う」を生む構造</strong><span>早期離職の理由で最も多いのは、「聞いていた話と違った」です。</span></li>
+  </ul>
+</figure>
+
 ## 採用の五つの段階と、それぞれの原因
 
 早期離職の原因は、採用の五つの段階のどこかにあります。

@@ -35,6 +35,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 だから、プランを選ぶときの問いは「何通送れるか」ではなく、「必要な面談数を得るのに、何通送る必要があるか」です。その数に合う枠のプランを選びます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プランが「枠の大きさ」で分かれている理由</strong><span>多くのスカウト媒体は、月に送れる通数（送信枠）でプランを分けています。</span></li>
+    <li><strong>必要な送信数を逆算する</strong><span> 「この職種を、いつまでに、何名」。</span></li>
+    <li><strong>枠と稼働の関係</strong><span>枠が大きくても、担当者の稼働が足りなければ、枠は使えません。</span></li>
+  </ul>
+</figure>
+
 ## 必要な送信数を逆算する
 
 逆算の手順は、次のとおりです。

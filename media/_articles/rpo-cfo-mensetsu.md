@@ -23,6 +23,16 @@ CFOの面接が難しいのは、経歴に書かれる成果の多くが、会�
 
 面接で確かめることは、要件の段階で決めておきます。任せたい経営の課題から要件を組み立てる考え方は[CFOの採用要件](/media/rpo-cfo-youken/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接ごとに確かめる点を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の面談</strong><span>経営者 ／ 任せたい課題への関心、互いの考え方の相性</span></li>
+    <li><strong>専門の面接</strong><span>社外の取締役や監査役、顧問の会計の専門家 ／ 財務・会計の知識の深さ、判断の筋道</span></li>
+    <li><strong>経営陣との面接</strong><span>ほかの取締役、事業の責任者 ／ 事業への理解、ほかの役員との関わり方</span></li>
+    <li><strong>最後の面談</strong><span>経営者 ／ 条件、入社後の役割、残った疑問への答え</span></li>
+  </ul>
+</figure>
+
 ## 面接ごとに確かめる点を分ける
 
 CFOの面接は回数が多くなりがちですが、それぞれの面接で何を確かめるかを決めておかないと、同じ質問を何度も繰り返すことになります。面接ごとの役割の分け方の例を、次の表にまとめました。

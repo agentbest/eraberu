@@ -45,6 +45,15 @@ serviceCheckedAt: "2026-11-09"
 
 **分散の最大の利点は、工程ごとに得意な相手を選べること**です。スカウトの運用に強い会社と、事務の処理量が出せる会社は、必ずしも同じではありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>集約と分散で何が変わるか</strong><span>集約の最大の利点は、工程のあいだで情報が落ちないことです。</span></li>
+    <li><strong>集約が向く場面</strong><span>管理する人がいないなら、窓口は少ないほうが回ります。</span></li>
+    <li><strong>分散が向く場面</strong><span>技術職と営業職では、候補者の見方も文面の書き方も違います。</span></li>
+  </ul>
+</figure>
+
 ## 集約が向く場面
 
 **社内に採用の司令塔がいない**。管理する人がいないなら、窓口は少ないほうが回ります。複数社を並行させると、管理だけで時間が埋まります。

@@ -20,6 +20,15 @@ related: ["rpo-task-naitei-follow-daikou", "rpo-task-naitei-follow-shippai", "rp
 
 関係の記録が無いまま担当が変わると、新しい担当は最初の連絡で内定者の状況を一から聞くことになります。内定者は以前に話した内容を繰り返すことになり、会社の中で情報が共有されていないと受け止めます。引き継ぎの準備は、記録が内定者ごとにまとまっているかを確かめるところから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>引き継ぐのは作業ではなく、内定者との関係の記録</strong><span>内定者フォローの引き継ぎ資料は、他の採用業務の引き継ぎと中心が違います。</span></li>
+    <li><strong>内定者ごとの記録に入れる項目</strong><span>内定者ごとの記録は、一人一枚の形にすると読みやすくなります。</span></li>
+    <li><strong>会社として決まっていることの資料</strong><span>内定者ごとの記録とは別に、会社として決まっていることを一つの資料にまとめます。</span></li>
+  </ul>
+</figure>
+
 ## 内定者ごとの記録に入れる項目
 
 内定者ごとの記録は、一人一枚の形にすると読みやすくなります。次の表は、記録に入れる項目と、その項目が新しい担当の何に役立つかを並べたものです。すべての項目を埋める必要はありませんが、上の三つは引き継ぎの前に埋めておくことをおすすめします。

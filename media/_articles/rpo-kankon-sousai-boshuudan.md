@@ -20,6 +20,16 @@ related: ["rpo-kankon-sousai-kyujin", "rpo-kankon-sousai-shinsotsu", "rpo-kankon
 
 両方の仕事を経験してほしい会社でも、募集の入口は分け、入社後にどちらも経験できることを説明の後半で伝える形が向いています。最初から両方を前面に出すと、片方にしか関心のない人が応募をためらうことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜表に立つ役割と、支える役割に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>婚礼のプランナー</strong><span>ホテルや旅行の企画・販売、ブライダル以外の接客営業 ／ 要望を聞き取り、予算と日程の中で形にする</span></li>
+    <li><strong>葬祭の担当者</strong><span>介護や看護、ホテルのフロント、金融機関の窓口 ／ 気持ちの揺れている人に寄り添いながら、手続きを正確に進める</span></li>
+    <li><strong>介添え・サービス</strong><span>飲食店やホテルの配膳、航空や鉄道の接客 ／ 時間どおりに動きながら、目の前の人に気を配る</span></li>
+    <li><strong>式場の準備・搬送</strong><span>物流や設営の仕事、イベントの運営 ／ 段取りどおりに準備し、時間に遅れない</span></li>
+  </ul>
+</figure>
+
 ## 表に立つ役割と、支える役割に分ける
 
 次に、それぞれの仕事を、利用者の前に立つ役割と、裏で支える役割に分けます。婚礼であれば、表に立つのはプランナー、司会、介添え、サービスの担当で、支えるのは調理、生花、衣装、音響や映像の担当などです。葬祭であれば、表に立つのは葬祭の担当者や司会で、支えるのは搬送、式場の準備、生花、事務などです。

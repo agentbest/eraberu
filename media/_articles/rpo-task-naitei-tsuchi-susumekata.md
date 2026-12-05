@@ -36,6 +36,16 @@ serviceProfile: "process"
 
 ひな形の文言、特に内定の条件や取り消しに関わる部分は、法令の扱いが関わります。作るときに一度、社会保険労務士や弁護士に見てもらってください。一度見てもらえば、以後は同じ文言を使い回せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順二：条件の確定版を一か所に置く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種・配属先</strong><span>現場の責任者 ／ 最終面接の合否判断の時点</span></li>
+    <li><strong>給与・手当</strong><span>人事と経営 ／ 条件提示の前</span></li>
+    <li><strong>入社日</strong><span>人事（候補者と合意） ／ 条件提示のやり取りの中</span></li>
+    <li><strong>試用期間・雇用形態</strong><span>人事 ／ 求人の時点で決まっているもの</span></li>
+  </ul>
+</figure>
+
 ## 手順二：条件の確定版を一か所に置く
 
 内定通知書の誤りの多くは、差し込みの元になる条件が複数の場所にあることから起きます。面接官のメモ、条件提示のメール、経営者との相談の記録など、条件があちこちに散らばっていると、作る人はどれが最新か分かりません。

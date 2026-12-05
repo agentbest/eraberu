@@ -49,6 +49,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **「スカウト代行」と言われたら、この八つのどれが含まれるかを聞いてください**。会社によって範囲が違います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウト運用の工程</strong><span>スカウトの運用は、次の工程に分かれます。</span></li>
+    <li><strong>範囲が分かれやすい工程</strong><span>このうち、二番目と三番目が結果を大きく分けます。</span></li>
+    <li><strong>料金体系の三つの型</strong><span>送信数が読める形ですが、質より量に寄りやすい設計です。</span></li>
+  </ul>
+</figure>
+
 ## 範囲が分かれやすい工程
 
 | 工程 | 分かれる点 |

@@ -33,6 +33,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 構造の大半は、「先に決めていない」ことです。決めておけば、当たったときの動きは機械的になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>当たったときに迷う構造</strong><span>在籍者や元社員に当たったとき、対応が止まるのは、次の構造で起きます。</span></li>
+    <li><strong>在籍者と元社員の分け方</strong><span>同じ「自社の人」でも、在籍者と元社員は扱いが違います。</span></li>
+    <li><strong>在籍者に当たったときの対応</strong><span>在籍者が媒体で活動しているのを見つけたときの対応です。</span></li>
+  </ul>
+</figure>
+
 ## 在籍者と元社員の分け方
 
 同じ「自社の人」でも、在籍者と元社員は扱いが違います。

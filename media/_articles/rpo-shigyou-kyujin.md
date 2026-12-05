@@ -22,6 +22,16 @@ related: ["rpo-shigyou-boshuudan", "rpo-shigyou-jirei", "rpo-shigyou-kadai", "rp
 
 担当する件数の目安を書くかどうかは、事務所の方針で決めます。件数を書く場合は、件数だけでなく、一件あたりにかかる手間が顧客によって違うことも添えます。件数を書かない場合も、「入って最初の時期は先輩の担当を一緒に見て、少しずつ受け持つ顧客を増やします」のように、担当が広がる順番を書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一年の繁忙の波を、月ごとに示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年の初めから春</strong><span>年に一度の申告や届け出の準備が重なる ／ 残業が増える時期がある、休みの取り方を調整する</span></li>
+    <li><strong>春から夏</strong><span>年度の切り替えに伴う手続き、決算の多い顧客の対応 ／ 業務の種類が変わる、新しく入った人の教育に時間を使う</span></li>
+    <li><strong>夏から秋</strong><span>比べて落ち着く時期 ／ 休みを取りやすい、研修や勉強の時間を取る</span></li>
+    <li><strong>秋から年末</strong><span>年末に向けた手続きと翌年の準備 ／ 繁忙に向けて段取りを整える</span></li>
+  </ul>
+</figure>
+
 ## 一年の繁忙の波を、月ごとに示す
 
 士業事務所の仕事には、法令や制度の期限に合わせた一年の波があります。業界の外の人は、いつ忙しくなるのかを知らないまま入ると、忙しい時期の働き方に驚きます。求人票では、一年の波を月ごとに示します。次の表は、書き方の例です。自所の実際の業務に合わせて作り直してください。

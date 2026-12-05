@@ -49,6 +49,15 @@ PjMの経歴を読むときは、どんな種類のプロジェクトを、ど�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜PjMの中身は、業界と案件の規模で変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>プロジェクトの種類</strong><span>受託開発、自社サービス開発、社内システム導入など ／ 発注者との調整に強い人と、社内の優先順位づけに強い人で、求める力が違う</span></li>
+    <li><strong>規模</strong><span>関わる人数、期間、予算の大きさ ／ 大規模の経験者が小規模の案件に合うとは限らない</span></li>
+    <li><strong>立場</strong><span>発注側か、受注側か、社内の推進役か ／ 契約や予算の管理の経験の有無が変わる</span></li>
+  </ul>
+</figure>
+
 ## 外部の支援や遅延の費用から逆算する
 
 PjMを採りたい会社では、多くの場合、その役割を次のどれかでまかなっています。払える額の手がかりは、そこにかかっている費用です。

@@ -24,6 +24,16 @@ related: ["rpo-shanai-se-agent", "rpo-shanai-se-casual", "rpo-shanai-se-hiyou", 
 
 三つ目は比べた他社です。同じ時期に複数の会社の選考を受けている候補者は、条件や仕事の中身を並べて比べます。比べられること自体は避けられませんが、比べる材料が自社だけ足りないと、選ばれにくくなります。過去の辞退をこの三つに分けて数えると、どこから手を付けるかが見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の段階ごとに確かめること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の面談・一次面接</strong><span>転職の理由、今の仕事で不満な点、他社の選考の状況 ／ 仕事の比率、部門の体制、障害時の対応の有無</span></li>
+    <li><strong>二次面接</strong><span>求める役割と経験の重なり、働き方の希望 ／ 入社後に最初に任せる仕事、上司の関わり方</span></li>
+    <li><strong>最終面接</strong><span>入社の時期、残っている不安、比べている会社の観点 ／ 評価の仕組み、将来任せたい仕事</span></li>
+    <li><strong>内定の前後</strong><span>条件への受け止め、家族の意見、現職の引き留めの有無 ／ 条件の根拠、入社までの連絡の予定</span></li>
+  </ul>
+</figure>
+
 ## 選考の段階ごとに確かめること
 
 辞退の理由の多くは、内定を出した後では手当てが難しくなります。選考の段階ごとに、何を確かめ、何を伝えるかを決めておきます。下の表は、社内SEの選考でよくある段階と、その段階で確かめたいこと、伝えたいことを並べたものです。

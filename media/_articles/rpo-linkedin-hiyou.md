@@ -43,6 +43,14 @@ LinkedInの費用を調べると、金額は出てきません。製品の比較
 
 どちらを使うかで費用の性質が変わります。求人掲載は広告の費用、Recruiterはライセンスの費用という形です。金額の記載はないので、問い合わせで確認する項目になります。確認するのは、ライセンスの単価、契約期間、含まれるInMailクレジット数、求人枠の本数です。費用の分け方そのものの考え方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜料金は公開されていない。確かめるのは単位</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人掲載</strong><span>LinkedInの求人広告掲載サービス ／ 採用チームを置かずに採用活動を行う企業</span></li>
+    <li><strong>Recruiterと求人枠</strong><span>Recruiterは会員データベースに企業が直接アクセスし、登録情報を確認した上で直接スカウトメールが送れるサービス。求人枠は求人広告掲載サービス ／ 採用チームが年間複数ポジションの採用を行う企業</span></li>
+  </ul>
+</figure>
+
 ## 1通あたりのコストを返却を含めて出す
 
 Recruiterの機能として、毎月150通のInMailメッセージが挙げられています。ヘルプでは、毎月のクレジット数は製品と契約管理者が設定した月間使用上限によって異なるとされているので、実際の数は契約で確認する形になります。

@@ -23,6 +23,16 @@ serviceProfile: "team"
 
 一つの求人ですべての層に向けて書くと、どの層にも中身の薄い求人になります。事業所が一番迎えたい層を一つか二つ決め、その層に向けて求人を書きます。層が決まれば、次に見直す求人の中身も決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つ目：求人に実態を書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当の持ち方</strong><span>「担当件数は相談に応じます」 ／ 入職直後の担当と、増やしていく進め方を書く</span></li>
+    <li><strong>事業所の方針</strong><span>「利用者本位のケアプラン」 ／ 併設サービスの利用について、事業所がどう考えているかを書く</span></li>
+    <li><strong>連絡の体制</strong><span>「オンコールあり」 ／ 夜間や休日の連絡の受け方、当番の回り方を書く</span></li>
+    <li><strong>書類と道具</strong><span>「ICT化を推進中」 ／ 記録に使う道具、訪問先からの入力ができるかを書く</span></li>
+  </ul>
+</figure>
+
 ## 二つ目：求人に実態を書く
 
 層を決めたら、その層が確かめたい実態を求人に書きます。ケアマネジャーの求人でよく足りないのは、担当の持ち方、事業所の方針、連絡の体制、書類の仕組みの四つです。

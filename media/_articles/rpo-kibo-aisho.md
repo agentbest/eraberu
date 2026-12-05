@@ -43,6 +43,15 @@ serviceConfirm_helpyou: "対象作業と件数、稼働時間と対応時間帯�
 
 **小規模な会社の利点は、担当者が固定されやすく、判断も速いこと**です。一社あたりの比重が大きいので、優先順位も上がりやすい。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>代行会社の規模による違い</strong><span>どちらが良いという話ではありません。</span></li>
+    <li><strong>発注側の規模との組み合わせ</strong><span>管理の体制がそろっているため、噛み合いやすい組み合わせです。</span></li>
+    <li><strong>規模より見るべきこと</strong><span>規模は目安であって、判断の中心ではありません。</span></li>
+  </ul>
+</figure>
+
 ## 発注側の規模との組み合わせ
 
 **大企業 × 規模の大きい代行会社**

@@ -20,6 +20,15 @@ related: ["fukugyo-mensetsu-daikou-fukugyo", "fukugyo-mensetsu-daikou-hajimekata
 
 受ける前に、受ける側がするのは面接の実施と評価の記録で、合否を決めるのは会社であることを確かめます。会社が一次の合否を任せたいと言う場合も、評価の基準と記録を会社が確かめられる形にし、最終の判断は会社が行う分担を提案します。名乗りは、「採用の選考を担当している外部の者」のように、立場が分かる形にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受ける前：権限と名乗りがあいまい</strong><span>受ける前のつまずきは、権限と名乗りです。</span></li>
+    <li><strong>初回の面接まで：会社を語れない、評価の型が無い</strong><span>初回の面接までのつまずきは、準備です。</span></li>
+    <li><strong>面接の場：聞いてはいけない質問と、条件の質問</strong><span>面接の場でのつまずきは、質問の線です。</span></li>
+  </ul>
+</figure>
+
 ## 初回の面接まで：会社を語れない、評価の型が無い
 
 初回の面接までのつまずきは、準備です。面接では、候補者から会社や仕事について質問されます。外部の担当者は、社内の人のように会社を知っているわけではないため、質問に答えられないと、候補者は会社への関心を失います。また、評価の型が無いまま面接を始めると、面接ごとに見ることが変わり、会社に渡す評価がそろいません。

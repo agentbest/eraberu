@@ -35,6 +35,16 @@ related: ["fukugyo-haken-eigyo-hajimekata", "fukugyo-haken-eigyo-fukugyo", "fuku
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜営業の言葉を、採用準備の言葉に訳す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>多くの取引先のニーズをヒアリングしてきました</strong><span>現場の責任者から、仕事の中身と一日の流れを聞き取ります ／ 業務内容の下書き</span></li>
+    <li><strong>条件のマッチングが得意です</strong><span>求める条件を、外せないものと緩められるものに分けます ／ 条件の整理表</span></li>
+    <li><strong>就業開始までフォローしてきました</strong><span>入社初日までに現場がやることを順番に並べます ／ 受け入れのチェックリスト</span></li>
+    <li><strong>派遣と直接雇用の提案をしてきました</strong><span>雇用の形ごとに、募集から受け入れまでの手間を比べます ／ 判断のための比較メモ</span></li>
+  </ul>
+</figure>
+
 ## 営業の言葉を、採用準備の言葉に訳す
 
 派遣営業の経験は、そのまま書くと営業成績や担当社数の話になります。依頼主に伝わるのは、自社の採用の準備で何が変わるかです。同じ経験を、提案で使える言葉に訳した例を並べます。

@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 四つとも、測る形の問題です。効果そのものの問題ではありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見えなくなる四つの原因</strong><span>費用対効果が見えなくなるのは、次のどれかです。</span></li>
+    <li><strong>測る三つの数字</strong><span>費用対効果は、次の三つの数字で見ます。</span></li>
+    <li><strong>測れるようにする手順</strong><span>三つの数字を出すには、記録が要ります。</span></li>
+  </ul>
+</figure>
+
 ## 測る三つの数字
 
 費用対効果は、次の三つの数字で見ます。

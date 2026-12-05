@@ -27,6 +27,16 @@ related: ["rpo-seisan-kanri-casual", "rpo-seisan-kanri-agent", "rpo-seisan-kanri
 | 工程の進捗管理 | 現場の班長と毎朝確認する | 現場に出る頻度 |
 | 在庫・出荷 | 製品在庫の管理まで担当、出荷は物流部門 | 仕事の広さ |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜生産管理という職種名の範囲は会社ごとに違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>生産計画の立案</strong><span>月次の計画は課長、週次・日次は担当者が立てる ／ 計画の仕事にどこまで関われるか</span></li>
+    <li><strong>部材の手配</strong><span>所要量の計算は担当者、発注は購買部門 ／ 購買との分担</span></li>
+    <li><strong>工程の進捗管理</strong><span>現場の班長と毎朝確認する ／ 現場に出る頻度</span></li>
+    <li><strong>在庫・出荷</strong><span>製品在庫の管理まで担当、出荷は物流部門 ／ 仕事の広さ</span></li>
+  </ul>
+</figure>
+
 ## 一週間の流れを書く
 
 範囲を書いたら、一週間の仕事の流れを書きます。生産管理の仕事は、決まった時間に決まったことをする部分と、問題が起きたときに対応する部分が組み合わさっています。その組み合わせを書くと、候補者は働き方を具体的に想像できます。

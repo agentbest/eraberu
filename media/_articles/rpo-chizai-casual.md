@@ -27,6 +27,16 @@ related: ["rpo-chizai-agent", "rpo-chizai-kyujin", "rpo-chizai-mensetsu", "rpo-c
 
 表の右の列の要点を、面談に出る人同士で事前に確かめておきます。同じ質問に対して、出る人によって答えが違うと、候補者は混乱します。答えを準備しておくことで、面談の時間を、候補者が本当に知りたい深い話に使えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜よく出る質問と、答え方の準備</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術分野は何が中心ですか</strong><span>自分の経験が生きるか ／ 公開済みの製品や事業の範囲で、技術の言葉で答える</span></li>
+    <li><strong>研究開発の人とどのくらい話しますか</strong><span>発明の段階から関われるか ／ 会議への参加や相談の流れを具体的な場面で話す</span></li>
+    <li><strong>事務所とはどう分担していますか</strong><span>書く仕事か、方針を決める仕事か ／ 社内で担う範囲と、事務所に依頼する範囲を分けて話す</span></li>
+    <li><strong>知財の体制は何人ですか</strong><span>相談相手がいるか、一人で抱えるか ／ 人数と、それぞれの担当の範囲を話す</span></li>
+  </ul>
+</figure>
+
 ## 技術の話は公開済みの範囲にとどめる
 
 知財の面談では、技術の話が中心になりがちです。候補者も技術に関心があり、研究開発の人が出ると話が弾みます。そのぶん、つい未公開の研究のテーマや、出願前の技術に触れてしまうおそれがあります。

@@ -98,6 +98,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 依頼側が「この表現を入れたい」と言ったときは、「その表現が求める人の経歴の言葉に置き換えられるか」を一緒に探します。置き換えられれば、その言葉を書きます。置き換えられないなら、要件に入っていない条件です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼側に確認してもらう順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>いまうまくやっている人 ／ 実態と違うところ。自分なら応募したか</span></li>
+    <li><strong>二</strong><span>現場の責任者 ／ 任せる仕事と最初の三か月が合っているか。必須が足りているか</span></li>
+    <li><strong>三</strong><span>経営者 ／ この役割がある理由と、得られるものが会社の方針と合っているか</span></li>
+    <li><strong>四</strong><span>依頼側の決まりに従った確認 ／ 表現の可否。専門家の確認が要るか</span></li>
+  </ul>
+</figure>
+
 ## 依頼側に確認してもらう順番
 
 | 順 | 確認する人 | 確認すること |

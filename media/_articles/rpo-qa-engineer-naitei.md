@@ -43,6 +43,16 @@ QAエンジニアの内定辞退を減らすうえで、開発者と会う場を
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見えにくい成果をどう評価するかを伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>リリース後に問題が起きなかった</strong><span>リリース後に見つかった不具合の傾向の変化 ／ 問題を防いだことを、後から振り返って評価する</span></li>
+    <li><strong>仕様の段階で問題を防いだ</strong><span>仕様のレビューで出した指摘と、その反映 ／ 早い段階での指摘を、成果として扱う</span></li>
+    <li><strong>テストの進め方を良くした</strong><span>テストにかかる時間や手戻りの変化 ／ 仕組みの改善を、個人の成果として認める</span></li>
+    <li><strong>開発者の品質への意識を高めた</strong><span>開発者からの相談の増え方、振り返りでの評価 ／ 周りへの影響も、評価の対象にする</span></li>
+  </ul>
+</figure>
+
 ## 見えにくい成果をどう評価するかを伝える
 
 二つ目の成果の評価については、QAの仕事のどの部分をどう評価しているかを、選考の後半か内定の時点で具体的に伝えます。下の表は、QAの成果の中で見えにくいものと、それを評価するときに会社が使える材料の例を並べたものです。自社の評価の仕組みに合わせて、どの材料を使っているかを伝えます。

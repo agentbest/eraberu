@@ -33,6 +33,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 構造の大半は、「線を先に引いていない」ことです。送る・送らないの線、文面の線、情報の線。三つの線を引けば、担当者は動けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決める人と三つの区分</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>送らない</strong><span>経営者同士の関係、業界団体での立場、契約や慣行の定め、過去の経緯などで、避ける会社 ／ 会社の単位で一覧に入れ、在籍者には送らない</span></li>
+    <li><strong>送る（配慮あり）</strong><span>直接ぶつかる競合で、避ける理由は無いが、伝わる前提で配慮が要る会社 ／ 配慮した文面で送る。選考が進んだら経営に報告</span></li>
+    <li><strong>通常どおり</strong><span>同じ業界だが直接はぶつからない、市場や顧客が違う会社 ／ 通常のスカウトとして送る</span></li>
+  </ul>
+</figure>
+
 ## 決める人と三つの区分
 
 取引先と同じく、経営が会社の単位で決め、三つに分けます。

@@ -23,6 +23,16 @@ serviceProfile: "scout"
 
 返事をするまでの目安も決めておきます。目安があれば、担当者が忙しい日でも、誰かが気づいて返事をする仕組みをつくれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の背景に合わせて、最初の返事を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ種類の事業所での経験者</strong><span>今の事業所との違い、支援の方針 ／ 支援の方針や記録の扱いを話せる面談と、活動の時間の見学</span></li>
+    <li><strong>保育士・教員の経験者</strong><span>資格や経験を生かせるか、仕事の違い ／ 一人ひとりの支援の進め方を説明する面談</span></li>
+    <li><strong>福祉の現場が初めて</strong><span>自分にもできるか、どんな一日か ／ 一日の流れを説明する短い面談と、見学の案内</span></li>
+    <li><strong>学生</strong><span>卒業後の働き方、資格との関係 ／ 卒業までの時期に合わせた面談と見学の案内</span></li>
+  </ul>
+</figure>
+
 ## 候補者の背景に合わせて、最初の返事を変える
 
 児童指導員へのスカウトに返信してくる人の背景は、同じ種類の事業所での経験者、保育士や教員の経験者、福祉の現場が初めての人、学生などさまざまです。最初の返事で示す次の選択肢は、背景に合わせて変えます。

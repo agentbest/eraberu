@@ -22,6 +22,16 @@ related: ["rpo-annai-mail", "rpo-baitai-katayori", "rpo-blank-oubo", "rpo-busho-
 
 どの形かによって、困りごとと対応が違います。一つ目は候補者の自由な選択で、問題になるのは会社の側の対応がばらつく場合です。二つ目と三つ目は、会社の側の連絡の重なりで、候補者の負担になります。四つ目は、候補者の受け止め方によっては、会社の印象を下げることがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：何が困っているのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者の負担と印象</strong><span>同じグループから何度も連絡が来る、対応が会社ごとに違う ／ 連絡の窓口と対応の決め事をそろえる</span></li>
+    <li><strong>選考の手間の重なり</strong><span>同じ候補者を複数の会社が別々に選考している ／ 候補者の意向を聞いて進め方を決める</span></li>
+    <li><strong>評価の食い違い</strong><span>ある会社で見送った候補者を、別の会社が高く評価する ／ 会社ごとに求める人が違うことを前提にする</span></li>
+    <li><strong>紹介手数料などの扱い</strong><span>同じ候補者について複数の紹介会社や会社の間で扱いが曖昧になる ／ 紹介会社との契約の条件を確かめる</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：何が困っているのか
 
 重複によって困っていることを、次のように分けて確かめます。

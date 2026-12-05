@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 月末直前に変更した件、担当交代を含む件、判断保留の期間が長かった件から確認します。「未確認の評価項目と判断担当者」を起点に、処理の前後でIDや担当がつながるかを見ます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜月末点検の流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認する記録</strong><span>未確認の評価項目と判断担当者</span></li>
+    <li><strong>修正する作業</strong><span>追加確認の期限と次に判断する人を記録する</span></li>
+    <li><strong>点検完了の条件</strong><span>期限で未決案件を抽出できる</span></li>
+  </ol>
+</figure>
+
 ## 点検結果を次の作業に結び付ける
 
 漏れを見つけたら当月中に修正する項目と翌月の手順変更に回す項目に分けます。「追加確認の期限と次に判断する人を記録する」が必要なら、対象・修正担当・確認担当・期限をそれぞれ別欄に記録します。

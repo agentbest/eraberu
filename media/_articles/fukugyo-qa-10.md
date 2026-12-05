@@ -90,6 +90,16 @@ related: ["fukugyo-ats-skill", "fukugyo-data-skill", "fukugyo-gijiroku", "fukugy
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本業の会社との関係で先に確認すること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本業の会社に副業を伝えているか</strong><span>申告や住民税の処理で、副業の存在が本業の会社に伝わる経路があるとされている。伝えていないなら、その経路を専門家に聞く ／ 専門家、本業の会社の規定</span></li>
+    <li><strong>本業の年末調整で何を出すか</strong><span>副業の収入を本業の年末調整に含めるかどうかは、制度による。専門家に聞く ／ 専門家</span></li>
+    <li><strong>本業の会社の規定で、副業の収入の申告に決まりがあるか</strong><span>副業の許可の条件に、収入の報告が含まれていることがある ／ 本業の会社の規定、窓口</span></li>
+    <li><strong>副業の収入が、本業の社会保険などに影響するか</strong><span>制度と収入の形で変わる ／ 専門家</span></li>
+  </ul>
+</figure>
+
 ## 本業の会社との関係で先に確認すること
 
 確定申告は、本業の会社との関係にも関わります。申告の前に、本業の側で確認しておくことがあります。

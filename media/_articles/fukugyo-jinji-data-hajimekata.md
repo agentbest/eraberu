@@ -22,6 +22,15 @@ related: ["fukugyo-jinji-data-fukugyo", "fukugyo-jinji-data-shigoto", "fukugyo-j
 
 棚卸しの結果、三つのうち一つしか経験が無くても問題ありません。経験のある部分から受け、それ以外は経験を積みながら広げていけば足ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験を三つに分けて棚卸しする</strong><span>最初に、本業での経験を三つに分けて書き出します。</span></li>
+    <li><strong>守秘に配慮した見本を作る</strong><span>依頼する側は、どんな成果物が届くのかを見たいと考えます。</span></li>
+    <li><strong>プロフィールに書くこと</strong><span>プロフィールには、できることを業務の名前ではなく、依頼側の困りごとの言葉で書きます。</span></li>
+  </ul>
+</figure>
+
 ## 守秘に配慮した見本を作る
 
 依頼する側は、どんな成果物が届くのかを見たいと考えます。しかし本業の資料は持ち出せません。そこで、架空の会社を想定した見本を一つ作ります。本業の資料を写すのではなく、自分で一から作ることが前提です。

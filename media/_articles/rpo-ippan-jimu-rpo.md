@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 この二つは、原因も打ち手も違います。応募が多い場面は作業量の問題で、代行がそのまま効きやすい場面です。応募が来ない場面は、募集の中身の問題であることが多く、代行に出す前に原因を確かめる必要があります。原因の確かめ方は[一般事務の母集団形成](/media/rpo-ippan-jimu-boshuudan/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行に出すかを決める問い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募への連絡が追いついているか</strong><span>連絡が数日遅れ、その間に他社で決まる ／ 応募直後の連絡と日程調整を一定の速さで回す</span></li>
+    <li><strong>書類の確認に時間を取られていないか</strong><span>多くの書類を一件ずつ読み、判断に迷っている ／ 基準に沿った一次の振り分け</span></li>
+    <li><strong>不合格の連絡まで手が回っているか</strong><span>連絡しないまま終わる応募者がいる ／ 結果の連絡を漏れなく行う</span></li>
+    <li><strong>採用担当が兼務しているか</strong><span>総務や経理の仕事が採用で止まる ／ 定型の作業をまとめて引き受ける</span></li>
+  </ul>
+</figure>
+
 ## 代行に出すかを決める問い
 
 自社がどちらの場面にあるかを確かめたうえで、次の問いで代行の要否を判断します。

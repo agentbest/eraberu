@@ -28,6 +28,15 @@ related: ["rpo-fudosan-eigyo-youken", "rpo-fudosan-eigyo-agent", "rpo-fudosan-ei
 
 開拓型の営業は、見込み客の探し方が候補者の大きな関心になります。電話や訪問でどこまで開拓するのかを、社内で正直に整理しておかないと、外部の担当者は答えようがありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外に出す前に、募集を営業の種類で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>賃貸仲介</strong><span>来店客への物件紹介、内見の案内、契約手続き ／ 繁忙期の働き方、休日、未経験からの始め方</span></li>
+    <li><strong>売買仲介</strong><span>購入・売却の相談、物件調査、契約と引き渡し ／ 反響か開拓か、報酬の決まり方、資格の扱い</span></li>
+    <li><strong>開拓型の営業（用地仕入れ、投資用物件の販売など）</strong><span>見込み客の開拓、提案、条件の交渉 ／ 開拓の方法、目標の決まり方、歩合の割合の考え方</span></li>
+  </ul>
+</figure>
+
 ## 店舗の休日と来店の多い曜日から、止まる工程を見つける
 
 不動産営業の採用で止まりやすいのは、日程の工程です。候補者は在職中の営業職であることが多く、面接を希望するのは自分の休日や平日の夜です。一方、採用する側の店舗も土日は来店で手一杯です。双方の空き時間が少ないため、日程の調整が何往復もかかり、その間に候補者が他社の選考に進むことが起きます。

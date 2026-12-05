@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この五つのうち、第一段階と第三段階に時間がかかります**。第二段階は手続きの問題なので、早く始めれば早く終わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>全体の流れ</strong><span>何を採りたいか、なぜか、どういう人は見送るか。</span></li>
+    <li><strong>第一段階：要件の共有</strong><span>募集職種の要件（必須と歓迎、落とす理由）</span></li>
+    <li><strong>第二段階：環境の準備</strong><span>代行の担当者ごとに個別のアカウントを発行できるか</span></li>
+  </ul>
+</figure>
+
 ## 第一段階：要件の共有
 
 **渡すもの**

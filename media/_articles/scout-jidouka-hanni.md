@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「線が無い」ことです。線があれば、内側は安心して任せ、外側は人が見る、と分けられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜自動化の三つの線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者が読むか</strong><span>その出力を、候補者が直接読むか ／ 文面（件名、一段落目、本文）、返答、追客の文面 ／ 下書きは自動化してよい。送る前に人が読む</span></li>
+    <li><strong>候補者が判断されるか</strong><span>その処理で、候補者が送る・送らない、進む・進まないに振り分けられるか ／ 検索、選別、絞り、順番、送ってはいけない相手の照合 ／ 基準を人が言葉で決め、機械は基準どおりに動かす。境目（迷う候補者）は人が見る</span></li>
+    <li><strong>記録として残るか</strong><span>その処理が、記録の作成や転記か ／ 送信ログの記入、日付の記録、集計、通知、日程の調整 ／ 自動化してよい。人は月に一度、抜けと誤りを見る</span></li>
+  </ul>
+</figure>
+
 ## 自動化の三つの線
 
 工程を、三つの問いで分けます。

@@ -50,6 +50,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜支払・社内時間・採用後の人件費を区分する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用活動への支払</strong><span>代行・媒体・紹介等の契約別費用 ／ 未採用でも発生する費用と追加条件を見る</span></li>
+    <li><strong>社内の採用時間</strong><span>職務・工程・担当別の時間 ／ 照会・承認・引き継ぎを含める</span></li>
+    <li><strong>雇用後の支払</strong><span>給与、手当、保険料等の見込み ／ 勤務条件と対象期間を確認する</span></li>
+    <li><strong>受け入れと教育</strong><span>教育担当、教材・設備、確認時間 ／ 採用人数と実施できる量を照合する</span></li>
+  </ul>
+</figure>
+
 ## 支払・社内時間・採用後の人件費を区分する
 
 代行の見積もりは、初期・月額・従量・追加料金、媒体等の実費、最低期間と税の扱いを確認します。対象職務数、媒体数、対応件数、打ち合わせや修正の範囲をそろえ、含まれない作業も記します。紹介、広告、派遣等を併用する場合は契約別に分け、同じサービスとして費用を比較しません。

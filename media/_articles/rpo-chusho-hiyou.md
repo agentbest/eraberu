@@ -52,6 +52,15 @@ serviceCheckedAt: "2026-11-09"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>中小企業の範囲と、採用に割ける時間</strong><span>中小企業の範囲は、中小企業基本法の業種別の資本金・出資又は常時使用する従業員数の基準等を確認します。</span></li>
+    <li><strong>欠員の影響と支出可能な予算を分ける</strong><span>欠員の影響は、採用の優先度や代替策を検討する材料です。</span></li>
+    <li><strong>無料の経路と組み合わせる</strong><span>ハローワークの求人掲載等は経路の候補ですが、無料だから先に使い切ると固定しません。</span></li>
+  </ul>
+</figure>
+
 ## 欠員の影響と支出可能な予算を分ける
 
 欠員の影響は、採用の優先度や代替策を検討する材料です。売上と利益、現金支出と社内工数を分け、同じ影響を重複して足さないように期間・仮定を明示します。

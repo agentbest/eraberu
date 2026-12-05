@@ -40,6 +40,16 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜大きな説明会ではなく、少人数の接点を重ねる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地元の学校の就職の窓口からの紹介</strong><span>会社の概要と仕事の大まかな姿 ／ 窓口との関係づくりに時間がかかる</span></li>
+    <li><strong>少人数の会社見学</strong><span>事務所の雰囲気、社員との会話、施工事例 ／ 案内する社員の時間</span></li>
+    <li><strong>現場への同行</strong><span>担当者がお客様や職人とどう関わるか ／ お客様の了解と、安全への配慮が要る</span></li>
+    <li><strong>社長や若手社員との面談</strong><span>会社の考え方、入社後の育て方 ／ 社長や社員の時間</span></li>
+  </ul>
+</figure>
+
 ## 大きな説明会ではなく、少人数の接点を重ねる
 
 小さな会社が大きな説明会を開いても、学生を集めるのは難しく、集まっても一人ひとりと話す時間がとれません。少人数の接点を重ねるほうが、小さな会社には合っています。下の表は、接点の種類と、それぞれの特徴の整理です。

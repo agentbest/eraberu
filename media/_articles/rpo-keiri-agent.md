@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 業種による会計の特徴もずれの原因になります。工事や長期の案件を扱う会社、製品の原価計算が必要な会社、海外の取引が多い会社などでは、特有の処理の経験が求められることがあり、それが伝わっていないと、一般的な経理の経験者が推薦されます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜求人票に「経理の環境」の情報を足す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社の規模と段階</strong><span>経理は二人体制、上場の予定はない、連結の対象会社はない ／ 同じような規模で幅広く担ってきた人</span></li>
+    <li><strong>会計の特徴</strong><span>案件ごとの原価管理がある、海外との取引が多い ／ 特有の処理を経験してきた人</span></li>
+    <li><strong>仕組みの状態</strong><span>会計システムは導入済み、経費精算は紙が残っている ／ 仕組みの整備に関心がある人</span></li>
+    <li><strong>関わる相手</strong><span>顧問の会計事務所と月に一度打ち合わせ、監査はない ／ 外部とのやり取りに慣れた人</span></li>
+  </ul>
+</figure>
+
 ## 求人票に「経理の環境」の情報を足す
 
 推薦のずれを減らすには、求人票の業務名に加えて、経理の環境の情報を紹介会社に渡します。

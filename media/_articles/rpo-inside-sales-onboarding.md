@@ -34,6 +34,16 @@ serviceProfile: "operations"
 
 四つのうち、最も用意が漏れやすいのは四つ目です。商談の定義は、責任者や営業の間で暗黙のうちに共有されていることが多く、文書になっていないことがあります。新しく入った人が営業に渡した商談が返されるのは、この定義を知らないことが原因であることが多いため、入社前に文書にしておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の時期は「聞く、書く、話す」の順で覚える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>聞く</strong><span>先輩の電話に同席する、過去の録音を聞く、商談の引き渡しの場に同席する ／ 同席する先輩</span></li>
+    <li><strong>書く</strong><span>メールの文面を書いて先輩に見てもらう、道具への記録の残し方を覚える ／ 先輩と責任者</span></li>
+    <li><strong>話す</strong><span>話を進めやすい相手から電話をかけ、終わった後に先輩と振り返る ／ 先輩と責任者</span></li>
+    <li><strong>任せる</strong><span>対象のリストを広げ、自分で優先順位を決めて動く ／ 責任者</span></li>
+  </ul>
+</figure>
+
 ## 最初の時期は「聞く、書く、話す」の順で覚える
 
 入社後の最初の時期は、いきなり電話をかけ始めるのではなく、段階を踏んで覚えてもらいます。順番は「聞く、書く、話す」が組みやすい形です。

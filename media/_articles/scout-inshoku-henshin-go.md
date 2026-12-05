@@ -48,6 +48,15 @@ serviceProfile: "scout"
 
 枠が使われなかった週は、店長の仕事に戻せば済みます。押さえておくことの負担は小さく、返事の速さには大きく効きます。複数の店で募集している場合は、店ごとに枠を押さえ、候補者の住む地域や希望の時間帯に合う店の枠を出します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ホールとキッチンで、面談の見せ方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ホール</strong><span>客席、注文の端末、ピーク時の動線 ／ 忙しい時間の流れ、最初に任せる仕事、身だしなみの決まり</span></li>
+    <li><strong>キッチン</strong><span>調理場、仕込みの様子、洗い場 ／ 調理の範囲、最初に任せる仕事、衛生の決まり</span></li>
+    <li><strong>まだ決めていない</strong><span>両方を短く ／ 両方の仕事の違いと、最初はどちらから始めるか</span></li>
+  </ul>
+</figure>
+
 ## ホールとキッチンで、面談の見せ方を変える
 
 面談は、営業前の店で行うと、店の雰囲気を見てもらえます。最初の返事で確かめた持ち場によって、見せるところと話すことを変えます。

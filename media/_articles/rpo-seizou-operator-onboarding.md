@@ -28,6 +28,15 @@ related: ["rpo-seizou-operator-agent", "rpo-seizou-operator-casual", "rpo-seizou
 | 最初の夜勤 | 生活のリズムが変わり、体がついていかない | 夜勤に入る時期を決め、入る前後に声をかける |
 | 作業に慣れた頃 | 単調さを感じ、続ける意味を見失う | 次に覚える作業や役割の見通しを伝える |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜立ち上がりでつまずきやすい三つの場面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>初日</strong><span>誰に何を聞けばよいか分からず、放っておかれたと感じる ／ 教える人を決め、初日の流れを用意する</span></li>
+    <li><strong>最初の夜勤</strong><span>生活のリズムが変わり、体がついていかない ／ 夜勤に入る時期を決め、入る前後に声をかける</span></li>
+    <li><strong>作業に慣れた頃</strong><span>単調さを感じ、続ける意味を見失う ／ 次に覚える作業や役割の見通しを伝える</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 内定を出す頃までに、製造の現場の責任者と次の三つを決めておきます。

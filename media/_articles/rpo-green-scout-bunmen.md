@@ -59,6 +59,15 @@ Greenのヘルプ「スカウト文章作成で押さえるポイント」によ
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信が来る五つの型</strong><span>Greenのヘルプ「スカウト文章作成で押さえるポイント」によれば、Green運営チームが膨大なスカウトを分析した結果、返信率の高いスカウトには五つの共通項があるとされています。</span></li>
+    <li><strong>Greenの文面の決まりを踏まえる</strong><span>Greenでスカウトを書くときは、Greenの決まりを踏まえる必要があります。</span></li>
+    <li><strong>避けたい書き方と直し方</strong><span>返信が来にくい文面には、よくある型があります。</span></li>
+  </ul>
+</figure>
+
 ## Greenの文面の決まりを踏まえる
 
 Greenでスカウトを書くときは、Greenの決まりを踏まえる必要があります。

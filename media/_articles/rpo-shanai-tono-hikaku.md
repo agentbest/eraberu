@@ -43,6 +43,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 代行側の費用は、月額（または時間単価・成果報酬）に、初期費用と実費を足したものになります。費用の内訳の考え方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>雇う側の費用を並べる</strong><span>採用担当を一人採ると、次の費用が発生します。</span></li>
+    <li><strong>立ち上がるまでの時間を入れる</strong><span>もう一つ、費用と同じくらい効いてくるのが時間です。</span></li>
+    <li><strong>業務の幅が違う</strong><span>費用と時間のほかに、担える業務の幅も違います。</span></li>
+  </ul>
+</figure>
+
 ## 立ち上がるまでの時間を入れる
 
 もう一つ、費用と同じくらい効いてくるのが時間です。

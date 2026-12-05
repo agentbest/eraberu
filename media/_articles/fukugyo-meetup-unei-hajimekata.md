@@ -26,6 +26,15 @@ related: ["fukugyo-meetup-unei-fukugyo", "fukugyo-meetup-unei-shigoto", "fukugyo
 
 いちばん差がつくのは三つ目です。「イベントを〇回運営しました」ではなく、「五人の会で、社員二人と一時間の対話を取り、翌日に一人ずつ当日の話に触れた案内を出したら、三人が面談に進んだ」と、設計と翌日と結果の組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：設計・当日・翌日</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>設計</strong><span>誰に、何のために、何を持ち帰ってもらう会にしたか。人数と社員の数と、一人が社員と話せた時間。告知をどこにしたか ／ 「集める」からではなく目的から設計できるか</span></li>
+    <li><strong>当日</strong><span>進行表の形。会社の説明と対話の時間の配分。一人で回した範囲。トラブルの処理 ／ 社員を煩わせず回せるか</span></li>
+    <li><strong>翌日</strong><span>翌日の連絡に何を書いたか（当日の話への一言、次の一歩）。面談に進んだ人を記録したか ／ 成果を翌日に届けられるか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：企画の型・告知の表・進行表・翌日の連絡の型・記録の表
 
 イベントの案件は、当日を見せられないので、設計の文書を見本にします。五つを、会社と参加者と社員が特定できない形で作ります。

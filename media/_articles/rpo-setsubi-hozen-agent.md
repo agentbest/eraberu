@@ -58,6 +58,15 @@ serviceProfile: "operations"
 
 判断に迷う段の候補者については、推薦するときに一言添えてもらうよう依頼します。「電気の経験は浅いが、機械の故障の原因を自分で突き止めた経験がある」のような一言があれば、書類の段階で判断しやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の数件の推薦で基準をすり合わせる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の直後</strong><span>資料を渡し、三段の基準を説明する ／ 担当者が自社の保全を自分の言葉で説明できる</span></li>
+    <li><strong>最初の数件の推薦</strong><span>理由を具体的に返し、短い打ち合わせを持つ ／ 判断に迷う段の推薦に一言が添えられる</span></li>
+    <li><strong>その後</strong><span>推薦の様子を見て、資料と基準を直す ／ 面接での見込み違いが減る</span></li>
+  </ul>
+</figure>
+
 ## 最初の数件の推薦で基準をすり合わせる
 
 依頼した直後の数件の推薦は、基準をすり合わせる機会として扱います。この時期に推薦が合わないのは自然なことで、理由を具体的に返すことで、紹介会社は自社の基準を理解していきます。

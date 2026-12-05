@@ -27,6 +27,16 @@ related: ["rpo-roumu-agent", "rpo-roumu-casual", "rpo-roumu-hiyou", "rpo-roumu-k
 
 担当の範囲は、経歴書の業務の名前を、工程に分けて聞くと分かります。給与計算なら、勤怠の締め、計算、確認、明細の配布、振り込みのデータ作成といった工程のうち、どこを担っていたのかを聞きます。外部の会社に計算を任せていた場合は、外部とのやりとりの中身を聞きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴書から分からない四つの点</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当の範囲</strong><span>給与計算を担当 ／ 何人分を、計算から振り込みのデータ作成まで担ったのか</span></li>
+    <li><strong>例外への対応</strong><span>社会保険の手続きを担当 ／ 入退社が重なった月や、休職・復職の手続きをどう進めたか</span></li>
+    <li><strong>正確さを保つ工夫</strong><span>記載がないことが多い ／ 確認の手順、ダブルチェックの方法、ミスが起きたときの対応</span></li>
+    <li><strong>説明の力</strong><span>従業員対応と書かれることがある ／ 従業員や上司に、制度や手続きをどう説明してきたか</span></li>
+  </ul>
+</figure>
+
 ## 一年の流れを話してもらう質問
 
 最初の質問として勧めたいのは、「前の職場の労務の仕事を、一年の流れで話してください」という質問です。労務の仕事には、毎月の締めと、年に一度の手続きの山があります。一年の流れを話してもらうと、候補者がどの業務を自分のこととして理解しているかが分かります。

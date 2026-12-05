@@ -70,6 +70,16 @@ ATSの導入は、契約と個人情報と権限が絡み、「設定が終わ�
 
 止まりやすいのは、並行期間の終わりの日を決めずに始めることです。「念のため」の表計算は、期限が無いと永久に残ります。個人情報の扱いは[候補者の個人情報の扱い](/media/fukugyo-kojin-jouhou/)に、権限の扱いは[アカウントの管理](/media/fukugyo-account-kanri/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順書と面接官への展開：三つの画面、一つの画面</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事（毎日使う人）</strong><span>三つの画面の手順書（一枚） ／ 応募者の一覧（毎朝見る）、候補者の詳細（段階を進め、記録を書く）、連絡の送信（テンプレートから）</span></li>
+    <li><strong>面接官</strong><span>一枚（リンクと書く内容） ／ 判定を書く一つの画面へのリンク、書く項目（絞る）、いつまでに書くか。面接の案内にリンクを入れる</span></li>
+    <li><strong>経営者や責任者</strong><span>見る画面（一つ） ／ 集計か一覧の一画面。設定は触らない</span></li>
+    <li><strong>外部の担当者（スカウトや書類選考）</strong><span>範囲の画面と権限 ／ 触ってよい工程と項目。見えるが触らない範囲</span></li>
+  </ul>
+</figure>
+
 ## 手順書と面接官への展開：三つの画面、一つの画面
 
 設定が終わったら、使う人ごとに、見る画面を絞って渡します。全部の機能を教えません。

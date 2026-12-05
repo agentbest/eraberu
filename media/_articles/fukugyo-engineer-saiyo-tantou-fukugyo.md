@@ -29,6 +29,16 @@ related: ["fukugyo-engineer-saiyo-tantou-hajimekata", "fukugyo-engineer-saiyo-ta
 
 表の中で依頼側の関心が強いのは、技術を見られる人が社内にいない場合の面接の組み立てです。ただし、外部の技術者を探して依頼側につなぐ場合は、その形が雇用の仲介にならないよう注意が必要です。この点は後で詳しく触れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜初めてエンジニアを採る会社で、何が止まっているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人を書く</strong><span>業務の説明だけで、使う技術や開発の環境が書かれていない ／ 技術の要件の聞き取りの型と、求人の構成</span></li>
+    <li><strong>書類を読む</strong><span>経歴書の技術の言葉が分からず、判断できない ／ 経歴書の読み方の手引きと、確認の問い</span></li>
+    <li><strong>面接で見極める</strong><span>技術を見られる人が社内にいない ／ 面接の役割分担と、外部の技術者を加える段取り</span></li>
+    <li><strong>候補者を口説く</strong><span>開発の環境や裁量を伝えられず、辞退される ／ 候補者が知りたいことの一覧と、伝え方の整理</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点：自分は技術者ではないこと
 
 エンジニア採用の担当の経歴で売りにくいのは、「技術者でない人に技術の採用を任せてよいのか」という依頼側の不安です。とくに、技術を見極める工程まで期待されると、自分の経験だけでは応えにくい場面があります。

@@ -26,6 +26,15 @@ related: ["fukugyo-yasumi", "fukugyo-choki", "fukugyo-ryouritsu", "fukugyo-tsuka
 
 三つの要点は、どれか一つでは燃え尽きないことです。成果が見えなくても、休みがあれば回復します。休みがなくても、成果が見えていれば続きます。一人でも、成果と休みがあれば大丈夫です。三つが重なったときに、回復の手段がなくなり、燃え尽きます。防ぐには、三つのうち、一つでも外しておくことです。成果の見え方は[成果が数字に出ない業務の見せ方](/media/fukugyo-seika-mienai/)に、休みは[休む設計](/media/fukugyo-yasumi/)に、相談相手は[相談できる相手を持つ](/media/fukugyo-mentor/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜燃え尽きが起きる三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、成果が見えない</strong><span>頑張っているのに、何が良くなったか分からない。依頼側からの反応がない ／ 採用が決まらない時期が続く。依頼側が結果を伝えてくれない。自分の範囲の成果が、採用の可否に埋もれる</span></li>
+    <li><strong>二、休みがない</strong><span>本業の外の時間が全部副業になり、頭が切り替わる日がない ／ 週末も夜も副業。案件が途切れたときが休みのつもりで、途切れない</span></li>
+    <li><strong>三、一人で抱えている</strong><span>判断を相談する相手がいない。依頼側にも本業にも言えない ／ 副業を周囲に伝えていない。同じ立場の仲間がいない。依頼側の担当者とも相談の関係がない</span></li>
+  </ul>
+</figure>
+
 ## 燃え尽きの兆候の段階
 
 燃え尽きは、ある日突然ではなく、段階を経て進みます。早い段階で気づけば、直せます。

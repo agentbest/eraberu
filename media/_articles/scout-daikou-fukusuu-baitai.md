@@ -49,6 +49,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **そして、媒体に特化した会社があります**。特定の媒体の運用を専門にしている場合、知見が深いことがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分ける利点</strong><span>運用の癖を知っている担当者が入ります。</span></li>
+    <li><strong>候補者の重複という論点</strong><span>同じ候補者が複数の媒体に登録していることがあります。</span></li>
+    <li><strong>判断の基準</strong><span>特化した会社の知見が必要な場合に、分ける意味が出ます。</span></li>
+  </ul>
+</figure>
+
 ## 候補者の重複という論点
 
 **分けた場合、最も注意が要る点です**。

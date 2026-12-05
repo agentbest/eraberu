@@ -29,6 +29,15 @@ serviceProfile: "attraction"
 
 抜けやすい情報は、社内では当たり前すぎて書き忘れるものです。読む人にとっては、応募するかを決める情報であることが多いため、先頭近くに置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとに、読む人が最初に見る場所が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業</strong><span>毎日誰と会い、何を売り、何で評価されるか ／ 担当する取引先の種類、新規開拓の割合、車での移動の有無</span></li>
+    <li><strong>物流の現場</strong><span>どこに、何時から何時まで、どんな作業をするか ／ 通勤の手段、扱う荷物の重さや温度帯、繁忙期の勤務</span></li>
+    <li><strong>事務</strong><span>どんな書類やシステムを扱い、誰とやり取りするか ／ 電話の多さ、受発注の締めの時間、営業との分担</span></li>
+  </ul>
+</figure>
+
 ## どの職種にも置く、卸売を説明する書き出し
 
 職種の情報の前に、卸売という仕事を一段落で説明します。この段落は三つの職種の求人で共通に使えます。

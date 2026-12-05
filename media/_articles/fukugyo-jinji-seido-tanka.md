@@ -39,6 +39,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作業の時間から単価を組み立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現状の把握</strong><span>今の制度、社員の構成、給与の分布、経営者の考えを聞き取る ／ 社員の数と、今の制度の整い具合で変わる</span></li>
+    <li><strong>設計</strong><span>等級の定義、評価の項目と進め方、報酬の決め方をつくる ／ 受ける範囲で大きく変わる</span></li>
+    <li><strong>社内への説明</strong><span>管理職や社員に制度を説明し、質問に答える ／ 説明する相手の数で変わる</span></li>
+    <li><strong>運用の支援</strong><span>最初の評価の時期に立ち会い、制度を見直す ／ 含めるかどうかで変わる</span></li>
+  </ul>
+</figure>
+
 ## 等級・評価・報酬のどこまでを受けるか
 
 人事制度は、等級、評価、報酬の三つが互いにつながっています。依頼先から「評価制度をつくってほしい」と頼まれても、評価の結果を報酬にどう反映するかを決めないと、制度として動きません。受ける前に、次の点を確かめてください。

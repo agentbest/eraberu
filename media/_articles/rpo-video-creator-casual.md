@@ -45,6 +45,16 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の中での進め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>前半</strong><span>会社の事業、動画を作る目的、制作の体制 ／ 短くまとめ、一方的に話しすぎない</span></li>
+    <li><strong>中盤</strong><span>会社の動画を一緒に見て、裏側を話す ／ 出来の自慢ではなく、作った理由と大変だった点を話す</span></li>
+    <li><strong>後半</strong><span>候補者の関心を聞く、質問に答える ／ 作品の講評をしない</span></li>
+    <li><strong>最後</strong><span>次の一歩を案内する ／ 候補者に選んでもらう</span></li>
+  </ul>
+</figure>
+
 ## 面談の中での進め方
 
 面談は、会社の話から始めます。会社の事業、動画を作る目的、制作の体制を短く話した後、会社の動画を一本か二本、一緒に見ます。見ながら、作った理由と裏側の話をします。

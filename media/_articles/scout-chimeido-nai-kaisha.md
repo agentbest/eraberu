@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 これらは、文面と、検索された先の整備で、ある程度は乗り越えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知名度が無いことで起きること</strong><span>社名を知らない会社からのスカウトは、候補者にとって次の状態です。</span></li>
+    <li><strong>一段落目で役割を先に出す</strong><span>知名度が無い会社の文面で、最も効くのは、一段落目で役割と「なぜあなたに」を書くことです。</span></li>
+    <li><strong>「知らない会社」の信頼を作る材料</strong><span>知名度が無くても、文面と検索された先で、信頼を作る材料はあります。</span></li>
+  </ul>
+</figure>
+
 ## 一段落目で役割を先に出す
 
 知名度が無い会社の文面で、最も効くのは、一段落目で役割と「なぜあなたに」を書くことです。

@@ -23,6 +23,16 @@ serviceProfile: "team"
 
 承継の作業全体には税務や法務の手続きが絡み、時期や内容は会社ごとに異なります。個別の判断は専門家にご確認ください。採用の引き継ぎは、専門家と決めた承継の予定表の中に組み込みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜前の経営者から引き取る、採用の資産</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>募集の経路</strong><span>付き合いのある学校、地域の団体、紹介してくれる取引先 ／ 連絡先と関係の経緯を書き出し、新しい経営者と一緒にあいさつする</span></li>
+    <li><strong>採用の基準</strong><span>面接で見ていた点、採らなかった理由 ／ 過去の採用を具体的に挙げて聞き取る</span></li>
+    <li><strong>書類と手続き</strong><span>求人票、面接の記録、内定の書類の型 ／ 保管場所を確かめ、会社の共有の場所に移す</span></li>
+    <li><strong>社員との関係</strong><span>採用で入った社員との約束や配慮 ／ 個別の事情を聞き、必要なものを記録する</span></li>
+  </ul>
+</figure>
+
 ## 前の経営者から引き取る、採用の資産
 
 前の経営者の手元にある採用の資産を棚卸しします。資産と呼ぶのは、これらが会社の採用を支えてきたもので、失うと取り戻すのに時間がかかるからです。

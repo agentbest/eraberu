@@ -24,6 +24,15 @@ related: ["rpo-sales-kyujin", "rpo-sales-mensetsu", "rpo-sales-agent", "rpo-sale
 
 三つ目は、報酬の見通しです。成果に応じた報酬がある会社では、自分の場合にどのくらいの報酬になりそうかを、候補者は他社と比べます。固定の部分と成果に応じた部分の関係が分かりにくいと、他社のほうが分かりやすいという理由で選ばれることがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考中に確かめる質問と渡す情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>目標と評価</strong><span>前職では目標がどう決まり、どう評価されていましたか ／ 目標の決まり方、評価で見ること、未達のときの支え方</span></li>
+    <li><strong>担当する顧客</strong><span>どんな顧客を担当するときに力を出しやすいですか ／ 最初に担当する顧客の種類、見込み客を誰がどう作るか</span></li>
+    <li><strong>報酬の見通し</strong><span>報酬について、他社と比べている点はありますか ／ 固定と成果に応じた部分の仕組み、入社後の最初の期間の扱い</span></li>
+  </ul>
+</figure>
+
 ## 選考中に確かめる質問と渡す情報
 
 三つの迷いは、内定の後に聞いても遅いことが多く、選考の途中で確かめておく必要があります。迷いの種類ごとに、選考中に確かめる質問と、渡す情報を表にまとめます。

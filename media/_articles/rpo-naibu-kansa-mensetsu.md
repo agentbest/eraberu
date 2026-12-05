@@ -55,6 +55,15 @@ related: ["rpo-naibu-kansa-casual", "rpo-naibu-kansa-kyujin", "rpo-naibu-kansa-n
 
 圧力の場面について話す候補者もいます。そのときは、どう対処したかを、誰に相談したか、どの記録を残したかという手順の形で聞きます。誰が悪かったかを評価する質問にはしません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出身ごとに確かめる点を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>監査法人</strong><span>証拠の集め方、調書の書き方、基準に沿った進め方 ／ 会計以外の業務の監査に関心があるか、社内の一員として指摘を伝えた経験</span></li>
+    <li><strong>事業会社の内部監査部門</strong><span>部署との関係づくり、改善の追いかけ方 ／ 監査の計画を自分で立てた範囲、仕組みを作った経験の有無</span></li>
+    <li><strong>経理・業務の部署</strong><span>業務の流れの理解、現場の言葉が分かる ／ 自分のいた部署から離れた立場で見られるか、監査の進め方を学ぶ意欲</span></li>
+  </ul>
+</figure>
+
 ## 出身ごとに確かめる点を変える
 
 出身によって、面接で確かめたい点は変わります。次の表は、よくある出身と、強みになりやすい点、面接で確かめたい点を並べたものです。表は一つの目安であり、同じ出身でも人によって経験は違います。

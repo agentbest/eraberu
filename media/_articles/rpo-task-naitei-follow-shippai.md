@@ -29,6 +29,16 @@ related: ["rpo-task-naitei-follow-daikou", "rpo-task-naitei-follow-hikitsugi", "
 
 表から分かるのは、外注すれば連絡が途切れる失敗は減る一方で、内定者が会社の人と話す機会が減る失敗が出やすいということです。外部の担当者がどれだけ丁寧に連絡しても、入社後に一緒に働く人の話は代わりに伝えられません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜内定者フォローの失敗を四つの面で見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>連絡の量</strong><span>忙しい時期に連絡が途切れる ／ 決まった頻度で連絡し、内定者の負担になる</span></li>
+    <li><strong>話す人</strong><span>人事だけが話し、現場の様子が伝わらない ／ 外部の担当者が窓口になり、会社の人と話す機会が減る</span></li>
+    <li><strong>手続き</strong><span>書類の案内が遅れ、期限の直前に慌てる ／ 社内の手続きの変更が外部に伝わらない</span></li>
+    <li><strong>辞退の兆し</strong><span>兆しに気づいても対応する人が決まっていない ／ 兆しの報告が会社に届くのが遅れる</span></li>
+  </ul>
+</figure>
+
 ## 失敗一：連絡の量で安心させようとする
 
 連絡を増やせば内定者が安心する、と考えると、目的の無い連絡が増えます。「その後いかがですか」という連絡は、内定者にとって返事をする負担にはなっても、入社の不安を解く材料にはなりません。

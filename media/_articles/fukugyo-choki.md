@@ -30,6 +30,15 @@ related: ["fukugyo-ryouritsu", "fukugyo-yasumi", "fukugyo-burnout", "fukugyo-fuk
 
 差の要点は、「続く人は、事情が変わることを前提に設計している」ことです。本業の繁忙、家族の事情、体調の変化は、何年も続ければ何度も起きます。設計がなければ、そのたびに副業が止まり、再開のたびにゼロから作り直すことになります。設計があれば、事情に合わせて枠を縮め、休み、入口を残し、事情が戻ったら枠を広げるだけです。始め方は[人事の副業の始め方](/media/fukugyo-hajimekata/)に、続かない原因は[案件が続かない原因の切り分け](/media/fukugyo-tsuzukanai/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>続かない人と続く人の差</strong><span>副業が続かない人と続く人の差は、始め方にあります。</span></li>
+    <li><strong>五つの設計</strong><span>長く続けるための五つの設計を、それぞれ決めておきます。</span></li>
+    <li><strong>年に一度の見直しの項目</strong><span>五つの設計は、作って終わりではなく、年に一度見直します。</span></li>
+  </ul>
+</figure>
+
 ## 五つの設計
 
 長く続けるための五つの設計を、それぞれ決めておきます。

@@ -22,6 +22,16 @@ related: ["rpo-daigaku-venture-keikaku", "rpo-daigaku-venture-rpo", "rpo-daigaku
 
 少ない工数で回すなら、スカウトを使う職種を、つながりの外から探す必要がある一つか二つに絞ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜研究職とビジネス職で、文面と送り手を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者が関心を持つ点</strong><span>技術の新しさ、研究の環境、自分の専門が生かせるか ／ 事業の将来性、任される範囲、経営との距離</span></li>
+    <li><strong>文面の中心</strong><span>技術の中身と、候補者の専門との接点 ／ 技術が解決する課題と、事業の段階</span></li>
+    <li><strong>送り手に向く人</strong><span>創業者や研究の責任者 ／ 事業化の責任者や経営陣</span></li>
+    <li><strong>気をつけること</strong><span>研究の詳細を書きすぎて長くなる ／ 技術の説明が抽象的になる</span></li>
+  </ul>
+</figure>
+
 ## 研究職とビジネス職で、文面と送り手を分ける
 
 スカウトを送る相手は、大きく研究職（研究者、技術者）とビジネス職（事業開発、営業、管理）に分かれます。二つは、候補者が関心を持つ点が違うため、文面も送り手も分けます。

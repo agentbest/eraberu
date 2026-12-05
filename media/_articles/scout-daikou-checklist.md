@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **落とす理由**は検索条件に翻訳しやすく、**訴求の材料**は文面の質を決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>第一段階：自社の準備</strong><span>見積もりを取る前に決めておくことです。</span></li>
+    <li><strong>第二段階：見積もり</strong><span>見積もりの単位を確認したか（月額、時間単価、件数課金、成果報酬）</span></li>
+    <li><strong>第三段階：商談</strong><span>候補者は一人ずつ選ぶか、条件に合う人に一括で送るか</span></li>
+  </ul>
+</figure>
+
 ## 第二段階：見積もり
 
 - 各社に**同じ依頼文**を渡したか

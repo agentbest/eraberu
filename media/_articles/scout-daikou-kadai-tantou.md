@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 失われるものが大きいほど、交代への対処を丁寧にする価値があります。半年以上の運用で成果が出ていたなら、交代は大きな損失です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>交代で失われるもの</strong><span>担当者が替わると、何が失われるかを先に把握します。</span></li>
+    <li><strong>交代を告げられたときに確認すること</strong><span>交代の連絡が来たら、受け入れる前に確認します。</span></li>
+    <li><strong>引き継ぎで渡す一式</strong><span>引き継ぎは、代行会社側に任せきりにしません。</span></li>
+  </ul>
+</figure>
+
 ## 交代を告げられたときに確認すること
 
 交代の連絡が来たら、受け入れる前に確認します。

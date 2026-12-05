@@ -22,6 +22,15 @@ related: ["rpo-network-engineer-agent", "rpo-network-engineer-boshuudan", "rpo-n
 
 この二つは、外部に任せられない理由ではなく、任せる前に社内で決めておくべきことです。決めておけば、外部の担当者は、決めた内容に沿って候補者に説明し、経歴を一次的に仕分けることができます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>外部に任せにくいと感じる二つの理由</strong><span>ネットワークエンジニアの採用を外部に任せにくいと感じる理由は、大きく二つあります。</span></li>
+    <li><strong>依頼の前に社内で決める働き方の条件</strong><span>依頼の前に、働き方の条件を一覧にして決めます。</span></li>
+    <li><strong>工程ごとに任せる作業と残す判断</strong><span>働き方の条件が決まったら、工程ごとに任せる作業と残す判断を分けます。</span></li>
+  </ul>
+</figure>
+
 ## 依頼の前に社内で決める働き方の条件
 
 依頼の前に、働き方の条件を一覧にして決めます。下の表は、ネットワークエンジニアの採用で候補者がよく確かめる条件と、社内で決めておくことを並べたものです。

@@ -39,6 +39,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>少ない予算で媒体を選び、無料の経路を使ってきた</strong><span>予算に合わせた採用の経路の組み合わせと、求人の書き直し ／ 職種が多い、地域が広い</span></li>
+    <li><strong>社長の意向と社員の実情の間に立ってきた</strong><span>社長の「欲しい人」を、社員が納得する要件と面接の基準に落とす ／ 社長と現場の考えが離れている</span></li>
+    <li><strong>地域や社員の紹介で人を集めてきた</strong><span>媒体に頼らない人の集め方（紹介の仕組み、地域の経路）の設計 ／ 紹介の仕組みが何もない</span></li>
+    <li><strong>人事と総務と労務を一人で兼ねてきた</strong><span>一人の担当者が何を先にやるかの優先順位と、作業の手順の整理 ／ 担当者の仕事が多岐にわたる</span></li>
+  </ul>
+</figure>
+
 ## 月の稼働時間で単価を組み立てる
 
 中小企業の依頼先は、決まった成果物を一度つくって終わりにするより、月に一定の時間、相談に乗りながら採用を回してほしいと考えることが多くあります。この場合、単価は月の稼働時間から組み立てます。

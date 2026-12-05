@@ -22,6 +22,16 @@ related: ["rpo-gaishi-hiyou", "rpo-gaishi-rpo", "rpo-gaishi-scout", "rpo-gaishi-
 
 そのため、外資系企業の採用計画は、「何人採るか」を日本で決める計画ではなく、「どのポジションの承認を、いつ、どんな根拠で取るか」を組み立てる計画になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜会計年度と承認の時期を合わせる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>予算の計画づくり</strong><span>翌年度に要るポジションを洗い出し、申請の準備をする ／ 日本の事業の計画と照らす</span></li>
+    <li><strong>ポジションの申請</strong><span>役割、職位、給与の範囲、必要な時期を申請する ／ 本社の基準に沿った様式で出す</span></li>
+    <li><strong>承認</strong><span>承認されたポジションを確かめ、採用の準備を始める ／ 承認の条件（時期、範囲）を確かめる</span></li>
+    <li><strong>年度の途中</strong><span>欠員の補充や追加のポジションを申請する ／ 追加の承認の手順と期間</span></li>
+  </ul>
+</figure>
+
 ## 会計年度と承認の時期を合わせる
 
 本社の会計年度は、日本の年度と違うことがあります。ポジションの承認は、本社の予算の手順に沿って、会計年度の初めにまとめて行われることが多く、年度の途中で追加の承認を取るのは難しい場合があります。

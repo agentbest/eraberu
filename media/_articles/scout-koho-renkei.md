@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **効果が測れない。** 広報の記事を見た候補者が、スカウトに返信したのか。スカウトで接点を持った候補者が、広報のイベントに来たのか。どちらも分からないまま、それぞれの効果を別々に測っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>別々に動かすと何が起きるか</strong><span>広報とスカウトが連携していないと、次のことが起きます。</span></li>
+    <li><strong>役割分担：広報は「検索された先」、スカウトは「検索させる」</strong><span>候補者の動きに沿って、役割を分けます。</span></li>
+    <li><strong>広報がスカウトに効く形</strong><span>広報の内容が、スカウトの文面と返信で使えるようにします。</span></li>
+  </ul>
+</figure>
+
 ## 役割分担：広報は「検索された先」、スカウトは「検索させる」
 
 候補者の動きに沿って、役割を分けます。

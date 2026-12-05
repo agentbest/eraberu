@@ -27,6 +27,16 @@ related: ["fukugyo-soumu-kenmu-jinji-hajimekata", "fukugyo-soumu-kenmu-jinji-tei
 
 表から読み取ってほしいのは、依頼側がまさに「兼務で回している会社」だという点です。人事の担当者が一人しかいない会社、あるいは経営者が自分で採用している会社では、専門の人事部門のやり方を持ち込まれても重すぎます。限られた時間で回る形を知っている人のほうが、依頼側にとって頼みやすい相手になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜総務と兼務の人事が売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用から入社日までを一人で準備してきた</strong><span>内定から入社までにやることの一覧と、担当と期限の整理 ／ 入社日に準備が間に合わない</span></li>
+    <li><strong>限られた時間で採用の事務を回してきた</strong><span>応募の受付から日程調整までの流れを、少ない手間で回る形に整える ／ 採用の事務に時間を取られて本業が進まない</span></li>
+    <li><strong>社内の規程や案内を整えてきた</strong><span>新しく入る人向けの社内案内の資料の構成と作成 ／ 入社した人が社内のことを聞ける資料がない</span></li>
+    <li><strong>経営者と現場の間で調整してきた</strong><span>採用の決め方と、決める人の整理 ／ 誰が採用を決めるのかが曖昧</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 総務と兼務の人事で売りにくいのは、経験が広く浅く見えること、採用の数や規模の経験が小さいこと、そして兼務の中で労務の手続きに関わってきたことです。

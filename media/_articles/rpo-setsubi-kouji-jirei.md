@@ -29,6 +29,16 @@ related: ["rpo-setsubi-kouji-boshuudan", "rpo-setsubi-kouji-kadai", "rpo-setsubi
 
 表の右側に当てはまる項目が多いほど、代行会社を変えても結果は変わりにくくなります。依頼する前に、右側の項目を一つずつ左側に移しておくことが、代行を機能させる近道です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜機能するかどうかを分ける三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採りたい人の決定</strong><span>区分ごとに人数・時期・必須の経験が決まっている ／ 「とにかく人が欲しい」で区分が決まっていない</span></li>
+    <li><strong>社内の判断の速さ</strong><span>合否を決める人と期限が決まっている ／ 社長の確認待ちで判断が数日止まる</span></li>
+    <li><strong>依頼先の理解</strong><span>用語や資格の扱いを理解し、答えてよい範囲が決まっている ／ 質問のたびに社内へ確認が回る</span></li>
+    <li><strong>情報の共有</strong><span>現場の実態や条件が書面で渡されている ／ 口頭の説明だけで、担当者によって伝え方が違う</span></li>
+  </ul>
+</figure>
+
 ## 想定例1：連絡の遅れを外部で補う進め方
 
 ここからは、一般化した想定例で進め方を見ていきます。一つ目は、社長と工事部長が採用を兼ねていて、応募への返信が遅れがちな会社を想定した例です。この会社では、応募が来ても現場から戻る夕方まで返信できず、候補者と連絡が取れなくなることが多いとします。

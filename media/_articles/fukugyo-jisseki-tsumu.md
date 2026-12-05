@@ -26,6 +26,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 三つの要点は、「どれも、案件の途中から残せる」ことです。型は三か月目に作り、数は稼働の記録から拾い、評価は区切りの数から作る。案件が終わってから思い出して作るのではなく、途中で残しておけば、終わりに整えるだけです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜実績として残す三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一 一般化した型</strong><span>手順、文面の雛形、判断の基準、崩れたときの見方。社名・名前・数値・時期を消したもの ／ 次の案件で最初から使える。発信の材料。面談で「こうやります」と示せる ／ 依頼側に渡した型を一般化</span></li>
+    <li><strong>二 業務の種類と数</strong><span>「スカウト文面〇通、一次返信〇件、書類の一次絞り〇件、期間〇か月」 ／ プロフィールの経験の欄。職務経歴書。単価の根拠 ／ 稼働の記録</span></li>
+    <li><strong>三 依頼側の評価</strong><span>何を頼んで、何が変わって、どう働く人か。一般化したもの ／ プロフィール、面談、発信 ／ 区切りの数と、レビュー</span></li>
+  </ul>
+</figure>
+
 ## 実績台帳を作る
 
 三つを、案件ごとに一つの表にまとめたものを、実績台帳と呼びます。自分の側に持ち、依頼側の情報を含めません。

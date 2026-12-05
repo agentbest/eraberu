@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "手順の有無、利用する管理表への対応、�
 
 資料を探す、整理する、型を作る、は二週目以降です。一週目に資料を探していると、候補者と契約が落ちます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の一週間でやること</strong><span>引き継ぎが無いとき、最初の一週間の優先順位です。</span></li>
+    <li><strong>動いている候補者の把握</strong><span>候補者は、最初に止めてはいけないものです。</span></li>
+    <li><strong>契約と媒体の把握</strong><span>契約は、経理が請求書を持っていることが多いので、経理に「採用に関わる支払いを全部教えてください」と聞くのが早いです。</span></li>
+  </ul>
+</figure>
+
 ## 動いている候補者の把握
 
 候補者は、最初に止めてはいけないものです。把握の仕方です。

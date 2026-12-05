@@ -20,6 +20,15 @@ related: ["fukugyo-baitai-unyou-fk-fukugyo", "fukugyo-baitai-unyou-fk-shigoto", 
 
 社内の経験を、次の三つの組で書き出します。どこで減っていたか（閲覧・応募・面接のどこか）、何を変えたか（題名、冒頭の書き方、求める経験の書き方、最初の連絡の速さなど）、何が変わったか（応募の数、求める人に近い応募の割合、面接に進んだ割合など）。数字は会社の許可の範囲で使い、出せない場合は「増えた」「近い人の応募が目立つようになった」と傾向で書きます。実績の書き方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見本を作る：書き直し前後と、数字の表</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書き直し前の原稿</strong><span>どの会社にも当てはまる言葉が並ぶ、よくある原稿を架空で作る ／ 実在の会社の原稿を写さない</span></li>
+    <li><strong>書き直し後の原稿</strong><span>仕事の一日の流れ、入社後に任されること、一緒に働く人の様子を冒頭に置いて書き直す ／ 労働条件の部分は架空と明記し、誇張しない</span></li>
+    <li><strong>工程ごとの数字の表と読み解き</strong><span>架空の閲覧・応募・面接・採用の数を並べ、どこで減っているかと、次に試すことを書く ／ 数字は架空と明記する</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：書き直し前後と、数字の表
 
 求人媒体の運用は、実際の原稿や数字を見せられないので、架空の職種で見本を作ります。一つの職種について、次の三つをそろえます。

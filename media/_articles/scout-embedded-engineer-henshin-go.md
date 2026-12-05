@@ -55,6 +55,16 @@ related: ["scout-cloud-engineer-henshin-go", "scout-data-engineer-henshin-go", "
 
 面談には、組み込みの現場のエンジニアか開発の責任者に同席してもらいます。人事だけでは、層や開発環境についての質問に答えきれないからです。現場の人には、候補者の返信の中身と、スカウトを送った理由を事前に伝えておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信から選考までの止まりやすい段階を記録で見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信から最初の返事まで</strong><span>返事が遅い、質問に答えていない ／ 質問への答えを用意し、早く返す</span></li>
+    <li><strong>最初の返事から面談の日程まで</strong><span>勤務地の条件が合わない、日程の候補が少ない ／ 勤務地を最初に伝え、日程を広めに出す</span></li>
+    <li><strong>面談から選考まで</strong><span>担う層の話が食い違う、現場の人がいない ／ 事前の資料と現場の同席で層を確かめる</span></li>
+    <li><strong>選考に進む判断</strong><span>次の一歩が分からない ／ 面談の終わりに選択肢を示す</span></li>
+  </ul>
+</figure>
+
 ## 返信から選考までの止まりやすい段階を記録で見る
 
 返信から選考までの流れは、いくつかの段階に分かれ、それぞれに候補者が止まりやすい理由があります。下の表は、段階ごとに止まりやすい理由と手当てを並べたものです。記録を取り、自社ではどの段階で止まっているかを確かめると、手を打つ場所が分かります。

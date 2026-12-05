@@ -22,6 +22,16 @@ related: ["rpo-suisan-jirei", "rpo-suisan-rpo", "rpo-suisan-boshuudan", "rpo-sui
 
 辞めた理由は、本人から聞けていないことも多いと思います。その場合は、一緒に働いていた職員や現場の責任者に、辞める前にどんな様子だったかを聞いて書き出します。辞めた時期が漁期の終わりや繁忙期の直後に集中していないかも確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：地域、仕事、時期、受け入れの順に</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地域</strong><span>港のある地域の中だけで探し、候補者が足りない ／ 地域の外から来た人が、暮らしになじめない</span></li>
+    <li><strong>仕事</strong><span>一日の流れや船上・工場の環境が伝わっていない ／ 入社前の説明と、実際の仕事の負担が違う</span></li>
+    <li><strong>時期</strong><span>繁忙期の直前に募集し、準備が間に合わない ／ 繁忙期の直前に入社し、教えてもらう時間がない</span></li>
+    <li><strong>受け入れ</strong><span>見学の受け入れ方が決まっておらず、省いてしまう ／ 教える人や相談相手が決まっていない</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：地域、仕事、時期、受け入れの順に
 
 症状が分かったら、地域、仕事、時期、受け入れの順に原因を確かめます。上流の地域や仕事の伝わり方に原因があると、下流の受け入れをいくら整えても、採れない状態は変わりにくいためです。

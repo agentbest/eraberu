@@ -29,6 +29,16 @@ related: ["fukugyo-kanrishoku-saiyo-tantou-hajimekata", "fukugyo-kanrishoku-saiy
 
 表の右の列は、管理職の採用でつまずく典型の状態です。どれも、候補者を見つける前の準備と、入社後の支えが足りないことから起きています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜管理職の採用が難しい理由と、担当者が持っている型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割の定義</strong><span>最初に任せる課題、部下の状態、権限の範囲を問う聞き取り ／ 肩書きと業務の一覧だけで募集している</span></li>
+    <li><strong>経験の見極め</strong><span>部下の人数や役職ではなく、何を判断し何を変えたかを掘り下げる面接 ／ 前職の肩書きの大きさで評価している</span></li>
+    <li><strong>条件の調整</strong><span>候補者の期待と社内の待遇の差を早めに確かめる段取り ／ 最終の段階で条件が合わずに辞退される</span></li>
+    <li><strong>入社後の立ち上がり</strong><span>最初の数か月の課題と、既存の社員との関係づくりの計画 ／ 入社後は本人任せで、孤立して辞める</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 管理職採用の担当の経歴で売りにくいのは、依頼側が「管理職を連れてきてほしい」と期待していることが多い点です。管理職の候補者は転職市場に出てくる数が少ないため、依頼側は探してくれる人を求めがちです。しかし、候補者を探して依頼側に紹介し、雇用につなげることは職業紹介にあたるおそれがあり、許可のない個人が副業で行うことはできないと整理されています。

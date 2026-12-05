@@ -25,6 +25,14 @@ related: ["fukugyo-hyouka-seido-hajimekata", "fukugyo-hyouka-seido-shigoto", "fu
 
 止まりやすいのは、「評価制度だけ」で受けたのに、「評価の結果で賞与の配分も決めたい」と接続まで持たされるときです。接続は別の範囲と条件で、人事制度の設計として改めて確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人事制度の設計との違い：評価だけなら受けやすいが、処遇に結びつく瞬間に重くなる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>観点と基準の言葉、評価の運用（誰がいつどう評価しどう伝えるか）</strong><span>評価の質を上げる範囲。処遇は直接決めない ／ 基本は不要だが、評価の結果を処遇に使う会社では、接続の部分で要る</span></li>
+    <li><strong>評価と報酬・賞与・昇格の接続</strong><span>人事制度の設計と同じ。社員の処遇に直結 ／ 要る（社会保険労務士など）。決めるのは会社。個別の判断は専門家にご確認ください</span></li>
+  </ul>
+</figure>
+
 ## 評価制度の設計の案件の四つの型
 
 募集文は「評価制度の設計」「評価シートの見直し」「評価者研修」と書かれていることが多いですが、任される範囲は四つに分かれます。受ける前に、どの型かを確かめます。

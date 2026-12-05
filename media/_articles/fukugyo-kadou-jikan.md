@@ -30,6 +30,15 @@ related: ["fukugyo-kaigo-ikuji", "fukugyo-fukugyo-kinshi", "fukugyo-fukusuu-anke
 
 「空いた時間」は、実際には無いことが多い。副業の時間は、空いている時間ではなく、作る時間です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「空いた時間で」が続かない理由</strong><span>「空いた時間で副業を」と考えると、次のことが起きます。</span></li>
+    <li><strong>固定できる時間から決める</strong><span>その週でも確保できる時間が、固定できる時間です。</span></li>
+    <li><strong>業務の種類ごとに要る最低限の時間</strong><span>人事の副業の業務には、それぞれ最低限の稼働と、時間帯の制約があります。</span></li>
+  </ul>
+</figure>
+
 ## 固定できる時間から決める
 
 稼働時間は、次の手順で決めます。

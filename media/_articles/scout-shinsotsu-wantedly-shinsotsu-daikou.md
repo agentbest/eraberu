@@ -71,6 +71,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 **外注先の人数が枠を食います。**代行会社から三人入れば、三人ぶんの枠が減ります。ライトプランで社内に十三人いるなら、渡せるのは二人までです。**契約前に、誰が何人入るかを数えます。**
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>権限の四段階</strong><span>採用サービスの権限（同ページの記載）。</span></li>
+    <li><strong>外に出す範囲を決める</strong><span>新卒スカウトの作業を分解すると、次のようになります。</span></li>
+    <li><strong>契約の前に決めること</strong><span>終わったときに何が残るかを、始める前に決めておく。</span></li>
+  </ul>
+</figure>
+
 ## 外に出す範囲を決める
 
 新卒スカウトの作業を分解すると、次のようになります。それぞれについて、外に出すか社内に残すかを決めます。

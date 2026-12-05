@@ -22,6 +22,16 @@ related: ["rpo-setsumei-bakari", "rpo-blank-oubo", "rpo-gyaku-mensetsu", "rpo-hy
 
 最後の「話し方や雰囲気」は、仕事に必要な力とは別のことが多い点に注意します。違いを書き出すときは、仕事に必要な力に関わる違いと、印象だけの違いを分けて書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ食い違うのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書類の書き方の上手さ</strong><span>書類は整っているが、実際の経験は書類の印象より小さい ／ 面接で、本人が担った範囲を具体的に聞く</span></li>
+    <li><strong>書類の書き方の控えめさ</strong><span>書類には経験が少なく書かれているが、実際は多い ／ 書類の段階で見送らず、面接で確かめる</span></li>
+    <li><strong>面接での話し方の上手さ・苦手さ</strong><span>話の上手な人は強く、苦手な人は弱く印象に残る ／ 話し方ではなく、話の中身（事実）で判断する</span></li>
+    <li><strong>確かめる項目が決まっていない</strong><span>書類と面接で、それぞれ別のことを見ている ／ 要件の項目ごとに、書類と面接で同じことを確かめる</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ食い違うのか
 
 書類と面接で印象が食い違う理由は、次のようなものが多くあります。

@@ -42,6 +42,15 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書類で見てほしい点を伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>データを集めて整える処理を、自分で組んだか</strong><span>使った道具の名前の数</span></li>
+    <li><strong>処理の失敗や遅れを、自分で直した経験があるか</strong><span>資格の有無</span></li>
+    <li><strong>データの利用者とやりとりした経験があるか</strong><span>業界の一致</span></li>
+  </ul>
+</figure>
+
 ## 書類で見てほしい点を伝える
 
 紹介会社に、職務経歴書のどこを見て推薦してほしいかを伝えます。見てほしい点と、見なくてよい点を分けておくと、推薦の幅を調整しやすくなります。

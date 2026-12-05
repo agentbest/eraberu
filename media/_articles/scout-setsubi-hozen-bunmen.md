@@ -29,6 +29,16 @@ related: ["scout-setsubi-hozen-kensaku", "scout-setsubi-hozen-henshin-go", "scou
 
 件名で避けたいのは、「急募」「安定」「手に職」のように、どの求人にも書かれている言葉です。設備の種類も分野も入っていない件名は、保全の経験者には判断の材料がありません。件名の失敗の型は[件名でやりがちな失敗](/media/scout-kenmei-ng/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名は「設備」と「分野」で開かせる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ種類の設備の保全</strong><span>射出成形機の電気保全をされてきた方へ｜〇〇工場で同じ設備を ／ 設備の種類と分野</span></li>
+    <li><strong>設備の作り手のサービス部門</strong><span>〇〇（設備）の修理で全国を回られた方へ｜一つの工場で長く設備を見る仕事 ／ 経験と働き方の変化</span></li>
+    <li><strong>ビルや施設の設備管理</strong><span>電気の資格と点検のご経験を、工場の設備で｜〇〇市・日勤中心 ／ 資格の生かし方</span></li>
+    <li><strong>呼び出しの多さが気になる人</strong><span>夜の呼び出しは交替制｜〇〇工場の機械保全 ／ 働き方</span></li>
+  </ul>
+</figure>
+
 ## 本文を一通通して見る
 
 本文の組み立てを、一通の例で示します。〇〇の部分は自社の事実に置き換えてください。

@@ -22,6 +22,16 @@ related: ["rpo-mensetsu-kaisuu", "rpo-online-taimen", "rpo-senkou-nagai", "rpo-a
 
 並べてみると、片方で見送り、もう片方で通過という食い違いが見つかることがあります。食い違いそのものは、部署によって求める経験が違えば自然に起こり得ることです。問題は、候補者がそれを知らないまま、矛盾した連絡を受け取っていることにあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ重複に気づけないのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>名簿が部署ごとに分かれている</strong><span>応募の受付から選考までを部署ごとに管理している ／ 受付を一つの名簿にまとめる</span></li>
+    <li><strong>媒体ごとに応募が届く</strong><span>同じ人が別の媒体から応募し、別の管理画面に入る ／ 受付の時点で名簿に転記し、照合する</span></li>
+    <li><strong>選考を進める部署の決め方が無い</strong><span>気づいても、どちらが選考するかが決まらない ／ 決め方を先に合意しておく</span></li>
+    <li><strong>部署ごとの判断が共有されない</strong><span>片方の見送りの理由を、もう片方が知らない ／ 評価の記録を共有する</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ重複に気づけないのか
 
 重複に気づけない理由と、気づいても揉める理由は、別のものとして分けて考えます。

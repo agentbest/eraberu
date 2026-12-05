@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 領域を表す言葉は、職務経歴書でよく使われる表現に合わせます。現場のエンジニアに、自分の経歴をどう書いているかを聞くと、候補者が使っていそうな言葉の手がかりになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>言語で絞る前に、担当領域で探す</strong><span>バックエンドエンジニアを探すとき、多くの企業は社内の言語の名前で検索を始めます。</span></li>
+    <li><strong>検索条件の組み方</strong><span>検索条件は、最初は少なめにして結果の人数を見て、多ければ絞り、少なければ緩めます。</span></li>
+    <li><strong>経歴から設計への関わりの深さを読む</strong><span>検索結果からプロフィールを開いたら、設計にどの程度関わってきたかを読みます。</span></li>
+  </ul>
+</figure>
+
 ## 検索条件の組み方
 
 検索条件は、最初は少なめにして結果の人数を見て、多ければ絞り、少なければ緩めます。条件ごとに、最初の設定と、絞るとき・緩めるときの扱いを決めておくと、迷わずに調整できます。

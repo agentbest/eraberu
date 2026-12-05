@@ -29,6 +29,16 @@ related: ["rpo-insatsu-jirei", "rpo-insatsu-rpo", "rpo-insatsu-boshuudan", "rpo-
 
 どのパターンかが分かると、話し合いの的が絞れます。「採れない」という漠然とした悩みを、「工場の技能職で、応募の後に面接まで来ない」のような具体的な問いに置き換えることが、最初の一歩です。数字の見方は[採用ファネルの考え方](/media/rpo-funnel/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜症状の確認：どの段で人が減っているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募が来ない</strong><span>求人を出しても反応が少ない ／ 求人の言葉、出している場所</span></li>
+    <li><strong>面接に来ない</strong><span>応募はあるが面接の前に離れる ／ 連絡の速さ、働き方の情報</span></li>
+    <li><strong>内定を断られる</strong><span>面接まで進むが承諾されない ／ 条件、職場の見え方、他社との比較</span></li>
+    <li><strong>入社後に辞める</strong><span>採用はできるが定着しない ／ 求人と実態のずれ、受け入れの体制</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：上流の段から順に確かめる
 
 原因は、選考の上流の段から順に確かめます。下流の段の問題は、上流の問題が形を変えて現れていることがあるためです。たとえば入社後に辞める原因が、求人で働き方を正しく伝えていなかったことにあるなら、受け入れの体制を直しても解決しきれません。

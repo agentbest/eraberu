@@ -22,6 +22,16 @@ related: ["rpo-busho-yuusen", "rpo-sekinin-aimai", "rpo-annai-mail", "rpo-baitai
 
 確かめるには、上司との面談や退職面談で出た声、社員の意見を聞く調査の自由記述などを読み直します。不満の中心がどこにあるかで、打ち手の順番が変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ差が生まれ、なぜ不満になるのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>提示額を採用のたびに決めている</strong><span>候補者の希望や他社の提示に合わせ、基準なく金額が決まる ／ 等級や役割と結びつけた提示の幅を決める</span></li>
+    <li><strong>社内の給与が市場から離れている</strong><span>既存の社員の給与が、採用の市場で見る水準より低い ／ 既存の社員の処遇を見直す</span></li>
+    <li><strong>期待する役割が伝わっていない</strong><span>新しく入った人に何を期待して高く出したのかが共有されない ／ 役割と期待を社内に説明する</span></li>
+    <li><strong>評価と昇給の仕組みが見えない</strong><span>既存の社員が、自分の給与がどう決まるかを知らない ／ 評価と処遇の決まり方を伝える</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ差が生まれ、なぜ不満になるのか
 
 差が生まれる理由と、それが不満になる理由を分けて整理します。

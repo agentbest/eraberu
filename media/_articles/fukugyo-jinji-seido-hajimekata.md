@@ -26,6 +26,15 @@ related: ["fukugyo-jinji-seido-fukugyo", "fukugyo-jinji-seido-shigoto", "fukugyo
 
 「単価が高いから受けたい」は、三つの問いの答えを変えません。この仕事は、断る判断から始まります。丸投げの見分け方は[丸投げ案件をどう扱うか](/media/fukugyo-marunage/)に、断り方は[断り方](/media/fukugyo-kotowaru/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：自分が受けてよいか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>制度を設計し、導入し、一年以上回して、直した経験があるか</strong><span>設計だけ、運用だけ、ではなく、作ったものが現場で歪む箇所を見て直した ／ JDの作成、評価の運用の支援、採用要件の整理から始める</span></li>
+    <li><strong>専門家（社会保険労務士など）と組む前提を、会社に求められるか</strong><span>就業規則と労務の判断を専門家に渡し、費用は会社が持つ形を、条件として言える ／ 制度の設計は受けず、現状の整理に留める</span></li>
+    <li><strong>「決めるのは会社」で、待てるか</strong><span>経営者が決めるまで待ち、「こうすべき」で押さず、経営者が自分の見立てと違う選択をしても書面に残して運用で見る ／ 壁打ちや代行など、決定を待つ経験を積んでから</span></li>
+  </ul>
+</figure>
+
 ## 経験を棚卸しする：現状の整理・構造・運用
 
 依頼側が読むのは、「制度の知識」ではなく、「自社に合う制度を、会社が自分で決められるように支え、導入して回るところまで見られるか」です。社内の経験を三つに分けて書き出します。

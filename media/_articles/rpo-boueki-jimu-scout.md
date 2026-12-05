@@ -47,6 +47,15 @@ related: ["rpo-boueki-jimu-agent", "rpo-boueki-jimu-boshuudan", "rpo-boueki-jimu
 
 三つ目は、繁忙期や残業を伏せることです。貿易事務の経験者は、繁忙期があることを知っています。伏せて関心を引いても、面談で知ったときに信頼を損ないます。繁忙期があることを書き、どう乗り切っているかを添えるほうが、誠実に伝わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴ごとに、訴求の重心を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>正社員で貿易事務を経験した人</strong><span>担当範囲の広がり、働き方の見直し ／ 任される範囲と判断、仕事の波と働き方</span></li>
+    <li><strong>派遣で貿易事務を経験した人</strong><span>正社員として長く働くこと、担当範囲 ／ 雇用形態と、担当範囲が広がる道筋</span></li>
+    <li><strong>営業事務・受発注の担当</strong><span>英語や海外に関わる仕事への挑戦 ／ 覚えることと、教える人や期間</span></li>
+  </ul>
+</figure>
+
 ## 経歴ごとに、訴求の重心を変える
 
 送る相手の経歴によって、訴求の重心を変えます。経験者だけでなく、近い経験を持つ人にも送る場合は、特に重心を変えることが大切です。

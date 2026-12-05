@@ -60,6 +60,16 @@ SES業界で最も多い詰まりは「採る数の根拠」です。営業が�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採る数の根拠の課題：待機の許容で決まっている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業の感覚で採る数を決める</strong><span>案件の型ごとに、稼働・待機・見込み・確度の一枚を月次で</span></li>
+    <li><strong>見込みの確度を見ていない</strong><span>「確定」「高い」「低い」で分け、確定と高いだけを採る数の根拠に</span></li>
+    <li><strong>採る時期が見込みの時期と合っていない</strong><span>募集の開始から入社までの日数を過去の記録から出し、見込みの時期から逆算</span></li>
+    <li><strong>待機の費用だけを見て止める</strong><span>待機を「次の案件までの育成の期間」として設計し、上限を決める</span></li>
+  </ul>
+</figure>
+
 ## 採る数の根拠の課題：待機の許容で決まっている
 
 | 状態 | 直し方 |

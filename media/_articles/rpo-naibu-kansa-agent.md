@@ -22,6 +22,16 @@ related: ["rpo-naibu-kansa-casual", "rpo-naibu-kansa-kyujin", "rpo-naibu-kansa-m
 
 もう一つは、監査の重点です。業務の手順の監査が中心なのか、会計に関わる統制の評価が中心なのか、情報システムや子会社が重いのか。重点が伝わらないと、紹介会社は「内部監査」という言葉から一番多い候補者層を探し、それが自社に合うとは限りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の打ち合わせで伝えること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社の局面</strong><span>監査の担当は現在一名。二人目として計画づくりから担ってほしい ／ 決まった手順だけを回してきた人が中心に届く</span></li>
+    <li><strong>報告先と立場</strong><span>社長直属。監査役とは月に一度程度情報を共有している ／ 立場を気にする経験者に、紹介会社が説明できない</span></li>
+    <li><strong>監査の重点</strong><span>業務の監査が中心。会計の監査は監査法人に任せている ／ 会計の監査の経験者に偏る</span></li>
+    <li><strong>外れる候補者の例</strong><span>経理の経験が中心で、監査する側に立ったことがない人は今回は対象外 ／ 「監査に近い経験」の人が混ざる</span></li>
+  </ul>
+</figure>
+
 ## 最初の打ち合わせで伝えること
 
 紹介会社との最初の打ち合わせでは、求人票に書いたことに加えて、求人票には書けないことも口頭で伝えます。次の表は、伝えることと、伝え方の例を並べたものです。

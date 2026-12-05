@@ -60,6 +60,16 @@ related: ["fukugyo-skill-hyouka", "fukugyo-skill-jinji-seido", "fukugyo-skill-mb
 
 聞き取りの型は[採用要件を引き出すヒアリングの型](/media/fukugyo-skill-youken-hearing/)の「いまうまくやっている人に聞く」と同じです。聞くのは仕事の中身で、個人の評価ではありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜段の数は最小に</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>数人〜十数人、役割が少ない</strong><span>三段（教わりながら・一人で・人を通して）で足りることが多い</span></li>
+    <li><strong>役割が複数あり、管理する人がいる</strong><span>四〜五段</span></li>
+    <li><strong>上の段に人がいない</strong><span>作らない。人が出てきたときに足す</span></li>
+    <li><strong>職種で段の実態が違う</strong><span>段の考え方は揃え、言葉を職種ごとに</span></li>
+  </ul>
+</figure>
+
 ## 段の数は最小に
 
 | 依頼側の状態 | 段の数の考え方 |

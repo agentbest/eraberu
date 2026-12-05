@@ -30,6 +30,16 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 構造の大半は、「年数ではなく、経験の状態」で決まることです。三年目でも、型を直した経験があるかどうかで、売れるものが変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三年目の経験の四つの状態</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>型に沿った三年</strong><span>先輩の型に沿って動いた。直していない。理由を考えていない ／ 作業（型に沿った送信、一次対応、調整、記録）。一年目と同じ</span></li>
+    <li><strong>型を直した経験がある</strong><span>型の効かない箇所を見つけ、一箇所直し、結果を見た ／ 作業＋型の改善の提案。「この型のここを直すと効く」が言える</span></li>
+    <li><strong>型を作った経験がある</strong><span>新しい役割や媒体で、文面の型と対象の基準を一から作り、運用に乗せた ／ 設計（型の作成、対象の設計、運用の立ち上げ）</span></li>
+    <li><strong>型を作り、人に渡した経験がある</strong><span>作った型を後輩や他の担当者に渡し、回るようにした。マニュアルや手順を書いた ／ 設計＋仕組み化（型の文書化、担当者の育成の補助、運用の設計）</span></li>
+  </ul>
+</figure>
+
 ## 三年目の経験の四つの状態
 
 三年目の経験を、四つの状態に分けます。自分がどこにいるかで、売れる範囲が決まります。

@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「候補者の側から見ていない」ことです。候補者が検索する言葉と、判断する材料で書きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種名の三つの役割</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、検索で見つかる</strong><span>候補者が媒体で検索する言葉に、引っかかる ／ 求人票が候補者の検索結果に出ない。スカウトの件名でも、「何の職種か」が分からない</span></li>
+    <li><strong>二、何の仕事か一目で分かる</strong><span>職種名を見て、「自分の職種だ」「自分の経験が活きる」と判断できる ／ 「何の仕事か分からない」で、開かれない、応募されない</span></li>
+    <li><strong>三、役割の中身が想像できる</strong><span>職種名に添えた一言で、「新規の営業」「経理の中でも決算」のように、役割の中身が分かる ／ 職種は分かるが中身が分からず、応募の判断ができない。応募が来ても、要件と合わない</span></li>
+  </ul>
+</figure>
+
 ## 職種名の三つの役割
 
 職種名は、三つの役割を持っています。三つを満たす職種名にします。

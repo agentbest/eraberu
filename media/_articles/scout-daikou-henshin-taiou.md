@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **速さを取るなら、日中に対応できる担い手が要ります**。内容の質を取るなら、自社の情報を持っている人が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返信対応で求められる二つ</strong><span>求人票の繰り返しでは、次に進みません。</span></li>
+    <li><strong>三つのパターン</strong><span>二.代行が一次対応し、内容によって自社に引き継ぐ</span></li>
+    <li><strong>一次対応を代行に任せる場合</strong><span>返信の型（日程の案内、質問への回答、条件の説明）</span></li>
+  </ul>
+</figure>
+
 ## 三つのパターン
 
 **一.代行がすべて対応する**

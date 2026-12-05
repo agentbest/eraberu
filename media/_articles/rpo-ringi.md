@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "対象作業・件数・必要時間、手順の共有�
 
 **この六つで、判断の材料は揃います**。細かい工程の説明は要りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資料に書く六つ</strong><span>採用の状況、どこで詰まっているか、社内で使っている時間。</span></li>
+    <li><strong>社内の時間を金額にする</strong><span>効果を示す数字として、最も分かりやすいのがこれです。</span></li>
+    <li><strong>比較の見せ方</strong><span>この形にすると、費用だけの比較になりません。</span></li>
+  </ul>
+</figure>
+
 ## 社内の時間を金額にする
 
 **効果を示す数字として、最も分かりやすいのがこれです**。

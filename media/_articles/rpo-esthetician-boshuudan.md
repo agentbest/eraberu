@@ -23,6 +23,16 @@ serviceProfile: "attraction"
 
 多くのサロンでは、二つ目と三つ目が重なっています。その場合は、次に説明する順番で、対象の層を決め直すところから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順1：対象にする層を決め直す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験者（他サロンから移る人）</strong><span>技術を活かせるか、待遇、販売の比重 ／ 担当するメニュー、歩合の仕組み、販売の位置づけ</span></li>
+    <li><strong>美容の別職種からの転向（美容部員、ネイリストなど）</strong><span>接客経験を活かせるか、施術を学べるか ／ 研修の内容と期間、施術を任されるまでの段階</span></li>
+    <li><strong>美容業界が未経験の人</strong><span>一から教えてもらえるか、続けられるか ／ 研修の流れ、教える人、最初の期間の働き方</span></li>
+    <li><strong>ブランクがあり復職を考えている人</strong><span>勤務の条件、技術を思い出す期間 ／ 勤務日数の相談、復習の機会</span></li>
+  </ul>
+</figure>
+
 ## 手順1：対象にする層を決め直す
 
 エステティシャンの候補者は、経歴によっていくつかの層に分かれます。すべての層に向けて書いた原稿は、どの層にも響きにくくなります。まず、今回の募集でどの層に重心を置くかを決めます。

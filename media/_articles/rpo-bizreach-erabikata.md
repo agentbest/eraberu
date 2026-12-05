@@ -54,6 +54,16 @@ serviceConfirm_agentbest: "対象プランと送信条件、選定・個別化�
 
 表の二行目と三行目は、運用の結果に直接効きます。同じ会社に頼んでも、誰が作業するかで文面の質や送る相手の選び方が変わるからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜比べる相手を三つにそろえる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>扱える媒体の幅</strong><span>ビズリーチが中心 ／ 複数媒体をまとめやすい ／ 担当者の経験による</span></li>
+    <li><strong>作業する人</strong><span>媒体側のリクルーター ／ 会社が割り当てる担当者 ／ 契約した本人</span></li>
+    <li><strong>担当の交代</strong><span>体制による ／ 会社の判断で起きうる ／ 本人が続ける限り同じ</span></li>
+    <li><strong>見積もりの確かめ方</strong><span>商談で確認 ／ 商談で確認 ／ 本人と直接決める</span></li>
+  </ul>
+</figure>
+
 ## 見積書を行ごとに読む
 
 比べる相手が決まったら、見積書を受け取って行ごとに読みます。金額の大小より先に、どの行に何が含まれているかを確かめるのが目的です。下の表は、ビズリーチの運用代行の見積書でよく見る行と、それぞれで確かめることを並べたものです。

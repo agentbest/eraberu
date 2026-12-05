@@ -26,6 +26,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 プールは「動かす」ためのもので、動かす設計が無ければ、名簿のほうがまだ害が少ない。設計が無いなら、作らないほうがよい、というのが出発点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入れてよい人は同意と依頼側の決まりで</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本人の同意</strong><span>応募や面談の際に、「今後の求人の案内のために情報を保管し連絡することがある」への同意。取り方と文言は依頼側の決まりと専門家に</span></li>
+    <li><strong>依頼側の決まり</strong><span>保管の期限、保管の場所、使用の目的、見られる人。無ければ先に作る（依頼側と専門家で）</span></li>
+    <li><strong>同意が無い人</strong><span>入れない。過去の応募者で同意の記録が無い人は入れない</span></li>
+    <li><strong>紹介会社経由の人</strong><span>紹介会社との契約に関わる。入れてよいかは契約と依頼側の判断</span></li>
+  </ul>
+</figure>
+
 ## 入れてよい人は同意と依頼側の決まりで
 
 | 前提 | 中身 |

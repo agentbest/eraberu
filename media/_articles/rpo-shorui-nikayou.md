@@ -22,6 +22,16 @@ related: ["rpo-blank-oubo", "rpo-igyoushu-oubo", "rpo-inshou-chigau", "rpo-keiei
 
 一つ目と二つ目は書類の側の問題に見えますが、三つ目は読む側の問題です。実際には三つ目が混ざっていることが多く、書類の書き方だけを問題にすると、打ち手を誤ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：見る順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>1</strong><span>書類で何を見るかが決まっているか ／ 読む側の物差しが無く、全員が同じに見える</span></li>
+    <li><strong>2</strong><span>見る項目が自社の要件とつながっているか ／ 一般的な良し悪しで読んでいて、差が出る場所を見ていない</span></li>
+    <li><strong>3</strong><span>求人票で経験の書き方を求めているか ／ 候補者が何を書けばよいか分からず、型どおりに書いている</span></li>
+    <li><strong>4</strong><span>書類だけで判断しようとしていないか ／ 書類に載らない差を、書類で探している</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：見る順番
 
 原因は、次の順番で切り分けます。前の段階で原因が見つかれば、後の段階は確かめなくて構いません。

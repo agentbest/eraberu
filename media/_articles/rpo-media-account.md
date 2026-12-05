@@ -29,6 +29,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **このうち二番が最も効きます**。個別アカウントが発行できるかどうかで、その後の管理のしやすさが決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>渡す前に確認する四つ</strong><span>一.媒体の規約でアカウントの取り扱いがどうなっているか。</span></li>
+    <li><strong>IDの共有が招くこと</strong><span>自社担当者のIDをそのまま渡す形だと、次のことが起きます。</span></li>
+    <li><strong>複数社が同じ媒体に入る場合</strong><span>職種ごとに代行会社を分けている場合、同じ媒体に複数社が入ることがあります。</span></li>
+  </ul>
+</figure>
+
 ## IDの共有が招くこと
 
 自社担当者のIDをそのまま渡す形だと、次のことが起きます。

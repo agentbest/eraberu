@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 媒体の変更は、費用の契約が変わり、担当者が新しい媒体の仕様を覚え直し、送信の記録が分かれ、立ち上げに時間がかかります。大きな判断なので、根拠を揃えてから行います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「媒体が悪い」と感じる場面</strong><span>媒体を疑いたくなるのは、次のような場面です。</span></li>
+    <li><strong>変える前に確かめる三つ</strong><span> 送っている相手が、求人の担う範囲に合っているか。</span></li>
+    <li><strong>媒体の問題だと言える条件</strong><span>三つを確かめたうえで、次のどれかに当たれば、媒体の問題です。</span></li>
+  </ul>
+</figure>
+
 ## 変える前に確かめる三つ
 
 **一.対象がずれていないか。** 送っている相手が、求人の担う範囲に合っているか。職種名だけで抽出されていれば、どの媒体でも返信は来ません。直近で送った候補者の一覧を数件、求人票に照らして見ます。ずれていれば、媒体ではなく対象の条件を直します。

@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "作業手順と件数、使用環境・権限、対応�
 
 **範囲外が発生したときの扱い**も、この場で決めておきます。追加費用になるのか、範囲内で調整するのか。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一.役割分担</strong><span>工程ごとに、誰が担当するかを決めます。</span></li>
+    <li><strong>二.連絡と報告</strong><span>この三つを分けておくと、範囲外の依頼が日々の連絡に混ざりません。</span></li>
+    <li><strong>三.判断の基準と所要日数</strong><span>迷ったものをどう扱うか（抽出して戻す形にします）</span></li>
+  </ul>
+</figure>
+
 ## 二.連絡と報告
 
 **連絡の経路を決めます**。

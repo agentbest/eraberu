@@ -28,6 +28,15 @@ related: ["fukugyo-account-kanri", "fukugyo-tanmatsu", "fukugyo-ai-bunmen", "fuk
 
 理由の要点は、「依頼側の情報が本業の会社を経由する」ことです。副業の許可が出ていても、依頼側の候補者の情報を本業の会社の仕組みに通すことは、依頼側との秘密保持の観点で問題になります。本業の会社の回線は、本業の会社の業務のためのもので、副業の作業には使いません。昼休みや退勤後でも同じで、会社の建物の中の無線も含みます。本業との線引きは[本業と利益相反になる案件](/media/fukugyo-riekisouhan/)にも書いています。規定の解釈は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本業の会社の回線を使ってはいけない理由</strong><span>本業の会社の回線から副業の作業をすることは、ネットワークの問題である前に、本業との関係の問題になります。</span></li>
+    <li><strong>自宅の回線で気をつけること</strong><span>指定が無い場合の基本は、自宅の回線です。</span></li>
+    <li><strong>公衆の無線をどう扱うか</strong><span>カフェや駅、ホテルの無線は、便利ですが、副業の作業には向きません。</span></li>
+  </ul>
+</figure>
+
 ## 自宅の回線で気をつけること
 
 指定が無い場合の基本は、自宅の回線です。自宅でも、いくつか整えておくことがあります。

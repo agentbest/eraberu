@@ -26,6 +26,15 @@ related: ["fukugyo-skill-grade", "fukugyo-skill-hyouka", "fukugyo-skill-mbo", "f
 
 三つは、一本のつながりです。触るときは、三つ全部を見て、直す順番と範囲を決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つのつながり</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>等級</strong><span>役割の段階。「この段階の人には、これを期待する」 ／ 評価の観点の元。報酬の幅の元</span></li>
+    <li><strong>評価</strong><span>その段階での期待に対して、どうだったか ／ 等級の期待を測る。報酬の変動の元</span></li>
+    <li><strong>報酬</strong><span>段階（等級）と評価に対応した処遇 ／ 等級で幅が決まり、評価で幅の中の位置が決まる</span></li>
+  </ul>
+</figure>
+
 ## 三つのつながり
 
 | 要素 | 決めること | 他の二つとの関係 |

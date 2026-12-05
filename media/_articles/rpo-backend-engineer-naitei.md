@@ -27,6 +27,16 @@ related: ["rpo-backend-engineer-kyujin", "rpo-backend-engineer-mensetsu", "rpo-b
 
 四つの不安は、どれも候補者が会社の内側を知らないことから生まれます。会社にとっては当たり前のことでも、候補者には見えていません。**不安のサインが出たら、それは候補者が判断に必要な情報を求めている合図だと受け止めます。**
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜バックエンドエンジニアが内定の前に抱えやすい四つの不安</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>古い仕組みが重すぎないか</strong><span>技術の状態について何度も質問する ／ 古い仕組みの実例と、置き換えの進め方を話す</span></li>
+    <li><strong>運用の負担が大きすぎないか</strong><span>夜間や休日の対応について念入りに聞く ／ 最近の問題の実例と、当番の回り方を話す</span></li>
+    <li><strong>技術の仕事が正しく評価されるか</strong><span>評価の仕組みや昇給について聞く ／ エンジニアの評価のされ方を具体的に説明する</span></li>
+    <li><strong>事業や組織が続くか</strong><span>事業の計画やチームの離職について聞く ／ 責任者から事業の見通しとチームの状況を話す</span></li>
+  </ul>
+</figure>
+
 ## 選考の中に、候補者が質問する時間をつくる
 
 不安を解くには、候補者が自分から質問できる時間を選考の中につくるのが効果的です。面接は会社が候補者に質問する場になりがちで、候補者が質問できるのは最後の数分だけ、ということが少なくありません。それでは、不安の種類にかかわらず、十分に質問できません。

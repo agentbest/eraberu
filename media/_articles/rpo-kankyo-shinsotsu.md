@@ -22,6 +22,15 @@ related: ["rpo-kankyo-boshuudan", "rpo-kankyo-jirei", "rpo-kankyo-kadai", "rpo-k
 
 採用に割ける時間を考え、どの入口の学生を主な対象にするかを決めます。入口ごとに、使う媒体や説明会の中身、語ってもらう社員を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>学生を、関心の入口ごとに分ける</strong><span>環境・リサイクルの会社に関心を持つ学生は、入口によっていくつかに分かれます。</span></li>
+    <li><strong>学生が毎日使う「ごみ箱の先」を追う</strong><span>業界の仕事を学生に伝えるとき、業務の一覧や許可の種類から説明すると、学生には遠い話になります。</span></li>
+    <li><strong>施設での体験は、流れと安全を見せる</strong><span>環境・リサイクルの仕事を伝えるうえで、施設での体験は大きな力を持ちます。</span></li>
+  </ul>
+</figure>
+
 ## 学生が毎日使う「ごみ箱の先」を追う
 
 業界の仕事を学生に伝えるとき、業務の一覧や許可の種類から説明すると、学生には遠い話になります。学生が毎日使っているごみ箱や、大学の構内で出る資源、アルバイト先の店で出る段ボールなど、身近なものの先を追う形で見せると、仕事が身近になります。

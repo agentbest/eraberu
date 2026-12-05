@@ -22,6 +22,16 @@ related: ["rpo-kenkyu-kikan-shippai", "rpo-kenkyu-kikan-taisei", "rpo-kenkyu-kik
 
 もう一つの理由は、外部資金によるプロジェクトの採択や開始に合わせて、短い期間に何人もの研究支援者を採用する必要が出ることです。プロジェクトの開始が決まってから採用を始めると、事務が一時期に集中します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に外に出す業務の候補</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>研究者</strong><span>応募書類の受付と形式の確認、選考の日程調整、英語を含む定型の連絡 ／ 公募の要項の内容、業績と研究計画の評価、採否、任期と条件</span></li>
+    <li><strong>技術職員</strong><span>求人の掲載、応募受付、面接の日程調整 ／ 求める技術の要件、技術の確認、採否</span></li>
+    <li><strong>研究支援者</strong><span>求人の掲載、応募受付、書類の一次整理、面接の案内 ／ 担う業務の決定、採否、雇用の期間</span></li>
+    <li><strong>事務職員</strong><span>求人の掲載、応募受付、書類の一次整理、面接の案内 ／ 求める役割、採否、配属、条件</span></li>
+  </ul>
+</figure>
+
 ## 最初に外に出す業務の候補
 
 研究機関が最初に外部へ出しやすいのは、判断を伴わず、手順が決まっている事務です。職種ごとに、任せやすい範囲が少し違います。

@@ -28,6 +28,15 @@ related: ["fukugyo-honnngyou-hikaku", "fukugyo-jikyuu", "fukugyo-20man", "fukugy
 
 金額は、結果です。結果から始めると、過程が歪みます。過程（時間と時給）から始めて、結果を見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「月いくら」から始めると失敗する理由</strong><span>「月〇万円を目指す」から始めると、次のことが起きます。</span></li>
+    <li><strong>目標の置き方</strong><span> 最も忙しい週でも確保できる、週の時間。</span></li>
+    <li><strong>収入の三つの形</strong><span>副業の収入には、三つの形があり、それぞれ月の収入の性質が違います。</span></li>
+  </ul>
+</figure>
+
 ## 目標の置き方
 
 目標は、次の手順で置きます。

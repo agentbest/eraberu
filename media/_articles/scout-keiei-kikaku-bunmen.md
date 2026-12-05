@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、経営者に聞かずに人事が「右腕」「裁量」で書くときです。経営者の言葉で書いた文面と、人事の言葉で書いた文面は、読む側に区別がつきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の一点＋中身と段階</strong><span>「〇〇（相手の案件）のご経験について｜〇〇（事業）を〇〇（段階）で進める会社の経営企画」</span></li>
+    <li><strong>相手の一点＋委ねる範囲</strong><span>「〇〇（相手の企画）の進め方を見て｜〇〇（範囲）を委ねる経営企画の一人目」</span></li>
+    <li><strong>相手の転向元＋中身</strong><span>「〇〇（ファーム・金融）で〇〇をされてきた方へ｜〇〇（事業）の経営企画」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 件名は「相手の企画や案件の一点＋自社の中身と段階」です。「右腕」「裁量」「経営企画募集」は、経営企画の受信箱では埋もれます。

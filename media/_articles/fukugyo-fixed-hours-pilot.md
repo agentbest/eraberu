@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 問題なく進む例、情報が欠けた例、直前に変更が入った例を一件ずつ用意します。「残時間と締切が近いタスク」はテスト用に作り、実在の候補者や依頼先に通知が飛ばない経路で試します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜試行から本番までの流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>テスト用に用意</strong><span>残時間と締切が近いタスク</span></li>
+    <li><strong>試行で実施</strong><span>今月の必須作業と翌月へ回せる作業をすり合わせる</span></li>
+    <li><strong>本番前の確認</strong><span>追加の着手前に可否と優先順位が記録される</span></li>
+  </ol>
+</figure>
+
 ## 試行の記録を残す
 
 各ケースで「今月の必須作業と翌月へ回せる作業をすり合わせる」を実施し、期待した結果と実際の結果を並べます。手順を聞かなければ進めなかった箇所も未合格とし、記録した担当者以外にもう一度試してもらいます。

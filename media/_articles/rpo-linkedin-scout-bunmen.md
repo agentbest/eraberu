@@ -46,6 +46,15 @@ Recruiterの機能として挙げられているものを見ると、送る相�
 
 二つ目を分けておくと、同じ会社に二度目の接触をするときの違和感が減ります。過去の応募者が表示されるのに同じ文面を送ると、前回のやりとりを覚えていない会社に見えます。条件の絞り方は[検索条件の組み方](/media/scout-linkedin-kensaku-jouken/)に分岐として整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜文面を書く前に、相手の優先順位が決まっている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>転職検討中とされる層</strong><span>任せる仕事の中身と、選考の進み方</span></li>
+    <li><strong>過去の応募者</strong><span>前回からの変化（組織やポジションの状況）</span></li>
+    <li><strong>返信確率が高いとされる層</strong><span>声をかけた理由と、短い次の一歩</span></li>
+  </ul>
+</figure>
+
 ## 枠の使い方
 
 文字数の制限は、件名が最大200文字、メッセージ本文が最大1,900文字とされています。書式については、メッセージ本文の上にあるツールバーでテキストを太字または斜体にしたり、ハイパーリンクを追加したり、箇条書きや番号付きリストを作成できるとされています。

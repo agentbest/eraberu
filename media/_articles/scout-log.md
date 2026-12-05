@@ -43,6 +43,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「ログを自社の資産として設計していない」ことです。設計すれば、残ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ログの目的</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>再送の判断</strong><span>誰に、いつ、何回、どの役割で送ったか。返信の有無と内容。「連絡不要」の意思の表明</span></li>
+    <li><strong>効果の検証</strong><span>どの文面の型か、どの層か、どの媒体か、誰が送ったか。開封・返信・面談・応募の結果</span></li>
+    <li><strong>候補者への対応</strong><span>いま、どの段階で、誰が対応していて、次に何をするか。止まっている人の把握</span></li>
+    <li><strong>代行の切り替えと引き継ぎ</strong><span>上の全部。次の担当者が、過去の送信を前提に動けること</span></li>
+  </ul>
+</figure>
+
 ## ログの目的
 
 何のために残すかで、残す列が決まります。目的は四つです。

@@ -43,6 +43,16 @@ IT企業の人事の経験は、次のような作業に置き換えると、値
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトで候補者を探して口説いてきた</strong><span>スカウトの対象の絞り込み、文面の作成、送信と追客の運用 ／ 職種が多い、送信の数が多い</span></li>
+    <li><strong>エンジニアと一緒に要件を決めてきた</strong><span>現場のエンジニアから話を聞き、要件と経歴の言葉に言い換える ／ 現場の考えがそろっていない</span></li>
+    <li><strong>エンジニアに技術の評価を任せてきた</strong><span>技術面接の流れと、エンジニア向けの評価の手引き ／ 面接に出るエンジニアが多い</span></li>
+    <li><strong>応募から内定までを速く回してきた</strong><span>選考の日数を縮める設計（即日の連絡、面接の枠の確保など） ／ 判断する人が多い</span></li>
+  </ul>
+</figure>
+
 ## 運用を月の時間で組み立てる
 
 スカウトの運用は、毎月続く作業です。単価は、立ち上げと運用に分けて組み立てます。

@@ -27,6 +27,15 @@ serviceProfile: "process"
 | 日本法人の準備不足 | 会社を知られていないのに応募を待つ | 応募そのものが集まらない |
 | 日本法人の準備不足 | 雇用の手続きの準備が遅れる | 内定の後に書面や手続きの話で揉める |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗を二つの種類に分ける</strong><span>立ち上げ期の日本法人の失敗を、原因の種類で分けると次のようになります。</span></li>
+    <li><strong>本社のやり方を持ち込む失敗</strong><span>本社の選考の段取りは、本社の国の候補者に合わせて作られています。</span></li>
+    <li><strong>日本法人の準備が追いつかない失敗</strong><span>本国では有名な会社でも、日本では名前を知らない候補者が多いことがあります。</span></li>
+  </ul>
+</figure>
+
 ## 本社のやり方を持ち込む失敗
 
 ### 選考の段取りをそのまま使う

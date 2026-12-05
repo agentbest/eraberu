@@ -66,6 +66,16 @@ related: ["scout-sagyo-ryouhoushi-bunmen", "scout-sagyo-ryouhoushi-henshin-go", 
 
 特に四つ目は大切です。「作業療法らしい関わりをしたい」「作業療法士の仲間がいる職場で働きたい」と書いている人には、その点に答える文面を送れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送らない判断の基準</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本人の希望の分野と募集が明らかに違う</strong><span>送らない。希望の分野が変わった様子があれば時期をずらして検討</span></li>
+    <li><strong>希望の勤務地が通えない範囲</strong><span>送らない。転居の予定が書かれていれば検討</span></li>
+    <li><strong>最近送ったばかりで返信が無い</strong><span>時期を空け、文面を変えてから検討</span></li>
+    <li><strong>自施設を退職した人</strong><span>送る前に部門で事情を確かめる</span></li>
+  </ul>
+</figure>
+
 ## 送らない判断の基準
 
 候補者が少ないからといって、条件に合う人全員に送るのが良いとは限りません。次のような場合は、送らないか、送る時期をずらす判断をします。

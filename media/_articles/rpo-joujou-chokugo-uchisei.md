@@ -39,6 +39,15 @@ related: ["rpo-joujou-chokugo-keikaku", "rpo-joujou-chokugo-scout", "rpo-joujou-
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用チームは責任者から順にそろえる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の段階</strong><span>採用の責任者 ／ 実務のほとんど</span></li>
+    <li><strong>次の段階</strong><span>責任者と実務の担当者の一部 ／ 媒体の運用、スカウトの送信</span></li>
+    <li><strong>落ち着いた段階</strong><span>責任者と実務の担当者 ／ 量の多い時期の応援、専門性の高い職種の母集団づくり</span></li>
+  </ul>
+</figure>
+
 ## 採用チームは責任者から順にそろえる
 
 採用チームを作るときは、まず採用の責任者を決めます。責任者は、採用計画を経営陣と合意し、記録と承認の流れを管理し、外部の支援会社との関係を持つ人です。社内に適任者がいない場合は、外から採ることも検討します。

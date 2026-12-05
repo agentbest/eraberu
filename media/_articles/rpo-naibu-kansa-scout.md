@@ -22,6 +22,16 @@ related: ["rpo-naibu-kansa-boshuudan", "rpo-naibu-kansa-rpo", "rpo-naibu-kansa-y
 
 この三つは、どれも数字を出さなくても書けます。報告先の役職、監査の対象、いまの体制の人数構成を言葉で書くだけで、候補者は自分の経験が合うかを判断できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出身ごとに一行目を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>監査法人</strong><span>事業会社で監査の経験がどう生きるか、指摘で終わらず改善まで関われるか ／ 監査で見てきた統制の知識を、業務の改善提案まで使えること</span></li>
+    <li><strong>事業会社の内部監査</strong><span>独立性と報告ライン、監査計画への関与 ／ 報告先と、監査計画を自分で組めるかどうか</span></li>
+    <li><strong>経理・業務部門</strong><span>監査の経験が浅くても任されるか、学ぶ機会があるか ／ 業務を知っていることが監査で生きる理由と、最初に担う範囲</span></li>
+    <li><strong>金融機関の検査・監査</strong><span>規制業種との違い、事業会社の監査の進め方 ／ 対象となる業務の種類と、規程の整備から関われるか</span></li>
+  </ul>
+</figure>
+
 ## 出身ごとに一行目を変える
 
 内部監査の候補者は、出身によって関心の置きどころが違います。同じ本文を全員に送るのではなく、一行目だけでも出身に合わせて変えると、読まれる文面になります。主な出身と、一行目で触れるとよい点を表にまとめます。

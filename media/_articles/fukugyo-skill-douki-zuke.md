@@ -26,6 +26,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 候補者は、「自分の迷いに答えてくれたか」で決めます。迷いは人によって違い、選考の途中で変わります。だから、各段で聞き、各段で答える設計が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出発点は「動く理由」と「迷う理由」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>動く理由</strong><span>各段で「それがここにある」と、実例で示す。言葉ではなく、任せる仕事・一緒に働く人・最初の三か月で</span></li>
+    <li><strong>迷う理由</strong><span>各段で先回りして触れる。候補者が口にする前に、「〇〇を気にされる方が多いのですが」と</span></li>
+    <li><strong>比べる相手</strong><span>比べる相手に無いものを、押しつけずに一つだけ</span></li>
+    <li><strong>決め手</strong><span>最終と内定後で、決め手になる情報と人を用意する</span></li>
+  </ul>
+</figure>
+
 ## 出発点は「動く理由」と「迷う理由」
 
 | 一枚の欄 | 動機づけでの使い方 |

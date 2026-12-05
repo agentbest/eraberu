@@ -66,6 +66,16 @@ serviceProfile: "team"
 
 振り返りの後に、面接官から一つだけ改善の点を伝え、その場でもう一度説明してもらう方法もあります。指摘を受けて説明をどう変えるかを見ると、入社後に研修や助言を受けて伸びる人かどうかが分かります。模擬授業で見る点そのものの決め方は、要件の記事で扱っているので、ここでは振り返りの聞き方に絞っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜学生講師と正社員で、面接の組み方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>比重を置く点</strong><span>分からない生徒への向き合い方、生徒との距離、勤務の続け方 ／ 保護者とのやりとり、教室運営への関心、夜の勤務の受け止め</span></li>
+    <li><strong>模擬授業</strong><span>短く行い、振り返りと指摘への対応を見る ／ 授業に加えて、保護者面談を想定した受け答えを見る</span></li>
+    <li><strong>面接官</strong><span>教室長 ／ 教室長に加えて、本部や複数の教室を見る立場の人</span></li>
+    <li><strong>面接の回数</strong><span>一回で判断することが多い ／ 複数回に分けて、異なる面接官が確かめる</span></li>
+  </ul>
+</figure>
+
 ## 学生講師と正社員で、面接の組み方を変える
 
 学生講師と正社員では、確かめる点の比重と、面接の組み方が変わります。

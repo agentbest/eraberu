@@ -38,6 +38,16 @@ JAC Recruitmentでスカウト文面を作る場面はありません。採用�
 
 口頭で補う運用にしていると、担当が替わった時点で情報が失われます。文書にしておけば、別のチームに渡すときも説明の手間が同じで済みます。渡す経路そのものの整理は[スカウトテンプレートの作り方](/media/scout-jac-template/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜渡す文書を四点セットにする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件票</strong><span>必須の経験を三つ、残りは歓迎として列挙 ／ 推薦の状況を見て月に一度</span></li>
+    <li><strong>役割の説明</strong><span>何を決める立場か、何人の体制か、誰に報告するか ／ 組織が変わるまで固定</span></li>
+    <li><strong>口説き材料</strong><span>候補者に話してほしい内容（入社後の最初の仕事、任せる判断の範囲） ／ 四半期に一度</span></li>
+    <li><strong>条件と前提</strong><span>提示できる年収の幅、勤務地と働き方、選考の流れ ／ 決裁が変わったとき</span></li>
+  </ul>
+</figure>
+
 ## 渡す文書を四点セットにする
 
 渡すものを四つに分けます。一枚にまとめず分けるのは、更新の頻度が違うからです。

@@ -55,6 +55,16 @@ serviceCheckedAt: "2026-11-16"
 | 選考 | 専門評価者、確認項目、評価・採否・条件承認の状態 |
 | 結果と理由 | 応募・面接・採用等の定義、本人回答、進行中と不明 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜応募・紹介・辞退の件数から、すぐに原因を決めない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募接点</strong><span>掲載・送信の対象と日時、原稿・条件の版、応募の受信状況</span></li>
+    <li><strong>連絡と予定</strong><span>連絡内容、本人の希望、返信・社内照会・不在や承認待ち</span></li>
+    <li><strong>選考</strong><span>専門評価者、確認項目、評価・採否・条件承認の状態</span></li>
+    <li><strong>結果と理由</strong><span>応募・面接・採用等の定義、本人回答、進行中と不明</span></li>
+  </ul>
+</figure>
+
 ## 求人は、施設種別に加えて今回の仕事を説明する
 
 病院・クリニック・訪問看護等の名称に加え、実際の担当業務、配属と変更の条件、勤務場所、夜勤・オンコール・移動等の有無を確認します。病棟勤務なら、どの病棟で何を任せる募集かを示します。同じ名称の施設や病棟でも、業務や体制が同じとは扱いません。

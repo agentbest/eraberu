@@ -28,6 +28,15 @@ related: ["fukugyo-mensetsukan-kenshu-fukugyo", "fukugyo-mensetsukan-kenshu-haji
 
 特に三つ目は、研修の質を大きく左右します。面接の記録に候補者の個人情報が含まれる場合は、会社の環境で閲覧する、氏名を伏せたものを受け取る、など扱いを決めます。条件の詰め方は[条件のすり合わせ](/media/fukugyo-jouken-suriawase/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前に決めておくこと</strong><span>面接官研修は、何をもって終わりとするかがあいまいになりやすい仕事です。</span></li>
+    <li><strong>最初の一〜二週：読む、聞く、割れやすい言葉を探す</strong><span>最初の工程は、研修を作ることではなく、会社のものさしを読むことです。</span></li>
+    <li><strong>素材づくり：架空の候補者と、持ち帰る一枚</strong><span>演習には、実在の候補者の情報は使いません。</span></li>
+  </ul>
+</figure>
+
 ## 最初の一〜二週：読む、聞く、割れやすい言葉を探す
 
 最初の工程は、研修を作ることではなく、会社のものさしを読むことです。評価シートの項目と段階の言葉を読み、面接官によって読み方が割れそうな言葉に印を付けます。「主体性がある」「論理的」「カルチャーに合う」のような言葉は、面接官ごとに思い浮かべる姿が違い、評価が割れやすい代表です。

@@ -29,6 +29,16 @@ related: ["rpo-kankyo-boshuudan", "rpo-kankyo-jirei", "rpo-kankyo-kadai", "rpo-k
 
 ドライバーや作業員の採用は、他の業界の同じ職種の採用と共通する点も多くあります。職種別の考え方は[ドライバー採用を代行に出す判断基準](/media/rpo-driver-rpo/)、[製造オペレーター採用を代行に出す判断基準](/media/rpo-seizou-operator-rpo/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜環境・リサイクル業界の採用構造：見えにくい仕事が職種ごとに並ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>収集運搬のドライバー</strong><span>運送や配送の経験者、運転の仕事を探す人 ／ 運転する車両、回るルート、早朝の始業、積み込みの作業</span></li>
+    <li><strong>選別・処理の作業員</strong><span>製造や倉庫の作業の経験者、未経験で体を動かす仕事を探す人 ／ 作業の内容、作業場の環境、保護具、安全の決まり</span></li>
+    <li><strong>施設の運転管理</strong><span>設備の保守や工場の運転の経験者、電気や機械の知識がある人 ／ 扱う設備、交代の勤務、資格の要否と取得の支援</span></li>
+    <li><strong>営業</strong><span>法人営業の経験者、環境の仕事に関心がある人 ／ 取引先の種類、提案の中身、法令に関わる説明の範囲</span></li>
+  </ul>
+</figure>
+
 ## よくある詰まり方：印象で避けられ、仕事の実際が伝わらない
 
 環境・リサイクル業界の採用でよく見られる詰まり方の一つは、業界の印象だけで応募をためらわれることです。廃棄物を扱う仕事に対して、汚れる、においがきつい、危ないといった印象を持つ人は少なくありません。実際の作業の内容や、機械化や安全の取り組みが伝わっていないと、候補者は印象だけで判断します。

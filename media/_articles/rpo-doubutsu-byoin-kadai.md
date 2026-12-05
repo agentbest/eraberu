@@ -27,6 +27,15 @@ related: ["rpo-doubutsu-byoin-rpo", "rpo-doubutsu-byoin-jirei", "rpo-doubutsu-by
 
 振り返りには、応募の日、連絡の日、見学や面接の日、結果、辞退や退職の理由の記録が必要です。記録が無い場合は、思い出せる範囲で書き出し、次の募集から記録を残すことにします。小さな院でも、表計算ソフトに一行ずつ残すだけで、次の判断に使えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：職種ごとに「採れない」の中身を分ける</strong><span>まず、職種ごとに、何が起きているかを書き出します。</span></li>
+    <li><strong>原因の切り分け：院の外、入口、中の順に確かめる</strong><span>症状が分かったら、院の外、院の入口、院の中の順に原因を確かめます。</span></li>
+    <li><strong>打ち手：止まっている段階ごとに直す</strong><span>院の外で止まっている場合は、原稿と募集の経路を直します。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：院の外、入口、中の順に確かめる
 
 症状が分かったら、院の外、院の入口、院の中の順に原因を確かめます。外から順に見るのは、上流で候補者が減っていると、下流の対策をしても効果が出にくいためです。

@@ -46,6 +46,15 @@ sources:
   <a href="/compare/">採用代行・RPOを比較する</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条文はどうなっているか</strong><span>職業安定法第36条は、委託募集について次のように定めています。</span></li>
+    <li><strong>「募集」と「募集に付随する事務」を分けて考える</strong><span>実務上いちばん役に立つのは、募集そのものと募集に付随する事務を分ける見方です。</span></li>
+    <li><strong>有料職業紹介との違い</strong><span>もうひとつ混同されやすいのが、有料職業紹介です。</span></li>
+  </ul>
+</figure>
+
 ## 「募集」と「募集に付随する事務」を分けて考える
 
 実務上いちばん役に立つのは、**募集そのもの**と**募集に付随する事務**を分ける見方です。

@@ -43,6 +43,15 @@ serviceConfirm_neo: "基準共有、保留案件の扱い、選考結果と理�
 
 率が同じでも、理由が違えば、打ち手は違います。理由を知るために、率以外の数字を見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>率だけでは分からない理由</strong><span>書類通過率が低い、という事実から分かるのは、「応募の多くが書類で止まっている」ことだけです。</span></li>
+    <li><strong>見る五つの数字</strong><span>書類通過率が低いときに、見る数字は五つです。</span></li>
+    <li><strong>数字から原因を三つに切り分ける</strong><span>五つの数字から、原因を「要件」「原稿」「基準」の三つに切り分けます。</span></li>
+  </ul>
+</figure>
+
 ## 見る五つの数字
 
 書類通過率が低いときに、見る数字は五つです。

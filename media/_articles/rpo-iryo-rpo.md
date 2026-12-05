@@ -54,6 +54,16 @@ serviceCheckedAt: "2026-11-15"
 
 教育も一律に三か月、夜勤はこの時期から、と決めず、今回の業務、本人の経験、実際の支援体制と確認方法から検討します。未確定の条件や研修を、応募を集めるための約束として原稿へ加えないようにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜不足する採用工程を記録で選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>募集内容が書けない</strong><span>未決の業務・条件、専門確認先 ／ 要件と原稿の整理、確認の進行管理</span></li>
+    <li><strong>応募や推薦が少ない</strong><span>掲載・送信期間、原稿・条件、経路別の件数 ／ 媒体や検索条件、原稿の検討と運用</span></li>
+    <li><strong>応募後に進まない</strong><span>書類・質問の確認、返信日時、本人希望 ／ 窓口、日程調整、進捗管理</span></li>
+    <li><strong>面接後に止まる</strong><span>評価基準、記録、追加確認、承認待ち ／ 質問票整理、記録回収、確認依頼</span></li>
+  </ul>
+</figure>
+
 ## 不足する採用工程を記録で選ぶ
 
 応募が少ない場合と、応募はあるものの確認や承認が止まる場合では、補う仕事が異なります。同じ職務・経路・対象期間で経過を確認します。

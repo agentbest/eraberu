@@ -20,6 +20,16 @@ related: ["rpo-housou-boshuudan", "rpo-housou-jirei", "rpo-housou-kyujin", "rpo-
 
 並べると、どの職種のどの型で止まっているかが見えます。放送局では、新卒の制作職に応募が集中し、新卒の技術職や営業職は応募が少なく、中途の技術やデジタルでは応募そのものが少ない、という形がよく見られます。また、中途で応募があっても、選考の途中で辞退が多い局もあります。症状を「技術職の中途で、応募はあるが面接の後に辞退が多い」のように具体的に言えるようになることが、この段階の目標です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：四つの偏りに当てはめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募の偏り</strong><span>関心が制作やアナウンサーに集中する ／ 技術・営業の新卒応募が少ない</span></li>
+    <li><strong>仕組みの偏り</strong><span>採用の手順が新卒の一括採用を前提にできている ／ 中途の選考が長く、途中で辞退される</span></li>
+    <li><strong>評価の偏り</strong><span>中途の経験者を新卒と同じ物差しで見る ／ 経験者が面接で落ちる、評価が割れる</span></li>
+    <li><strong>情報の偏り</strong><span>勤務の形や仕事の中身が伝わっていない ／ 面接後や入社後に行き違いが起きる</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：四つの偏りに当てはめる
 
 並べた症状を、四つの偏りに当てはめます。上から順に確かめると、手を打つ順番も見えてきます。

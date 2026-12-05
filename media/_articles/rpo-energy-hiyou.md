@@ -60,6 +60,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>予算を組む前に、職務と体制を確認する</strong><span>必要な人数と時期は、事業計画や設備の状況、現在の担当体制から確認します。</span></li>
+    <li><strong>採用実務の支出と、入社後の費用を分ける</strong><span>一人当たりの採用費を計算するときは、集計期間、含める費用、採用人数の定義を決めます。</span></li>
+    <li><strong>保安体制や案件への影響は、仮定を明示して比べる</strong><span>人が不足する影響を試算する場合は、設備の運用、案件の時期、現担当者の負荷等について、何が確認済みで何が仮定かを示します。</span></li>
+  </ul>
+</figure>
+
 ## 採用実務の支出と、入社後の費用を分ける
 
 一人当たりの採用費を計算するときは、集計期間、含める費用、採用人数の定義を決めます。入社人数か内定承諾人数かで分母は変わり、少人数の採用では単価も大きく動きます。採用ゼロの期間を除外せず、使った費用と工程別の結果を残します。

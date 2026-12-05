@@ -23,6 +23,16 @@ CTOの候補者が求人を比べるとき、まず見るのは会社の技術�
 
 求人票に項目を並べるだけでは、これらは伝わりません。候補者は、ほかの会社の求人と見分けがつかない求人票を読み飛ばします。最初の一年の課題から要件を逆算する考え方は[CTOの採用要件](/media/rpo-cto-youken/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜技術の今の姿を、課題も含めて書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術の構成</strong><span>モダンな技術を使用 ／ 主な言語と基盤、外部のサービスの使い方を大まかに</span></li>
+    <li><strong>開発のチーム</strong><span>少数精鋭のチーム ／ 社員と業務委託の構成、役割の分け方</span></li>
+    <li><strong>技術の課題</strong><span>記載なし ／ 初期に急いで作った部分が多く、作り直しの判断が必要</span></li>
+    <li><strong>開発の進め方</strong><span>アジャイル開発 ／ 企画から公開までの流れと、誰が何を決めているか</span></li>
+  </ul>
+</figure>
+
 ## 技術の今の姿を、課題も含めて書く
 
 技術の今の姿は、よい面だけでなく課題も含めて書きます。CTOの候補者は、課題があることを前提に求人を見ています。課題が書かれていない求人票は、かえって実態が見えないと受け止められます。書く項目と書き方の例を、次の表にまとめました。

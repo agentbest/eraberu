@@ -58,6 +58,16 @@ serviceProfile: "attraction"
 
 たとえば「入社後の研修で保険の基礎と手続きを学び、必要な登録の試験を受けます。その後、先輩と一緒に案件を担当し、段階を踏んで一人で担当する案件を増やしていきます」のように書きます。期間を書く場合は、実際の目安を現場に確かめてから書きます。登録や試験の要否は職種や会社によって異なるため、社内の担当部署に確認してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書き直す前と後で、何が変わるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社の紹介</strong><span>社名と商品の種類 ／ 保険の流れの中で自社が担う役割を一文で</span></li>
+    <li><strong>仕事内容</strong><span>部署名と業務名 ／ 保険が使われる場面で、誰に何をするか</span></li>
+    <li><strong>評価</strong><span>記載なし、または「成果に応じて」 ／ 目標の種類と、目標以外に評価する項目</span></li>
+    <li><strong>研修と登録</strong><span>「研修制度あり」 ／ 入社から独り立ちまでの流れと、登録の扱い</span></li>
+  </ul>
+</figure>
+
 ## 書き直す前と後で、何が変わるか
 
 四つの手順で書き直すと、求人票の各欄の書き方は次のように変わります。今の求人票と見比べて、どの欄が書き直し前の状態に近いかを確かめると、手を入れる場所が分かります。

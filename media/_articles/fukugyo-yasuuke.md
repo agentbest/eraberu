@@ -32,6 +32,15 @@ related: ["fukugyo-mitsumori", "fukugyo-scope", "fukugyo-scope-creep", "fukugyo-
 
 どの場面も、「その場で答える」ことから起きます。その場で答えず、確かめてから答えれば、安請け合いは起きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>安請け合いが起きる場面</strong><span> 「〇〇もできますか」と聞かれ、実績を作りたくて「できます」と答える。</span></li>
+    <li><strong>受ける前に確かめる三つ</strong><span>依頼を受ける前に、次の三つを確かめます。</span></li>
+    <li><strong>断り方と代案の出し方</strong><span>三つを確かめて、受けられないと分かったら、断ります。</span></li>
+  </ul>
+</figure>
+
 ## 受ける前に確かめる三つ
 
 依頼を受ける前に、次の三つを確かめます。

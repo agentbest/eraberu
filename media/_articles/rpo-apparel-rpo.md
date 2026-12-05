@@ -29,6 +29,16 @@ related: ["rpo-apparel-kadai", "rpo-apparel-jirei", "rpo-apparel-boshuudan", "rp
 
 販売職の考え方は[販売スタッフの採用代行](/media/rpo-hanbai-rpo/)、店長の考え方は[店長候補の採用代行](/media/rpo-tencho-kouho-rpo/)、小売全体の考え方は[小売業界の採用代行](/media/rpo-kouri-rpo/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜アパレル業界の採用構造：店舗と本部の二層</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の数と時期</strong><span>数が多く、出店や季節の切り替えに合わせて動く ／ 数は少なく、欠員や新しい事業に合わせて動く</span></li>
+    <li><strong>候補者</strong><span>販売・接客の経験者、ブランドが好きな未経験者、学生 ／ 同業の経験者、他業界の小売やECの経験者</span></li>
+    <li><strong>評価で見るもの</strong><span>接客の姿勢、勤務の条件の合い方、店舗との相性 ／ 作品や実績、扱ったブランドや商品の種類、数字の管理</span></li>
+    <li><strong>説明で重いもの</strong><span>土日祝の勤務、シフト、服装の決まり、売上の目標 ／ 担当する範囲と裁量、取引先や工場とのやりとり</span></li>
+  </ul>
+</figure>
+
 ## 詰まりやすい点：季節、店舗の条件、本部への道筋
 
 店舗の採用で詰まりやすいのは、出店や季節の切り替えの直前に慌てて募集することです。新しい店舗の開店や、セールなど店舗が忙しくなる時期の前に人をそろえたくても、募集から入社、研修までにかかる時間を見込んでいないと間に合いません。

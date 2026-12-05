@@ -72,6 +72,15 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-engagement", "fukugyo-skill-exit-
 
 置き場所は依頼側の環境で、担当者の手元ではありません。置き場所は[ATSの運用ルールを作る](/media/fukugyo-skill-ats-unyou/)の「担当者が替わっても回る形」と同じです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜判断の所在を明記する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社が決めること</strong><span>「合否は決める人が決める」「条件は人事が提示する」「見送りの連絡の文面の変更は人事の承認」</span></li>
+    <li><strong>担当者が決めてよいこと</strong><span>「候補者リストの優先度」「文面の一段落目」「日程の候補の提示」</span></li>
+    <li><strong>専門家に確認すること</strong><span>「表現の可否」「在留の確認」「労働条件に関わる変更」</span></li>
+  </ul>
+</figure>
+
 ## 判断の所在を明記する
 
 | 書くこと | 例 |

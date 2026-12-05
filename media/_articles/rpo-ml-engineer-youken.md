@@ -22,6 +22,15 @@ related: ["rpo-ml-engineer-agent", "rpo-ml-engineer-boshuudan", "rpo-ml-engineer
 
 まず、挙がった項目を全部書き出し、その中から次の段で説明する基準で仕分けます。項目を削るのではなく、必須・歓迎・育成のどこに置くかを決める作業だと考えると、現場の合意も得やすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件が膨らむ理由を先に知っておく</strong><span>機械学習エンジニアの要件が膨らみやすいのは、職種の範囲が広く、現場が「あると助かるもの」を全部挙げやすいからです。</span></li>
+    <li><strong>最初に任せる仕事から必須を決める</strong><span>仕分けの起点は、入社後に最初に任せる仕事です。</span></li>
+    <li><strong>経歴の言葉を要件の言葉に合わせる</strong><span>要件を決めても、候補者の経歴に同じ言葉が書かれているとは限りません。</span></li>
+  </ul>
+</figure>
+
 ## 最初に任せる仕事から必須を決める
 
 仕分けの起点は、入社後に最初に任せる仕事です。「既存の需要予測のモデルを本番で安定して動かし、再学習を自動にする」「新しい画像分類のモデルを検証から作り、本番に載せる」のように、一つの仕事として具体的に書きます。これが決まらないと、何が必須かを判断する基準がありません。

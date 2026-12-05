@@ -34,6 +34,15 @@ related: ["fukugyo-shiharai-site", "fukugyo-20man", "fukugyo-agent-keiken", "fuk
 
 差し戻されると、支払いが一か月遅れることがあります。最初の一通を、依頼側の経理に確認してから出すと、以降が楽です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>請求書が差し戻される理由</strong><span>請求書が依頼側の経理で止まる理由は、だいたい決まっています。</span></li>
+    <li><strong>依頼側の経理が迷わない項目</strong><span>請求書に書く項目は、次のとおりです。</span></li>
+    <li><strong>業務の内容と根拠の書き方</strong><span>請求書の「業務の内容」と「内訳」は、契約と照らせる形で書きます。</span></li>
+  </ul>
+</figure>
+
 ## 依頼側の経理が迷わない項目
 
 請求書に書く項目は、次のとおりです。税務上の記載事項は、別途専門家に確認したうえで足します。

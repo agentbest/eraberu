@@ -20,6 +20,16 @@ related: ["rpo-kouhou-pr-agent", "rpo-kouhou-pr-boshuudan", "rpo-kouhou-pr-casua
 
 もう一つ分からないのは、社内での動き方です。広報の仕事の多くは、社内の部署から情報を集め、経営者と発信の内容をすり合わせ、出してよい情報と出せない情報の線を引く作業です。この社内の動き方は、入社後のつまずきに直結しますが、実績の一覧には表れません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の一年の重心ごとに見る点</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報道対応</strong><span>話題を見つけて記者に届く形にする力 ／ 「社内のどんな情報を、どう記者向けの話題に変えましたか」</span></li>
+    <li><strong>社内広報</strong><span>経営の方針を現場の言葉に置き換える力 ／ 「方針が伝わっていないと感じたとき、何をしましたか」</span></li>
+    <li><strong>発信の運営</strong><span>発信の方針を決め、続ける仕組みを作る力 ／ 「発信を続けるために、社内で誰に何を頼みましたか」</span></li>
+    <li><strong>危機対応の準備</strong><span>起きる前に備え、起きたときに落ち着いて動く力 ／ 「問題が起きたとき、最初の数時間に何をしましたか」</span></li>
+  </ul>
+</figure>
+
 ## 最初の一年の重心ごとに見る点
 
 広報の面接では、最初の一年で最も重く置く仕事に合わせて、見る点を絞ります。報道対応、社内広報、発信の運営、危機対応の準備では、求める力が違うためです。すべてを一度の面接で確かめようとすると、どれも浅くなります。

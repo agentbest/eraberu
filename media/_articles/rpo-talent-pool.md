@@ -39,6 +39,15 @@ serviceConfirm_hrmos: "対象の採用区分と提供プラン、過去データ
 
 **この四つのうち、後ろの二つに溜まっている状態が問題です**。自社の資産として扱えず、把握もできません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>どこに溜まっているか</strong><span>プールと呼ばれるものは、実際には複数の場所に散らばっていることがあります。</span></li>
+    <li><strong>自社に置く設計</strong><span>プールを自社に残すには、置き場所を決めます。</span></li>
+    <li><strong>再アプローチの運用</strong><span>プールに入れた候補者に、後から連絡するときの運用です。</span></li>
+  </ul>
+</figure>
+
 ## 自社に置く設計
 
 プールを自社に残すには、置き場所を決めます。

@@ -66,6 +66,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 この段階では、採用が決まったときに払う形か、作業の時間に応じて払う形を軸に考えてください。採用が決まらなければ費用がかからない形なら、上で出した上限の範囲で、無理なく試せます。担当者を選ぶときも、大量の候補者を集める人より、創業者が会いたい人の像を短い時間で言葉にし、その像に合う人を少数探せる人のほうが、この段階には合います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜費用の形を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用が決まったときに払う形</strong><span>採りたい人数が少なく、決まらない月もある ／ 1人あたりの額を、上で出した上限と比べる</span></li>
+    <li><strong>作業の時間に応じて払う形</strong><span>候補者の一覧づくりや日程調整だけを頼みたい ／ 時間の上限を決め、月ごとに見直す</span></li>
+    <li><strong>固定の月額</strong><span>採用が途切れなく続く段階 ／ シード期では、採れない月の費用がランウェイを削る</span></li>
+  </ul>
+</figure>
+
 ## 費用の形を選ぶ
 
 シード期に合いやすい費用の形と、気をつけることを並べます。

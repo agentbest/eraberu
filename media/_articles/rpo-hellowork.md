@@ -42,6 +42,15 @@ serviceConfirm_helpyou: "応募情報の受け渡し、連絡・日程調整と�
 
 構造の大半は、「無料だから手間をかけない」ことです。無料は、「費用の代わりに手間」の経路です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ハローワークが効かない構造</strong><span>ハローワークが効かないのは、次の構造で起きます。</span></li>
+    <li><strong>公的な職業紹介の位置づけ</strong><span>ハローワークを、採用の経路の中でどう位置づけるかです。</span></li>
+    <li><strong>求人票の書き方</strong><span>ハローワークの求人票は、所定の項目があります。</span></li>
+  </ul>
+</figure>
+
 ## 公的な職業紹介の位置づけ
 
 ハローワークを、採用の経路の中でどう位置づけるかです。

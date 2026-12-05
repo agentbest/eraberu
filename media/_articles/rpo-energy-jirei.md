@@ -55,6 +55,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「機能した」を判断する目的と記録を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>合意した実務が行われたか</strong><span>作業内容と件数、対応時刻、未実施と理由 ／ 送信数等をそのまま採用成果としない</span></li>
+    <li><strong>応募前の状況</strong><span>掲載や到達、問い合わせ、応募と経路 ／ 応募しなかった人の理由は推定と分ける</span></li>
+    <li><strong>選考の進み方</strong><span>段階、所要日数、通過・辞退と確認できた理由 ／ 日数だけで辞退の原因を確定しない</span></li>
+    <li><strong>入社後の状況</strong><span>配属、教育、面談と本人から確認できた内容 ／ 職種名から離職理由を決めない</span></li>
+  </ul>
+</figure>
+
 ## 設備・職務と応募条件を、担当者と照合する
 
 技術職でも、今回の設備、業務と担当範囲、必要な資格・経験、担当開始時期は個別に確認します。隣接する業界や設備の経験があっても、そのまま今回の役割に適合するとは決まりません。経歴で確認できる点と、追加の面談や専門評価が必要な点を分けます。

@@ -28,6 +28,15 @@ related: ["rpo-tetsudo-jirei", "rpo-tetsudo-shinsotsu", "rpo-tetsudo-boshuudan",
 
 この表から読み取ってほしいのは、同じ鉄道業界でも、新卒の年間運営を頼むのか、中途の母集団形成を頼むのかで、依頼先に求める経験がまったく違うという点です。依頼先を探す前に、自社がどちらの形の支援を求めているかを決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜鉄道業界の採用の構造：新卒の流れと関連会社の中途</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>鉄道事業者の新卒採用</strong><span>駅務・乗務の候補となる総合職や現業職、技術職 ／ 説明会・選考の運営、応募者への連絡を任せやすい</span></li>
+    <li><strong>鉄道事業者の中途採用</strong><span>技術職、経験者の専門職 ／ 母集団形成と書類の一次整理は任せられるが、技術評価は社内</span></li>
+    <li><strong>関連会社の中途採用</strong><span>保守・工事・駅業務の受託など ／ 募集から日程調整までの運用を任せやすい</span></li>
+  </ul>
+</figure>
+
 ## 新卒採用は年間の時期ごとに任せる範囲を決める
 
 新卒採用を委託する場合は、年間の流れを時期で区切り、時期ごとに外に出す実務と社内に残す判断を分けます。新卒採用の年間の組み方は[新卒採用のスケジュール](/media/rpo-shinsotsu-schedule/)も参考になります。

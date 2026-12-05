@@ -22,6 +22,15 @@ related: ["rpo-backend-engineer-kyujin", "rpo-backend-engineer-naitei", "rpo-bac
 
 だからこそ、面接では「何を作ったか」より「何を決めたか」「なぜそう決めたか」を聞くことに時間を使います。使った言語や道具は、面接の冒頭で軽く確かめれば足ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接の回ごとに確かめることを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次面接</strong><span>人事と現場のエンジニア ／ 関わった仕組みの全体像、本人が決めた範囲、働き方の希望</span></li>
+    <li><strong>二次面接</strong><span>現場の中心となるエンジニア ／ 仕組みの組み方の判断、利用が増えたときや壊れたときの対応</span></li>
+    <li><strong>最終面接</strong><span>開発の責任者・経営 ／ 既存の仕組みを変えた経験、チームへの関わり方、入社後の役割の合意</span></li>
+  </ul>
+</figure>
+
 ## 面接の回ごとに確かめることを分ける
 
 面接が複数の回に分かれる場合は、回ごとに確かめることを決めておきます。同じ質問を各回で繰り返すと、候補者の負担が増えるうえ、確かめるべき点が抜けやすくなります。下の表は、面接の回ごとの担当と、確かめることの例です。

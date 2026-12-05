@@ -40,6 +40,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **上に行くほど代行側の要因が疑われ、下に行くほど自社側の要因が大きくなります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>原因を三つに分ける</strong><span>未達の原因は、次の三つのどれかに入ります。</span></li>
+    <li><strong>切り分けの手順</strong><span>3. その時期に何があったかを確認する。</span></li>
+    <li><strong>契約上できること</strong><span>原因が代行側にあると分かった場合、契約でできることです。</span></li>
+  </ul>
+</figure>
+
 ## 切り分けの手順
 
 1. **工程ごとの数字を並べる**。どこで落ちているかを特定します

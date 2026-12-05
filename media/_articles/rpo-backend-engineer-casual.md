@@ -29,6 +29,15 @@ serviceProfile: "engineer"
 
 見立ては外れることもあるため、面談の冒頭で「今日は何を中心に話すとよいですか」と聞いて修正します。見立てを持っておくと、冒頭の答えが短くても、話の入り口を選びやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の前に、候補者の温度を三つに見立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>情報収集の段階</strong><span>会社と技術の雰囲気を知りたい ／ 事業の中身と、エンジニアの働き方</span></li>
+    <li><strong>関心はあるが比べている</strong><span>他社との違いを知りたい ／ 技術の課題と、任せたい仕事の具体</span></li>
+    <li><strong>転職の時期が決まっている</strong><span>選考に進むかを判断したい ／ 役割、条件の考え方、選考の流れ</span></li>
+  </ul>
+</figure>
+
 ## 技術の話はどこまで深くするか
 
 バックエンドの面談では、技術の話の深さで迷うことが多くあります。浅すぎると「この会社には技術を語れる人がいない」と受け取られ、深すぎると候補者の知識を測る場になってしまいます。目安は、**自社のシステムについては深く話し、候補者の知識については問わない**ことです。

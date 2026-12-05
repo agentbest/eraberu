@@ -22,6 +22,15 @@ related: ["rpo-shanai-se-agent", "rpo-shanai-se-casual", "rpo-shanai-se-hiyou", 
 
 求人票は、この二つの問いに答えることを中心に組み立てます。会社の紹介や福利厚生は、その後で構いません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内SEの候補者が求人票で比べるもの</strong><span>社内SEに応募する人は、いくつかの求人を並べて比べています。</span></li>
+    <li><strong>「社内SE」の一語で済ませず、仕事の比率を書く</strong><span>仕事内容の欄には、担当する仕事を並べるだけでなく、それぞれにどのくらいの時間を使うかの目安を書きます。</span></li>
+    <li><strong>体制とシステムの環境を示す</strong><span>体制とシステムの環境は、候補者が求人を比べるときの大きな材料です。</span></li>
+  </ul>
+</figure>
+
 ## 「社内SE」の一語で済ませず、仕事の比率を書く
 
 仕事内容の欄には、担当する仕事を並べるだけでなく、それぞれにどのくらいの時間を使うかの目安を書きます。正確な割合でなくても、「主な仕事」「ときどきある仕事」「将来任せたい仕事」に分けるだけで、候補者は働く姿を思い描きやすくなります。

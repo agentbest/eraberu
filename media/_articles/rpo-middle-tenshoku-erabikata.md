@@ -38,6 +38,15 @@ serviceConfirm_caster: "媒体の受託可否と利用条件、直接・紹介�
 
 この構造で企業側に有利な点は一つです。エージェントは候補者と企業のあいだに立つので、仕事の中身を伝えるときに一度翻訳が入ります。企業が直接送る場合は、現場の言葉をそのまま渡せます。代行先を選ぶときは、この利点を使える相手かどうかを見ます。募集要項を整えた文面を作るだけなら、エージェント経由の案内と差がつきません。契約の条項として範囲を書く形は[スカウト代行として任せられる範囲](/media/scout-middle-tenshoku-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行先を見る三つの軸</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>匿名のレジュメから読む力</strong><span>サンプルのレジュメを見せて、何を読むか聞く ／ 一行目に書ける材料を見つけられるか</span></li>
+    <li><strong>一次情報の載せ方</strong><span>社内から何を聞き出すか、質問の例を聞く ／ エージェントと差がつく文面を作れるか</span></li>
+    <li><strong>対象層の扱い</strong><span>30代・40代中心と年収1000万円超の層の違いをどう設計するか ／ 条件と文面を分けられるか</span></li>
+  </ul>
+</figure>
+
 ## 代行先を見る三つの軸
 
 見るのは三つです。どれも提案書の体裁では分からないので、質問と文面のサンプルで確かめます。

@@ -47,6 +47,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜主の問い：過去の場面を聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決まりの無いことを自分で決めて進めた</strong><span>「決まりが無い、または前例が無いことを、自分で決めて進めた場面を一つ教えてください」</span></li>
+    <li><strong>他部門と対立した件を合意まで持っていった</strong><span>「他の部門や相手と意見が分かれ、最終的に合意した場面を一つ教えてください」</span></li>
+    <li><strong>一人で案件を回した</strong><span>「一人で最初から最後まで担当した案件を一つ教えてください」</span></li>
+    <li><strong>失敗から立て直した</strong><span>「うまくいかなかった仕事を、途中で立て直した場面を一つ教えてください」</span></li>
+  </ul>
+</figure>
+
 ## 主の問い：過去の場面を聞く
 
 | 観点の例 | 主の問い |

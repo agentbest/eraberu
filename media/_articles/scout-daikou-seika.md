@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **四番目は、自社の判断が挟まります**。**代行側が制御できない要素が入ります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>成果を置ける場所</strong><span>スカウト代行で置けるのは、次の四つのあたりです。</span></li>
+    <li><strong>どこに置くかで動き方が変わる</strong><span>成果の場所は、代行側の日々の判断を変えます。</span></li>
+    <li><strong>取り消しの条件</strong><span>日程が再調整になった場合（同じ候補者で二回数えるか）</span></li>
+  </ul>
+</figure>
+
 ## どこに置くかで動き方が変わる
 
 **成果の場所は、代行側の日々の判断を変えます**。

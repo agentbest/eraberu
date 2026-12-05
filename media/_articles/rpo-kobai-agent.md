@@ -22,6 +22,15 @@ related: ["rpo-kobai-casual", "rpo-kobai-kyujin", "rpo-kobai-mensetsu", "rpo-kob
 
 紹介会社の担当者が自社の求める人を思い描けるようにするには、経歴書の言葉ではなく、仕事の中身を伝える必要があります。求人票を渡すだけでなく、仕事の中身を説明する場を設けることが、推薦の質を上げる最初の一歩です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜紹介会社に伝える三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>品目と取引の形</strong><span>量産の樹脂部品、国内の中小の成形会社が中心 ／ 取引の慣習が近い経歴</span></li>
+    <li><strong>決められる範囲</strong><span>取引先の選定は上司と相談、交渉と発注は担当者 ／ 判断の経験の幅</span></li>
+    <li><strong>時間を多く使う仕事</strong><span>納期の管理と設計との調整が中心、交渉は一部 ／ 経歴書のどこを重く見るか</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に伝える三つの情報
 
 紹介会社に伝える情報は、次の三つに絞ると、担当者が候補者を探すときに使いやすくなります。

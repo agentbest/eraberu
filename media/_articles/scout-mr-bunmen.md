@@ -39,6 +39,15 @@ MRにスカウトを送っても返信が来ない。文面を見せていただ
 
 止まりやすいのは、「MR業務全般」と書き、方針に触れないときです。MRは「MRを減らす会社かもしれない」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「領域と製品と施設」「エリアと転勤」「評価と方針」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域と製品と施設</strong><span>「〇〇（領域）の〇〇（製品の種類）。担当は〇〇（施設の種類）が主で〇〇施設程度」</span></li>
+    <li><strong>エリアと転勤</strong><span>「〇〇エリア。転勤は原則無し。家族の事情は相談できる」</span></li>
+    <li><strong>評価と方針</strong><span>「評価は活動の質と情報提供の適切さを含む。MRの人数は維持し、〇〇領域に集中する方針」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 MRが件名で見るのは、「自分の領域と施設を見ているか」「エリアはどこか」の二つです。

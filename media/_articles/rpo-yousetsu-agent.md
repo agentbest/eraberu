@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 もう一つの理由は、候補者自身が経歴書に詳しく書いていないことです。溶接工の経歴書は短いことが多く、方法や製品が書かれていないこともあります。紹介会社が候補者と面談するときに、何を聞けばよいかを知っていれば、経歴書に書かれていない情報も集められます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜自社の溶接を、四つの言葉で伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品</strong><span>工場の設備の架台、搬送装置のフレーム ／ どんな製品を作ってきたか</span></li>
+    <li><strong>方法</strong><span>半自動が中心、一部でTIG ／ どの方法を日常的に使っていたか</span></li>
+    <li><strong>材質と厚さ</strong><span>鉄の厚めの板が中心、ステンレスは一部 ／ どの材質と厚さを扱っていたか</span></li>
+    <li><strong>姿勢と段取り</strong><span>下向きが中心、図面を読んで仮付けから行う ／ 立向きや上向きの経験、段取りから任されていたか</span></li>
+  </ul>
+</figure>
+
 ## 自社の溶接を、四つの言葉で伝える
 
 最初の打ち合わせでは、自社の溶接を四つの言葉で伝えます。紹介会社の担当者が候補者に話すときにも使える言葉です。

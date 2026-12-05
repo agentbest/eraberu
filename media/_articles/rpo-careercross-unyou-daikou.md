@@ -44,6 +44,15 @@ serviceConfirm_jacrpo: "対象媒体の操作、職種・言語の担当経験�
 
 二つ目と三つ目で残る作業は同じです。違うのは、要件を整理する段階に誰が入るかです。運営側は媒体の仕様に通じている一方、自社の採用要件の背景までは把握していません。外部の代行会社は要件の整理から入れますが、媒体の仕様は学ぶところから始まります。選ぶ基準は、要件が固まっているかどうかの一点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの選び方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社で回す</strong><span>採用担当に週の時間があり、語学要件が社内で固まっている ／ 条件設計、文面、送信、返信対応のすべて</span></li>
+    <li><strong>運営のスカウト代行</strong><span>要件は固まっているが人手がない ／ 要件の決定、返信後の判断</span></li>
+    <li><strong>外部の代行会社</strong><span>要件の整理そのものに人手が要る ／ 要件の決定、返信後の判断</span></li>
+  </ul>
+</figure>
+
 ## どの選び方でも社内に残る四つ
 
 三つのうちどれを選んでも、次の四つは社内に残ります。残るというより、外に出すと翌月に直す材料が自社に残らなくなります。

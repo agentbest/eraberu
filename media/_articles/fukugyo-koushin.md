@@ -28,6 +28,15 @@ related: ["fukugyo-choka-kadou", "fukugyo-mibarai", "fukugyo-mitsumori", "fukugy
 
 自動更新だけの契約では、受ける側が自分から見直しを切り出さない限り、同じ条件が続きます。都度更新では、更新の一か月前に受ける側から動かないと、直前に「続けますか」と聞かれ、条件の話をする時間がありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>更新の三つの形</strong><span>契約の更新には、三つの形があります。</span></li>
+    <li><strong>更新の一か月前に、受ける側からやること</strong><span>更新の一か月前に、受ける側から動きます。</span></li>
+    <li><strong>更新時に見直す四つ</strong><span> 契約時の工程と、実際に担っている工程。</span></li>
+  </ul>
+</figure>
+
 ## 更新の一か月前に、受ける側からやること
 
 更新の一か月前に、受ける側から動きます。依頼側を待ちません。

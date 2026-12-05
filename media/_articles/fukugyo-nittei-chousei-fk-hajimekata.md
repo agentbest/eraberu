@@ -26,6 +26,15 @@ related: ["fukugyo-nittei-chousei-fk-fukugyo", "fukugyo-nittei-chousei-fk-shigot
 
 いちばん差がつくのは三つ目です。「速く返していました」ではなく、「返信から提示までが止まっていて、原因が面接官の枠だと記録で示し、週単位で先に空ける決まりに変えてもらったら、確定までの日数が縮んだ」と、返したことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：型・時間帯・記録</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>型</strong><span>候補日をどう出していたか（先に三つ、時間帯に幅）。往復は何回で決まっていたか。面接官への共有をどう漏らさずにしていたか ／ 往復を減らす型を持っているか</span></li>
+    <li><strong>時間帯</strong><span>平日のどの時間帯に確認し、当日中に返していたか。面接官が複数のとき枠をどう管理していたか ／ 当日返信を続けられるか</span></li>
+    <li><strong>記録</strong><span>返信→提示、提示→確定、確定→面接の日数を記録していたか。止まっている箇所をどう会社に返し、何日縮んだか ／ 遅い原因を分けて返せるか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：候補日の型・文面の型・記録の表
 
 日程調整の代行は、成果が「日数」なので、見本は「候補日の型」「文面の型」「記録の表」の三つにします。会社が特定できない形で作ります。

@@ -28,6 +28,15 @@ related: ["rpo-iryo-houjin-shippai", "rpo-iryo-houjin-keikaku", "rpo-iryo-houjin
 
 表は一例で、法人の規模や施設の構成で変わります。大事なのは、三つの役割を同じ人が兼ねる場合でも、どの帽子をかぶって動いているかを区別することです。事務長が判断者と事務局を兼ねていると、日程調整に追われて判断が後回しになる、ということが起きやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとに判断者が違うことを前提に組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断者</strong><span>理事長・院長、看護部長、各科の責任者、事務長 ／ 職種ごとの要件、採否、配属先、条件の承認</span></li>
+    <li><strong>事務局</strong><span>総務・人事、事務長の下の担当者 ／ 求人の掲載、応募の受付、日程調整、記録、資格の確認の段取り</span></li>
+    <li><strong>現場</strong><span>師長・主任、配属予定部署の職員 ／ 面接への同席、見学の受け入れ、入職後の受け入れ</span></li>
+  </ul>
+</figure>
+
 ## 事務局の仕事を工程に分けて見える形にする
 
 次に、事務局が担っている仕事を工程に分けます。求人票の作成と掲載、応募の受付と一次連絡、面接や見学の日程調整、面接の記録の回収、資格や免許の確認の段取り、条件の通知、入職までの書類の案内、といった工程です。シフト勤務の現場と面接日程を合わせる作業は、医療法人で特に時間を取られる工程です。

@@ -45,6 +45,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 六つのうち、最も欠けやすいのが六です。送ることは誰でもできますが、返信に当日対応することは、稼働と体制が無いとできません。返信を放置すれば、送った意味は消えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内製で始める前に決める六つ</strong><span>送り始める前に、次の六つを決めます。</span></li>
+    <li><strong>最初の一か月の進め方</strong><span>六つが決まったら、一か月で立ち上げます。</span></li>
+    <li><strong>内製で詰まりやすい点</strong><span>内製の運用で、詰まりやすい点があります。</span></li>
+  </ul>
+</figure>
+
 ## 最初の一か月の進め方
 
 六つが決まったら、一か月で立ち上げます。

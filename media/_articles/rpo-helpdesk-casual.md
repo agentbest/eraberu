@@ -31,6 +31,15 @@ serviceProfile: "process"
 
 型が分かれば、限られた面談の時間を、候補者の関心に合う話に使えます。型がはっきりしない場合は、三つの話を短く順に話し、候補者が関心を示した話を広げます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者が面談に来た理由を、最初に聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受け付けの先の仕事に進みたい</strong><span>運用や構築に進める道があるか ／ 段階の広がりと、過去に進んだ人の例</span></li>
+    <li><strong>派遣や常駐から社員になりたい</strong><span>社員として働くと何が変わるか ／ 評価の仕組み、長く働く中で任される仕事</span></li>
+    <li><strong>ほかの職種から移りたい</strong><span>未経験でもやっていけるか ／ 研修の流れ、手順書の有無、相談できる人</span></li>
+  </ul>
+</figure>
+
 ## 一日の仕事の流れを具体に伝える
 
 ヘルプデスクの候補者が共通して知りたいのは、入社した後の一日の仕事の流れです。求人票には業務の名前が並んでいても、実際にどんな問い合わせがどのくらい来て、どんな時間の使い方をしているのかは分かりません。

@@ -55,6 +55,15 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜東部・中部・西部で、倍率が0.30ポイント開く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>東部</strong><span>1.03倍 ／ 上回ったとの記載なし ／ ほぼ均衡</span></li>
+    <li><strong>中部</strong><span>1.21倍 ／ 上回った ／ 求人が求職者を2割上回る。競合が強い</span></li>
+    <li><strong>西部</strong><span>0.91倍 ／ 上回ったとの記載なし ／ 求職者のほうが多い。応募は集まり得る</span></li>
+  </ul>
+</figure>
+
 ## 職業の高低を重ねると、自社の位置が四通りに分かれる
 
 地図の二つ目の軸は職業です。資料には職業別の有効求人倍率についても記載があり、令和8年7月分では倍率が高い職業として保安の職業、建設・採掘、介護関連の職業が、倍率が低い職業として事務、運搬・清掃・包装等が挙げられています。介護の職業については特別集計のため、他の項目と重複する部分があるとされています。

@@ -22,6 +22,16 @@ related: ["fukugyo-tekisei-kensa-fk-fukugyo", "fukugyo-tekisei-kensa-fk-shigoto"
 
 棚卸しのときに、本業の会社の情報をどこまで使えるかも確かめます。社内の手引きや帳票の読み方の資料は、本業の会社のものです。持ち出したり、そのまま見本に使ったりはしません。副業の決まりについては[副業が禁止されている場合](/media/fukugyo-fukugyo-kinshi/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見本を作る：架空の会社で手引きを一枚書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検査で補うものと、補わないもの</strong><span>検査を万能の道具として扱わない人だと分かる</span></li>
+    <li><strong>面接の前に読む欄と、そこから作る質問の例</strong><span>面接官が使える形にできる人だと分かる</span></li>
+    <li><strong>結果を合否に関わらせる範囲</strong><span>点数で足切りしない線を持っていると分かる</span></li>
+    <li><strong>受検者への説明の文面の例</strong><span>候補者の立場まで考えていると分かる</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：架空の会社で手引きを一枚書く
 
 経験を言葉にしたら、見本を一つ作ります。架空の会社を設定し、その会社の選考の課題から、検査で補うもの、受検の段階、面接の前に帳票のどこを読むか、面接で何を確かめるか、合否にどう関わらせるか、を一枚にまとめます。実在の検査の帳票は使わず、項目の名前も一般的な言葉に置き換えます。

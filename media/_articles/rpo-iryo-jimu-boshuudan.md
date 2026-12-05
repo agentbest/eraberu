@@ -27,6 +27,16 @@ related: ["rpo-iryo-jimu-kyujin", "rpo-iryo-jimu-agent", "rpo-iryo-jimu-casual",
 
 過去の応募を振り返り、どの層の応募が来ていて、どの層が来ていないかを確かめます。数か月分を並べると、足りない層が見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜まず「誰の応募が足りないか」を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募全体が少ない</strong><span>求人が見られていない、仕事の中身が見えない ／ 求人の中身と経路</span></li>
+    <li><strong>経験者が少ない</strong><span>経験が生きる仕事か分からない、条件が他と比べて弱い ／ 仕事の範囲の書き方と経路</span></li>
+    <li><strong>夕方・土曜に働ける人が少ない</strong><span>時間帯の働き方の幅が狭い、パート向けの経路に出していない ／ 時間帯の書き方と経路</span></li>
+    <li><strong>応募はあるが面接に来ない</strong><span>連絡が遅い、面接の日程が合わない ／ 応募後の流れ</span></li>
+  </ul>
+</figure>
+
 ## 一：仕事の範囲と配属先を求人に書く
 
 医療事務の仕事は、職場によって範囲が大きく違います。外来の受付と会計だけなのか、レセプトの点検や作成まで担うのか、病棟の事務なのか、医師の事務作業の補助なのか。「医療事務全般」とだけ書かれた求人では、経験者は自分の経験が生きるかを判断できず、未経験者は何を覚えればよいのか分からず不安になります。

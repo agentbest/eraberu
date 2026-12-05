@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 この二つは、入職してから慌てて手当てするより、採用を進めている段階で準備したほうが手間がかかりません。選考の間に施設のきまりを書き出しておけば、内定から入職までの間に資料を整えられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に任せる業務の順番を決めておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入職直後</strong><span>献立と発注の確認、厨房の流れの把握 ／ 献立の回し方、発注の手順、調理員との段取り</span></li>
+    <li><strong>慣れてきた頃</strong><span>食形態や禁止食の管理、記録の作成 ／ 基準の分け方、記録の様式、確認の手順</span></li>
+    <li><strong>一人で回す段階</strong><span>栄養ケアの計画、他職種との会議、献立の改定 ／ 会議での役割、判断の範囲、上長に相談する場面</span></li>
+  </ul>
+</figure>
+
 ## 最初に任せる業務の順番を決めておく
 
 入職直後から全部を任せるのではなく、任せる順番を決めておきます。順番を決めるときは、間違えたときの影響が大きいものほど後にし、まずは施設のきまりを覚えながら進められる業務から始めます。

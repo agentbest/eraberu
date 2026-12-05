@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「品質管理経験者」で工程と業界を決めないときです。一覧が混ざり、文面も混ざります。決め方は[品質管理の採用要件の作り方](/media/rpo-hinshitsu-kanri-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「製品と顧客と業界」「任せる工程」「権限」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品と顧客と業界</strong><span>顧客の要求の水準（規制の有無、監査の頻度、書類の水準）が近い業界の人</span></li>
+    <li><strong>任せる工程</strong><span>検査が主なら検査の経験者。顧客対応と監査が主なら窓口の経験者。体制を作るなら作った人</span></li>
+    <li><strong>権限</strong><span>止められる権限を持たせるなら、止める判断をした経験がある人。無い会社なら、判断の経験は歓迎に</span></li>
+  </ul>
+</figure>
+
 ## 認証や年数ではなく経験で組む
 
 条件に入れるのは、認証の知識や年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（品質管理、品質保証、QA、QC、検査、顧客品質）を入れるか、入れずにプロフィールの言葉で読みます。

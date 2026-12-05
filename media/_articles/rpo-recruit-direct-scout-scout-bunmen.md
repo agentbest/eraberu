@@ -46,6 +46,15 @@ serviceConfirm_caster: "媒体の受託可否、原稿と文面の照合・更�
 
 三つ目を先に整えておくのが要点です。文面で興味を持った相手は求人の内容を見ます。そこで役割の書き方がずれていれば、そこで止まります。求人情報については、作成された求人票を企業が確認する際に非公開に設定することもできるとされています。非公開にする場合は、文面に書く情報の量を増やしておく必要があります。入口の作り方は[検索条件の組み方](/media/scout-recruit-direct-scout-kensaku-jouken/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜企業側の作業は三つに分かれている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者の特定</strong><span>条件の設定とレコメンドから相手を決める ／ 誰に向けて書くかが決まる</span></li>
+    <li><strong>文面の作成</strong><span>読んだ内容と仕事の中身を書く ／ ここが本体</span></li>
+    <li><strong>求人情報の共有</strong><span>求人票の内容を揃える ／ 文面を読んだあとに見られる</span></li>
+  </ul>
+</figure>
+
 ## 次の一歩は「面談または採用面接」に収まる形で書く
 
 よくある質問には、スカウト送信後の面談について「はい、面談もしくは採用面接を実施していただく必要があります」と書かれています。つまり返信をもらった先に用意するのは、面談か採用面接のどちらかです。曖昧な情報交換だけで終わらせる前提の文面にはできません。

@@ -26,6 +26,15 @@ related: ["scout-doboku-sekou-henshin-go", "scout-doboku-sekou-kensaku", "scout-
 
 三つすべてを件名に詰め込むと長くなり、何を伝えたいのかがぼやけます。どれを入れるかは、送る相手が何を一番気にしているかで選びます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名に入れる事実の選び方</strong><span>土木施工管理向けの件名では、工種、働き方、立場の三つのうち、自社が他社と比べて伝えたい事実を一つか二つ選びます。</span></li>
+    <li><strong>本文の組み立てと、経験者向けの例</strong><span>本文は、経験への一言、自社の工事と働き方、話を聞く場の案内、の順で組みます。</span></li>
+    <li><strong>転向者向けの本文例</strong><span>建築の施工管理や、土木の現場の作業員など、別の経歴から土木施工管理に移りたい人に送る場合は、本文の中盤を書き換えます。</span></li>
+  </ul>
+</figure>
+
 ## 本文の組み立てと、経験者向けの例
 
 本文は、経験への一言、自社の工事と働き方、話を聞く場の案内、の順で組みます。次は、道路工事を主にする会社が、同じ工種の経験者に送る場合の例です。

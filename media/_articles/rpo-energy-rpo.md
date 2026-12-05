@@ -56,6 +56,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼前に、仕事と採用状況を整理する</strong><span>最初からすべての要件や資料が完成している必要はありません。</span></li>
+    <li><strong>資格・保安の確認と、要件の文書化を分ける</strong><span>資格や保安体制、配置に関する条件は、今回の設備と業務を基に担当者、所管窓口や専門家に確認します。</span></li>
+    <li><strong>工程ごとに、作業と確認・承認を割り振る</strong><span>どのサービスもすべて実行できるという意味ではありません。</span></li>
+  </ul>
+</figure>
+
 ## 資格・保安の確認と、要件の文書化を分ける
 
 資格や保安体制、配置に関する条件は、今回の設備と業務を基に担当者、所管窓口や専門家に確認します。エネルギー分野の技術職すべてに同じ資格が必要とはせず、応募時、入社時、担当開始前の条件を分けて整理します。

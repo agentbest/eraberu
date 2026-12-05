@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「飲食経験者」で役割と時間帯を決めないときと、「全店で募集」「シフト自由」で勤務地と枠を決めないときです。決め方は[飲食店スタッフの採用要件の作り方](/media/rpo-inshoku-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「店舗と役割と時間帯」「勤務地」「枠」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店舗と役割と時間帯</strong><span>ホールとキッチンは別の仕事。足りない時間帯に出られない人は動かない</span></li>
+    <li><strong>勤務地</strong><span>通える範囲の人。深夜なら帰りの手段（終電、車、自転車）で範囲が変わる</span></li>
+    <li><strong>枠</strong><span>週末の枠、深夜の枠、週何日の枠、経験者の枠と未経験の枠で、対象の層が違う。枠ごとに条件を分ける</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組む（枠ごとに分ける）
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。枠ごとに条件を分けます。経験者の枠と未経験の枠、週末の枠と平日の枠、深夜の枠と日中の枠。

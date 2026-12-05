@@ -41,6 +41,15 @@ serviceConfirm_caster: "要件整理だけの依頼可否、打ち合わせの�
 
 線が引けないのは、能力の問題ではなく、基準が無いことの問題です。基準を一つ置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>線が引けない構造</strong><span>必須と歓迎の線が引けないのは、次の構造で起きます。</span></li>
+    <li><strong>線を引く一つの問い</strong><span>「それが無いと、入社後三か月で詰まるか」。</span></li>
+    <li><strong>必須にしてはいけないもの</strong><span>必須に置くと、通るべき人を落とすものがあります。</span></li>
+  </ul>
+</figure>
+
 ## 線を引く一つの問い
 
 「それが無いと、入社後三か月で詰まるか」。この問いで、線を引きます。

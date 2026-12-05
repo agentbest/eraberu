@@ -42,6 +42,15 @@ serviceConfirm_leggenda: "採用要件・選考と入社後の分担、受け入
 
 構造の大半は、「営業だから仕方ない」と思うことで、直されずに残っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業が辞める構造</strong><span>営業がすぐ辞めるのは、次の構造で起きます。</span></li>
+    <li><strong>辞める時期と理由の分け方</strong><span>辞める時期によって、原因と直す先が違います。</span></li>
+    <li><strong>求人票と選考で直すこと</strong><span>入社から三か月以内に辞める場合、求人票と選考で直します。</span></li>
+  </ul>
+</figure>
+
 ## 辞める時期と理由の分け方
 
 辞める時期によって、原因と直す先が違います。

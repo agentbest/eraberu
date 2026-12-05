@@ -20,6 +20,15 @@ related: ["rpo-kouhou-pr-boshuudan", "rpo-kouhou-pr-casual", "rpo-kouhou-pr-kyuj
 
 経歴書の側も同じです。「広報」と書かれた経歴の中身は、報道対応が中心の人、社内広報が中心の人、公式アカウントの運営が中心の人とさまざまです。会社が求める範囲と、候補者の経歴の範囲を照らし合わせる軸が無いと、紹介会社は「広報の経験がある人」という広い条件で推薦することになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>推薦がずれやすい理由</strong><span>広報という言葉は、会社によって指す範囲が違います。</span></li>
+    <li><strong>紹介会社に渡す一枚の説明</strong><span>求人票とは別に、紹介会社の担当者が候補者を探し、勧めるときに使える説明を一枚用意します。</span></li>
+    <li><strong>推薦文に書き添えてほしいこと</strong><span>推薦のときに、紹介会社の担当者から推薦文に書き添えてほしいことを、先に伝えておきます。</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に渡す一枚の説明
 
 求人票とは別に、紹介会社の担当者が候補者を探し、勧めるときに使える説明を一枚用意します。次の表は、その一枚に入れる項目と、書き方の例です。

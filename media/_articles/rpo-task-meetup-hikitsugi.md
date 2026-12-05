@@ -22,6 +22,16 @@ related: ["rpo-task-meetup-daikou", "rpo-task-meetup-shippai", "rpo-task-meetup-
 
 時期を選べない場合は、進行中の開催だけは前の担当が終わった後の連絡まで担い、次の開催から新しい担当が担う、という分け方を検討します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜開催の記録：次の企画の手がかりを渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>告知の経路ごとの申込と、対象に合う人の割合</strong><span>次の告知でどの経路に力を入れるかを決める</span></li>
+    <li><strong>会話が弾んだ話題と、出た質問</strong><span>次の登壇の内容と、社員への事前の案内を作る</span></li>
+    <li><strong>登壇や会話に協力した社員と、その感想</strong><span>次に協力を頼む社員を選び、負担を調整する</span></li>
+    <li><strong>終わった後の連絡への反応とその後の応募</strong><span>連絡の内容と時期を見直す</span></li>
+  </ul>
+</figure>
+
 ## 開催の記録：次の企画の手がかりを渡す
 
 一つ目の資料は、過去の開催の記録です。開催ごとに、目的と対象、告知の文面と経路、申込と参加の状況、当日の進行表と登壇した社員、参加者の反応、終わった後の連絡への反応、その後の応募の状況を書きます。

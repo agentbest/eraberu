@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 反対に、清掃の経験があり、勤務の条件もはっきりしている人には、面談を挟まず面接に進むほうが早く決まります。全員に面談を設けるのではなく、迷いのある人に向けて用意するものと考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談の形は三つ：電話・営業所・現場の見学</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>電話</strong><span>まず話だけ聞きたい人、外出の時間が取りにくい人 ／ 長くしすぎない、顔が見えない分、仕事の中身を具体的に話す</span></li>
+    <li><strong>営業所</strong><span>会社の様子を知りたい人、制服や道具を見たい人 ／ 面接の部屋と同じ場所を使うと、選考のように感じさせる</span></li>
+    <li><strong>現場の見学</strong><span>体力や作業の量が気になる人、未経験の人 ／ 取引先の了承を得る、施設の利用者の迷惑にならない時間帯を選ぶ</span></li>
+  </ul>
+</figure>
+
 ## 面談の形は三つ：電話・営業所・現場の見学
 
 清掃のカジュアル面談には、電話で話す、営業所で話す、現場を見学しながら話す、の三つの形があります。どれを選ぶかは、候補者の迷いの中身で決めます。

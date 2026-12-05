@@ -22,6 +22,15 @@ related: ["scout-kouhou-pr-henshin-go", "scout-kouhou-pr-kensaku", "scout-backen
 
 この二つが決まらないと、件名は職種名だけになり、本文は会社の紹介と「魅力を広めてください」のような言葉で埋まります。広報の経験者は、その文面から、広報の仕事を理解していない会社だと受け止めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>取り組みの一点＋自社の重心</strong><span>新事業の立ち上げ期の発信を担われた経歴に｜当社の報道対応の仕組みづくりを ／ 経歴を読んだことと、任せる仕事が分かる</span></li>
+    <li><strong>広報の範囲＋経営者との距離</strong><span>社内広報のご経験へ｜経営者と週に一度方針を話す場があります ／ 広報が機能する環境だと分かる</span></li>
+    <li><strong>隣の経歴＋声をかけた理由</strong><span>報道機関でのご経験に｜会社の発信を報道の目で整えていただきたく ／ 肩書きが違っても自分宛てだと分かる</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 広報の経験者が件名で見るのは、「自分の取り組みを見たか」と「何を任される仕事か」の二つです。表示される文字数が限られる媒体が多いため、前半に相手の取り組みの一点を、後半に自社の重心を置きます。

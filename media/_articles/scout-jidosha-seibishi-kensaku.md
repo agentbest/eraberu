@@ -49,6 +49,15 @@ related: ["scout-jidosha-seibishi-bunmen", "scout-jidosha-seibishi-henshin-go", 
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜検索結果を三つの箱に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>すぐ送る</strong><span>職場の種類、資格、通える範囲がそろっている ／ 経験に触れた冒頭と、今の職場との違いを書いて送る</span></li>
+    <li><strong>一言足して送る</strong><span>三つの軸のうち一つが外れている ／ 外れている点に触れ、それを埋める事実を一言足して送る</span></li>
+    <li><strong>今回は送らない</strong><span>二つ以上が外れている、希望が自社と大きく離れている ／ 送らずに記録し、条件を広げたときに見直す</span></li>
+  </ul>
+</figure>
+
 ## 検索結果を三つの箱に分ける
 
 三つの軸で検索したら、出てきた人をすぐに送らず、三つの箱に分けます。表は、箱ごとの基準と、送るときの扱いを並べたものです。

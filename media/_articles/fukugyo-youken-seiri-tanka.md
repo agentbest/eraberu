@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作業の時間から単価を組み立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>聞き取り</strong><span>現場の責任者、経営者、一緒に働く社員から話を聞く ／ 聞き取りの相手の数で変わる</span></li>
+    <li><strong>整理</strong><span>聞いた内容を、仕事・必須の経験・歓迎の経験・人物像に分ける ／ 職種の新しさで変わる</span></li>
+    <li><strong>文書化</strong><span>求人や面接の評価に使える言葉でまとめる ／ 成果物の範囲で変わる</span></li>
+    <li><strong>関係者の合意</strong><span>まとめた要件を関係者に確認してもらい、意見を調整する ／ 意見の違いの大きさで変わる</span></li>
+  </ul>
+</figure>
+
 ## 意見が割れたときの時間を見込む
 
 採用要件の整理で、時間が読みにくいのが**関係者の合意**です。現場の責任者は即戦力の経験者を求め、経営者は将来の幹部候補を求める、といったように、関係者の間で求める人物像が違うことはよくあります。この違いを調整するために、追加の打ち合わせが必要になることがあります。

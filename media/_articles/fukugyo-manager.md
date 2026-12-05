@@ -116,6 +116,16 @@ related: ["fukugyo-chokusetsu", "fukugyo-keiken-asai", "fukugyo-nani-kara", "fuk
 
 考え方の要点は、「渡して終わる形」です。マネージャー経験の価値は、「自分がいなくても回る形を作る」ことにあります。自分が回し続ける形だと、案件が自分に依存し、時間が固定できず、マネージャー経験の価値も出ません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の一件の選び方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事が一人か少数で、スカウトや採用の仕組みが無い会社の立ち上げ</strong><span>仕組みを作って渡す、が最も効く</span></li>
+    <li><strong>担当者はいるが回っていない会社の、詰まりの特定と体制の案</strong><span>人を回した経験が効く。成果物が一枚で済む</span></li>
+    <li><strong>役割の要件が曖昧で、現場と人事がずれている会社の、要件書の作成</strong><span>つないだ経験が効く。期間が短い</span></li>
+    <li><strong>代行を使っているが成果が出ない会社の、社内と代行の分担の設計</strong><span>体制の設計。社内のスカウト体制の作り方の考え方</span></li>
+  </ul>
+</figure>
+
 ## 最初の一件の選び方
 
 マネージャー経験で、最初の一件に向く案件です。

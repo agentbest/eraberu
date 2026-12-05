@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「対象はどの案件か」「誰が判断するか」「どこまで行えば完了か」を確認します。資料は「依頼主ごとの連絡経路と案件ID」からそろえ、口頭の回答には確認日を添えます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼時にそろえる項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認資料</strong><span>依頼主ごとの連絡経路と案件ID</span></li>
+    <li><strong>初回の作業</strong><span>作業環境と確認用のチェック項目を依頼先ごとに分ける</span></li>
+    <li><strong>着手の確認</strong><span>通知を開いた時点で対象の依頼主を識別できる</span></li>
+  </ol>
+</figure>
+
 ## 確認票の書き方
 
 対象ID／依頼日／担当／参照資料／未決事項の5欄を用意します。初回は一件を選び、「作業環境と確認用のチェック項目を依頼先ごとに分ける」までを合意します。判断者が未定なら担当者欄で代用せず、未決事項に入れます。

@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 もう一つの足りないものは、会社の知られ方です。本国では有名な会社でも、日本では名前を知らない候補者が多いことがあります。求人を出して応募を待つだけでは人が集まりにくく、こちらから会社を説明しに行く必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に出す業務：日本語での候補者対応</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募への返信と日程調整</strong><span>日本語で早く返せる ／ 面接官の空き時間、時差の考慮</span></li>
+    <li><strong>選考状況の連絡</strong><span>候補者の不安を減らせる ／ 合否を決める人と、決めるまでの目安</span></li>
+    <li><strong>候補者からの質問への答え</strong><span>会社の説明をそろえられる ／ 日本語の会社の紹介、話してよい範囲</span></li>
+    <li><strong>母集団づくり</strong><span>日本で会社を知ってもらえる ／ 求める人の定義、職務の内容の日本語版</span></li>
+  </ul>
+</figure>
+
 ## 最初に出す業務：日本語での候補者対応
 
 最初に外に出すのは、日本語での候補者対応です。応募への返信、面接の日程調整、選考状況の連絡、候補者からの質問への答えは、日本語で、日本の候補者の感覚に合わせて行う必要があります。代表者が一人で対応すると、事業の仕事と重なって返信が遅れがちです。

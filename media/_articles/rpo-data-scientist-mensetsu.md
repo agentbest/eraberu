@@ -22,6 +22,15 @@ related: ["rpo-data-scientist-agent", "rpo-data-scientist-boshuudan", "rpo-data-
 
 この三つは、一つの分析の経験を深く聞くことで確かめられます。広く浅く聞くより、一つを深く聞くほうが、候補者の考え方が見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手法の名前より先に見たい三つの力</strong><span>データサイエンティストの面接で、手法や道具の知識を順番に聞いていくと、候補者の知識の広さは分かりますが、自社で成果を出せるかどうかは見えにくいままです。</span></li>
+    <li><strong>過去の分析を一つ深掘りする質問</strong><span>面接では、候補者に「これまでの分析の中で、もっとも意思決定に影響したと思うものを一つ選んでください」と聞き、次の順に深掘りします。</span></li>
+    <li><strong>技術課題を出すかどうかの判断</strong><span>データサイエンティストの選考では、データを渡して分析してもらう技術課題を出す企業もあります。</span></li>
+  </ul>
+</figure>
+
 ## 過去の分析を一つ深掘りする質問
 
 面接では、候補者に「これまでの分析の中で、もっとも意思決定に影響したと思うものを一つ選んでください」と聞き、次の順に深掘りします。

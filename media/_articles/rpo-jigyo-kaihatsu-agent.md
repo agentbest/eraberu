@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 推薦のずれを減らすには、言葉ではなく、仕事の中身で伝える必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の初回に渡す情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の段階</strong><span>既存顧客への聞き取りを終え、小さく試す段階 ／ 構想・検証・拡大のどの経験が合うか</span></li>
+    <li><strong>任せる役割の種類</strong><span>提携先の候補を探し、条件をまとめ、提携後の運用を立ち上げる ／ 候補者の経験の種類との一致</span></li>
+    <li><strong>推薦の具体例</strong><span>推薦してほしい経歴と、推薦しないでほしい経歴 ／ 境目にいる候補者の扱い</span></li>
+  </ul>
+</figure>
+
 ## 依頼の初回に渡す情報
 
 依頼の初回には、紹介会社の担当者が「この会社の事業開発はこういう仕事だ」と候補者に説明できる材料を渡します。中心になるのは三つの情報です。

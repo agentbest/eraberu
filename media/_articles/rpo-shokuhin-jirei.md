@@ -20,6 +20,16 @@ related: ["rpo-shokuhin-boshuudan", "rpo-shokuhin-kadai", "rpo-shokuhin-kyujin",
 
 この想定例では、人事の担当者は総務と兼務しており、製造職は繁忙期の前に毎回まとめて募集し、品質管理は欠員が出たときだけ募集している、という状態を前提にします。外部には、原稿の作成、媒体の運用、応募者への連絡と日程の調整を任せる進め方を考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の前：機能しやすい会社が決めていること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の時期</strong><span>生産計画と教育の期間から、募集開始の時期を逆算する ／ 繁忙期の直前に依頼し、原稿や経路の準備が間に合わない</span></li>
+    <li><strong>働き方の実態</strong><span>交代の有無、温度環境、衛生のルールを書き出す ／ 外部が実態を知らずに原稿を書き、入社後に食い違う</span></li>
+    <li><strong>判断の担当</strong><span>原稿の承認、品質の経験の評価、合否を決める人 ／ 外部からの確認が社内で止まり、連絡が遅れる</span></li>
+    <li><strong>見学の分担</strong><span>日程は外部、当日の案内と衛生の説明は社内 ／ 見学の段取りが決まらず、見学を省いてしまう</span></li>
+  </ul>
+</figure>
+
 ## 依頼の前：機能しやすい会社が決めていること
 
 依頼の前に決めておくかどうかで、外部の作業の質が大きく変わる項目を表に並べます。表の右の列は、決めていない場合に依頼の途中で起きやすいことです。

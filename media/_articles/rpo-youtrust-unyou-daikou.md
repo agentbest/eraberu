@@ -36,6 +36,15 @@ YOUTRUSTで運用代行を考えるとき、ほかの媒体と違う順番が取
 
 この構造だと、先にやることが決まります。社員にアカウント登録を依頼し、直接の友達の範囲を作る。その範囲に自社の求める職種が何人いるかを数える。無料のうちに送ってみて、返信の実数を記録する。ここまでは費用がかかりません。**代行を入れる判断は、この記録を見てからで足ります。** 範囲の数え方は[検索条件の組み方](/media/scout-youtrust-kensaku-jouken/)に分岐として整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>無料で試せる範囲がある</strong><span>無料は直接の友達、有料は友達の友達までとされています。</span></li>
+    <li><strong>無料から有料、代行へ進む順番</strong><span>進める順番を決めておくと、費用の無駄が出ません。</span></li>
+    <li><strong>機能ごとの担当を割り当てる</strong><span>公開されている機能と仕様から、担当を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 無料から有料、代行へ進む順番
 
 進める順番を決めておくと、費用の無駄が出ません。

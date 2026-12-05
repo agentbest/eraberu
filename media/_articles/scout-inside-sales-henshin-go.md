@@ -23,6 +23,15 @@ serviceProfile: "scout"
 
 返信の文面から型を読み取り、それに合う返事を返すと、候補者は自分の返信がきちんと読まれたと感じます。どの型にも同じ定型の返事を返すと、候補者の関心が下がりやすくなります。インサイドセールス向けのスカウト文面については[インサイドセールス向けスカウト文面](/media/scout-inside-sales-bunmen/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜型ごとの最初の返事</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>話を聞いてみたい</strong><span>お礼、面談で話す内容、面談に出る人 ／ 候補の日時を複数出す</span></li>
+    <li><strong>この点を詳しく知りたい</strong><span>お礼、疑問への短い回答、面談で詳しく話せること ／ 疑問に答えられる人が出られる日時を出す</span></li>
+    <li><strong>今は動けないが関心はある</strong><span>お礼、いつ頃なら話せそうかの確認 ／ 日程は出さず、時期を聞く</span></li>
+  </ul>
+</figure>
+
 ## 型ごとの最初の返事
 
 型ごとの最初の返事を、あらかじめ決めておきます。返事の型が決まっていれば、返信を受けた担当者が迷わず、早く返せます。

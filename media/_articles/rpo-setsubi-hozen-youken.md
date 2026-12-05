@@ -20,6 +20,16 @@ related: ["rpo-setsubi-hozen-boshuudan", "rpo-setsubi-hozen-rpo", "rpo-setsubi-h
 
 もう一つの理由は、設備が止まることへの不安です。設備が止まると生産が止まるため、「何があっても直せる人」を求めたくなります。その結果、あれもこれもと要件が増えます。高すぎる要件の直し方は[採用要件が高すぎるとき](/media/rpo-youken-takasugi/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜要件を四つに分けて考える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>設備</strong><span>同じ種類の設備の経験 ／ 特殊な設備で、教えられる人が社内にいない ／ 一般的な設備で、作り手の講習や社内で教えられる</span></li>
+    <li><strong>分野</strong><span>電気の保全、機械の保全 ／ 中心になる分野で、入社直後から一人で対応する ／ 中心ではない分野、ほかの人と組んで対応する</span></li>
+    <li><strong>資格</strong><span>電気や設備に関わる資格 ／ 法令や社内の決まりで、その仕事に資格が要る ／ 入社後に会社の支援で取れる</span></li>
+    <li><strong>働き方</strong><span>呼び出しや交替勤務への対応 ／ 呼び出しを受ける人が足りず、入社後すぐに当番に入る ／ 当番に入るまでに期間を置ける</span></li>
+  </ul>
+</figure>
+
 ## 要件を四つに分けて考える
 
 設備保全の要件を、設備、分野、資格、働き方の四つに分けて、それぞれ必須に寄る場合と歓迎に寄る場合を並べます。表にしたのは、同じ要件でも工場の事情によって必須にも歓迎にもなるためです。

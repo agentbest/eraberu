@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三つのどれが多いかを、直近の文面を数通読んで確認してください。一と二は材料を渡せば直ります。三は、担当者に渡している情報が誤っているか、担当者が会社を知らないまま書いているかで、直し方が違います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「らしくない」の正体を三つに分ける</strong><span>違和感の中身を分けないと、直す場所が分かりません。</span></li>
+    <li><strong>一が多いとき：言葉の材料を渡す</strong><span>言葉が違うなら、社内で使われている言葉の材料を渡します。</span></li>
+    <li><strong>二が多いとき：構造を指定する</strong><span>構造が違うなら、話題の順番と強調点を指定します。</span></li>
+  </ul>
+</figure>
+
 ## 一が多いとき：言葉の材料を渡す
 
 言葉が違うなら、社内で使われている言葉の材料を渡します。

@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 モバイルの開発者は、アプリの使い心地や動きの滑らかさといった、手で触れたときの感覚を大切にする人が多い傾向があります。その感覚を大切にできる環境かどうかを、スカウトの段階で知りたいと考えています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜届きやすい訴求</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>利用者との距離</strong><span>利用者の声や使われ方を見ながら改善している ／ 利用者の声が届く仕組み、直近の改善の例</span></li>
+    <li><strong>開発とリリースの進め方</strong><span>リリースの頻度の考え方、テストや審査への備え ／ リリースまでの流れ、自動化している部分</span></li>
+    <li><strong>技術の選び方</strong><span>新しいOSの機能や技術をどう取り入れているか ／ 直近で取り入れた技術と、その判断の理由</span></li>
+    <li><strong>使い心地へのこだわり</strong><span>動きや操作の感覚をチームで大切にしている ／ デザイナーとの協業の進め方、品質の確かめ方</span></li>
+  </ul>
+</figure>
+
 ## 届きやすい訴求
 
 モバイルの候補者に届きやすい訴求を、根拠として用意するものと一緒に整理します。

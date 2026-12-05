@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「誰にとっての魅力か」が無いことです。候補者を置けば、言葉になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>魅力が言葉にならない構造</strong><span>自社の魅力が言葉にならないのは、次の構造で起きます。</span></li>
+    <li><strong>「自社の魅力」と「候補者にとっての魅力」の違い</strong><span>違いの要点は、「主語を候補者にする」ことです。</span></li>
+    <li><strong>候補者が得るものの六つの型</strong><span>候補者が役割で得るものは、六つの型に分かれます。</span></li>
+  </ul>
+</figure>
+
 ## 「自社の魅力」と「候補者にとっての魅力」の違い
 
 二つは、違うものです。

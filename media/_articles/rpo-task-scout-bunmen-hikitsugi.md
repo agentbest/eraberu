@@ -20,6 +20,15 @@ related: ["rpo-task-scout-bunmen-daikou", "rpo-task-scout-bunmen-shippai", "rpo-
 
 また、テンプレートが複数ある場合、どの候補者にどれを使うかの使い分けも、前任者の頭の中にあることが多いものです。経験の長い人と短い人、同業界の人と異業界の人、転職に積極的な人とそうでない人で、テンプレートを使い分けていたとしても、その基準は文書になっていないことがほとんどです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の層とテンプレートの対応表</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同じ職種で経験の長い人</strong><span>即戦力向け ／ 任せる範囲の広さと裁量の具体例 ／ 担当した案件の規模や役割</span></li>
+    <li><strong>同じ職種で経験の短い人</strong><span>育成前提向け ／ 最初に任せる仕事と教える体制 ／ 経験の中で伸ばせそうな部分</span></li>
+    <li><strong>隣の職種から移りたい人</strong><span>職種転換向け ／ これまでの経験が活きる場面 ／ 共通する業務や考え方</span></li>
+  </ul>
+</figure>
+
 ## 候補者の層とテンプレートの対応表
 
 最初に作りたいのが、候補者の層とテンプレートの対応表です。どんな層の候補者に、どのテンプレートを使い、そのテンプレートで何を一番伝えたいのかを並べます。この表があれば、新しい担当者はテンプレートを選ぶところで迷いません。

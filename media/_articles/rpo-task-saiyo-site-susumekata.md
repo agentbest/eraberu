@@ -40,6 +40,16 @@ serviceConfirm_helpyou: "対象CMSへの対応、原稿・入力・公開の分�
 
 手順の要点は、三から五が「いまあるものを正しく動かす」で、六が「足す」であることです。多くの会社は六から始めて、三から五をやっていません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：載せる情報と載せない情報を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>募集中の求人（内容・条件・応募方法）</strong><span>終わった募集</span></li>
+    <li><strong>選考の流れと、何を見るか</strong><span>面接の質問の中身</span></li>
+    <li><strong>社員の話（場面で）</strong><span>社員の個人的な事情、顧客名</span></li>
+    <li><strong>働く環境（制度、場所、道具）</strong><span>社内の細かい数字</span></li>
+  </ul>
+</figure>
+
 ## 手順一：載せる情報と載せない情報を決める
 
 採用サイトに載せることと、載せない情報を決めます。載せることは、事業の中身、募集中の求人、選考の流れ、社員の話、働く環境、よくある質問。載せない情報は、顧客名、未公開の事業、社内の数字、社員の個人的な事情。載せない一覧を先に作ると、更新のたびの承認が速くなります。

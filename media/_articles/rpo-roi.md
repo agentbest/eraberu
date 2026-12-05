@@ -39,6 +39,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 **このうち一番が、いちばん素直に測れる効果**です。二番と三番は自社側の要素も絡むので、切り分けが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの軸で見る</strong><span>代行を入れたことの効果は、次の三つに現れます。</span></li>
+    <li><strong>社内の時間を測る</strong><span>効果測定の起点は、代行を入れる前の時間を記録しておくことです。</span></li>
+    <li><strong>期間と質の変化を見る</strong><span>二番目と三番目の軸は、自社側の要素も絡むため、切り分けが要ります。</span></li>
+  </ul>
+</figure>
+
 ## 社内の時間を測る
 
 効果測定の起点は、代行を入れる前の時間を記録しておくことです。入れてから測ろうとすると、比較対象がありません。

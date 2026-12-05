@@ -39,6 +39,16 @@ related: ["fukugyo-saiyo-kpi-fk-fukugyo", "fukugyo-saiyo-kpi-fk-hajimekata", "fu
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜使われ方のつまずき：指標が人を責める道具になる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>記録</strong><span>定義がそろわず、初回の集計で数字が合わない ／ 記録の所在の確認と、定義をそろえる作業の見積もり</span></li>
+    <li><strong>目標値</strong><span>示した数字が約束として扱われる ／ 目標は依頼先の記録から依頼先が決めること</span></li>
+    <li><strong>使われ方</strong><span>指標が担当者の評価に直結する ／ 数字が悪いときに見直す工程と担当</span></li>
+    <li><strong>運用</strong><span>集計表を誰も更新しない ／ 集計の担当と頻度、引き継ぎの方法</span></li>
+  </ul>
+</figure>
+
 ## 使われ方のつまずき：指標が人を責める道具になる
 
 工程ごとの数字が見えるようになると、「面接の通過が低いのはこの面接官のせいだ」「応募が少ないのは採用担当の努力が足りない」という話になりがちです。指標が担当者の評価や処遇に直結すると、数字の付け方をゆがめる動きも出てきます。設計した側としては意図しない使われ方ですが、そう使われる余地を残したのも設計の一部です。

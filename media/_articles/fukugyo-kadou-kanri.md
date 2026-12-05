@@ -32,6 +32,15 @@ related: ["fukugyo-choka-kadou", "fukugyo-koushin", "fukugyo-mibarai", "fukugyo-
 
 記録は、面倒ですが、一日一行で足ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>記録しないと何が起きるか</strong><span>稼働時間を記録していないと、次のことが起きます。</span></li>
+    <li><strong>記録の形</strong><span> 「対象の抽出」「文面の作成」「送信」「返信対応」「日程調整」「レポート」「定例会」「その他」。</span></li>
+    <li><strong>依頼側への申告の型</strong><span>月に一度、稼働の記録を依頼側に見せます。</span></li>
+  </ul>
+</figure>
+
 ## 記録の形
 
 記録は、次の形で残します。

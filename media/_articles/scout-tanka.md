@@ -47,6 +47,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体費だけで割ると安く見える</strong><span>スカウトの採用単価を「媒体の利用料 ÷ 採用人数」で出している会社は多くあります。</span></li>
+    <li><strong>採用単価の出し方</strong><span>スカウト経由の採用単価は、次の式で出します。</span></li>
+    <li><strong>採用が出なかった期間も含める</strong><span>スカウトは、始めてすぐに採用が出るとは限りません。</span></li>
+  </ul>
+</figure>
+
 ## 採用単価の出し方
 
 スカウト経由の採用単価は、次の式で出します。

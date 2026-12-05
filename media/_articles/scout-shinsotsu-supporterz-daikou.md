@@ -54,6 +54,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜委託の前に、運営の代行で残る仕事を書き出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>イベントページ作成・ページ改修</strong><span>改修の頻度と依頼の方法 ／ 原則として書かない。素材の準備は社内</span></li>
+    <li><strong>スカウト送付</strong><span>文面の作成を含むか、送る頻度は誰が決めるか ／ 運営が送付のみなら、文面の作成を書く</span></li>
+    <li><strong>送付対象学生の提案</strong><span>リストか、条件の提案か ／ 条件の設計と、提案の検証を書くかを決める</span></li>
+    <li><strong>代行の費用</strong><span>プランに含まれるか、追加か ／ 外注費と合計して比べる</span></li>
+  </ul>
+</figure>
+
 ## 成果の条項は、送信数ではなく返信と面談で書く
 
 二つ目の条項は、何をもって外注の成果とするかです。スカウト・メディアのページは、一つ目の特徴として「通数無制限のスカウトで、年間を通じた継続的なアプローチが可能」を挙げ、スカウト送信の通数制限が無く年間を通じて利用できること、インターンシップの集客、会社説明会の案内、面談の案内など時期に応じて様々な用途に使えることを挙げています。よくある質問でも、スカウトに通数制限はないとしています。

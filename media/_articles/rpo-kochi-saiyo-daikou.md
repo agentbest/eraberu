@@ -55,6 +55,15 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「以前は集まった」が何年前の話かを確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>前月</strong><span>直近の動き ／ 季節の影響を受けるので、傾向とは言い切れない</span></li>
+    <li><strong>前年同月</strong><span>季節の影響を除いた動き ／ 一年分の変化しか分からない</span></li>
+    <li><strong>数年前の同月</strong><span>構造的な変化 ／ 資料の区分や集計の方法が変わっていないかを確かめる</span></li>
+  </ul>
+</figure>
+
 ## 過去号をたどって、四つの問いに答える
 
 過去号をたどるときは、何を確かめるかを先に決めておきます。漫然と数字を眺めても、前月比の話に戻ってしまうからです。確かめる問いは四つに絞れます。募集する職種の求人数は、数年前の同じ月と比べて増えているか減っているか。求職者の数はどう変わったか。倍率の水準は上がっているか下がっているか。そして、自社の提示条件がその変化に追いついているか、です。

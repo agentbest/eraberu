@@ -48,6 +48,16 @@ serviceProfile: "operations"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜後半：正確さと優先順位を、場面で聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>正確さ</strong><span>書類の誤りを防ぐために、どんな工夫をしていましたか ／ 照合の手順を自分で決めていたか、誤りの経験から何を変えたか</span></li>
+    <li><strong>誤りへの対応</strong><span>書類の誤りに気づいたとき、どう対応しましたか ／ 誰にどの順で連絡したか、再発を防ぐために何をしたか</span></li>
+    <li><strong>優先順位</strong><span>締切が重なったとき、どう順番を決めましたか ／ 船の出る日や取引先の事情など、判断の根拠を挙げられるか</span></li>
+    <li><strong>関係者との調整</strong><span>通関業者や営業との間で困ったことは ／ 相手の事情をどう聞き、どう落としどころを見つけたか</span></li>
+  </ul>
+</figure>
+
 ## 後半：正確さと優先順位を、場面で聞く
 
 面接の後半では、貿易事務で求められる正確さと、締切が重なったときの優先順位のつけ方を確かめます。どちらも「得意ですか」と聞いても判断の材料にはならないため、具体的な場面を話してもらいます。下の表は、確かめたい点ごとの質問の例と、答えの中で注目する点を並べたものです。

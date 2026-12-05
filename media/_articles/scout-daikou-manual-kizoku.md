@@ -50,6 +50,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **だから、契約では「本業務のために作成された成果物」の範囲を具体的に列挙してください**。スカウト文面、検索条件、連絡テンプレート、要件シート。**名前を挙げておけば、解釈の幅が減ります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>二種類が混ざる</strong><span>文面の構成の型（冒頭、本文、締めの組み立て）</span></li>
+    <li><strong>契約に書く項目</strong><span>帰属（本業務のために作成された成果物の権利がどちらに帰属するか）</span></li>
+    <li><strong>何を受け取るか</strong><span>条件の内容（画面の写しではなく、条件そのもの）</span></li>
+  </ul>
+</figure>
+
 ## 契約に書く項目
 
 - **帰属**（本業務のために作成された成果物の権利がどちらに帰属するか）

@@ -56,6 +56,15 @@ serviceProfile: "attraction"
 
 入口を作るときは、教える期間と担当者を先に決めます。クリーンルームでの作業の決まり、装置の安全な扱い方など、最初に覚えることを一覧にしておくと、求人票にも「入社後に何を覚えるか」を具体的に書けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工場の場所と勤務地の壁を越える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>転居が必要</strong><span>遠方の候補者が応募をためらう ／ 転居支援と住まいの手当を求人票に書く</span></li>
+    <li><strong>地域を知らない</strong><span>暮らしのイメージが無い ／ 地域に住む社員から暮らしを話してもらう</span></li>
+    <li><strong>家族の理解</strong><span>内定後に家族の反対で辞退 ／ 家族向けの説明材料を選考中に渡す</span></li>
+  </ul>
+</figure>
+
 ## 工場の場所と勤務地の壁を越える
 
 半導体の工場は、特定の地域に集まっていることが多く、勤務地が母集団の壁になることがあります。工場の近くに住む人だけでは足りず、遠方から転居してもらう必要がある場合、転居の支援や住まいの手当、家族の暮らしの情報を、選考の早い段階で伝えることが大切です。

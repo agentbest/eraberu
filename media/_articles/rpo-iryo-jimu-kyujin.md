@@ -45,6 +45,15 @@ serviceProfile: "attraction"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜未経験の人と経験者に向けた情報を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>未経験の人</strong><span>自分に務まるか、誰が教えてくれるか ／ 最初に担う業務、教える人、覚えるまでの進め方</span></li>
+    <li><strong>経験者</strong><span>経験を生かせるか、任される範囲 ／ レセプトの担い方、使っているシステム、診療科</span></li>
+    <li><strong>両方</strong><span>働き続けられるか ／ 勤務の組み方、忙しい時期、休みの取り方</span></li>
+  </ul>
+</figure>
+
 ## 未経験の人と経験者に向けた情報を分ける
 
 医療事務は、未経験から始める人と、経験を積んだ人の両方が応募してくる職種です。求人票の中で、それぞれに向けた情報を分けて書くと、どちらにも伝わりやすくなります。

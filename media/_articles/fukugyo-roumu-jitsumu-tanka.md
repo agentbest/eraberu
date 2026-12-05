@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜受けられる範囲と、受けない範囲</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>流れを整える</strong><span>入社から退職までの手続きの一覧、期日の管理の仕組み、社内の手引き ／ 自分の範囲として受ける</span></li>
+    <li><strong>依頼先の担当者を支える</strong><span>担当者が手続きを進めるときの抜けの確認、記録の整え方 ／ 自分の範囲として受ける</span></li>
+    <li><strong>書類の作成や提出の代行</strong><span>社会保険や労働保険の届出書類の作成・提出 ／ 依頼先の担当者か社会保険労務士が行う</span></li>
+    <li><strong>判断が必要な相談</strong><span>個別の社員の扱いの判断、法令の解釈 ／ 社会保険労務士などの専門家につなぐ</span></li>
+  </ul>
+</figure>
+
 ## 作業の時間から月額を組み立てる
 
 受ける範囲の作業は、次のように分けられます。

@@ -28,6 +28,15 @@ related: ["fukugyo-seika", "fukugyo-choka-kadou", "fukugyo-koushin", "fukugyo-mi
 
 どの形も、受ける側の収入の下限を作ります。依頼側から見れば、成果が出なくても払う費用が発生する形です。だから、依頼側が応じるには、理由が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最低保証の仕組み</strong><span>最低保証は、「成果や稼働に関係なく、月に最低この額は払う」という約束です。</span></li>
+    <li><strong>依頼側が応じやすい形</strong><span>依頼側が最低保証に応じやすいのは、受ける側が何かを約束する形です。</span></li>
+    <li><strong>依頼側が応じにくい形</strong><span> 「成果が出なくても払ってほしい」だけ。</span></li>
+  </ul>
+</figure>
+
 ## 依頼側が応じやすい形
 
 依頼側が最低保証に応じやすいのは、受ける側が何かを約束する形です。

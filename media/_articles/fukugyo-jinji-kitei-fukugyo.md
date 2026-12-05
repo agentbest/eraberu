@@ -28,6 +28,15 @@ related: ["fukugyo-jinji-kitei-hajimekata", "fukugyo-jinji-kitei-shigoto", "fuku
 
 人事制度の設計の考え方は[人事制度の設計の副業案件](/media/fukugyo-jinji-seido-fukugyo/)に、資格を持つ人の副業については[社会保険労務士が副業でできること](/media/fukugyo-sharoushi-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：条文を書く仕事と、条文の手前の仕事</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格に関わる範囲</strong><span>就業規則やその一部の規程の条文の作成、変更案の作成、届出の書類の作成と提出 ／ 受けない。社会保険労務士に任せる</span></li>
+    <li><strong>判断が分かれうる範囲</strong><span>規程の内容が法令に照らして適切かの判断、就業規則に含まれるかが曖昧な規程の作成 ／ 自分で判断せず、受ける前に専門家に確かめる</span></li>
+    <li><strong>条文の手前の範囲</strong><span>規程と運用のずれの棚卸し、論点の整理、意見の集約、説明の準備、依頼事項の整理 ／ 受けやすい。結論は会社と専門家に残す</span></li>
+  </ul>
+</figure>
+
 ## 人事規程の見直しが外部に切り出される理由
 
 人事規程の見直しが外部に頼まれやすいのは、社内の誰も規程の全体を把握していないことが多いからです。規程は過去の担当者が作り、その後、制度が変わるたびに一部だけ直され、全体のつながりが分からなくなっていきます。社会保険労務士に頼もうにも、何を直したいのかが社内で整理されていないため、依頼の仕方が分からない、という状態の会社は少なくありません。

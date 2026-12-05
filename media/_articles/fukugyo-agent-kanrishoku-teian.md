@@ -35,6 +35,16 @@ related: ["fukugyo-agent-kanrishoku-hajimekata", "fukugyo-agent-kanrishoku-fukug
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜管理職の視点を、採用側の言葉に訳す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決定数を伸ばすチームを率いてきました</strong><span>応募から内定承諾までの、どこで候補者が減っているかを見つけます ／ 選考の段階ごとの点検結果</span></li>
+    <li><strong>推薦の優先順位を決めてきました</strong><span>紹介会社が推薦しやすい依頼の仕方に整えます ／ 紹介会社向けの依頼書の型</span></li>
+    <li><strong>取引先の選考スピードを改善してきました</strong><span>面接の日程と合否の連絡の遅れを減らします ／ 選考の流れと連絡の期限の一枚</span></li>
+    <li><strong>CAの面談品質を管理してきました</strong><span>社内の面接官が候補者に伝えることをそろえます ／ 面接官向けの確認項目</span></li>
+  </ul>
+</figure>
+
 ## 管理職の視点を、採用側の言葉に訳す
 
 管理職として見てきたのは、チームの数字と、取引先ごとの推薦の集まり方の差です。それを提案に書くときは、紹介の側の言葉を採用側の言葉に訳します。

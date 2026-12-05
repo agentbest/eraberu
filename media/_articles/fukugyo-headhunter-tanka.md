@@ -36,6 +36,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼先が自分で探すための設計を値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者から求める人の像を引き出してきた</strong><span>幹部の要件定義（役割・権限・最初の一年で期待すること） ／ 経営陣の考えがそろっていない</span></li>
+    <li><strong>転職市場に出てこない人を探してきた</strong><span>依頼先が自分で探すための経路の設計（人のつながり、スカウトの対象の条件） ／ 対象の人が限られる</span></li>
+    <li><strong>候補者を口説いてきた</strong><span>経営者が候補者と会うときの伝え方と、面談の進め方の準備 ／ 経営者が慣れていない</span></li>
+    <li><strong>条件の交渉に付き合ってきた</strong><span>幹部の条件の考え方と、提示の幅の整理 ／ 社内の処遇との釣り合いが難しい</span></li>
+  </ul>
+</figure>
+
 ## 依頼先が自分で探すための設計を値付けする
 
 ヘッドハンターの経験は、依頼先が自分で幹部を探し、迎えるための作業に置き換えると、値付けしやすくなります。

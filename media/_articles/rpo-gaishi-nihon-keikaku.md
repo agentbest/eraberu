@@ -22,6 +22,16 @@ related: ["rpo-gaishi-nihon-scout", "rpo-gaishi-nihon-uchisei", "rpo-gaishi-niho
 
 二人目以降は、事業を始めるのに欠かせない役割から順に置きます。顧客に製品やサービスを届ける役割、顧客を支える役割、日本法人の管理を担う役割、の順に考えると、計画の骨組みが作りやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本社の人員枠を、日本で必要な機能に割り当て直す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の責任</strong><span>日本法人の責任者 ／ 誰に報告し、どこまで決められるか</span></li>
+    <li><strong>営業・技術</strong><span>日本で採る社員 ／ 本社の枠の人数と、立ち上がりまでの期間</span></li>
+    <li><strong>経理・労務・総務</strong><span>日本で採る社員、地域の拠点、外部の専門家 ／ 本社の枠に含まれているか</span></li>
+    <li><strong>採用</strong><span>責任者、本社の採用担当、外部の支援会社 ／ 日本の採用を誰が回すか</span></li>
+  </ul>
+</figure>
+
 ## 本社の人員枠を、日本で必要な機能に割り当て直す
 
 本社から示された人員の枠は、営業何人、技術何人のように職種で書かれていることが多くあります。日本法人を立ち上げるには、それに加えて、経理や労務、法務、総務のような管理の機能が必要です。本社がこれらを本社や地域の拠点で担う想定なのか、日本で人を置く想定なのかを確かめます。

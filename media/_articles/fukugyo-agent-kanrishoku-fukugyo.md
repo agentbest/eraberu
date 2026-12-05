@@ -58,6 +58,15 @@ related: ["fukugyo-agent-kanrishoku-hajimekata", "fukugyo-agent-kanrishoku-teian
 
 探すときは、副業の案件を扱う登録型のサービスや知人の紹介で、「紹介会社との連携の整備」「採用担当者の育成」「採用の数字の管理の仕組みづくり」と仕事の中身を書きます。プロフィールには、候補者の紹介は行わないことを明記しておくと、期待のずれを防げます。紹介会社との連携の仕事の中身は[紹介会社のコントロールの副業](/media/fukugyo-agent-control-fukugyo/)に、採用の数字の設計は[採用KPIの副業](/media/fukugyo-saiyo-kpi-fk-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜単価の決まり方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕組みの整備</strong><span>紹介会社への依頼の資料の型、選考の結果の返し方の決まり、数字の管理表 ／ 成果物一式</span></li>
+    <li><strong>育成</strong><span>採用担当者への研修、面談の進め方の練習 ／ 回数と準備の時間</span></li>
+    <li><strong>伴走</strong><span>紹介会社との打ち合わせへの同席、数字の振り返り ／ 期間と月の時間</span></li>
+  </ul>
+</figure>
+
 ## 単価の決まり方
 
 単価は、具体的な金額ではなく、何を単位に値付けするかで考えます。人材紹介会社の管理職の経験で受ける仕事は、仕組みの整備と、育成と、伴走に分かれます。

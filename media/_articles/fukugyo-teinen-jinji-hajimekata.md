@@ -22,6 +22,16 @@ related: ["fukugyo-teinen-jinji-teian", "fukugyo-teinen-jinji-fukugyo", "fukugyo
 
 三つ目は、お金の扱いです。副業の収入があると、年金や税、健康保険の扱いに関わる場合があります。どう影響するかは、受け取っている年金の種類、雇用の形、収入の受け取り方によって変わり、一概には言えません。年金は年金事務所、税は税務署や税理士など、それぞれの窓口で個別に確かめてください。この記事では断定を避けます。確定申告の考え方は[確定申告の進め方](/media/fukugyo-kakutei-shinkoku/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜長い経歴を「一つの成果物」に縮める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何十年分の採用面接</strong><span>面接で何を聞き、何を見るかを一枚にそろえる ／ 面接の質問と評価の観点の一覧</span></li>
+    <li><strong>新卒の受け入れと育成</strong><span>入社後の最初の時期に、誰が何をするかを決める ／ 受け入れの手順書の下書き</span></li>
+    <li><strong>管理職の相談相手</strong><span>若い管理職が部下との面談で使える型を渡す ／ 面談の進め方の手引き</span></li>
+    <li><strong>人事の仕組みの見直し</strong><span>小さい会社の人事の決めごとの抜けを洗い出す ／ 決めごとの点検結果と優先順位</span></li>
+  </ul>
+</figure>
+
 ## 長い経歴を「一つの成果物」に縮める
 
 定年まで人事を続けた人の経歴は、書き出すと何枚にもなります。しかし、副業の依頼側の多くは、人事の専任がいないか、いても若い担当者が一人という会社です。知りたいのは経歴の長さではなく、「今、うちの何を直してくれるのか」です。経歴を成果物の単位に縮めて示します。

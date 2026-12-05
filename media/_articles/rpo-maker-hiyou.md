@@ -55,6 +55,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の採用構造：職種の型で費用の物差しが違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術職（設計・生産技術・品質・研究開発）</strong><span>スカウト、人材紹介 ／ 空いたままの場合の開発や改善の遅れ、外部の設計会社に頼む費用</span></li>
+    <li><strong>現場職（製造・保全）</strong><span>求人広告、地域の経路、ハローワーク ／ 派遣で人を確保した場合の費用</span></li>
+    <li><strong>事務職（総務・経理・購買など）</strong><span>求人広告、人材紹介 ／ 社内の兼務でしのいだ場合の負担、外部への委託費</span></li>
+  </ul>
+</figure>
+
 ## 地方の拠点は転居にかかる費用まで含める
 
 メーカーの工場や拠点は地方にあることが多く、通える範囲に候補者が少ない場合、転居できる人まで対象を広げることになります。このとき、採用の費用は求人や紹介の費用だけでは済みません。

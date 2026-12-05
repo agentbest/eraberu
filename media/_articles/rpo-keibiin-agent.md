@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 どの役割に紹介会社を使うかは、これまでの採用で、どの経路からどの役割の人が入っているかを振り返って決めます。募集の経路ごとの比べ方は[警備員の母集団形成](/media/rpo-keibiin-boshuudan/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の段階で伝える情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施設の警備員</strong><span>施設の種類、持ち場の内容、日勤と夜勤の組み方 ／ 経験は問わないか、施設の警備の経験を求めるか</span></li>
+    <li><strong>交通誘導の警備員</strong><span>現場の範囲、現場の決まり方と知らされ方、移動の扱い ／ 経験は問わないか、屋外の仕事の経験を歓迎するか</span></li>
+    <li><strong>現場の責任者</strong><span>担当する現場の数、配置する人数の規模、依頼先とのやりとりの範囲 ／ 警備の経験に加え、人をまとめた経験、関連する資格の扱い</span></li>
+  </ul>
+</figure>
+
 ## 依頼の段階で伝える情報
 
 依頼の書面には、求人票の内容に加えて、紹介会社の担当者が候補者に説明し、候補者を選ぶために使える情報を入れます。下の表は、役割ごとに伝えたい情報の要点を並べたものです。

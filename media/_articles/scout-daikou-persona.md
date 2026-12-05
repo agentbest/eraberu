@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **だから、実例で伝えてください**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>言葉では伝わらない</strong><span>経験年数のことか、特定のスキルのことか、環境への適応の速さか。</span></li>
+    <li><strong>実例で伝える</strong><span>過去に書類を通した候補者、面談に進んだ候補者。</span></li>
+    <li><strong>社内のずれを先に見つける</strong><span>代行と話す前に、社内で揃えてください。</span></li>
+  </ul>
+</figure>
+
 ## 実例で伝える
 
 **一.通した人の経歴を見せる**。過去に書類を通した候補者、面談に進んだ候補者。**何人か並べると、傾向が見えます**。

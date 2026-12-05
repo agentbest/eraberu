@@ -22,6 +22,15 @@ related: ["rpo-chusho-hiyou", "rpo-chusho-keikaku", "rpo-chusho-rpo", "rpo-chush
 
 職種を決めたら、その職種で今の社員がどんな経歴を持っているかを確かめます。活躍している社員の経歴に近い人を探す、という考え方が、検索条件を決める近道になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトを使うかどうかを、職種ごとに決める</strong><span>最初に、スカウトを使う職種を決めます。</span></li>
+    <li><strong>検索条件は少数に固定し、毎回作り直さない</strong><span>スカウトの手間の多くは、候補者を探す作業にかかります。</span></li>
+    <li><strong>社名を知らない人に届く文面の型を一つ作る</strong><span>中小企業のスカウトは、候補者が社名を知らないことを前提に書きます。</span></li>
+  </ul>
+</figure>
+
 ## 検索条件は少数に固定し、毎回作り直さない
 
 スカウトの手間の多くは、候補者を探す作業にかかります。毎回、条件を考えながら検索していると、それだけで時間がなくなります。そこで、検索条件を少数に固定し、媒体の保存の機能を使って、毎回同じ条件で探せるようにしておきます。

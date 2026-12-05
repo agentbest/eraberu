@@ -28,6 +28,15 @@ related: ["fukugyo-agent-kaitaku-fk-fukugyo", "fukugyo-agent-kaitaku-fk-hajimeka
 
 物差しは、自分が動かせる範囲に置くのが基本です。打診と説明の場までを持つなら、その数と質で評価してもらい、推薦の数は会社と一緒に見る数字として扱います。条件の詰め方は[条件のすり合わせ](/media/fukugyo-jouken-suriawase/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：成果の物差しと名乗り方を決める</strong><span>開拓支援は、何をもって成果とするかが揺れやすい仕事です。</span></li>
+    <li><strong>第一〜二週：求人と返事の体制を確かめ、依頼書を整える</strong><span>最初の二週ほどは、紹介会社に連絡しません。</span></li>
+    <li><strong>第三週：候補を選び、会社に決めてもらう</strong><span>職種と地域、年収の帯に合いそうな紹介会社を洗い出します。</span></li>
+  </ul>
+</figure>
+
 ## 第一〜二週：求人と返事の体制を確かめ、依頼書を整える
 
 最初の二週ほどは、紹介会社に連絡しません。まず、採りたい職種と条件、採りたい時期、選考の流れを確かめます。あわせて、推薦が来たときに誰が書類を見て、何日以内に返事を返せるかを確かめます。返事の体制は、紹介会社が力を入れるかどうかに直結します。

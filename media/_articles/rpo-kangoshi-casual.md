@@ -32,6 +32,16 @@ serviceProfile: "team"
 
 話すときは、良い面だけでなく、忙しい時期があることや、調整が難しい場面があることも率直に伝えます。率直に話すほうが、候補者の信頼を得やすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜聞きにくいことを、施設側から先に話す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>残業</strong><span>どんなときに残業が生じやすいか、記録の時間をどう確保しているか</span></li>
+    <li><strong>休みの取り方</strong><span>希望休の出し方、長い休みを取るときの調整の仕方</span></li>
+    <li><strong>人間関係</strong><span>部署の職員の構成、新しく入った人への関わり方</span></li>
+    <li><strong>夜勤</strong><span>夜勤の体制、回数の決め方、相談ができるか</span></li>
+  </ul>
+</figure>
+
 ## 誰が出るか：師長より現場の看護師が向くこともある
 
 面談には、人事と、配属候補の部署の看護師が出るのが基本です。師長が出ると、候補者は評価されているように感じることがあります。師長が出る場合も、現場の看護師を一人同席させ、日々の働き方については現場の看護師に話してもらうと、候補者は聞きたいことを聞きやすくなります。

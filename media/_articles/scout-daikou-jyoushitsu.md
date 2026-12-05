@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この三つのうち、一番目が分かりやすい理由です**。**ただし、二番目と三番目も実務では効きます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上限を置く三つの理由</strong><span>送信の枠や従量課金がある媒体では、送信数がそのまま費用になります。</span></li>
+    <li><strong>上限の決め方</strong><span>送信一件あたりの費用（媒体の枠、従量課金）</span></li>
+    <li><strong>質から決める</strong><span>送信数を増やすと、質は下がる傾向があります。</span></li>
+  </ul>
+</figure>
+
 ## 上限の決め方
 
 **費用から決める**

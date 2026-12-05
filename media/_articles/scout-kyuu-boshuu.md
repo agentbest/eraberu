@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 急ぎの状況で最も避けたいのは、「急いだ結果、遠回りする」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>急ぎで起きること</strong><span>急な欠員の採用で、よく起きることがあります。</span></li>
+    <li><strong>省いてよい工程</strong><span>通常の立ち上げで行う工程のうち、急ぎのときに省けるものがあります。</span></li>
+    <li><strong>省くと失敗する工程</strong><span>一方で、急ぎでも省いてはいけない工程があります。</span></li>
+  </ul>
+</figure>
+
 ## 省いてよい工程
 
 通常の立ち上げで行う工程のうち、急ぎのときに省けるものがあります。

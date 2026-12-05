@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 面接で確かめたいことは、要件の段階で決めておきます。何を必須とし、何を入社後に補うかは[測量士の採用要件](/media/rpo-sokuryoushi-youken/)で整理しています。面接は、その要件のうち書類で確かめられない部分を確かめる場として組み立てます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経歴の言葉だけでは、担った範囲が分からない</strong><span>測量の経歴書には、測量の種類が並ぶことが多くあります。</span></li>
+    <li><strong>一つの業務を選び、担った範囲に線を引いてもらう</strong><span>面接の最初に、これまでの業務の中から一つを選んでもらいます。</span></li>
+    <li><strong>精度の確認と手戻りの場面を聞く</strong><span>測量の仕事では、観測の結果が求める精度に収まっているかを確かめ、収まっていなければ原因を探して観測し直すことがあります。</span></li>
+  </ul>
+</figure>
+
 ## 一つの業務を選び、担った範囲に線を引いてもらう
 
 面接の最初に、これまでの業務の中から一つを選んでもらいます。最も手応えがあった業務でも、最近の業務でも構いません。そのうえで、業務の工程を順に挙げ、それぞれの工程で本人が何を担ったかを聞きます。

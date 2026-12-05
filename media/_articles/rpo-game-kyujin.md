@@ -29,6 +29,16 @@ related: ["rpo-game-boshuudan", "rpo-game-hiyou", "rpo-game-jirei", "rpo-game-ka
 
 特に、開発の段階は大切です。企画の段階なら試しながら形を決める仕事が多く、発売に向けた調整の段階なら決まったものを仕上げる仕事が多くなります。業界の外の人にとって、同じ職種でも段階によって仕事が大きく変わることは、知らされないと分かりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜タイトル名を伏せても書けること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>タイトルの形</strong><span>発売後も更新を続ける運営型、一度発売して完結する型 ／ 仕事が発売後も続くのか、区切りがあるのか</span></li>
+    <li><strong>遊ぶ機器</strong><span>スマートフォン、家庭用の機器、パソコン ／ 扱う技術や表現の制約</span></li>
+    <li><strong>開発の段階</strong><span>企画の段階、つくり込みの段階、発売に向けた調整の段階、運営中 ／ 入社後すぐに求められる動き方</span></li>
+    <li><strong>チームの規模感</strong><span>少人数のチーム、複数の職種が数十人規模で関わるチーム ／ 担う範囲の広さと、関わる人の多さ</span></li>
+  </ul>
+</figure>
+
 ## チームの中で受け取るものと渡すものを書く
 
 ゲームの開発は、多くの職種が分担して進めます。業界の外の人は、この分担を知らないため、職種の名前だけでは自分の仕事の範囲が分かりません。

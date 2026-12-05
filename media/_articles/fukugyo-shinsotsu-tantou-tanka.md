@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜1年の暦に合わせて受ける範囲を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>募集が始まる前</strong><span>説明会と選考の設計、求人の準備 ／ 設計として一括で受ける</span></li>
+    <li><strong>説明会と選考の時期</strong><span>説明会の運営の手伝い、面接の日程調整 ／ 月の時間で受け、量の目安を決める</span></li>
+    <li><strong>内定から入社まで</strong><span>内定者への連絡、面談、懇親の場づくり ／ 内定者の数に応じて月の時間で受ける</span></li>
+    <li><strong>入社の後</strong><span>1年の振り返りと、次の年への反映 ／ 振り返りを成果物として一括で受ける</span></li>
+  </ul>
+</figure>
+
 ## 1年の暦に合わせて受ける範囲を決める
 
 新卒採用は、時期によってやることが変わります。副業も、暦に合わせて受ける範囲を決めると、時間と報酬を合わせやすくなります。

@@ -28,6 +28,15 @@ related: ["rpo-task-casual-mendan-hikitsugi", "rpo-task-casual-mendan-daikou", "
 | その後連絡がなかった | 面談後の案内の担当と期限が決まっていない |
 | 前に話したことをまた聞かれた | 面談の記録が選考の担当に渡っていない |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者の感想から失敗を逆算する</strong><span>カジュアル面談がうまくいっているかどうかは、会社側の手応えより、候補者がどう感じたかで判断するほうが確かです。</span></li>
+    <li><strong>失敗一：「選考されているようだった」</strong><span>一つ目は、カジュアル面談のはずが、実際には選考のように進んでしまうことです。</span></li>
+    <li><strong>失敗二：「会社の説明を聞かされただけだった」</strong><span>二つ目は、面談の時間の大半を会社の説明に使ってしまうことです。</span></li>
+  </ul>
+</figure>
+
 ## 失敗一：「選考されているようだった」
 
 一つ目は、カジュアル面談のはずが、実際には選考のように進んでしまうことです。志望動機を聞く、経歴を細かく確かめる、面談の後に合否のような判断をする。候補者は「気軽に話を聞くだけ」と思って来ているため、選考のような質問をされると戸惑い、会社への印象を下げます。

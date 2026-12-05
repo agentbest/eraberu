@@ -26,6 +26,15 @@ related: ["fukugyo-shinsotsu-sekkei-fukugyo", "fukugyo-shinsotsu-sekkei-shigoto"
 
 いちばん差がつくのは三つ目です。「新卒採用を〇年担当」ではなく、「内定期間に社員との接点を月に一度入れ、不安を聞く型を作ったら、内定辞退が減った」と、設計したことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：年間の計画・運用の型・繋ぎ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年間の計画</strong><span>入社の日から逆算して、時期・経路・説明の場・選考・内定期間の接点をどう置いたか。社員の時間をどう押さえたか。公的な指針をどう確認したか ／ 説明会の日程からではなく、入社の日から設計できるか</span></li>
+    <li><strong>運用の型</strong><span>複数の候補者を同時に、段階ごとに、結果の連絡の期限を決めて、途切れずに動かした型。記録の表 ／ 繁忙期に途切れずに回せるか</span></li>
+    <li><strong>繋ぎ</strong><span>内定期間の接点（月に一度の連絡、社員との接点、内定者同士の場、不安を聞く型）をどう設計し、辞退がどう変わったか ／ 内定のあとを設計できるか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：年間の計画の型・説明の場の型・記録の表・接点の型・役割の線
 
 新卒採用の設計は、成果物が計画と型なので、見本を見せやすい仕事です。五つを、会社と学生が特定できない形で作ります。

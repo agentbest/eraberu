@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「列名の違いで日付や選考状況が別項目に入る」状態がいつから起きたかを調べます。最終正常時点以降の記録を「項目定義と検証用のダミーデータ」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>列名の違いで日付や選考状況が別項目に入る</span></li>
+    <li><strong>状況の照合</strong><span>項目定義と検証用のダミーデータ</span></li>
+    <li><strong>復旧した状態</strong><span>実データを渡す前に列単位の確認が済む</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「入出力の対応表を作り試験用データで照合する」を行い、処理結果を確認してから範囲を広げます。

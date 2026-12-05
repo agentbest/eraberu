@@ -42,6 +42,15 @@ serviceConfirm_myrefer: "対象社員と採用区分、紹介と進捗共有の�
 
 構造の大半は、「制度」ではなく「運用と関係」の問題です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>リファラルが広がらない構造</strong><span>社員の紹介が広がらないのは、次の構造で起きます。</span></li>
+    <li><strong>社員が紹介しない理由</strong><span>社員に、なぜ紹介しないかを聞くと、理由は分かれます。</span></li>
+    <li><strong>頼み方の型</strong><span>「知り合いを紹介してください」ではなく、具体的に頼みます。</span></li>
+  </ul>
+</figure>
+
 ## 社員が紹介しない理由
 
 社員に、なぜ紹介しないかを聞くと、理由は分かれます。

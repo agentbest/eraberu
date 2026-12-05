@@ -26,6 +26,15 @@ related: ["rpo-seisan-kanri-agent", "rpo-seisan-kanri-casual", "rpo-seisan-kanri
 | 個別受注 | 案件ごとの工程の組み立て、納期の管理 | 複数の案件が重なったときの優先の付け方 |
 | 多品種少量 | 段取りの順番、部材の手配、品種の切り替え | 割り込みの受注が入ったときの組み直し |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に生産の形態を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見込みの量産</strong><span>需要の見通し、在庫の管理、生産の平準化 ／ 見通しが外れたときの在庫と生産の調整</span></li>
+    <li><strong>個別受注</strong><span>案件ごとの工程の組み立て、納期の管理 ／ 複数の案件が重なったときの優先の付け方</span></li>
+    <li><strong>多品種少量</strong><span>段取りの順番、部材の手配、品種の切り替え ／ 割り込みの受注が入ったときの組み直し</span></li>
+  </ul>
+</figure>
+
 ## 計画が崩れた場面を一つ選んでもらう
 
 生産管理の候補者に最も聞きたいのは、計画が崩れたときの動き方です。面接では、「計画どおりに進まなかった場面を一つ思い出してください」と頼み、その場面について順に聞きます。

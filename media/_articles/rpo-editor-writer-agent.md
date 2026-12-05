@@ -20,6 +20,15 @@ related: ["rpo-editor-writer-casual", "rpo-editor-writer-kyujin", "rpo-editor-wr
 
 もう一つの理由は、媒体の読者が伝わっていないことです。法人向けの専門的な記事を作る媒体と、一般の読者向けの暮らしの記事を作る媒体では、合う経歴がまったく違います。求人票に読者が書かれていないと、紹介会社は「文章の経験がある人」という広い条件で探すことになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>推薦がずれやすい理由</strong><span>編集者・ライターの経歴書には、「編集」「執筆」「制作」「ディレクション」といった言葉が並びます。</span></li>
+    <li><strong>紹介会社に渡すもの</strong><span>求人票とは別に、紹介会社の担当者が候補者を探し、候補者に勧めるときに使える資料を用意します。</span></li>
+    <li><strong>推薦文に書き添えてほしいこと</strong><span>推薦のときに、紹介会社の担当者から推薦文に書き添えてほしいことを、先に伝えておきます。</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に渡すもの
 
 求人票とは別に、紹介会社の担当者が候補者を探し、候補者に勧めるときに使える資料を用意します。次の表は、その資料に入れるものと、入れる理由です。

@@ -22,6 +22,15 @@ related: ["rpo-data-scientist-agent", "rpo-data-scientist-boshuudan", "rpo-data-
 
 この二つの知らなさは、入社してから自力で埋めると時間がかかります。採用の段階で、埋めるための道具と人を用意しておくことで、立ち上がりを早められます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>立ち上がりを遅らせる「データと事業の知らなさ」</strong><span>データサイエンティストの立ち上がりを遅らせるのは、分析の技術の不足より、データと事業についての知らなさであることが多いようです。</span></li>
+    <li><strong>採用の段階で決めておく三つのこと</strong><span>内定を出す前後に、配属先のチームと人事で次の三つを決めておきます。</span></li>
+    <li><strong>入社前に整えておく準備</strong><span>採用の段階で決めた三つのことをもとに、入社前に次の準備を進めます。</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 内定を出す前後に、配属先のチームと人事で次の三つを決めておきます。

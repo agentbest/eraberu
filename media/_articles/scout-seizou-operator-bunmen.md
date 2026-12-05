@@ -29,6 +29,16 @@ related: ["scout-seizou-operator-kensaku", "scout-seizou-operator-henshin-go", "
 
 件名で避けたいのは、「急募」「高収入」「アットホーム」のように、どの求人にも書かれている言葉や、確かめようのない言葉です。記号で目立たせることも、似た件名が並ぶ中ではかえって読み飛ばされることがあります。件名の失敗の型は[件名でやりがちな失敗](/media/scout-kenmei-ng/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名は「どこで」「いつ」を先に見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工場の近くに住んでいる</strong><span>〇〇市から車で十五分｜日勤のみの部品検査のお仕事 ／ 通勤の手がかり</span></li>
+    <li><strong>日勤を希望している</strong><span>日勤のみ・土日休み｜〇〇駅送迎ありの組立のお仕事 ／ 勤務の時間帯</span></li>
+    <li><strong>収入を増やしたい</strong><span>夜勤手当あり・月の目安〇〇円｜〇〇工場の交替勤務 ／ 収入の目安</span></li>
+    <li><strong>製造の経験がある</strong><span>組立のご経験を生かせます｜〇〇市の工場・日勤 ／ 経験とのつながり</span></li>
+  </ul>
+</figure>
+
 ## 本文の例：製造の経験がある人へ
 
 本文は、三つのまとまりで短く組みます。まず、製造の経験がある人への例です。〇〇の部分は自社の事実に置き換えてください。

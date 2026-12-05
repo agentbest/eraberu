@@ -24,6 +24,16 @@ related: ["rpo-doboku-sekou-agent", "rpo-doboku-sekou-boshuudan", "rpo-doboku-se
 
 三つ目は、資格と経験の見極めです。施工管理技士の資格の級や、技士補の扱い、これまでの工事の規模や工種をどう評価するかは、工事部の判断になります。この三つを先に決めておくと、残りの工程は代行に出しやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜発注者と受注の立場で、詰まり方が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>公共工事の元請が中心</strong><span>資格者の確保が受注に関わり、要件が厳しくなりやすい ／ 資格者に絞った候補者の検索とスカウト、日程調整</span></li>
+    <li><strong>民間の造成や開発の元請</strong><span>現場の場所と期間が案件ごとに変わり、説明が難しい ／ 現場ごとの条件の書き分け、問い合わせへの回答の整理</span></li>
+    <li><strong>下請として専門工事を担う</strong><span>職人寄りの仕事と管理の仕事の境が分かりにくい ／ 求人票の整理、仕事の範囲の事前説明</span></li>
+    <li><strong>維持管理や小規模な補修が中心</strong><span>規模が小さく見え、経験者に選ばれにくい ／ 働き方の利点の言語化、応募後の即日の連絡</span></li>
+  </ul>
+</figure>
+
 ## 発注者と受注の立場で、詰まり方が変わる
 
 同じ土木施工管理の募集でも、公共工事が中心か民間工事が中心か、元請か下請かによって、採用の詰まり方と代行の使いどころが変わります。表は、主な受注の形ごとに、採用で詰まりやすい点と、代行に出して効きやすい工程を比べたものです。

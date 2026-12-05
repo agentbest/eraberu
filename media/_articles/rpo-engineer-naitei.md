@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 多くの会社で見落とされやすいのは、二つ目と三つ目です。条件で負けたと考えて給与を上げても、実際には仕事の中身が伝わっていなかった、選考が遅かったことが原因の場合、辞退は減りません。辞退した候補者に理由を聞ける場合は、どの理由に当たるかを確かめて記録します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考中に確かめる二つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断の軸（何を最も重視するか）</strong><span>一次面接、各段階で聞き直す ／ 次の段階で渡す情報と、話す相手を選ぶ</span></li>
+    <li><strong>他社の選考の段階</strong><span>一次面接の後から ／ 選考の日程を前倒しするかを判断する</span></li>
+    <li><strong>内定の回答期限の見込み</strong><span>最終面接の前 ／ 内定を出す時期と、回答までの期間を決める</span></li>
+    <li><strong>条件の希望</strong><span>最終面接の前 ／ 提示する条件と、伝え方を準備する</span></li>
+  </ul>
+</figure>
+
 ## 選考中に確かめる二つのこと
 
 内定辞退を減らすために、選考の中で確かめておきたいのは、候補者が会社を選ぶ判断の軸と、他社の選考の状況の二つです。

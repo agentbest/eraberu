@@ -45,6 +45,15 @@ serviceConfirm_caster: "カレンダー・ATSへの操作対応、複数面接�
 
 七つのうち、一の決定、二の順序、七の判断は会社が持ち、三から六と七の記録は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「枠を空ける」と「往復を回す」を分ける</strong><span>面接の日程調整を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「面接官の枠を空ける」が会社の側にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、候補者への返信が翌日以降になっているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

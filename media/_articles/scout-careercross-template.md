@@ -51,6 +51,16 @@ serviceConfirm_caster: "キャリアクロス対応、日英の制作・翻訳�
 
 書くべきことは、頻度と用途です。週に何回、どの場面で、読み書きか会話か。**この三つが書かれていれば、相手は自分で判断できます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜文面例の前提｜相手は自分の英語レベルを六段階で知っている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「英語力を活かせる環境です」</strong><span>どの程度か分からず、自分に合うか判断できない</span></li>
+    <li><strong>「海外拠点との定例が週1回、資料は英語」</strong><span>必要な水準が分かり、自分で判断できる</span></li>
+    <li><strong>「社内公用語は日本語、対外文書のみ英語」</strong><span>英語に不安がある層も応募を考えられる</span></li>
+    <li><strong>「チームの半数が外国籍、日常的に英語」</strong><span>高い水準を求めていることが伝わる</span></li>
+  </ul>
+</figure>
+
 ## 文面例1｜英語を日常的に使うポジションに送る
 
 一つ目は、海外拠点とのやりとりが日常的にあるポジションの例です。一行目は、読んだ経歴の中身を具体的に返す形で始めています。

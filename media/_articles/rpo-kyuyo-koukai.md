@@ -22,6 +22,16 @@ related: ["rpo-jigyo-tsutawaranai", "rpo-koukai-dekinai", "rpo-onaji-oubosha", "
 
 たとえば、「上限を高く書くと既存の社員と比べられる」のか、「幅が広すぎて誤解される」のか、「内訳を出すと競合に知られる」のかで、対応が違います。公開しにくい理由を一つずつ書き出し、どの要素についての理由なのかを確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：公開しにくい理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>既存の社員との釣り合い</strong><span>求人の額を社員が見て、自分の給与と比べる ／ 社内の給与の考え方を整え、幅の根拠を説明できるようにする</span></li>
+    <li><strong>職位ごとの差が大きい</strong><span>一つの求人で幅が広くなり、上限だけを見て期待される ／ 職位ごとに求人を分けるか、幅と決まり方を書く</span></li>
+    <li><strong>競合への配慮</strong><span>条件を知られ、引き抜きや比較に使われることを心配している ／ 法令で求められる明示は守り、それ以外の詳細の出し方を考える</span></li>
+    <li><strong>個別に決めたい</strong><span>候補者の経験に応じて個別に決めたいので、幅を固定したくない ／ 幅を示したうえで、決まり方を書く</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：公開しにくい理由
 
 公開しにくい理由と、起きていることを、次のように分けて確かめます。

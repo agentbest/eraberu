@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象職種・媒体・工程、条件と文面の承�
 
 **この六つが、選び方と任せ方を決めます**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スタートアップの採用の条件</strong><span>事業のフェーズが動くと、採りたい人も変わります。</span></li>
+    <li><strong>噛み合う代行の条件</strong><span>固定の範囲で契約する形だと、変更のたびに協議になります。</span></li>
+    <li><strong>任せる範囲の決め方</strong><span>スタートアップで切り出しやすい工程です。</span></li>
+  </ul>
+</figure>
+
 ## 噛み合う代行の条件
 
 **一.要件の変更に対応できる**

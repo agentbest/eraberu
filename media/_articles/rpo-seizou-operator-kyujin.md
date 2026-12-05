@@ -53,6 +53,15 @@ related: ["rpo-seizou-operator-casual", "rpo-seizou-operator-agent", "rpo-seizou
 
 担当する工程が入社後に変わることがある場合は、それも書きます。最初は検査から始め、慣れてきたら機械の操作も担当する、といった流れを書くと、応募者は先の姿も思い描けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一日の流れ、給与の内訳、教え方を書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一日の流れ</strong><span>出勤から退勤まで、休憩の回数と時間帯を含めて書く。交替勤務は両方書く</span></li>
+    <li><strong>給与の内訳</strong><span>基本の給与、手当、残業の扱いを分ける。月の例には前提を添える</span></li>
+    <li><strong>教え方</strong><span>最初の数日にすること、教える人、一人で任されるまでの見通し</span></li>
+  </ul>
+</figure>
+
 ## 一日の流れ、給与の内訳、教え方を書く
 
 一日の流れを書くと、応募者は働く一日を具体的に想像できます。出勤してから朝の打ち合わせ、作業の開始、休憩の時間と回数、作業の終わりと片付け、退勤までを、時間帯の順に書きます。交替勤務がある場合は、日勤と夜勤それぞれの流れを書きます。

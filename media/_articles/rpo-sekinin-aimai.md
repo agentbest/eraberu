@@ -22,6 +22,16 @@ related: ["rpo-busho-yuusen", "rpo-kizon-shain-fuman", "rpo-annai-mail", "rpo-ba
 
 あわせて、採用の結果（採用数、採用までの期間、入社後の定着）を、誰がどう見ているかを確かめます。結果を見る人が決まっていないと、うまくいかないときに誰も手を打ちません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜあいまいになるのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程ごとの役割が決まっていない</strong><span>採用全体を人事の仕事と考え、工程ごとの役割を分けていない ／ 工程ごとに決める人・実行する人を決める</span></li>
+    <li><strong>目標が人事だけに置かれている</strong><span>採用数の目標が人事の目標で、現場には目標が無い ／ 工程ごとに関わる人の目標を置く</span></li>
+    <li><strong>結果を一緒に見る場が無い</strong><span>人事・現場・経営が別々に結果を見て、別々に評価する ／ 工程ごとの数字を一緒に見る場をつくる</span></li>
+    <li><strong>うまくいかない理由を人に求める</strong><span>原因を工程ではなく、人や部署に求める ／ 工程の数字で原因を探す</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜあいまいになるのか
 
 責任の所在があいまいになる理由は、次のようなものが多くあります。

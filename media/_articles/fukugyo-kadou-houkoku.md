@@ -26,6 +26,15 @@ related: ["fukugyo-gijiroku", "fukugyo-hantai-sareta", "fukugyo-hyouka-sareru", 
 
 役割の要点は、「読む人が担当者だけではない」ことです。担当者は報告を読んだ後、経理に請求の根拠として渡し、上長に進捗として報告します。報告が担当者向けの文章だけだと、担当者はそれを経理向け、上長向けに作り直すことになります。最初から三つの役割を一枚に入れておけば、担当者はそのまま回せます。更新のときに根拠として使う話は[更新時の条件見直し](/media/fukugyo-keiyaku-koushin-koushou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜稼働報告が果たす三つの役割</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>請求の根拠</strong><span>依頼側の経理、担当者 ／ 請求の額と稼働の時間が合っているか。工程ごとの内訳があるか</span></li>
+    <li><strong>進捗の共有</strong><span>依頼側の担当者、その上長 ／ 採用がどう進んでいるか。外部に頼んだ分の成果が出ているか</span></li>
+    <li><strong>契約の実態の記録</strong><span>依頼側の担当者、自分 ／ 契約の範囲と実際の稼働がずれていないか。更新のときの根拠</span></li>
+  </ul>
+</figure>
+
 ## 一枚に入れる五つの項目
 
 五つの項目を、この順で一枚に入れます。順番は、読む人の関心の順です。

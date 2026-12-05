@@ -41,6 +41,15 @@ serviceConfirm_leggenda: "役割と人数の前提、社内の育成体制との
 
 決められない構造の大半は、「二択」と「役割を分けていない」ことです。配分と役割で考えれば、決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決められない構造</strong><span>新卒と中途のどちらに投資するかを決められないのは、次の構造で起きます。</span></li>
+    <li><strong>新卒と中途の違いの整理</strong><span>配分を決める前に、新卒と中途の違いを整理します。</span></li>
+    <li><strong>配分を決める四つの軸</strong><span>新卒と中途の配分を、四つの軸で決めます。</span></li>
+  </ul>
+</figure>
+
 ## 新卒と中途の違いの整理
 
 配分を決める前に、新卒と中途の違いを整理します。一般的な傾向であり、自社の記録で確かめます。

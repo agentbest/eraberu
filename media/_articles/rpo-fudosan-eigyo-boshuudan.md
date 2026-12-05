@@ -29,6 +29,16 @@ related: ["rpo-fudosan-eigyo-kyujin", "rpo-fudosan-eigyo-agent", "rpo-fudosan-ei
 
 閲覧が少ないなら経路の問題、閲覧はあるのに応募が無いなら原稿の問題、と見当を付けられます。ここで当たりを付けてから、次の順に見直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜症状を数字で確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募がほとんど無い</strong><span>閲覧も少ない、または閲覧はあるが応募が無い ／ 経路、または原稿</span></li>
+    <li><strong>未経験者ばかりで経験者が来ない</strong><span>応募はあるが経験者の割合が低い ／ 原稿の報酬と裁量の書き方、経路</span></li>
+    <li><strong>面接の前に辞退される</strong><span>応募から面接の実施で大きく減る ／ 応募後の対応の速さと説明</span></li>
+    <li><strong>面接はするが承諾されない</strong><span>内定から承諾で減る ／ 報酬と働き方の説明の中身</span></li>
+  </ul>
+</figure>
+
 ## 応募がほとんど無いとき：業界の印象に原稿で答える
 
 不動産営業の求人は、候補者が「きつそう」「ノルマが厳しそう」という印象を持ったまま見に来ることがあります。原稿がその印象に答えていないと、閲覧されても応募には至りません。

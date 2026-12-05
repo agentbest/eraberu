@@ -27,6 +27,14 @@ related: ["rpo-seizou-operator-agent", "rpo-seizou-operator-casual", "rpo-seizou
 | 他社に先に決まる | 応募から内定までの間 | 応募への連絡、面接、結果の連絡を速くする |
 | 入社前の不安が解けない | 内定から入社までの間 | 選考の中で不安を解き、内定後も連絡を続ける |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜製造オペレーターの辞退は二つに分かれる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>他社に先に決まる</strong><span>応募から内定までの間 ／ 応募への連絡、面接、結果の連絡を速くする</span></li>
+    <li><strong>入社前の不安が解けない</strong><span>内定から入社までの間 ／ 選考の中で不安を解き、内定後も連絡を続ける</span></li>
+  </ul>
+</figure>
+
 ## 応募から内定までを短くする
 
 製造オペレーターの採用で、速さは大きな意味を持ちます。応募が来たら、その日のうちに連絡し、面接の日程を出します。面接は一回にまとめ、見学と同じ日に行います。結果はその日か翌日までに伝えます。

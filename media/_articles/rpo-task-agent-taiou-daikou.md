@@ -47,6 +47,15 @@ serviceConfirm_neo: "担当する紹介会社数、推薦整理と結果連絡�
 
 八つのうち、一の判断、五の条件の決定、六、八の最終判断は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「判断」と「やり取り」を分ける</strong><span>人材紹介会社との折衝を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「推薦への返事」が最も効く工程で、外に出せることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、推薦への返事が翌日までにできていないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

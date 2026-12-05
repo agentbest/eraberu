@@ -62,6 +62,16 @@ related: ["rpo-security-engineer-agent", "rpo-security-engineer-casual", "rpo-se
 
 こうした材料は、選考の途中で少しずつ伝えるより、内定を伝えるときにまとめて示すほうが、候補者が他社と比べやすくなります。条件の通知と一緒に、入社後の役割、立ち位置、支える仕組みを一枚にまとめて渡します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜内定から入社までの連絡</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>内定を伝えた直後</strong><span>評価した点と期待する役割を伝え、回答の期限の理由を説明する ／ 他社と比べる時間が足りるか</span></li>
+    <li><strong>回答を待つ間</strong><span>迷っている点を聞く場を設け、必要なら現場や経営者と再度話す場をつくる ／ 入社後の立場が本当に約束どおりになるか</span></li>
+    <li><strong>承諾の後</strong><span>入社日の調整、入社後に最初に取り組む課題の共有 ／ 現職の引き継ぎと、入社後のギャップ</span></li>
+    <li><strong>入社の直前</strong><span>権限の準備と、最初の数日の予定を伝える ／ 初日から何をすればよいか</span></li>
+  </ul>
+</figure>
+
 ## 内定から入社までの連絡
 
 内定から入社までの間は、候補者が現職の引き留めや他社の選考の結果と向き合う時期です。この間に連絡が途切れると、候補者の気持ちが揺らぎます。下の表は、内定から入社までの時期ごとに、会社がすることと、候補者が抱えやすい不安を並べたものです。

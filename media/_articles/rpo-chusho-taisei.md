@@ -39,6 +39,16 @@ serviceCheckedAt: "2026-11-09"
 
 どの工程に社内工数がかかり、何の承認で止まるかを記録から確認します。社長と社員の魅力が未活用、兼務担当や部門長が原因とは推測しません。社内の再分担と外部の支援を、職務・必要時期や予算に合わせて比較します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工程ごとの担当・権限と稼働を確認する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>承認者</strong><span>採用計画・予算、要件・条件と採否の権限 ／ 承認期限、変更と不在代替</span></li>
+    <li><strong>社内窓口</strong><span>依頼・確認と進捗、版の管理 ／ 連絡確認と品質確認、繁忙時の代替</span></li>
+    <li><strong>職務を把握する人・評価者</strong><span>必要業務と教育、評価方法 ／ 要件整理、選考準備・評価記録</span></li>
+    <li><strong>実務担当</strong><span>原稿更新・案内、日程と入力等 ／ 件数時間と対応時間、例外の連絡</span></li>
+  </ul>
+</figure>
+
 ## 計画・条件と採否の承認者を決める
 
 **担当すること。**採用計画・予算、要件・労働条件と採否について、社内の規程と権限に沿って承認者を決めます。社長が担う場合も、すべての面接への参加や説明を固定せず、職務を理解し正確に説明・評価できる担当と分担します。

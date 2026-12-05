@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 正社員の経験者採用は、多くの場合、三つが揃います。非正規の採用は、職種によって揃うものと揃わないものがあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトが効く仕組み</strong><span>スカウトが機能するのは、次の三つが揃うときです。</span></li>
+    <li><strong>非正規でスカウトが効く条件</strong><span>非正規でも、次の条件に当たれば、スカウトは効きます。</span></li>
+    <li><strong>非正規でスカウトが効かない条件</strong><span>一方で、次の条件に当たれば、スカウトは効きにくいです。</span></li>
+  </ul>
+</figure>
+
 ## 非正規でスカウトが効く条件
 
 非正規でも、次の条件に当たれば、スカウトは効きます。

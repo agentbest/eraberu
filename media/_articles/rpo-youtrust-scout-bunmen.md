@@ -70,6 +70,16 @@ YOUTRUSTの文面は、相手との距離で読み方が変わります。よく
 
 この層に向けて書くときは、肩書よりも任せる判断の範囲が効きます。今の職場で決められないことが決められるなら、それが動く理由になります。あわせて、企業とのマッチ度を重要視するユーザーが約46%という数字が示されています。条件を並べるより、どういう考え方の組織かを一行入れるほうが噛み合います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜避けたい書き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>距離に関係なく同じ文面を送る</strong><span>近い相手には他人行儀、遠い相手には説明不足 ／ 近いほど短く、遠いほど説明を足す</span></li>
+    <li><strong>意欲の種類を見ずに送る</strong><span>副業意欲の相手に転職の案内が届く ／ 意欲を確認してから文面を選ぶ</span></li>
+    <li><strong>了解のない社員の名前を出す</strong><span>確認されたときに説明がつかない ／ 登録依頼の段階で了解を取る</span></li>
+    <li><strong>文面に仕事の全体像を書き込む</strong><span>長くなり、募集と二重になる ／ 募集側に置き、文面は一言と次の一歩に絞る</span></li>
+  </ul>
+</figure>
+
 ## 避けたい書き方
 
 | 避けたい書き方 | なぜ減るか | 直し方 |

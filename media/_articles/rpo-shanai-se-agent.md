@@ -24,6 +24,15 @@ related: ["rpo-shanai-se-casual", "rpo-shanai-se-hiyou", "rpo-shanai-se-kyujin",
 
 三つ目は、働き方の希望のずれです。社内SEに移りたい理由として、働き方を落ち着かせたいことを挙げる候補者は多くいます。障害時の対応がある会社や、少人数で全てを見る会社では、その希望と合わないことがあります。紹介会社がこの点を知らなければ、候補者の希望に沿う求人として紹介してしまいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内SEの推薦がずれる三つの型</strong><span>推薦がずれるときは、いくつかの型に当てはまることが多くあります。</span></li>
+    <li><strong>最初の打ち合わせで渡す情報</strong><span>推薦のずれを防ぐには、依頼の最初の打ち合わせで、求人票にない情報を渡すことが大切です。</span></li>
+    <li><strong>担当者が候補者にそのまま話せる言葉を用意する</strong><span>紹介会社の担当者は、会社から聞いた話を候補者に伝えて応募を勧めます。</span></li>
+  </ul>
+</figure>
+
 ## 最初の打ち合わせで渡す情報
 
 推薦のずれを防ぐには、依頼の最初の打ち合わせで、求人票にない情報を渡すことが大切です。下の表は、社内SEの採用で紹介会社に伝えておきたい情報と、伝え方の例、伝えないと起きやすいことを並べたものです。

@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 応募の多い一般のスタッフの採用で、全員に面談を設ける必要はありません。迷いのある相手、慎重に考えている相手に向けて用意します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜相手ごとに、面談の目的を一つ決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>リーダー候補の経験者</strong><span>任せたい役割と、今の職場との違いを伝える ／ 窓口の責任者 ／ 任せる範囲、チームの人数、評価の考え方</span></li>
+    <li><strong>窓口から離れていた経験者</strong><span>今の窓口の仕事の進め方を伝える ／ 相談役や先輩 ／ 使う画面や資料、研修での学び直しの方法</span></li>
+    <li><strong>電話の仕事が初めての人</strong><span>不安の中身を聞き、支えの仕組みを伝える ／ 相談役や研修の担当 ／ 研修の進み方、困ったときの引き継ぎ</span></li>
+  </ul>
+</figure>
+
 ## 相手ごとに、面談の目的を一つ決める
 
 面談の目的が決まっていないと、話す内容が散らばり、候補者が知りたいことに答えられないまま終わります。相手ごとに、面談の目的を一つに決めておきます。

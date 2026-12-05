@@ -26,6 +26,15 @@ related: ["rpo-task-shorui-senkou-daikou", "rpo-task-shorui-senkou-hikitsugi", "
 | 通しすぎ | 面接での見送りが多く、理由が書類で分かる内容 | 書類で判断できる条件の明文化 |
 | 遅すぎ | 書類の段階で辞退が出る | 判断の期限と、判断する人の予定 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失敗を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>落としすぎ</strong><span>書類の通過が少なく、面接の枠が空く ／ 要件の優先順位と、迷ったときの扱い</span></li>
+    <li><strong>通しすぎ</strong><span>面接での見送りが多く、理由が書類で分かる内容 ／ 書類で判断できる条件の明文化</span></li>
+    <li><strong>遅すぎ</strong><span>書類の段階で辞退が出る ／ 判断の期限と、判断する人の予定</span></li>
+  </ul>
+</figure>
+
 ## 落としすぎ：経歴の見た目で判断している
 
 落としすぎの原因で多いのは、要件ではなく経歴の見た目で判断していることです。在籍した会社の知名度、転職の回数、経歴の空白の期間などで機械的に見送ると、要件を満たしている人まで落としてしまいます。転職の回数や空白の期間には、さまざまな事情があり、書類だけで判断できないことも多くあります。

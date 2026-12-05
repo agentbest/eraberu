@@ -56,6 +56,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務と採用の状況から、必要な作業を選ぶ</strong><span>担当する仕事、必要な技能と時期、勤務条件と教育、使用する媒体を整理します。</span></li>
+    <li><strong>基準は、経営者の好みと職務上の必要性を分ける</strong><span>採用したい役割、実際の業務、必要技能と支援体制から条件を整理します。</span></li>
+    <li><strong>工程ごとに、作業と確認・承認を分担する</strong><span>どのサービスでもすべて実施できるとは限りません。</span></li>
+  </ul>
+</figure>
+
 ## 基準は、経営者の好みと職務上の必要性を分ける
 
 採用したい役割、実際の業務、必要技能と支援体制から条件を整理します。過去の採用経験を聞く場合も、特定の社員を良い・悪いと分類するだけで基準にせず、今回の仕事に関係する状況と行動、確認できた事実を見ます。

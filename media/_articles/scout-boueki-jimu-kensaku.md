@@ -20,6 +20,15 @@ related: ["scout-boueki-jimu-bunmen", "scout-boueki-jimu-henshin-go", "scout-bac
 
 三つ目は、実務が合わない人にも送ることです。メーカーの輸出担当を探しているのに、物流会社で輸送の手配を担ってきた人に送ると、担当した工程もやり取りした相手も違います。職種名だけでは、この違いが分かりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工程・立場・輸出入の軸で条件を組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当した工程</strong><span>受発注、船積み手配、書類作成、通関手配、決済、納期調整 ／ 新しく入る人が最初に担う工程と合うか</span></li>
+    <li><strong>会社の立場</strong><span>メーカー、商社、物流、フォワーダー、通関 ／ やり取りする相手が近いか</span></li>
+    <li><strong>輸出入の別と品目</strong><span>輸出、輸入、部品、原料、食品、機械、化学品 ／ 扱う書類や手続きが近いか</span></li>
+  </ul>
+</figure>
+
 ## 工程・立場・輸出入の軸で条件を組む
 
 条件は、担当した工程、会社の立場、輸出入の別と品目の三つの軸で組みます。軸ごとに、プロフィールで使われやすい言葉を検索に使います。

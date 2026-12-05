@@ -31,6 +31,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 だから、**契約では「本業務のために作成された成果物」の範囲を具体的に列挙する**形が実務的です。求人原稿、スカウト文面、検索条件、連絡テンプレート、要件定義書。名前を挙げておけば、解釈の幅が減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二種類が混ざっている</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>汎用の型</strong><span>代行会社が他社でも使う文面のテンプレート、選考フローの雛形、報告の様式 ／ 代行会社に残るのが自然</span></li>
+    <li><strong>個別の成果物</strong><span>自社の要件に合わせて書かれた求人原稿、自社向けのスカウト文面、自社の検索条件 ／ 自社に帰属させたい</span></li>
+    <li><strong>混ざったもの</strong><span>汎用の型を自社向けに改稿したもの ／ 契約で線を決める</span></li>
+  </ul>
+</figure>
+
 ## 契約に書く項目
 
 - **帰属**（本業務のために作成された成果物の権利が、どちらに帰属するか）

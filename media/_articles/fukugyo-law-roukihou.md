@@ -39,6 +39,15 @@ sources:
 
 **第13条（この法律違反の契約）。**「この法律で定める基準に達しない労働条件を定める労働契約は、**その部分については無効とする**。この場合において、無効となつた部分は、**この法律で定める基準による**」。**当事者が合意しても、基準を下回る部分は無効になる**という構造です。ここが、労働基準法を読むときの出発点になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>総則の五か条</strong><span>「労働条件は、労働者と使用者が、対等の立場において決定すべきものである」。</span></li>
+    <li><strong>分野ごとの入口</strong><span>副業の人事が関わる条文を、場面ごとに並べます。</span></li>
+    <li><strong>労使協定が要る場面と、記録の保存</strong><span>施行規則第6条の2第1項は、過半数代表者を必要とする規定を列挙しています。</span></li>
+  </ul>
+</figure>
+
 ## 分野ごとの入口
 
 副業の人事が関わる条文を、場面ごとに並べます。

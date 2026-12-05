@@ -42,6 +42,15 @@ serviceProfile: "scout"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験者と未経験者で、面談の形を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>販売の経験者（今も働いている）</strong><span>まずオンラインで短く話し、関心が深まったら店舗へ ／ 売り方、目標と評価、シフトの決まり方、店長に任される範囲</span></li>
+    <li><strong>販売の経験者（離職中）</strong><span>店舗で、売り場を見ながら ／ 売り方、客層、配属の候補の店の様子</span></li>
+    <li><strong>販売の未経験者</strong><span>店舗で、売り場を見ながら ／ 最初に任せる作業、教わり方、一緒に働く人</span></li>
+  </ul>
+</figure>
+
 ## 経験者と未経験者で、面談の形を変える
 
 返信してきた人が販売の経験者か未経験者かで、面談の形を変えます。経験者は、今の仕事との比べ方がはっきりしていて、知りたいことも具体的です。未経験者は、自分に販売の仕事ができるかを確かめたいと思っています。

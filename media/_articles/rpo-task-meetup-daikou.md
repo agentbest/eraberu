@@ -47,6 +47,15 @@ serviceConfirm_leggenda: "開催形式と対象者、説明会代行の工程、
 
 八つのうち、一の決定、五の語ること、八は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「語る」と「回す」を分ける</strong><span>採用イベントを工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「登壇と参加者との対話」が社員であることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、目的は決まっているが、告知・申込・当日の運営に人事の時間が取れず、開けていないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

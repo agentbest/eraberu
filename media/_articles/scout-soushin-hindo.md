@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「数で考えている」ことと「記録が無い」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜回数ではなく三つの条件で決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、間隔</strong><span>前回から、相手の状況が変わりうる期間が空いているか。二度目は二〜三週間以上、三度目以降は三か月以上が目安 ／ 短い間隔の再送は、「催促」に見える</span></li>
+    <li><strong>二、送る理由</strong><span>相手にとっての新しい理由があるか。新しい役割、会社の変化、相手の経歴や状況の変化、前回の内容の補足 ／ 理由の無い再送は、「読んでいないと思っている」に見える</span></li>
+    <li><strong>三、内容の変化</strong><span>前回と違うことを書いているか。件名、一段落目、役割、次の一歩のどれかが変わっているか ／ 同じ内容の再送は、「一斉送信の再送」に見える</span></li>
+  </ul>
+</figure>
+
 ## 回数ではなく三つの条件で決める
 
 送るかどうかを、三つの条件で決めます。

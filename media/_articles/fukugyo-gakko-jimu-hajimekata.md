@@ -22,6 +22,15 @@ related: ["fukugyo-gakko-jimu-fukugyo", "fukugyo-gakko-jimu-teian", "fukugyo-age
 
 機密保持の範囲も読み返します。学校法人の事務職員は、教職員の情報に加えて、学生や生徒、保護者の情報に触れる立場にあります。副業の場で前の仕事の話をするときも、法人名や個人が分かる話は避けます。守秘の範囲は[守秘義務の範囲](/media/fukugyo-himitsu-hoji/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>始める前に：法人の規程と、自分の立場を確かめる</strong><span>最初に、勤め先の法人の就業規則と兼業に関する規程を読みます。</span></li>
+    <li><strong>経歴の見せ方：段取りの経験を「年度の型」で書く</strong><span>学校法人の事務職員の経歴は、「庶務」「総務」「教員公募の事務」のように、部署や作業の名前で書かれがちです。</span></li>
+    <li><strong>受けない仕事を先に決める</strong><span>学校法人の事務職員は、教職員の給与、社会保険の手続き、就業規則の運用にも関わってきたことがあります。</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：段取りの経験を「年度の型」で書く
 
 学校法人の事務職員の経歴は、「庶務」「総務」「教員公募の事務」のように、部署や作業の名前で書かれがちです。人事の専任でない経歴は、名前だけでは依頼主に価値が伝わりません。

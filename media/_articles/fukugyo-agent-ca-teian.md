@@ -22,6 +22,15 @@ related: ["fukugyo-agent-ca-hajimekata", "fukugyo-agent-ca-fukugyo", "fukugyo-ag
 
 最初の一段落の例としては、「人材紹介の会社で候補者の相談に乗ってきた経験を、御社の採用の進め方の見直しに使います。紹介は行いません。御社に応募した候補者が、どこで迷い、どこで離れるかを、候補者の目線で見つけて直します」のような書き方があります。法令の整理は[職業安定法の押さえどころ](/media/fukugyo-law-shokuan-hou/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主の期待と警戒に、最初の一段落で答える</strong><span>提案書の最初の一段落は、依頼主の期待と警戒の両方に答える場所です。</span></li>
+    <li><strong>強みは「候補者の言葉」を企業の改善点に訳す力</strong><span>CAの強みは、候補者が面談で口にする本音をたくさん聞いてきたことです。</span></li>
+    <li><strong>提案書の組み立て方</strong><span>CAの副業の提案書は、次の順番で組み立てると読みやすくなります。</span></li>
+  </ul>
+</figure>
+
 ## 強みは「候補者の言葉」を企業の改善点に訳す力
 
 CAの強みは、候補者が面談で口にする本音をたくさん聞いてきたことです。提案書では、その本音を、依頼主の企業で直せる点に訳して示します。下の表は、候補者がよく口にする言葉と、企業側で見直す点の例です。

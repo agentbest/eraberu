@@ -22,6 +22,16 @@ related: ["rpo-shika-boshuudan", "rpo-shika-rpo", "rpo-shika-shinsotsu", "rpo-sh
 
 歯科医院の採用では、院長が診療台から離れられる時間が限られることが、他の業界にない大きな制約になります。外部に任せる範囲を考えるときも、この時間の制約から考えると、機能する条件と機能しない条件が見えやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの観点で、機能する条件としない条件を並べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返事の速さ</strong><span>院長が返事をする時間帯を決め、外部はそれに合わせて確認を送る ／ 確認がいつ返ってくるか分からず、応募者への連絡が止まる</span></li>
+    <li><strong>院の情報</strong><span>診療の方針、担当する業務、勤務の実態を書き出して渡している ／ 外部が他院と同じような原稿を書き、院の違いが伝わらない</span></li>
+    <li><strong>見学の扱い</strong><span>見学の受け入れ方と担当者を決め、日程は外部が組む ／ 見学の段取りが決まらず、見学を省いて面接に進む</span></li>
+    <li><strong>判断の分担</strong><span>院長は合否と条件提示に絞り、他は外部と受付に任せる ／ 細かい連絡まで院長の確認を待ち、外部の作業が進まない</span></li>
+  </ul>
+</figure>
+
 ## 四つの観点で、機能する条件としない条件を並べる
 
 想定例の医院で、採用代行がうまく回る場合と回らない場合の違いを、四つの観点で並べます。表の左の列が機能しやすい状態、右の列が機能しにくい状態です。

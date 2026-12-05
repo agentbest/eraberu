@@ -29,6 +29,15 @@ related: ["fukugyo-choki", "fukugyo-honngyou-eikyou", "fukugyo-jikan-haibun", "f
 
 崩れる要点は、「上限が見えない」ことです。案件ごとに時間を作る方法は、枠が案件の数だけ増えるので、どこで止めるべきかが分かりません。枠を先に固定すれば、枠に入らない案件は受けられないと分かり、上限が自分で見えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>案件ごとに時間を作る方法が崩れる理由</strong><span>一件のときは「この案件のために火曜と木曜の夜」で回ります。</span></li>
+    <li><strong>週の稼働の枠を先に置く</strong><span>案件を見る前に、週の中で副業に使える枠を決めます。</span></li>
+    <li><strong>案件を枠に割り当てる基準</strong><span>枠が決まったら、案件の工程を枠に入れます。</span></li>
+  </ul>
+</figure>
+
 ## 週の稼働の枠を先に置く
 
 案件を見る前に、週の中で副業に使える枠を決めます。この枠は、案件が増えても増やしません。

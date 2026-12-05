@@ -39,6 +39,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 五つのうち、代行で解決できるのは母集団形成と速さで、資格・見極め・計画・働き方の判断は社内の関わりが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>建設業界の採用が難しい五つの理由</strong><span>五つのうち、代行で解決できるのは母集団形成と速さで、資格・見極め・計画・働き方の判断は社内の関わりが要ります。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>「資格と配置の要件」は、建設に特有の残す工程で、法令上の整理があると一般に整理されているため、会社と専門家が決めます。</span></li>
+    <li><strong>代行に出す前に社内で確認すること</strong><span>「資格と配置の要件」は、採用の前に会社と専門家で整理しておきます。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 任せられるか | 理由 |

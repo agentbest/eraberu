@@ -40,6 +40,16 @@ serviceConfirm_helpyou: "対象CMSへの対応、原稿・入力・公開の分�
 
 数字が無いまま「効果が無い」と判断すると、原因が分かりません。閲覧が無いなら中身を直しても無駄で、閲覧があるなら導線を増やしても無駄です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜効果が無い状態の切り分け</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>見られていない</strong><span>サイトの閲覧の数が少ない。検索しても出てこない。求人票や媒体からのリンクが無い ／ 導線（他の経路からサイトへの流れ、検索での見つかりやすさ）</span></li>
+    <li><strong>見られても応募に進まない</strong><span>閲覧はあるが、応募のページに進まない、応募の途中で離れる ／ 中身（候補者が知りたいことが無い、応募の導線が分かりにくい）</span></li>
+    <li><strong>両方</strong><span>閲覧が少なく、進んだ人も応募しない ／ 導線と中身の両方</span></li>
+    <li><strong>応募は来ているが、合わない</strong><span>サイト経由の応募はあるが、要件に合わない ／ 中身（役割と要件が伝わっていない）</span></li>
+  </ul>
+</figure>
+
 ## 見られていない場合の直し方
 
 閲覧が少ない場合、サイトへの導線が無いことがほとんどです。

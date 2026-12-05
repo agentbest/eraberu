@@ -27,6 +27,16 @@ related: ["fukugyo-scout-daikou-hajimekata", "fukugyo-scout-daikou-shigoto", "fu
 
 止まりやすいのは、「文面だけ」の型で受けたのに、返信率が悪いのは文面のせいだと言われるときです。検索条件と送る相手が合っていなければ、文面をどう直しても返信は来ません。文面だけを受けるなら、検索条件と送信の結果を見せてもらう約束を先にします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜スカウト代行の案件の四つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>文面だけ</strong><span>件名と本文の作成、既存の文面の改善 ／ 検索、送信、返信対応 ／ 短時間で区切れる。返信率が見えないと直せない</span></li>
+    <li><strong>検索と送信</strong><span>検索条件の設計、対象の絞り込み、送信 ／ 文面（既存）、返信対応 ／ 送信数に比例して時間がかかる。媒体のアカウントが要る</span></li>
+    <li><strong>運用一式</strong><span>聞き取りから送信、返信対応、日程調整、報告まで ／ 要件の決定、面接、合否 ／ 平日の返信対応が要る。週次の報告が中心</span></li>
+    <li><strong>立ち上げ支援</strong><span>媒体の選定の補助、要件の整理、検索条件と文面の型作り、社内への引き継ぎ ／ 媒体の契約、送信、以後の運用 ／ 期間が決まっている。終わったら手を離す</span></li>
+  </ul>
+</figure>
+
 ## 求められる経験を棚卸しする
 
 依頼側が見ているのは、「スカウトを書いたことがあるか」ではなく、「返信率を見て直したことがあるか」です。社内でスカウトを運用した経験を、次の四つに分けて棚卸しします。

@@ -53,6 +53,16 @@ related: ["scout-game-planner-bunmen", "scout-game-planner-henshin-go", "scout-b
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜隣接職からの転向層を含めるか決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>テスト・品質管理</strong><span>仕様の矛盾や不具合に気づく目 ／ 仕様を自分で組み立てた経験や意欲</span></li>
+    <li><strong>運営の問い合わせ対応</strong><span>プレイヤーの不満や要望への理解 ／ 施策を企画する側に回る意欲</span></li>
+    <li><strong>シナリオ担当</strong><span>世界観や設定の理解 ／ 遊びの仕組みへの関心</span></li>
+    <li><strong>データ分析</strong><span>数字から施策の効果を読む力 ／ 遊びの面白さを考える力</span></li>
+  </ul>
+</figure>
+
 ## 隣接職からの転向層を含めるか決める
 
 プランナーの経験者だけで母集団が足りない場合は、隣接する職種から転向したい人を対象に含めるかを検討します。たとえば、ゲームのテストや品質管理を担当していた人、運営の問い合わせ対応をしていた人、シナリオを書いていた人、データ分析を担当していた人などです。

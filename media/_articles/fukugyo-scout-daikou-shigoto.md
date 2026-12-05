@@ -30,6 +30,15 @@ related: ["fukugyo-scout-daikou-fukugyo", "fukugyo-scout-daikou-hajimekata", "fu
 
 止まりやすいのは、「まず始めてみましょう」で契約前の確認を飛ばすときです。範囲と稼働だけは、書面（メールで構いません）に残します。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前：決めておくこと</strong><span>契約前に決めていないことは、あとで揉めます。</span></li>
+    <li><strong>第1週：送らない週</strong><span>聞き取りと、検索条件と文面の準備に使います。</span></li>
+    <li><strong>第2週以降：送信・返信対応・週次の報告</strong><span>ここからは、送る、返信を見る、対応する、記録する、の繰り返しです。</span></li>
+  </ul>
+</figure>
+
 ## 第1週：送らない週
 
 第1週は、送信しません。聞き取りと、検索条件と文面の準備に使います。ここを急いで送り始めると、返信が来ない理由が分からなくなります。

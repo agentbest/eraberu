@@ -32,6 +32,15 @@ related: ["fukugyo-koushin", "fukugyo-mibarai", "fukugyo-mitsumori", "fukugyo-ou
 
 理由によって、扱いが変わります。依頼側の体制が原因なら、依頼側に改善を求めます。「ついでに」なら、範囲の見直しです。自分の見積もりの甘さなら、次の見積もりで直します。理由を分けずに「超過した」とだけ言うと、依頼側は「時間の管理ができていない」と受け取ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>超過が起きる理由</strong><span>返信が多い週は、返信対応の時間が増えます。</span></li>
+    <li><strong>契約で決めておく四つ</strong><span>超過稼働は、契約の時点で次の四つを決めておきます。</span></li>
+    <li><strong>超過しそうなときの動き</strong><span>上限に近づいたら、超える前に動きます。</span></li>
+  </ul>
+</figure>
+
 ## 契約で決めておく四つ
 
 超過稼働は、契約の時点で次の四つを決めておきます。

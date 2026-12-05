@@ -23,6 +23,16 @@ serviceProfile: "team"
 
 経験者であっても、エリアや扱う物件が変われば、立ち上がりには時間がかかります。前の会社で成果を出していた人ほど、自分の成果が出ないことに焦りを感じやすい面もあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一人で担当するまでの段階を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>エリアと物件を覚える</strong><span>担当エリアの街の特徴、主な物件、学校や交通 ／ エリアの説明を先輩の前でできる</span></li>
+    <li><strong>先輩の案内に同行する</strong><span>顧客への話し方、案内の流れ、物件の見せ方 ／ 案内の一部を任されて進められる</span></li>
+    <li><strong>先輩と組んで顧客を担当する</strong><span>顧客との連絡、提案、条件の調整 ／ 顧客との連絡を一人で続けられる</span></li>
+    <li><strong>一人で案内し、契約手続きを学ぶ</strong><span>契約の書類、重要事項の説明の準備、引き渡し ／ 契約の流れを先輩の確認のもとで進められる</span></li>
+  </ul>
+</figure>
+
 ## 一人で担当するまでの段階を決める
 
 立ち上がりを無理のないものにするために、一人で顧客を担当するまでの段階を決めておきます。次の表は、段階の例と、それぞれで覚えることを並べたものです。

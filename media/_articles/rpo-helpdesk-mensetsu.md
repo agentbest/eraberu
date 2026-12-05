@@ -65,6 +65,15 @@ serviceProfile: "process"
 
 あわせて、記録の残し方を聞きます。対応した問い合わせを、どんな項目で記録していたか。同じ問い合わせが繰り返されたとき、手順書やよくある質問の資料を作ったことがあるか。記録とナレッジを残す習慣がある人は、チーム全体の対応を早めることに貢献できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接官の分担を決めておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事</strong><span>志望の理由、勤務の条件（シフト、出社の頻度）、転職の理由</span></li>
+    <li><strong>ヘルプデスクのリーダー</strong><span>切り分けの考え方、説明の練習、引き継ぎの判断</span></li>
+    <li><strong>情報システムの担当者</strong><span>自社の環境に関わる知識、記録とナレッジの残し方</span></li>
+  </ul>
+</figure>
+
 ## 面接官の分担を決めておく
 
 ヘルプデスクの面接には、人事のほか、情報システムの担当者やヘルプデスクのリーダーが加わります。分担を決めておくと、同じ質問の繰り返しや聞き漏れを防げます。

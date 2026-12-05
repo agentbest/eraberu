@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 変更日・変更の理由・今動いている案件の扱い・問い合わせ先を一画面にまとめます。「旧求人IDと応募時の職務内容」を参照し、旧ルールを使う例外の終了日も書きます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜手順の切り替え</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>変更前に確認</strong><span>旧求人IDと応募時の職務内容</span></li>
+    <li><strong>担当が変える作業</strong><span>移行先を候補者単位で割り当てる</span></li>
+    <li><strong>切り替え後の確認</strong><span>旧求人側の未移行候補者を一覧で確認できる</span></li>
+  </ol>
+</figure>
+
 ## 受け取る相手に必要な行動を伝える
 
 担当者向けの連絡には「移行先を候補者単位で割り当てる」と、いつから行うかを入れます。影響を受ける人が複数いる場合は、誰が受領確認し、誰が実際に変更するかを表にします。

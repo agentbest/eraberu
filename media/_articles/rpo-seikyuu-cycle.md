@@ -31,6 +31,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **四番目と五番目が抜けやすい項目です**。契約は月初に始まるとは限りません。決めていないと、初月と最終月に毎回相談が発生します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決めておく五つ</strong><span>代行会社の締め日と、自社の締め日を確認します。</span></li>
+    <li><strong>料金体系ごとの請求</strong><span>月額固定型は前払いか後払いかを確認します。</span></li>
+    <li><strong>実費の精算</strong><span>媒体費やスカウトの従量課金を代行会社が立て替えている場合、精算の方法を決めます。</span></li>
+  </ul>
+</figure>
+
 ## 料金体系ごとの請求
 
 | 体系 | 請求のタイミング | 確認する点 |

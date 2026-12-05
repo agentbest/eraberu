@@ -28,6 +28,15 @@ related: ["fukugyo-shinrai", "fukugyo-gijiroku", "fukugyo-hantai-sareta", "fukug
 
 軸の要点は、「担当者は自分の立場を守れるかで見ている」ことです。担当者は、外部の担当者の能力を評価しているのではなく、その人に任せることで自分の社内の立場が保てるかを見ています。五つの共通点は、すべて担当者の立場を守るものです。担当者の社内の構造は[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側が評価している軸</strong><span>依頼側の担当者が外部の担当者をどう評価しているかを、担当者の立場から見ます。</span></li>
+    <li><strong>五つの共通点</strong><span>五つの共通点は、それぞれ担当者の評価の軸に対応しています。</span></li>
+    <li><strong>評価されない人との違い</strong><span>五つの共通点を、評価されない人の動き方と並べると、違いが見えます。</span></li>
+  </ul>
+</figure>
+
 ## 五つの共通点
 
 五つの共通点は、それぞれ担当者の評価の軸に対応しています。

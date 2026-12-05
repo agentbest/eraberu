@@ -45,6 +45,14 @@ Forkwell Jobsで運用代行を考えるとき、プランによって代行の�
 
 なお、キャンペーンの案内ページの問い合わせ先は株式会社grooves名義のForkwell Jobs運営事務局で、企業向けサイトのフッターにはForkwell Inc.の表記があります。契約の相手方は商談で確認してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜プランによって代行の役割が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通常（成果報酬一律25％）</strong><span>カスタマーサクセス担当、キックオフや振り返りMTG ／ 支援と重ならない日々の実務に絞る</span></li>
+    <li><strong>成果報酬0円プラン</strong><span>付かない ／ 求人票の作成支援と運用の伴走まで含められる</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 工程を並べて、担当を決めます。

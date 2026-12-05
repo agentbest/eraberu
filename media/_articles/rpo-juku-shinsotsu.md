@@ -22,6 +22,15 @@ related: ["rpo-juku-boshuudan", "rpo-juku-kyujin", "rpo-juku-rpo", "rpo-juku-jir
 
 この語り直しは、学生にとって驚きのある話になり、記憶にも残りやすいものです。自分が受けていたものの裏側を知ると、学生は社員の仕事を具体的に想像できるようになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「生徒として見た塾」を、社員の側から見直してもらう</strong><span>学生が持っている塾の印象は、生徒として通っていたときのものです。</span></li>
+    <li><strong>授業と運営の両方を体験する仕事体験を組む</strong><span>学習塾の仕事体験は、模擬授業だけで終わることがよくあります。</span></li>
+    <li><strong>学生講師との関係を、採用の経路として整える</strong><span>学習塾では、自社で働く学生のアルバイト講師が、新卒の社員として入る道があります。</span></li>
+  </ul>
+</figure>
+
 ## 授業と運営の両方を体験する仕事体験を組む
 
 学習塾の仕事体験は、模擬授業だけで終わることがよくあります。模擬授業は学生が参加しやすい一方で、社員の仕事の一部しか伝わりません。仕事体験では、授業と運営の両方に触れられるように組み立てます。

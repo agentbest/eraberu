@@ -44,6 +44,15 @@ CTAで迷うのは、次の構造で起きます。
 
 構造の大半は、「返信と応募を同じに見ている」ことと「面談の後の設計が無い」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>CTAで迷う構造</strong><span>CTAで迷うのは、次の構造で起きます。</span></li>
+    <li><strong>CTAの役割</strong><span>スカウトのCTA（四段落目の「次の一歩」）の役割を、置き直します。</span></li>
+    <li><strong>面談と応募の違い</strong><span>CTAとしての「面談」と「応募」の違いです。</span></li>
+  </ul>
+</figure>
+
 ## CTAの役割
 
 スカウトのCTA（四段落目の「次の一歩」）の役割を、置き直します。

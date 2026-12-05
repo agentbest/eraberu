@@ -22,6 +22,16 @@ related: ["scout-rigaku-ryouhoushi-henshin-go", "scout-rigaku-ryouhoushi-kensaku
 
 この三つは、リハビリ部門の責任者に聞いて書き出します。責任者自身の言葉で「新しく入った人には、最初の担当を一緒に持つようにしている」のような一文をもらえると、文面の説得力が増します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の病期＋自施設の病期</strong><span>回復期でのご経験を拝見しました｜〇〇病院の回復期病棟のご案内 ／ 同じ病期で経験を続けたい人</span></li>
+    <li><strong>相手の分野＋広げられる分野</strong><span>運動器のご経験を、外来と訪問の両方で生かせる職場です ／ 経験の幅を広げたい人</span></li>
+    <li><strong>相手の希望＋自施設の働き方</strong><span>訪問リハビリを始めたい方へ｜同行から始める〇〇訪問看護ステーション ／ 新しい分野に移りたい人</span></li>
+    <li><strong>相手の地域＋通いやすさ</strong><span>〇〇市周辺でお探しの方へ｜〇〇駅近くの整形外科クリニック ／ 勤務地を重視する人</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 件名で読み手が見るのは、「自分の経歴を読んで送っているか」と「どの分野の職場か」の二つです。下の表は件名の型と、それぞれが向く相手を並べたものです。件名は長くなりすぎないように、相手の一点と自施設の一点の二つに絞ります。

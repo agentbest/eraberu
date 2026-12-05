@@ -31,6 +31,15 @@ serviceProfile: "process"
 
 工場で会う場合は、作業が落ち着く時間帯を選び、案内する範囲と順番を先に決めておきます。オンラインで会う場合は、工場の写真や短い動画を用意し、画面越しでも設備の様子が分かるようにします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜時間の配分を決めておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>会社が話す</strong><span>扱う車、一台の担当の仕方、工場の体制、一日の流れ ／ 会社の歴史や理念は短くし、仕事の中身を中心にする</span></li>
+    <li><strong>候補者が話す</strong><span>今の工場の様子、気になっていること ／ 評価のための質問はせず、関心を聞く</span></li>
+    <li><strong>質問に答える</strong><span>候補者からの質問 ／ 答えられないことは、後日答えると約束する</span></li>
+  </ul>
+</figure>
+
 ## 時間の配分を決めておく
 
 面談の時間を、会社が話す部分と、候補者が話す部分と、質問に答える部分に分けておくと、面接に流れにくくなります。

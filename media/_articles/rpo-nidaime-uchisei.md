@@ -23,6 +23,16 @@ serviceProfile: "team"
 
 代替わりの直後に採用代行を使って立て直した会社でも、同じことが言えます。外部の担当者が作った選考の基準が、先代の時代の基準とどう違うのかを確かめ、会社として残すものを決めます。二代目の会社の外注の考え方は[二代目経営者の会社の採用代行](/media/rpo-nidaime-rpo/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先代と古参から、採用の基準を聞き取る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>長く活躍している社員を、なぜ採ったのか</strong><span>採用のときに見ていた点 ／ 面接で確かめる項目にする</span></li>
+    <li><strong>早く辞めた社員は、何が合わなかったのか</strong><span>見落としていた点 ／ 確かめる項目に足す</span></li>
+    <li><strong>迷った末に採った人は、何で決めたのか</strong><span>判断の決め手 ／ 合否が割れたときの考え方にする</span></li>
+    <li><strong>採らなかった人は、何が足りなかったのか</strong><span>譲れない条件 ／ 必須の条件として書く</span></li>
+  </ul>
+</figure>
+
 ## 先代と古参から、採用の基準を聞き取る
 
 基準を言葉にするには、先代と古参の幹部に、過去の採用について聞き取ります。抽象的に「どんな人を採ってきたか」を聞いても答えにくいので、具体的な人を挙げて聞きます。

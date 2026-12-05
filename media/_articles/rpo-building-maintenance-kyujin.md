@@ -49,6 +49,15 @@ related: ["rpo-building-maintenance-boshuudan", "rpo-building-maintenance-shinso
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜勤務の形は、負担のある点を先に書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日勤のみ</strong><span>残業の有無、休日の決まり方 ／ 始業と終業の時間、休日の曜日、繁忙の時期</span></li>
+    <li><strong>宿直あり</strong><span>寝られるのか、翌日はどうなるのか ／ 仮眠の時間と場所、宿直明けの扱い、頻度の目安</span></li>
+    <li><strong>交代制</strong><span>生活のリズムが保てるか ／ 交代の組み方、シフトの決め方、連休の取り方</span></li>
+  </ul>
+</figure>
+
 ## 勤務の形は、負担のある点を先に書く
 
 ビルメンテナンスの仕事には、宿直や夜間の勤務、交代制のシフト、休日の出勤がある現場もあります。こうした負担を求人票の後ろのほうに小さく書くと、面接や入社後に初めて知った候補者が辞退や早期の離職につながります。負担のある点は、隠さずに先に書き、その支え方をあわせて示すほうが、結果として採用の効率は上がります。

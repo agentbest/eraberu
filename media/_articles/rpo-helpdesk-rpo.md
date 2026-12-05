@@ -61,6 +61,15 @@ related: ["rpo-helpdesk-agent", "rpo-helpdesk-boshuudan", "rpo-helpdesk-casual",
 
 この工程は、現場の担当者が面接に入るのが望ましいですが、現場は日々の問い合わせ対応で忙しく、面接の時間が取りにくいことがあります。代行に出す前に、現場が面接に使える時間を確保できるか、確保できない場合に誰が技術の確認を担うかを決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜派遣や業務委託と比べて判断する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社員を採る（採用代行を使う）</strong><span>社内の環境を知る人を長く育てたい ／ 採用と育成の手間、定着の工夫</span></li>
+    <li><strong>派遣を受け入れる</strong><span>繁忙期など、人数を一時的に増やしたい ／ 契約の期間、指揮命令の範囲</span></li>
+    <li><strong>業務を委託する</strong><span>対応の仕組みごと外に出したい ／ 対応品質の確認方法、社内に残る知見</span></li>
+  </ul>
+</figure>
+
 ## 派遣や業務委託と比べて判断する
 
 ヘルプデスクの業務は、派遣で人を受け入れたり、業務そのものを外部に委託したりする方法もあります。採用代行を使って社員を採るか、派遣や業務委託を使うかは、業務の性質で判断します。

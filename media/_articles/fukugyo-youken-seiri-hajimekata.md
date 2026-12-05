@@ -26,6 +26,15 @@ related: ["fukugyo-youken-seiri-fukugyo", "fukugyo-youken-seiri-shigoto", "fukug
 
 いちばん差がつくのは二つ目です。「必須を絞りました」ではなく、「『経験五年以上』を『一人で案件を回した経験』に置き換え、『コミュニケーション能力』を面接で確かめる項目に移し、必須を八個から三個にしたら、書類で通した人が面接でずれる率が下がった」と、置き換えたことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：聞き分け・切り分け・結果</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>聞き分け</strong><span>経営者と現場に別々に聞いたか。何が食い違っていて、どう並べたか。裁定せずに会社に決めさせたか ／ 板挟みにならずに食い違いを整理できるか</span></li>
+    <li><strong>切り分け</strong><span>「経験〇年」「〇〇卒」「主体性」を、どういう経歴の言葉と面接の項目に置き換えたか。必須を何個から何個に減らしたか ／ 面接でずれない要件にできるか</span></li>
+    <li><strong>結果</strong><span>切り分けた要件で、書類で通した人が面接でずれる率や、対象の人数がどう変わったか ／ 整理して終わりではなく、結果まで見たか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：食い違いの一覧・切り分けの例・要件シートの型
 
 要件の整理は、聞き取りそのものを見せられないので、「食い違いの一覧の型」「必須と歓迎の切り分けの例」「要件シートの型」の三つを見本にします。会社が特定できない形で、一つの職種について作ります。

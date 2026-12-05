@@ -37,6 +37,15 @@ related: ["fukugyo-reference-fk-shigoto", "fukugyo-reference-fk-fukugyo", "fukug
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見本を作る：同意の文面、質問の一覧、記録の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同意の文面</strong><span>候補者を疑う姿勢でなく、目的を説明できるか</span></li>
+    <li><strong>質問の一覧</strong><span>面接の評価項目とつなげて質問を作れるか。聞かない事項を分けているか</span></li>
+    <li><strong>記録の型</strong><span>事実と解釈を分け、判断を会社に残す形になっているか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：同意の文面、質問の一覧、記録の型
 
 見本は三つ用意します。一つ目は、候補者への説明と同意の文面です。目的、聞く相手、聞く内容の範囲、記録の扱い、断った場合の扱いを、候補者が読んで納得できる言葉で書きます。二つ目は、補いたい点ごとの質問の一覧です。架空の会社の面接の評価項目を置き、面接で確かめにくい点を三つ選び、それぞれ場面を聞く質問を作ります。三つ目は、記録の型です。事実の欄、確かめたい点の欄を分け、結論を書かない形にします。

@@ -55,6 +55,15 @@ SESの会社では、採用した技術者が案件に入って初めて売上�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業界の採用構造：採用と稼働が直結している</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経験のある技術者</strong><span>入社後すぐに案件を探す ／ 経験と案件が合わないと、待機が長引く</span></li>
+    <li><strong>経験の浅い若手</strong><span>短い研修のあと案件を探す ／ 入れる案件が限られ、待機が長くなりやすい</span></li>
+    <li><strong>未経験</strong><span>研修を経てから案件を探す ／ 研修の期間の給与と、研修を担う人の時間</span></li>
+  </ul>
+</figure>
+
 ## 「稼働までの費用」を出す
 
 SESの採用費用は、次の三つを足した「稼働までの費用」で見ると、比べやすくなります。

@@ -26,6 +26,15 @@ related: ["fukugyo-tool", "fukugyo-chuui-kigyou", "fukugyo-kojin-jouhou", "fukug
 
 分け方の要点は、「三つとも、物理的に分ける」ことです。「気をつける」では分かれません。端末を別にする、部屋か机を別にする、枠の外では端末を開かない。物理的に分けると、気をつけなくても混ざりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>端末</strong><span>本業の端末、家族と共用の端末 ／ 本業の規定に触れる。応募者の情報が家族の目に触れる。本業の情報と副業の情報が混ざる</span></li>
+    <li><strong>場所</strong><span>家族のいる場所、本業の職場 ／ 会議の音声や画面が家族に届く。職場で副業をすると規定に触れる</span></li>
+    <li><strong>時間</strong><span>本業の時間、家庭の時間 ／ 本業中に副業の連絡を見る。家庭の時間に副業が侵食する</span></li>
+  </ul>
+</figure>
+
 ## 端末の分け方と、最低限の安全対策
 
 端末は、副業の情報の入口です。分け方と、最低限の対策を整理します。

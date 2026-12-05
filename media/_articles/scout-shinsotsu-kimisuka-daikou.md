@@ -57,6 +57,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業務範囲の条項は、運営の支援を差し引いてから書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>キックオフMTG（ターゲットのすり合わせ・初期設定）</strong><span>立ち上げ作業は原則書かない。外注先は同席のみ ／ 初期設定はどこまで終わるか</span></li>
+    <li><strong>運用質問会（文面の作り方・学生の動向の相談）</strong><span>相談業務は書かない。文面の実作業は書く ／ 利用回数に制限があるか</span></li>
+    <li><strong>定期MTG（トレンドと実績の照合、改善提案）</strong><span>改善提案の重複を避け、実行のみ書く ／ どのプランで、どの頻度で実施されるか</span></li>
+  </ul>
+</figure>
+
 ## 送信の条項は、段階ごとの枠と承認者を書く
 
 二つ目の条項は、送信の量と判断の置き場所です。機能のページは、ゴールド、シルバー、ノーマルと送信可能通数の異なる3段階のスカウトがあるとし、特徴のページは、スカウト通数はプランによって異なるとしています。学生向けサイトは、ゴールドスカウトは全体の4%しかない希少なスカウトであるとしています。段階が学生にも見えている以上、どの段階を誰に使ったかは、会社の姿勢として伝わります。

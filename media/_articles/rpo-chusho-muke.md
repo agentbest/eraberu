@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "作業と件数、手順の準備、対応時間帯、�
 
 **この六つのうち、一番目と二番目が代行を検討する理由になります**。専任を置くほどではないが、兼務では回らない。この隙間を埋めるのが代行の役割になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>中小企業の採用の条件</strong><span>人事や総務の担当が、労務や庶務と兼ねて採用も見ている。</span></li>
+    <li><strong>噛み合う代行の条件</strong><span>量のある工程だけを切り出せる相手が向きます。</span></li>
+    <li><strong>任せる範囲の決め方</strong><span>日程調整（量があり、判断が少なく、緊急性がある）</span></li>
+  </ul>
+</figure>
+
 ## 噛み合う代行の条件
 
 **一.範囲を絞って引き受けてくれる**

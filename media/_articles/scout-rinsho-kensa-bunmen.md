@@ -22,6 +22,15 @@ related: ["scout-rinsho-kensa-henshin-go", "scout-rinsho-kensa-kensaku", "scout-
 
 件名は、前半だけで意味が通るようにします。表示される文字数は媒体や端末によって異なるため、分野の名前を前に置きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名：分野の名前と、見学への誘い</strong><span>臨床検査技師の受信箱には、「臨床検査技師募集」「検査技師のお仕事のご案内」といった件名が並びます。</span></li>
+    <li><strong>本文は五つの部品で組む</strong><span>本文は、五つの部品に分けて書きます。</span></li>
+    <li><strong>冒頭の一文の例</strong><span>冒頭の一文は、候補者の経歴のどこを見て送ったかを、具体的に一つ挙げて書きます。</span></li>
+  </ul>
+</figure>
+
 ## 本文は五つの部品で組む
 
 本文は、五つの部品に分けて書きます。部品ごとに役割と書く量を決めておくと、誰が書いても長さと質がそろいます。

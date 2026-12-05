@@ -44,6 +44,15 @@ serviceProfile: "operations"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>紹介会社の担当者は、塾の仕事をどこまで知っているか</strong><span>人材紹介会社の担当者は、多くの業界・職種の求人を同時に扱っています。</span></li>
+    <li><strong>教室ごとの違いの伝え方</strong><span>複数の教室を持つ塾では、教室ごとに生徒の層や授業の形、通勤の条件が違うことがあります。</span></li>
+    <li><strong>推薦を受けた後の返し方</strong><span>推薦を受けた後の返し方で、次の推薦の質が変わります。</span></li>
+  </ul>
+</figure>
+
 ## 教室ごとの違いの伝え方
 
 複数の教室を持つ塾では、教室ごとに生徒の層や授業の形、通勤の条件が違うことがあります。紹介会社に一つの求人として依頼すると、候補者がどの教室に配属されるか分からず、推薦する側も候補者に説明できません。

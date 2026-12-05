@@ -39,6 +39,15 @@ serviceConfirm_proscout: "対象条件と候補選定・文面の承認、利用
 
 三つを混ぜて「応募が集まらない」と言うと、対策が「媒体を増やす」に流れ、合わない応募がさらに増えます。分けると、対策は「中身を書いて絞る」「合う人に届く文面と経路」「絞り込みと連絡を速く」になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内SEの応募で起きていること</strong><span>社内SEの応募で起きているのは、三つに分かれます。</span></li>
+    <li><strong>見直す順番</strong><span> ヘルプデスクと機器の管理、基幹システムの保守とベンダー管理、社内の開発、DX推進の四つの日々の割合。</span></li>
+    <li><strong>層ごとの見直しの違い</strong><span>表の要点は、「離れたい」層と「作りたい」層で、外す言葉が逆になることです。</span></li>
+  </ul>
+</figure>
+
 ## 見直す順番
 
 順番は六つです。上から順に見直します。

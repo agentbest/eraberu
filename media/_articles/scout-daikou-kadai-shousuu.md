@@ -37,6 +37,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 逆に、一名採用でスカウトが合わないのは、母数がほとんど無い場合（該当者が市場に数十名程度）と、求人サイトで十分に応募が来る場合です。前者は紹介会社やリファラル、後者は求人サイトのほうが効率的です。頼む前に、担当者に母数を確認してもらってください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一名採用でスカウト代行を使う場面</strong><span>一名の採用でスカウトを使うのは、次のような場面です。</span></li>
+    <li><strong>合う契約の形</strong><span>一名採用で、月額固定を半年続けると、代行費と媒体費の合計が、一名の採用単価として重くなります。</span></li>
+    <li><strong>一名だからこそ効く運用</strong><span>一名採用の運用は、数を追う運用とは違います。</span></li>
+  </ul>
+</figure>
+
 ## 合う契約の形
 
 一名採用で、月額固定を半年続けると、代行費と媒体費の合計が、一名の採用単価として重くなります。他の手法（紹介会社の手数料）と比べて割高になるなら、契約の形を変えます。

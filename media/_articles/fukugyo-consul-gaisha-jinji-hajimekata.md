@@ -22,6 +22,15 @@ related: ["fukugyo-consul-gaisha-jinji-teian", "fukugyo-consul-gaisha-jinji-fuku
 
 規定が読み取りにくい場合は、自分で判断せず、人事や法務の窓口に確かめます。申請の書き方は[副業許可の申請の出し方](/media/fukugyo-kyoka-shinsei/)に、守秘の範囲は[守秘義務の範囲](/media/fukugyo-himitsu-hoji/)に、競合や取引先との線は[本業と利益相反になる案件](/media/fukugyo-riekisouhan/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初に確かめる：兼業規定、競業、クライアント</strong><span>コンサルティング会社は、社員の社外活動に慎重な会社が多い業界です。</span></li>
+    <li><strong>経歴の見せ方：「縮めた経験」を先に書く</strong><span>コンサルティング会社の人事の職務経歴は、「構造化面接の設計」「評価制度の運用」「昇進判定会議の運営」のように、整った仕組みの名前が並びます。</span></li>
+    <li><strong>最初の1件の探し方</strong><span>コンサルティング会社の人事の経験が求められやすいのは、面接を始めたばかりの会社や、面接官ごとに評価がばらついている会社、人が増えて評価の基準を作り始めようとしている会社です。</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：「縮めた経験」を先に書く
 
 コンサルティング会社の人事の職務経歴は、「構造化面接の設計」「評価制度の運用」「昇進判定会議の運営」のように、整った仕組みの名前が並びます。副業の依頼主の多くは、人事の専任者が少ない会社です。整った仕組みの名前を見ると、「うちには合わない」「導入に手間がかかりそう」と感じることがあります。

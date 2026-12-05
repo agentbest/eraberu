@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜登壇の時間だけで値付けしない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>設計</strong><span>依頼先の課題を聞き、受講者に何を身につけてほしいかを決める ／ 課題があいまい、関係者が多い</span></li>
+    <li><strong>教材づくり</strong><span>資料、演習、ワークシートをつくる ／ 新しくつくる部分が多い、依頼先に合わせる部分が多い</span></li>
+    <li><strong>登壇</strong><span>研修を進め、受講者の質問に答える ／ 回数が多い、拠点が多い</span></li>
+    <li><strong>振り返り</strong><span>受講者の声と、職場での変化を確かめ、次に生かす ／ 効果を確かめる方法を新しくつくる</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとに単価を組み立てる
 
 単価は、段階ごとに時間を見積もって組み立てます。

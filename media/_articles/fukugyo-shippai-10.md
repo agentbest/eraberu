@@ -30,6 +30,15 @@ related: ["fukugyo-shippai-2", "fukugyo-eigo", "fukugyo-shikaku-toru", "fukugyo-
 
 場面の要点は、「小さく、断りにくい形で来る」ことです。一つ一つは小さく、断るほどではないと感じますが、積み重なると範囲の外の稼働が範囲の中を超えます。小さいからと受け続けると、どこで線を引けばよいか分からなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>抱え込みが起きる場面</strong><span>抱え込みは、一度の大きな依頼で起きるのではなく、小さな依頼の積み重ねで起きます。</span></li>
+    <li><strong>抱え込んだ後に起きること</strong><span>抱え込んだ結果は、抱え込んだ本人だけでなく、依頼側にも及びます。</span></li>
+    <li><strong>断れない構造</strong><span>断れないのは、性格ではなく構造です。</span></li>
+  </ul>
+</figure>
+
 ## 抱え込んだ後に起きること
 
 抱え込んだ結果は、抱え込んだ本人だけでなく、依頼側にも及びます。

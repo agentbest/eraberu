@@ -37,6 +37,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作業の時間から単価を組み立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>聞き取り</strong><span>現場の責任者や、その職種で働く社員から仕事の中身を聞く ／ 聞き取りの相手の数で変わる</span></li>
+    <li><strong>役割の整理</strong><span>聞いた仕事を、目的・責任・業務・必要な経験に分ける ／ 仕事が整理されているかで大きく変わる</span></li>
+    <li><strong>執筆</strong><span>ジョブディスクリプションの形にまとめる ／ 書式と詳しさで変わる</span></li>
+    <li><strong>確認</strong><span>依頼先の確認を受けて直す ／ 修正の回数で変わる</span></li>
+  </ul>
+</figure>
+
 ## 仕事の整理から始める場合
 
 ジョブディスクリプションの作成で時間が読みにくいのが、**役割の整理**です。同じ職種名でも、社員によって担当している仕事がばらばらな会社では、ジョブディスクリプションを書く前に、その職種が本来何を担うべきかを依頼先と一緒に決める必要があります。

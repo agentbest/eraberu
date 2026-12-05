@@ -20,6 +20,16 @@ related: ["rpo-franchise-keikaku", "rpo-franchise-shippai", "rpo-franchise-taise
 
 アルバイトやパートの応募者は、複数の店に同時に応募していることが多く、最初に連絡をくれた店や、面接の日程が早く決まった店に気持ちが傾きやすい傾向があります。そのため、加盟店の採用では、応募から最初の連絡までの速さと、面接までの日数が、採用の結果を大きく左右します。外注を検討する出発点は、応募が入ってから最初の連絡までに、どれくらい時間がかかっているかを確かめることです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に外に出す業務の候補</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次連絡</strong><span>営業中でも応募者を待たせない ／ 店舗の基本情報、伝えてよい条件の範囲</span></li>
+    <li><strong>面接の日程設定</strong><span>店長が日程のやり取りをしなくて済む ／ 面接に使える時間の枠</span></li>
+    <li><strong>前日の確認連絡</strong><span>面接の当日の欠席が減ることがある ／ 面接の場所と持ち物などの案内</span></li>
+    <li><strong>求人の掲載・更新</strong><span>掲載の手間が減る ／ 求人の元になる情報、条件の承認</span></li>
+  </ul>
+</figure>
+
 ## 最初に外に出す業務の候補
 
 店舗運営と並行して採用を担う加盟店が最初に外部へ出しやすいのは、応募直後の初動の事務です。具体的には次のような業務があります。

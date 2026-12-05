@@ -27,6 +27,16 @@ related: ["rpo-task-tekisei-kensa-daikou", "rpo-task-tekisei-kensa-hikitsugi", "
 | 使い方 | 面接官が結果に引きずられ、面接で確かめずに判断する | 結果を面接官にいつ、どう渡すか |
 | 振り返り | 検査が判断に役立っているか誰も説明できない | 結果と選考・入社後の様子を突き合わせる時期 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの失敗の全体像</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>置く場所</strong><span>受検の案内の段階で候補者が離脱する ／ 選考のどの段階で受けてもらうか、その理由</span></li>
+    <li><strong>基準</strong><span>足切りの線で、面接すれば通ったはずの人を見送る ／ 足切りに使うか参考に使うか、線の根拠</span></li>
+    <li><strong>使い方</strong><span>面接官が結果に引きずられ、面接で確かめずに判断する ／ 結果を面接官にいつ、どう渡すか</span></li>
+    <li><strong>振り返り</strong><span>検査が判断に役立っているか誰も説明できない ／ 結果と選考・入社後の様子を突き合わせる時期</span></li>
+  </ul>
+</figure>
+
 ## 置く場所の失敗：受検が候補者の負担になっている
 
 一つ目の失敗は、選考の早い段階で受検を求め、候補者の離脱を招くことです。応募の直後や書類選考の前に受検を求めると、まだ会社への関心が固まっていない候補者にとっては負担が大きく、受検せずに選考を離れる人が出ます。とくに、スカウトに応じた候補者のように、会社から声をかけた相手に早い段階で受検を求めると、印象を損ねやすくなります。

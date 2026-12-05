@@ -28,6 +28,16 @@ serviceProfile: "process"
 
 この四つは、どれも求人票だけでは伝わりきらない論点です。候補者も、選考の早い段階では聞きにくいと感じていることが多く、内定が出てから確かめようとします。内定の後に確かめて、合わないと分かれば、辞退になります。会社の側から先に話題にすることで、辞退の芽を早く見つけられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜動画クリエイターの辞退は、四つの論点から起きやすい</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作れる動画</strong><span>思っていたより広告の短い動画ばかりだと分かった ／ 一次面接</span></li>
+    <li><strong>作品の扱い</strong><span>作った動画を作品集に載せられないと分かった ／ 一次面接から二次面接</span></li>
+    <li><strong>副業の扱い</strong><span>個人で受けている仕事を続けられないと分かった ／ 二次面接</span></li>
+    <li><strong>制作の環境</strong><span>編集の機材が足りない、在宅で作業できないと分かった ／ 最終面接の前</span></li>
+  </ul>
+</figure>
+
 ## 作れる動画：一次面接で、作りたい動画との差を確かめる
 
 一次面接では、候補者が次の職場で作りたい動画を聞きます。「今後作っていきたい動画と、あまり作りたくない動画を教えてください」と聞くと、本音が出やすくなります。

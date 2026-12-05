@@ -108,6 +108,15 @@ related: ["fukugyo-skill-agent-kaigi", "fukugyo-skill-agent-kanri", "fukugyo-ski
 
 また、手数料の率や返金の規定は、依頼側と紹介会社の契約の事項で、依頼書には書きません。契約の条件は担当者が扱いません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼側に確認してもらう順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一</strong><span>現場の責任者 ／ 任せる仕事、必須と歓迎、面接で確かめる項目が実態と合っているか</span></li>
+    <li><strong>二</strong><span>依頼側の人事 ／ 条件の幅をどこまで出すか。候補者に見せてよい範囲。返事の期限を守れるか</span></li>
+    <li><strong>三</strong><span>依頼側の決まりに従った確認 ／ 表現の可否</span></li>
+  </ul>
+</figure>
+
 ## 依頼側に確認してもらう順番
 
 | 順 | 確認する人 | 確認すること |

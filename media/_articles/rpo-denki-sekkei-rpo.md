@@ -47,6 +47,15 @@ serviceCheckedAt: "2026-11-14"
 
 応募が少ない理由を経験者の市場不在や原稿の一語で確定しません。媒体の表示・検索条件、対象と待遇、時期、応募手順や連絡の経過を確認します。辞退理由も本人が話した内容と推測を分け、分からない点は未確認として残します。[母集団形成の記事](/media/rpo-denki-sekkei-boshuudan/)も参照してください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の説明と、採用で滞る工程を確認する</strong><span>「電気設計募集」だけでは、対象・工程・責任が読み取れない場合があります。</span></li>
+    <li><strong>工程ごとに、相談する業務と承認を分ける</strong><span>外部の提案を受けても、社内の実態や権限の確認は必要です。</span></li>
+    <li><strong>技術の説明・評価は、役職ではなく必要な技能から決める</strong><span>設計部長が担当する形もありますが、役職だけで評価能力や候補者への説明力を保証しません。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、相談する業務と承認を分ける
 
 外部の提案を受けても、社内の実態や権限の確認は必要です。一方、何もかも社内で決めてからでなければ相談できない、とする必要もありません。

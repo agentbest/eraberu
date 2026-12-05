@@ -22,6 +22,16 @@ related: ["rpo-blank-oubo", "rpo-inshou-chigau", "rpo-over-spec", "rpo-shorui-ki
 
 あわせて、社内で活躍している人の中に、異業種から来た人がいるかを確かめます。異業種から来て活躍している人がいるなら、その人が何を持ち込み、何を入社後に覚えたのかが、判断の手がかりになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：何で判断しているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業界の経験を必須にしている</strong><span>要件に業界の経験があり、それだけで見送る ／ 業界の経験が本当に必須かを確かめる</span></li>
+    <li><strong>業界の知識と仕事の力を分けていない</strong><span>業界の知識が無いことを、仕事の力が無いことと混同する ／ 職種の経験と仕事の進め方を分けて見る</span></li>
+    <li><strong>持ち込める経験を見ていない</strong><span>前の業界で得た経験が、自社でどう生かせるかを考えていない ／ 持ち込める経験を確かめる</span></li>
+    <li><strong>入社後の補い方が無い</strong><span>業界の知識を教える仕組みが無く、育てられない ／ 業界の知識を補う道筋を用意する</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：何で判断しているか
 
 異業種の応募者の判断がうまくいかない理由は、次のようなものが多くあります。

@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「総務経験者」で役割を決めないときです。一覧が混ざり、文面も混ざります。決め方は[総務の採用要件の作り方](/media/rpo-soumu-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「最初の役割」「庶務の扱い」「兼務の範囲」「規模」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の役割</strong><span>設備と契約なら業者との交渉と管理の経験、規程なら整備の経験、仕組みならゼロから作った経験</span></li>
+    <li><strong>庶務の扱い</strong><span>含むなら庶務も回してきた人。含まないなら仕組みの側の経験を重く</span></li>
+    <li><strong>兼務の範囲</strong><span>労務を兼務するなら手続きの経験。経理なら経理の経験。専門家との分担があれば軽く</span></li>
+    <li><strong>規模</strong><span>大企業の分業の一部と、小さな会社の一人総務は、必要な力が違う</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組む
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（総務、庶務、管理部、事務、営業事務、秘書、施設管理、店舗の管理）を入れるか、入れずにプロフィールの言葉で読みます。

@@ -22,6 +22,15 @@ related: ["rpo-kagaku-kenkyu-boshuudan", "rpo-kagaku-kenkyu-rpo", "rpo-kagaku-ke
 
 どちらの失敗も、「入社した人に何を任せるか」が要件の出発点になっていないことから起きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件が膨らむ失敗と、ぼやける失敗</strong><span>要件が膨らむのは、いまの研究を一番よく知っている人の経験を、そのまま要件にしてしまうときです。</span></li>
+    <li><strong>入社後の最初の半年で任せる仕事から書き出す</strong><span>要件づくりは、入社した人が最初の半年でする仕事を、研究所の管理職に具体的に書き出してもらうところから始めます。</span></li>
+    <li><strong>必須と歓迎を分ける三つの問い</strong><span>書き出した条件を必須と歓迎に分けるときは、次の三つの問いを順に当てます。</span></li>
+  </ul>
+</figure>
+
 ## 入社後の最初の半年で任せる仕事から書き出す
 
 要件づくりは、入社した人が最初の半年でする仕事を、研究所の管理職に具体的に書き出してもらうところから始めます。「既存の樹脂の配合を変えて物性を評価し、結果を事業部に報告する」「新しい触媒の候補を合成し、活性を測る」「量産の工程で起きている品質のばらつきの原因を調べる」のように、動詞で書きます。

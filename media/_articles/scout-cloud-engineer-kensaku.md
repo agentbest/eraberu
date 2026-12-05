@@ -28,6 +28,15 @@ related: ["scout-cloud-engineer-bunmen", "scout-cloud-engineer-henshin-go", "sco
 
 クラウドの名前は、局面の言葉と組み合わせて使います。名前だけで検索するより、局面の言葉と組み合わせたほうが、結果に並ぶ人の経験がそろいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜検索の起点を「局面」に置く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>移行</strong><span>移行、リフト、オンプレ、データセンター ／ 移行の対象の大きさ、どの工程を担ったか</span></li>
+    <li><strong>新規構築</strong><span>設計、構築、IaC、コンテナ ／ 構成を誰と決めたか、技術選定に関わったか</span></li>
+    <li><strong>運用改善</strong><span>監視、コスト、権限、自動化 ／ 何を改善し、どう変わったか</span></li>
+  </ul>
+</figure>
+
 ## 条件は「外せないもの」だけで組む
 
 条件を重ねすぎると、候補者が残らなくなります。条件を組むときは、入社後に最初に任せる仕事で外せないものだけを入れ、それ以外は検索結果を読むときの判断に回します。経験年数や資格を条件に入れると、実務経験があっても条件に当てはまらない人が除かれます。

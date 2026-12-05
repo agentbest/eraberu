@@ -50,6 +50,15 @@ serviceConfirm_proscout: "ダイレクトの現行対応・検索項目と権限
 
 この目安は自社の返信の出方で調整します。1か月送ってみて、返信が枠を超えるなら候補を減らし、枠が余るなら広げます。最初から正しい広さを当てようとせず、週ごとの記録から寄せていくほうが早く落ち着きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の条件は、週の枠から広さを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>2枠</strong><span>6〜8人 ／ スキルの一致で読む順を決める</span></li>
+    <li><strong>3枠</strong><span>9〜12人 ／ 同上。経歴の更新が新しい順も併用</span></li>
+    <li><strong>5枠</strong><span>15〜20人 ／ 職種ごとに読む日を分ける</span></li>
+  </ul>
+</figure>
+
 ## 分岐1：出すぎたら、条件ではなく読む順で絞る
 
 候補が多すぎるとき、条件を一つ足して絞りたくなります。けれども条件を厳しくすると、翌週に候補がゼロになることがよくあります。広さは保ったまま、誰から読むかの順番を決めるほうが週ごとの数が安定します。そのために条件を二段に分けて持ちます。

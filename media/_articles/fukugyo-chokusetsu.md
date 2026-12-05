@@ -29,6 +29,15 @@ related: ["fukugyo-keiken-asai", "fukugyo-manager", "fukugyo-nani-kara", "fukugy
 
 入口の要点は、「相手が自分の何を知っているか」で準備が変わることです。元同僚は仕事ぶりを知っているので範囲の説明は短くて済みますが、逆に「あの頃のように何でも」と広い範囲を期待されやすい。勉強会で知り合った相手は経験を断片的にしか知らないので、範囲を一から説明することになります。どちらの場合も、受ける範囲を自分の言葉で書いておくことが出発点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>直接の案件はどこから生まれるか</strong><span>直接の案件は、自分から営業して取るというより、接点のある人から「困っている」と聞こえてくる形で生まれることが多いです。</span></li>
+    <li><strong>受ける前に確認する五つのこと</strong><span>直接の案件は、仲介の審査や定型の契約が無いぶん、自分で確認する項目が増えます。</span></li>
+    <li><strong>契約から請求までの手順</strong><span>確認が済んで受けると決めたら、仲介が担っていた工程を自分で回します。</span></li>
+  </ul>
+</figure>
+
 ## 受ける前に確認する五つのこと
 
 直接の案件は、仲介の審査や定型の契約が無いぶん、自分で確認する項目が増えます。声がかかった時点で、次の五つを見ます。

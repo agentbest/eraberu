@@ -26,6 +26,15 @@ related: ["fukugyo-kaisha-daihyou", "fukugyo-kouhosha-taiou", "fukugyo-1nenme", 
 
 三つの要点は、「一が最も安全で、二が最も候補者に伝わり、三はその中間」ということです。候補者の体験としては、特定の人の名前があるほうが安心しますが、副業の人の本業との関係と、案件終了後の引き継ぎを考えると、一が最も扱いやすい。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの名義</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一 会社の採用窓口</strong><span>「〇〇株式会社 採用担当」 ／ 会社と話している。個人は見えない ／ 誰が送ったかは社内の記録で把握。担当が変わっても名義は同じ ／ 副業の人の名前が外に出ない。本業との距離が最も遠い</span></li>
+    <li><strong>二 依頼側のドメインで自分の名前</strong><span>「〇〇株式会社 採用担当 △△」 ／ 会社の中の特定の人と話している ／ 送信者が明確。候補者の記憶に名前が残る ／ 本業の関係者が候補者になる可能性があると、名前が届く</span></li>
+    <li><strong>三 通称</strong><span>「〇〇株式会社 採用担当 □□（通称）」 ／ 二と同じ ／ 通称と本人の対応を依頼側が把握しておく必要 ／ 本名が出ないので本業との距離は保てる。ただし依頼側との契約は本名</span></li>
+  </ul>
+</figure>
+
 ## 選ぶ基準
 
 三つの名義から、どれを選ぶかの基準を整理します。

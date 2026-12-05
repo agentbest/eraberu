@@ -47,6 +47,15 @@ serviceConfirm_caster: "分析のみの依頼可否、収集・整理と検証�
 
 八つのうち、一の決定、五の場、六の判断と決定、データの扱いの方針は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決めて見る」と「取って出す」を分ける</strong><span>採用データの分析を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「見る場」が会社の側にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、数字が取れておらず、記録の仕組みから作る必要があるときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

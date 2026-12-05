@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 カスタマーサクセスで求める経験の整理は[カスタマーサクセスの採用要件](/media/rpo-customer-success-youken/)にまとめています。求人票を書く前に、要件と合わせて、自社のカスタマーサクセスがどんな仕事かを言葉にしておくと、書く内容が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜自社のカスタマーサクセスの型を最初に示す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>少数の顧客に深く関わる</strong><span>顧客ごとの目標の設定、定期的な打ち合わせ、活用の提案 ／ 担当する顧客の規模、打ち合わせの頻度の考え方</span></li>
+    <li><strong>多くの顧客を仕組みで支える</strong><span>案内や説明会の設計、利用状況の確認と働きかけ ／ 仕組みづくりに関わる範囲、使う道具</span></li>
+    <li><strong>問い合わせへの対応に近い</strong><span>使い方の質問への回答、困りごとの解決 ／ 対応の手段、自分から働きかける場面があるか</span></li>
+    <li><strong>更新や追加の提案に近い</strong><span>契約の更新の相談、追加の機能や数量の提案 ／ 営業との分担、目標の置き方</span></li>
+  </ul>
+</figure>
+
 ## 自社のカスタマーサクセスの型を最初に示す
 
 カスタマーサクセスの仕事は、いくつかの型に分けて考えると整理しやすくなります。求人票の仕事内容の冒頭で、自社がどの型に近いかを示すと、候補者は自分の経験と比べやすくなります。

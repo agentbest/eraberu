@@ -33,6 +33,16 @@ related: ["rpo-doubutsu-byoin-boshuudan", "rpo-doubutsu-byoin-shinsotsu", "rpo-d
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種ごとの役割の境目を、表で見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>来院・受付</strong><span>予約の確認、問診票の案内、待合の様子を見る ／ 体調の悪そうな動物がいれば受付と相談して順番を判断 ／ 必要に応じて相談を受ける</span></li>
+    <li><strong>診察</strong><span>次の飼い主への案内、電話の対応 ／ 体重測定、保定、検査の準備 ／ 診察、検査の指示、飼い主への説明</span></li>
+    <li><strong>検査・処置</strong><span>会計の準備、薬の受け渡しの準備 ／ 検査の実施、処置の補助、入院動物の世話 ／ 結果の判断、処置、治療方針の決定</span></li>
+    <li><strong>会計・帰宅</strong><span>会計、次回予約、薬の説明の補足 ／ 自宅での世話の説明の補足 ／ 必要に応じて追加の説明</span></li>
+  </ul>
+</figure>
+
 ## 職種ごとの役割の境目を、表で見せる
 
 動物病院では、獣医師、動物看護師、受付、トリマー、動物の世話や清掃を担う職種などが、一つの診療の流れの中で役割を分けています。病院によって、受付が会計だけを担うのか、診察室の補助にも入るのか、動物看護師が受付を兼ねるのかが違います。この境目は、業界の外の候補者にとって最も分かりにくい部分です。

@@ -20,6 +20,16 @@ related: ["rpo-dai2-sougyo-keikaku", "rpo-dai2-sougyo-rpo", "rpo-dai2-sougyo-shi
 
 ただし、変化を前面に出しすぎると、候補者は「社内が落ち着いていないのでは」と受け止めることもあります。変化を伝えるときは、変わったことと同時に、変わらずに続いている事業の基盤も書くと、候補者が安心して話を聞きやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送る相手を二つに分け、媒体と検索条件を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>探す相手</strong><span>同じ業界・職種の経験者 ／ 立ち上げの経験や新しい分野の専門性を持つ人</span></li>
+    <li><strong>検索で重視する条件</strong><span>経験年数、資格、通える地域 ／ 職務の中身、関わった事業の段階</span></li>
+    <li><strong>文面で伝えること</strong><span>事業の安定、働き方、変わらない基盤 ／ 新しい事業の狙い、任せる範囲、後継者の考え</span></li>
+    <li><strong>送り手に向く人</strong><span>現場の責任者 ／ 後継者や新しい事業の責任者</span></li>
+  </ul>
+</figure>
+
 ## 送る相手を二つに分け、媒体と検索条件を分ける
 
 既存事業の補充と、新しい事業の採用では、送る相手が大きく違います。既存事業の補充では、同じ業界・同じ職種の経験者を、通える地域や条件で絞り込みます。新しい事業の採用では、業界の経験よりも、立ち上げの経験や、新しい分野の専門性を持つ人を探します。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 「確認待ちが続いて本業の予定と再作業が重なる」兆候がある場合、処理中の全案件を一律に止める前に、対象IDと影響範囲を特定します。関連案件の候補が複数あるときは「レビュー担当者と回答予定日」で照合します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜例外が出たときの判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>例外の兆候</strong><span>確認待ちが続いて本業の予定と再作業が重なる</span></li>
+    <li><strong>判断材料</strong><span>レビュー担当者と回答予定日</span></li>
+    <li><strong>再開前の確認</strong><span>返信が遅れたときの納期調整先が分かる</span></li>
+  </ul>
+</figure>
+
 ## 判断表に三つの行を置く
 
 確認済みなら担当が続行、情報不足なら不足項目の所有者へ照会、本来の判断権限を超える場合は承認者へ保留を依頼します。照会には「返答の期限と次の作業の開始条件を合意する」に必要な事実と回答期限を添えます。

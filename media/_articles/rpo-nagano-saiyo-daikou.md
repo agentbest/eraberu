@@ -49,6 +49,15 @@ serviceConfirm_talenco: "勤務地・職種・媒体と実務量、現地対応�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜2週目：地域と安定所の数字が食い違うときの読み方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>地域は上回ったが、拠点の所は下回った</strong><span>域内の他の所が地域の数字を押し上げている ／ 拠点の所の数字を前提にする</span></li>
+    <li><strong>地域は上回らなかったが、拠点の所は上回った</strong><span>拠点の所の動きが地域の数字に埋もれている ／ 同上</span></li>
+    <li><strong>地域の数字が特定の所の動きに近い</strong><span>規模の大きい安定所が地域の平均を強く引っ張る ／ 規模の小さい所の拠点では、地域の数字を使わない</span></li>
+  </ul>
+</figure>
+
 ## 2週目：地域と安定所の数字が食い違うときの読み方
 
 拠点の安定所と地域が分かったら、今月それぞれが前年同月を上回ったかどうかを確認します。地域は複数の安定所をまとめたものなので、二つの結論が一致しないことがあります。食い違ったときにどちらを前提にするかを、先に決めておきます。

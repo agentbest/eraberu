@@ -40,6 +40,14 @@ serviceConfirm_neo: "担当する紹介会社数、推薦整理と結果連絡�
 
 手順の要点は、一から三と八が「最初に一度作る型」で、四から七が「回す」であることです。型が無いまま回そうとすると、返事の速さが人によって違い、記録が残らず、絞れません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：取引している紹介会社を一覧にする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>A社</strong><span>― ／ ― ／ ― ／ ― ／ 営業 ／ 先月二件</span></li>
+    <li><strong>B社</strong><span>― ／ ― ／ ― ／ ― ／ エンジニア ／ 半年無し</span></li>
+  </ul>
+</figure>
+
 ## 手順一：取引している紹介会社を一覧にする
 
 契約している紹介会社を、一覧にします。

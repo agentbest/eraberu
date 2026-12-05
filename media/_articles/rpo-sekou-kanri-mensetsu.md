@@ -41,6 +41,15 @@ related: ["rpo-sekou-kanri-agent", "rpo-sekou-kanri-casual", "rpo-sekou-kanri-hi
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜所長や工事部長を面接にどう入れるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一次</strong><span>人事と工事部の担当者 ／ 現場での立場と担当範囲、転勤や働き方の希望 ／ 人事の都合で早めに組む</span></li>
+    <li><strong>二次</strong><span>所長または工事部長 ／ 予定から外れた場面での動き方 ／ 現場の作業が落ち着く時間帯にオンラインで組む</span></li>
+    <li><strong>最終</strong><span>経営 ／ 配属の方針と本人の希望の擦り合わせ ／ 二次の直後に続けて組む</span></li>
+  </ul>
+</figure>
+
 ## 所長や工事部長を面接にどう入れるか
 
 施工管理の面接では、候補者が入社後に配属される現場の所長や、工事部長が面接官に入ると、現場の話を具体的に掘り下げられます。ただし、現場の責任者は日中に現場を離れにくいため、面接の日程が決まらず、選考が長引く原因にもなります。

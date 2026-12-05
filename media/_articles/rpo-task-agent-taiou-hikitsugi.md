@@ -20,6 +20,15 @@ related: ["rpo-task-agent-taiou-shippai", "rpo-task-agent-taiou-daikou", "rpo-ta
 
 引き継ぎの資料がどちらか一方に偏ると、もう一方の情報が失われます。紹介会社ごとの情報だけだと、選考中の候補者への対応が抜けます。候補者ごとの情報だけだと、紹介会社との関係の積み重ねが消えます。両方の軸で資料を作ることで、引き継ぎ後の新しい担当者は、紹介会社との関係を保ちながら、選考中の候補者を止めずに済みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>二つの軸で資料を作る理由</strong><span>紹介会社との折衝の情報は、紹介会社ごとに見るものと、候補者ごとに見るものに分かれます。</span></li>
+    <li><strong>紹介会社ごとの台帳に載せること</strong><span>紹介会社ごとの台帳には、次の項目を載せます。</span></li>
+    <li><strong>候補者ごとの推薦の記録</strong><span>候補者ごとの記録には、推薦を受けた日時、推薦した紹介会社、選考の段階、次の行動とその担当、紹介会社に伝えた内容を並べます。</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社ごとの台帳に載せること
 
 紹介会社ごとの台帳には、次の項目を載せます。契約の条件は契約書を見れば分かるように思えますが、契約書の保管場所が分からない、更新の時期が分からない、ということが引き継ぎの場面ではよく起きます。

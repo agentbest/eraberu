@@ -22,6 +22,16 @@ related: ["rpo-offer-setsumei", "rpo-jitai-ooi", "rpo-shoudaku-go-jitai", "rpo-t
 
 あわせて、本人が年収が下がることを受け入れてまで応募した理由を、どの段階で、どれくらい聞けているかを確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：何が問題になっているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本人の考えを確かめていない</strong><span>年収が下がることを本人がどう考えているかを、条件の提示まで聞いていない ／ 選考の早い段階で確かめる</span></li>
+    <li><strong>条件の示し方があいまい</strong><span>年収の総額だけを示し、内訳や前提が伝わっていない ／ 内訳と前提を具体的に示す</span></li>
+    <li><strong>年収以外の魅力が伝わっていない</strong><span>本人が求めているもの（働き方、仕事の中身など）を、会社が示せていない ／ 本人が求めるものを聞き、それに応える</span></li>
+    <li><strong>入社後の見通しが無い</strong><span>入社後に年収がどう変わりうるかが分からない ／ 昇給や評価の仕組みと見通しを伝える</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：何が問題になっているか
 
 年収が下がる応募者で問題が起きる理由は、次のようなものが多くあります。

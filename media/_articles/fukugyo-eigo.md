@@ -29,6 +29,15 @@ related: ["fukugyo-shikaku-toru", "fukugyo-gakushuu", "fukugyo-honngyou-hanei", 
 
 場面の要点は、「要るのは、採用の工程そのものが英語で行われる案件だけ」ということです。依頼側の社内に英語話者がいる、候補者に海外の経歴がある、という状況は、採用の工程が日本語なら英語は要りません。案件の相談が来たとき、「候補者とのやり取りは日本語ですか」「依頼側の担当者との連絡は日本語ですか」の二つを聞けば、要るかどうかが分かります。案件の型の見分け方は[どんな会社から依頼が来るのか](/media/fukugyo-qa-11/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>英語が要る三つの場面と要らない場面</strong><span>英語が要るかどうかは、依頼側と候補者と資料で決まります。</span></li>
+    <li><strong>要る場面での実際の使い方</strong><span>英語が要る案件で、実際にどの工程でどのくらい使うかを見ます。</span></li>
+    <li><strong>英語ができる人の活かし方と範囲の書き方</strong><span>本業で英語を使っている人が、副業でそれを活かす形です。</span></li>
+  </ul>
+</figure>
+
 ## 要る場面での実際の使い方
 
 英語が要る案件で、実際にどの工程でどのくらい使うかを見ます。全部の工程で高い英語力が要るわけではありません。

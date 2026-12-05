@@ -29,6 +29,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 構造の大半は、「肩書きで未経験と決めている」ことです。業務の単位で見れば、経験はあることが多い。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜未経験の三つの区分</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>肩書きは無いが、採用の業務に関わった</strong><span>部門の面接官、候補者の対応、求人の作成の手伝い、日程調整、内定者のフォローなどをやった ／ 関わった業務は受けられる。人事の肩書きがある人と、業務の単位では変わらない</span></li>
+    <li><strong>採用の業務には関わっていないが、隣の経験がある</strong><span>人材紹介、営業、広報、事務、カスタマーサポートなど、人と接する・文章を書く・調整する経験 ／ 隣の経験から切り出せる作業。スカウトの文面、求人票の文章、日程調整、一次対応など</span></li>
+    <li><strong>採用にも隣の経験にも関わっていない</strong><span>人と接する仕事、文章を書く仕事、調整する仕事の経験が無い ／ 受けられる業務は限られる。まず本業で採用に関わる機会を探すほうが早い</span></li>
+  </ul>
+</figure>
+
 ## 未経験の三つの区分
 
 「人事未経験」を、三つに分けます。区分で、受けられる業務が変わります。

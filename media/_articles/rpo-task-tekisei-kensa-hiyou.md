@@ -46,6 +46,15 @@ serviceConfirm_manpower: "対象の検査・ATS、案内と未受検者対応、
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検査の費用と運用の手間を分ける</strong><span>適性検査にかかる費用は、次の二つに分けて考えてください。</span></li>
+    <li><strong>運用を工程に分ける</strong><span>適性検査の運用は、次の工程に分けられます。</span></li>
+    <li><strong>結果の使い方で工数が変わる</strong><span>適性検査の結果の使い方は、会社によって違います。</span></li>
+  </ul>
+</figure>
+
 ## 運用を工程に分ける
 
 適性検査の運用は、次の工程に分けられます。

@@ -41,6 +41,15 @@ serviceConfirm_bsearch: "対象プランと撮影回数、場所と協力者、�
 
 素材は、候補者に「実態」を見せるためのものです。「何の実態を見せたいか」から始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>素材が無い会社で起きていること</strong><span>使える素材が無い会社では、次のことが起きています。</span></li>
+    <li><strong>候補者が見たい素材</strong><span>候補者が採用の場面で見たいものは、決まっています。</span></li>
+    <li><strong>社内で撮れるものと撮り方</strong><span>プロに頼む前に、社内で撮れるものがあります。</span></li>
+  </ul>
+</figure>
+
 ## 候補者が見たい素材
 
 候補者が採用の場面で見たいものは、決まっています。

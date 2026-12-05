@@ -28,6 +28,15 @@ related: ["rpo-doubutsu-byoin-jirei", "rpo-doubutsu-byoin-kadai", "rpo-doubutsu-
 
 動物看護師は、院によって任される業務の範囲が大きく違います。検査や手術の補助を中心に担う院もあれば、受付や会計を兼ねる院もあります。職種別の考え方は[動物看護師採用を代行に出す判断基準](/media/rpo-doubutsu-kangoshi-rpo/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜動物病院の採用構造：院の性格が職種ごとの採用を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>獣医師</strong><span>どんな症例を経験できるか、教えてもらえる体制があるか ／ 診療方針、症例の傾向、夜間・休日の当番、将来の役割</span></li>
+    <li><strong>動物看護師</strong><span>任される業務の範囲、働き方、職場の雰囲気 ／ 保定や検査の補助、入院管理、受付との兼務の有無</span></li>
+    <li><strong>受付・トリマー</strong><span>勤務時間、接客や施術の内容 ／ 飼い主対応の範囲、予約の管理、繁忙期</span></li>
+  </ul>
+</figure>
+
 ## よくある詰まり方：院長の時間と、伝わらない院の違い
 
 動物病院の採用でよく見られる詰まり方は、院長が診療で手一杯になり、応募者への連絡や面接の調整が後回しになることです。急患や手術が入ると予定が変わりやすく、面接の日程を何度も動かすことになると、候補者の印象は悪くなります。

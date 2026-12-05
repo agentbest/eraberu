@@ -53,6 +53,15 @@ serviceProfile: "operations"
 
 言葉で説明するより写真のほうが伝わることは多く、紹介会社の担当者にとっても説明の負担が減ります。写真は定期的に入れ替え、今のサロンのスタイルが伝わるようにしておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜推薦を受けた後の返し方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書類で見送り</strong><span>経験は十分。得意なスタイルの方向がサロンと違う ／ スタイルの方向で候補者を選ぶ</span></li>
+    <li><strong>面接に進む</strong><span>落ち着いたお客様を多く担当してきた点を評価 ／ 似た経歴の候補者を探す</span></li>
+    <li><strong>面接で見送り</strong><span>技術は合うが、教育の考え方が合わなかった ／ 教育の流れを候補者に前もって伝える</span></li>
+  </ul>
+</figure>
+
 ## 推薦を受けた後の返し方
 
 推薦を受けたら、書類の判断と面接の結果を早く返します。美容師は同時に複数のサロンを受けていることが多く、返事が遅れると他のサロンで決まってしまいます。紹介会社も、返事の遅いサロンには推薦をためらうようになります。

@@ -28,6 +28,15 @@ related: ["fukugyo-ats-skill", "fukugyo-data-skill", "fukugyo-gijiroku", "fukugy
 
 五つの要点は、「どれも一枚で、案件の列かタグで分ける」ことです。案件ごとに表を作ると、案件が増えるたびに管理する場所が増えます。一枚の中で案件を列で分ければ、案件が増えても表は増えず、絞れば案件ごとに見られ、絞らなければ全体が見られます。表計算の絞り込みと集計の機能で、月末の集計も済みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>表計算で足りる五つの用途</strong><span>自分の管理の五つの用途は、それぞれ表計算の一枚で足ります。</span></li>
+    <li><strong>足りなくなる合図と、その正体</strong><span>表計算で足りなくなったと感じる場面と、その正体を見ます。</span></li>
+    <li><strong>依頼側の候補者の管理に表を使う場合の線</strong><span>依頼側にATSが無く、候補者の管理を表で行う案件があります。</span></li>
+  </ul>
+</figure>
+
 ## 足りなくなる合図と、その正体
 
 表計算で足りなくなったと感じる場面と、その正体を見ます。多くは、表計算の限界ではありません。

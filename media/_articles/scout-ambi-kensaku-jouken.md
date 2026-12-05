@@ -58,6 +58,16 @@ AMBIで候補者と出会う入口は二つあります。企業が条件で探�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の分岐｜足りないのは入口1か入口2か</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトの返信率が低い</strong><span>入口1（企業が探して送る） ／ 送る相手の優先順位と文面 ／ 求人票</span></li>
+    <li><strong>検索で候補者が見つからない</strong><span>入口1 ／ 条件の組み合わせ ／ 送信数</span></li>
+    <li><strong>「興味あり」が来ない</strong><span>入口2（候補者が押して来る） ／ 求人票と、該当する絞り込みの切り口 ／ 検索条件</span></li>
+    <li><strong>「興味あり」は来るが◎を出せる相手がいない</strong><span>入口2 ／ 求人票と実際の要件のずれ ／ 判定基準</span></li>
+  </ul>
+</figure>
+
 ## 入口1で候補が減ってきたら｜アクティビティレベルの使い方を変える
 
 入口1は通常のスカウトと同じ形です。ヘルプは、スカウトを「職務経歴書を匿名公開し、AMBIに参画している企業、ヘッドハンター（紹介会社）からのアプローチを受けるサービス」と説明しています。企業が見るのは匿名の職務経歴書で、検索に使える条件項目の一覧は公開されていません。何で絞れるかは商談で確かめる項目です。

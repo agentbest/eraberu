@@ -45,6 +45,15 @@ serviceConfirm_leggenda: "一次面接だけの依頼可否、基準共有と記
 
 七つのうち、一の決定、五の会社を語る部分、六の決定、七の判断は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「型で聞く」と「進めるか決める」を分ける</strong><span>一次面接を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「面接の実施」と「次に進めるかの決定」が別の行にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、面接官の枠が足りず、通過した候補者が一次まで一週間以上待っているときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

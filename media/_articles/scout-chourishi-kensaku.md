@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「調理師」でジャンルとポジションを決めないときと、料理長の考え方を言葉にしないまま探すときです。決め方は[調理師の採用要件の作り方](/media/rpo-chourishi-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「ジャンルとポジション」「料理長の考え方」「勤務地」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ジャンルと業態</strong><span>ジャンルが違えば技術と食材の扱いが違う。近いジャンルは文面で触れれば対象。業態でピークと提供の形が違う</span></li>
+    <li><strong>ポジション</strong><span>一部門を任せるなら部門を持ってきた人。仕込みからなら若手。料理長候補なら副料理長の経験者</span></li>
+    <li><strong>料理長の考え方</strong><span>料理長の考え方に合う人に送る。合わない人には送っても来ない</span></li>
+    <li><strong>勤務地</strong><span>通える範囲の人。厨房は始業が早く終業が遅いので通勤の手段も影響する</span></li>
+  </ul>
+</figure>
+
 ## 免許や年数ではなく経験で組む
 
 条件に入れるのは、免許や年数ではなく、要件の必須に当たる経験です。免許は、業務に法令上必要な場合に確認しますが、検索条件で絞る主にはしません。

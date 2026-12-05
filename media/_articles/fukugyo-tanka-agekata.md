@@ -34,6 +34,16 @@ sources:
 
 四つのうち、最も早く効くのは**工程の記録**です。記録が無い状態では、依頼側は「月10万円で何をしてもらっているか」を社内で説明できません。説明できないものは、値上げの対象にならないどころか、担当者が代わった瞬間に切られます。記録の取り方は[稼働時間の管理と申告](/media/fukugyo-kadou-kanri/)に、報告の型は[稼働報告のフォーマット](/media/fukugyo-kadou-houkoku/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜上がる理由になる四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程の記録</strong><span>何にどれだけ時間がかかっているかが分かり、社内で説明できる ／ 月次の稼働報告を工程ごとに一枚で</span></li>
+    <li><strong>成果の定義</strong><span>払っているものが「時間」から「動いたこと」に変わる ／ 開始時に成果の定義を合意し、毎月その数字を出す</span></li>
+    <li><strong>再現できる型</strong><span>担当者が代わっても回る。社内に残る ／ 手順書、文面のひな型、チェックの一覧を渡す</span></li>
+    <li><strong>引き受ける範囲の広がり</strong><span>社内で分散していた作業が一人にまとまる ／ いまの範囲の隣にある作業を、自分から提案する</span></li>
+  </ul>
+</figure>
+
 ## 出す順番
 
 単価の話を切り出す前に、三か月から半年かけて順番に出します。

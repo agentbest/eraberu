@@ -41,6 +41,15 @@ serviceConfirm_caster: "要件整理だけの依頼可否、打ち合わせの�
 
 最後の項目が、最も分かりやすい確認です。既存社員の中で、その役割を担っている人が、要件を満たしていないなら、要件は実態より高く書かれています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件が高すぎる状態の見分け方</strong><span>「要件が高すぎる」かどうかは、記録で分かります。</span></li>
+    <li><strong>高すぎる原因</strong><span>要件が高くなる原因は、いくつかあります。</span></li>
+    <li><strong>下げずに通る人を作る三つの方法</strong><span>「要件を下げる」と言わずに、通る人を作る方法です。</span></li>
+  </ul>
+</figure>
+
 ## 高すぎる原因
 
 要件が高くなる原因は、いくつかあります。

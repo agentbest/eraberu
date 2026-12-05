@@ -30,6 +30,16 @@ serviceProfile: "scout"
 | 面談と見学 | 知りたいことに答えられていない | 同じ立場の職員が話し、一日の流れを見せる |
 | 応募の前 | 選考の流れが見えない、迷いが残る | 選考の流れを伝え、残る迷いを施設の側から聞く |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の後に止まりやすい四つの場所</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の返事</strong><span>返事が遅い、質問に答えていない ／ 返事の型を用意し、病期と一日の担当の考え方に答える</span></li>
+    <li><strong>日程の調整</strong><span>候補日が勤務と合わない ／ 夕方以降や休日を含め、幅のある候補日を示す</span></li>
+    <li><strong>面談と見学</strong><span>知りたいことに答えられていない ／ 同じ立場の職員が話し、一日の流れを見せる</span></li>
+    <li><strong>応募の前</strong><span>選考の流れが見えない、迷いが残る ／ 選考の流れを伝え、残る迷いを施設の側から聞く</span></li>
+  </ul>
+</figure>
+
 ## 最初の返事：病期と一日の担当の考え方に答える
 
 理学療法士からの返信で多いのは、働く病期や形、一日の担当の求められ方、給与についての質問です。こうした質問に「詳しくは面談で」とだけ返すと、候補者は答えをはぐらかされたと感じ、面談に進む理由を失います。

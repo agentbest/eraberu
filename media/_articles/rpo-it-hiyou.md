@@ -49,6 +49,16 @@ IT・Web業界の採用代行費用は、職務・期間・依頼工程と対応
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜支払額・社内時間・時間の換算額を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>外部への支払</strong><span>契約別の料金、実費、追加・終了時費用 ／ 採用決定前にも発生する費用を確認する</span></li>
+    <li><strong>社内の作業時間</strong><span>職務・工程・担当別の件数と時間 ／ 外注後の照会・承認時間も含める</span></li>
+    <li><strong>時間の換算額</strong><span>使用単価と対象時間、計算の目的 ／ 現金支出の削減と同じには扱わない</span></li>
+    <li><strong>採用の進み具合</strong><span>応募・面接・採否・承諾等の記録 ／ 対象期間・分母と進行中を添える</span></li>
+  </ul>
+</figure>
+
 ## 支払額・社内時間・時間の換算額を分ける
 
 支払額は、初期費用、月額、件数や時間に応じる料金、追加料金、媒体等の実費に分けます。見積もりに含まれる職務数・媒体数・対応量、最低契約期間、税の扱いも確認します。広告・紹介・代行が併用される場合は、どの契約の費用かを残します。

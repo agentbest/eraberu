@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 逆に、会社が知りたい「志望動機」や「転職の理由」は、この段階の候補者にはまだはっきりしていないことが多く、無理に聞くと、取り繕った答えが返ってくるだけになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店長候補がカジュアル面談に来る理由</strong><span>カジュアル面談に来る店長候補は、転職を決めて来る人ばかりではありません。</span></li>
+    <li><strong>誰が面談に出るか</strong><span>店長候補とのカジュアル面談には、人事だけでなく、現役の店長かエリアの責任者に出てもらうことをすすめます。</span></li>
+    <li><strong>話す順番</strong><span>面談の時間を、次のような順番で使うと、選考にならずに話が進みやすくなります。</span></li>
+  </ul>
+</figure>
+
 ## 誰が面談に出るか
 
 店長候補とのカジュアル面談には、人事だけでなく、現役の店長かエリアの責任者に出てもらうことをすすめます。候補者が知りたい店の実情を、自分の経験として話せるのは現場の人だけです。

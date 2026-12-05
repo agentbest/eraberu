@@ -43,6 +43,16 @@ serviceCheckedAt: "2026-11-15"
 
 採用単価を出す場合も、含める支出と対象期間、採用・入職のどの時点を人数として数えるかを決めます。継続中の募集、未採用の募集も費用から外さず、進行中の人数を併記します。今回の人数で割った単価が、次回も同じになるとは考えません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部支出と社内時間を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>外部支出</strong><span>媒体、支援、追加作業と実費 ／ 請求に含む範囲と税・期間をそろえる</span></li>
+    <li><strong>店舗の作業</strong><span>情報提供、質問回答、面接、承認 ／ 減る作業と残る作業を分ける</span></li>
+    <li><strong>本部の作業</strong><span>条件・原稿・基準の承認、各店の管理 ／ 店舗へ移すだけの作業を削減と扱わない</span></li>
+    <li><strong>受入・教育</strong><span>教える人の時間、手順と習得確認 ／ 入職初日だけでなく実施範囲を確認する</span></li>
+  </ul>
+</figure>
+
 ## 外部支出と社内時間を分ける
 
 媒体・支援会社等へ支払った額と、店長・本部の作業時間を別に記録します。時間を金額換算する場合は、換算の仮定を示します。給与等の支出と同じ時間の換算額を重複して足していないか、確認してください。

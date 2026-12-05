@@ -49,6 +49,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工程で、探す人の層が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>構想設計</strong><span>製品の仕様や全体の構造を決める ／ 経験年数が長く、設計の判断を担ってきた人。候補者は限られる</span></li>
+    <li><strong>詳細設計</strong><span>部品の形状や寸法、材料を決め、強度などを確かめる ／ 一定の経験を持つ設計者</span></li>
+    <li><strong>図面作成</strong><span>設計の内容を図面にまとめる ／ CADの操作に慣れた人。未経験からの育成もありうる</span></li>
+  </ul>
+</figure>
+
 ## 製品の分野をどこまで問うか
 
 機械設計の求人では、「同業界での経験」を求めることがよくあります。たしかに、同じ分野の製品を設計してきた人は、規格や部品の知識があり、立ち上がりが早い傾向があります。ただ、同業界に絞ると、候補者は競合他社の社員に限られ、採用の難しさが一気に上がります。

@@ -43,6 +43,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「一覧が無い」か「あっても送る前に見ない」ことです。一覧を作り、照合を手順に入れれば、止まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜除く相手の四つの区分</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>連絡不要と言った人</strong><span>「今後の連絡は不要」「興味が無い」と意思を表明した候補者 ／ 候補者本人 ／ 期間を決めて送らない。原則は解除しない</span></li>
+    <li><strong>取引先・競合の在籍者</strong><span>取引先の在籍者、競合の在籍者で送ると関係に響く人 ／ 経営や営業の責任者 ／ 会社の単位で決め、在籍の確認で個人に落とす。見直しは定期的に</span></li>
+    <li><strong>自社の元社員・在籍者</strong><span>いま自社にいる人、辞めた人 ／ 人事 ／ 在籍者には送らない。元社員は「戻ってきてほしい人」と「送らない人」を分ける</span></li>
+    <li><strong>社内の判断で除く人</strong><span>過去の選考で問題があった人、社内の事情で避ける人 ／ 人事と責任者 ／ 理由を記録し、期間を決める。個人の属性を理由にしない</span></li>
+  </ul>
+</figure>
+
 ## 除く相手の四つの区分
 
 送ってはいけない相手を、四つに分けます。区分ごとに、決める人と扱いが違います。

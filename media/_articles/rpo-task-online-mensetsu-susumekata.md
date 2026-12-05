@@ -29,6 +29,15 @@ serviceProfile: "process"
 
 四つの手順は、どれも一度決めれば繰り返し使えます。最初の数回は手間がかかりますが、型ができれば、一件ごとの準備はほとんど要らなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手順の全体：事故が起きる場面から逆算する</strong><span>オンライン面接で起きやすい事故は、だいたい決まっています。</span></li>
+    <li><strong>手順一：案内の型を決める</strong><span>候補者に送る案内は、ひな形を作って毎回同じ形で送ります。</span></li>
+    <li><strong>手順二：面接官の準備を決める</strong><span>面接官には、面接の前に確かめてほしいことを伝えます。</span></li>
+  </ul>
+</figure>
+
 ## 手順一：案内の型を決める
 
 候補者に送る案内は、ひな形を作って毎回同じ形で送ります。書く内容は、日時、所要時間、会議のリンク、使うツールの名前、事前に確かめてほしいこと（カメラとマイク、静かな場所）、つながらないときの連絡先です。

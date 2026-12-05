@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 「出さない」は、条件を隠しているのではなく、候補者に判断の材料を渡していない状態です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>出さないと何が起きるか</strong><span>条件を文面にも返信にも書かない運用では、次のことが起きます。</span></li>
+    <li><strong>額を出すと何が起きるか</strong><span>一方で、文面に具体的な額を書く運用では、次のことが起きます。</span></li>
+    <li><strong>幅を出す：文面での書き方</strong><span>出さない・額を出す、の間にあるのが「幅を出す」です。</span></li>
+  </ul>
+</figure>
+
 ## 額を出すと何が起きるか
 
 一方で、文面に具体的な額を書く運用では、次のことが起きます。

@@ -24,6 +24,15 @@ related: ["rpo-chizai-casual", "rpo-chizai-kyujin", "rpo-chizai-mensetsu", "rpo-
 
 この二つを、紹介会社の担当者が判断できる形にして渡すことが、推薦の質を上げる出発点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜紹介会社に渡す三つの資料</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術分野の範囲</strong><span>中心の技術、隣の技術として迎えられる範囲、遠い技術 ／ 経歴書の技術と照らし合わせ、推薦するかを判断する</span></li>
+    <li><strong>知財の領域</strong><span>中心になる領域と、周辺の領域 ／ 候補者の経験がどの領域かを確かめてから推薦する</span></li>
+    <li><strong>対象外の例</strong><span>今回は難しい経験の組み合わせの例 ／ 迷ったときの判断の目安にする</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に渡す三つの資料
 
 口頭の説明だけでは、紹介会社の担当者の中で情報が薄れていきます。次の三つを、短い資料にして渡すことを勧めます。

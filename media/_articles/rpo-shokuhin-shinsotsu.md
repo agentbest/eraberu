@@ -23,6 +23,15 @@ serviceProfile: "newgrad"
 
 採用の担当がまず確かめたいのは、自社の新卒の配属先がどの職種に多いかです。開発やマーケティングの枠が少なく、生産・品質・営業への配属が中心であれば、説明会で話す内容の比重もそれに合わせる必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜商品から工程へ、工程から判断へ話を移す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>商品</strong><span>自社の代表的な商品と、その商品が生まれた経緯 ／ 開発やマーケティングの社員</span></li>
+    <li><strong>工程</strong><span>原料の受け入れから出荷までの流れ ／ 生産管理や工場の社員</span></li>
+    <li><strong>判断</strong><span>工程ごとに迷う場面と、どう決めたか ／ 品質管理・営業など配属の多い職種の社員</span></li>
+  </ul>
+</figure>
+
 ## 商品から工程へ、工程から判断へ話を移す
 
 説明の順番は、学生が知っているものから知らないものへ進めます。最初に一つの商品を取り上げ、その商品が原料から店頭に届くまでの工程を一枚の図にします。そのうえで、工程ごとに社員がどんな判断をしているかを話してもらいます。

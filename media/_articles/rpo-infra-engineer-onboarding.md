@@ -21,6 +21,16 @@ serviceProfile: "engineer"
 
 もう一つの理由は、インフラの構成や運用の手順が、資料にまとまっていないことが多い点です。長く運用している環境ほど、構成の変更の経緯や、手順の例外が担当者の頭の中にしかないことがあります。新しく入った人は、それを聞き出すところから始めることになり、立ち上がりに時間がかかります。受け入れの全体の進め方は[入社後の受け入れの進め方](/media/rpo-task-onboarding-susumekata/)でも整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決めること1：権限を渡す順番</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社直後</strong><span>社内のツール、構成の資料、監視の画面の閲覧 ／ 資料を読み、監視の画面で環境の様子をつかむ</span></li>
+    <li><strong>慣れてきた頃</strong><span>検証の環境への操作の権限 ／ 検証の環境で、手順の確認や小さな変更を試す</span></li>
+    <li><strong>手順に慣れた頃</strong><span>本番の環境の閲覧、決まった作業の実行の権限 ／ 先輩と一緒に、手順の決まった作業を本番で行う</span></li>
+    <li><strong>一人で任せられる頃</strong><span>本番の環境での変更の権限（承認の仕組みの中で） ／ 変更の作業を一人で計画し、承認を得て実行する</span></li>
+  </ul>
+</figure>
+
 ## 決めること1：権限を渡す順番
 
 権限は、影響の小さいものから順に渡します。採用の段階で順番を決めておくと、入社日から手を動かせる範囲が明確になり、本人も「次に何ができるようになるか」が分かります。

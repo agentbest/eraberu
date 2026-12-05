@@ -37,6 +37,15 @@ serviceConfirm_helpyou: "対象作業、既存手順の有無、作成・更新�
 
 **だから、二番目を厚く書いてください**。手順は簡潔で構いません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>二つの層に分ける</strong><span>どう判断するか、迷ったときにどうするか。</span></li>
+    <li><strong>含める項目</strong><span>使っている媒体と、それぞれの位置づけ</span></li>
+    <li><strong>粒度の決め方</strong><span>採用の経験がある人が読むなら、手順は簡潔で足ります。</span></li>
+  </ul>
+</figure>
+
 ## 含める項目
 
 **採用要件**

@@ -29,6 +29,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 構造の要点は、「登録の更新と打診待ちが、空白の大半」ということです。この二つを終わる前に済ませておけば、空白は面談と合意の期間だけになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>空白が生まれる構造</strong><span>一件が終わってから次を探すと、なぜ空白が長くなるかを整理します。</span></li>
+    <li><strong>終わりが見えた時点で動くこと</strong><span>終わりが見えた時点で動くことを、番号付きで整理します。</span></li>
+    <li><strong>終わった直後にやること</strong><span>終わった直後、次が始まるまでにやることを整理します。</span></li>
+  </ul>
+</figure>
+
 ## 終わりが見えた時点で動くこと
 
 終わりが見えた時点で動くことを、番号付きで整理します。終わりが見える時期は、区切りで続かないと分かったとき、採用が縮む兆候が出たとき、切られると告げられたとき、自分で終えると決めたとき、のどれかです。

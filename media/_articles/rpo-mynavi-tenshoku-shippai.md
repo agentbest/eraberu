@@ -51,6 +51,15 @@ serviceConfirm_caster: "媒体・機能別対応、媒体側の支援との分�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失敗二：書類選考免除を付けたのに、書類を求める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>書類選考免除を付ける</strong><span>応募後に書類で見送る ／ 免除した相手は面接に進める前提で送る</span></li>
+    <li><strong>面接で書類を参照する</strong><span>相手が「免除のはず」と戸惑う ／ 面接の参考に書類を求めることを、事前に伝える</span></li>
+    <li><strong>特典を代行が判断する</strong><span>社内で実施できない特典を付ける ／ 付けてよい特典の一覧を渡す</span></li>
+  </ul>
+</figure>
+
 ## 失敗二：書類選考免除を付けたのに、書類を求める
 
 二つ目は、特典の約束です。マイナビ転職のヘルプによれば、スカウトの特典欄に「書類選考免除」のマークが付いている場合、書類選考は免除になるとされています。同じヘルプは、企業によっては面接の際に参照するなどの目的で、別途応募書類の提出を求めるケースもあるとしています。

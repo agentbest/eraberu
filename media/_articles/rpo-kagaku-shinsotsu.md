@@ -23,6 +23,15 @@ serviceProfile: "newgrad"
 
 この二つの迷いは、説明会で会社の歴史や事業の数字を話すだけでは解けません。製品を生活の中の商品とつなげて見せることと、専攻ごとに進める職種を具体的に示すことが必要です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>化学メーカーの新卒採用で学生が迷う二つのこと</strong><span>学生が化学メーカーを前にして迷うことは、大きく二つあります。</span></li>
+    <li><strong>専攻と職種の対応を学生に示す</strong><span>学生に渡す資料として、専攻と職種の対応を一枚にまとめます。</span></li>
+    <li><strong>研究室との関係を一度きりにしない</strong><span>化学業界の理系の新卒採用では、大学の研究室とのつながりが学生との接点として大きな意味を持ちます。</span></li>
+  </ul>
+</figure>
+
 ## 専攻と職種の対応を学生に示す
 
 学生に渡す資料として、専攻と職種の対応を一枚にまとめます。学生は自分の専攻の行を見るだけで、どの職種を考えればよいかが分かります。

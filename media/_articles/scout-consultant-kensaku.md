@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「コンサル経験者」で領域と職位を決めないときと、看板（ファームの経験、MBA）で絞って対象を狭めるときです。決め方は[コンサルタントの採用要件の作り方](/media/rpo-consultant-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「領域」「職位」「案件の種類」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域</strong><span>戦略とITと人事は、案件の進め方と求められる型が違う。隣の領域は文面で触れれば対象</span></li>
+    <li><strong>職位</strong><span>アナリストは分析と資料、マネージャーは案件の運営と顧客との関係。職位に応じた責任を担った経験で読む</span></li>
+    <li><strong>案件の種類</strong><span>業界と課題が近い案件の経験者。業界の知識が要る案件なら業界を重く</span></li>
+  </ul>
+</figure>
+
 ## 看板ではなく経験で組む
 
 条件に入れるのは、看板ではなく、要件の必須に当たる経験です。ファームの経験、MBA、学歴、大手の出身は歓迎にします。肩書は「または」で複数（コンサルタント、アナリスト、マネージャー、経営企画、事業企画、戦略企画）を入れるか、入れずにプロフィールの言葉で読みます。

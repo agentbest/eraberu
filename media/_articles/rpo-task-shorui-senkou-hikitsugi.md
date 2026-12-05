@@ -20,6 +20,15 @@ related: ["rpo-task-shorui-senkou-daikou", "rpo-task-shorui-senkou-shippai", "rp
 
 また、基準の文書が最新の版でないこともよくあります。運用の中で基準を少しずつ変えていても、文書を更新していないと、渡されるのは古い基準です。新しい担当者が古い基準で判断し始めると、通過の割合が変わり、面接の枠が空いたり埋まりすぎたりします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>基準の文書だけでは判断が揃わない理由</strong><span>書類選考の基準は、「〇〇の業務経験がある」「△△の立場で関わった経験がある」のような言葉で書かれます。</span></li>
+    <li><strong>受け渡す資料</strong><span>書類選考の引き継ぎで受け渡す資料は、次のとおりです。</span></li>
+    <li><strong>同じ書類を別々に判定して突き合わせる</strong><span>資料を受け渡したら、新旧の担当者が同じ書類を別々に判定し、結果を突き合わせます。</span></li>
+  </ul>
+</figure>
+
 ## 受け渡す資料
 
 書類選考の引き継ぎで受け渡す資料は、次のとおりです。基準の文書は最新の版であることを前任者と確かめ、判断例は基準の項目ごとに揃えます。

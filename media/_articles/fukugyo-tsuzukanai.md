@@ -28,6 +28,15 @@ related: ["fukugyo-shinrai", "fukugyo-burnout", "fukugyo-chiimu", "fukugyo-choki
 
 理由の要点は、「能力の問題に見えるものの多くが、準備の問題である」ことです。「両立は無理だった」は、繁忙期を織り込めば両立できたかもしれず、「需要が無かった」は、範囲を一言にすれば声がかかったかもしれません。能力の問題だと結論づけると、直せるものを直さずに終わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>続かない理由が能力ではない理由</strong><span>止まった人の多くは「自分には向いていなかった」と結論づけますが、止まり方を見ると、能力とは別のところで止まっています。</span></li>
+    <li><strong>五つの共通点と直し方</strong><span>五つの共通点は、それぞれ直し方が決まっています。</span></li>
+    <li><strong>止まる前に出る兆し</strong><span>止まる人には、止まる数週間前から、共通の兆しが出ています。</span></li>
+  </ul>
+</figure>
+
 ## 五つの共通点と直し方
 
 五つの共通点は、それぞれ直し方が決まっています。

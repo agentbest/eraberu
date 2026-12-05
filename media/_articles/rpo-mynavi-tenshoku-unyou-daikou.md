@@ -51,6 +51,15 @@ serviceConfirm_caster: "媒体・機能別対応と権限、媒体側との分�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜マイナビ転職で使える経路</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>スカウトメール・DM</strong><span>企業が求職者をセグメントして送る ／ 条件の設定、文面、送信</span></li>
+    <li><strong>コンタクトメール</strong><span>レコメンドエンジンが1日最大20名を自動推薦 ／ 推薦された相手を見て、送るかを決める</span></li>
+    <li><strong>気になる</strong><span>求職者が企業に「気になる」を押す ／ 応募依頼か面接依頼を、すぐに送る</span></li>
+  </ul>
+</figure>
+
 ## 経路ごとに、誰が持つかを分ける
 
 経路ごとに、代行に任せやすい作業と、自社に残す判断を分けると、次のようになります。

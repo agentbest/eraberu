@@ -20,6 +20,15 @@ related: ["fukugyo-hr-tool-fukugyo", "fukugyo-hr-tool-hajimekata", "fukugyo-hr-t
 
 あわせて、ツールの管理者の権限を誰が持つか、製品の提供会社とのやり取りを誰の名義で行うか、紹介料の扱い、社員の情報をどこで扱うかも決めておきます。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約前の取り決め：範囲と、決める人</strong><span>契約前に決めることのうち、とくに大切なのは範囲と、決める人です。</span></li>
+    <li><strong>業務の書き出し：決める人と作業する人の表を作る</strong><span>最初の段階では、ツールに載せる業務の流れを書き出します。</span></li>
+    <li><strong>選定：会社が選べる材料を作る</strong><span>選定の段階では、会社が決めた条件で候補を比べます。</span></li>
+  </ul>
+</figure>
+
 ## 業務の書き出し：決める人と作業する人の表を作る
 
 最初の段階では、ツールに載せる業務の流れを書き出します。誰が、何を、いつ、どこに記録し、誰が承認しているかを、いまの姿のまま書きます。書き出しながら、変えたいことと、変えられないことを分けます。

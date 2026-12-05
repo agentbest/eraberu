@@ -45,6 +45,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の30日：経験を「業務」に分解する</strong><span>社内での肩書き（採用担当、人事企画）は、外では通じません。</span></li>
+    <li><strong>次の30日：見せ方と条件を決める</strong><span>経験してきた会社の規模とフェーズ（社名は出せなくても「従業員50名のSaaS」で伝わります）</span></li>
+    <li><strong>最後の30日：最初の1件を取り、終わらせる</strong><span>副業人材のマッチングサービスに登録する</span></li>
+  </ul>
+</figure>
+
 ## 次の30日：見せ方と条件を決める
 
 ### プロフィールに書くこと

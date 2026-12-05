@@ -79,6 +79,16 @@ AI RPOの説明では、RPO専門チームが経営層・現場リーダーに�
 
 速さを作るのは三つです。週に出せる面談の枠、一次面談を担当する人、提示できる条件の決裁です。公式が示している候補者層は、AIエンジニア、CTO、VPoE、テックリード、フルスタック、SREといった希少職種です。この層は複数の話を同時に進めているのが普通なので、決裁が済んでいないと条件の質問に当日答えられません。**枠と決裁を先に用意しておくと、返信が増えたときにそのまま選考が進みます。**
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送信数を増やす話にならない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>素材が薄い</strong><span>現場リーダーの追加インタビューを依頼する</span></li>
+    <li><strong>一か月で判断している</strong><span>三か月の単位で評価に切り替える</span></li>
+    <li><strong>返信後に止まっている</strong><span>面談の枠と条件の決裁を先に用意する</span></li>
+    <li><strong>三点とも整っている</strong><span>定例MTGで対象の職種と条件を広げるか決める</span></li>
+  </ul>
+</figure>
+
 ## 送信数を増やす話にならない理由
 
 ここまでの三点を見たうえで、送信数の話に戻るとどうなるかを整理します。

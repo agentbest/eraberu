@@ -64,6 +64,16 @@ doda Xのヘルプは、職種「その他」を選んでいる場合、スカ�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す点一：届かない相手を、送る対象から外す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>直近の職務経歴で、経験職種「その他」を一番上に登録している</strong><span>「その他」以外の職種を選ぶことが勧められている</span></li>
+    <li><strong>スカウトを受信するために必要な項目が未入力</strong><span>最終学歴、直近の職務経歴、希望条件などが必要な項目とされている</span></li>
+    <li><strong>登録メールアドレスが不正な形式</strong><span>形式の例が示されている</span></li>
+    <li><strong>dodaとdoda Xの両方の企業スカウトを利用中</strong><span>doda Xからスカウトは届かないとされている</span></li>
+  </ul>
+</figure>
+
 ## 見直す点二：返信がない理由を分けて読む
 
 二つ目は、返信がない理由の読み方です。doda Xのヘルプによれば、企業スカウトに応募しない場合でも、辞退の連絡は不要とされています。返信がない中には、迷っている人、合わないと感じて読み流した人、そもそもスカウトが届いていない人が混ざっています。

@@ -22,6 +22,15 @@ related: ["rpo-soumu-agent", "rpo-soumu-boshuudan", "rpo-soumu-casual", "rpo-sou
 
 求人票を書く前に、今の総務の担当者に一週間の仕事の内訳を聞いておくと、この情報を書きやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜具体的に書く三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務の割合</strong><span>総務全般、庶務、備品管理など ／ 備品・設備の管理が中心で、規程の整備や行事の準備は時期によって増える、と時間の配分を書く</span></li>
+    <li><strong>依頼の出どころ</strong><span>社内からの各種依頼に対応 ／ 依頼の多くは営業部門と経営から来る、窓口は社内の申請フォームに一本化している、などと書く</span></li>
+    <li><strong>任せる範囲の広がり</strong><span>将来的には幅広くお任せ ／ 最初は定型の業務から始め、慣れたら契約の管理や業者の選定も担当する、と順番を書く</span></li>
+  </ul>
+</figure>
+
 ## 具体的に書く三つの情報
 
 候補者の判断に役立つのは、次の三つの情報です。それぞれ、ありがちな書き方と、比べやすい書き方を並べます。

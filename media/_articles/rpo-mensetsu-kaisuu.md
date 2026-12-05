@@ -22,6 +22,15 @@ related: ["rpo-online-taimen", "rpo-dousou-kouho", "rpo-senkou-nagai", "rpo-anna
 
 回数は他社並みでも、回と回の間が長いために「多い」と感じられていることがあります。逆に、間は短くても同じ質問が繰り返されて「何度も同じ話をさせられる」と受け止められていることもあります。どちらかによって、打ち手は大きく変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：本当に回数が問題なのか</strong><span>「回数が多い」という声には、いくつかの中身が混ざっています。</span></li>
+    <li><strong>原因の切り分け：回数が増える理由を順番に見る</strong><span>回数が増える理由は、多くの場合、最初から多く設計したのではなく、後から一回ずつ足されたことにあります。</span></li>
+    <li><strong>打ち手1：各回の役割を一枚に並べる</strong><span>最初に、現在の面接を一回ずつ書き出し、各回について「面接官」「確かめる項目」「通過の基準」「所要時間」を並べます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：回数が増える理由を順番に見る
 
 回数が増える理由は、多くの場合、最初から多く設計したのではなく、後から一回ずつ足されたことにあります。次の順番で確かめると、どこに原因があるかが分かりやすくなります。

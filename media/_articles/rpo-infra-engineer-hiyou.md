@@ -52,6 +52,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの費用を混ぜずに予算を作る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用活動</strong><span>支援費、求人媒体・スカウト媒体費、社内の面接・承認時間 ／ 見積もりに含むものと別途のものを分ける</span></li>
+    <li><strong>入社前後の移行</strong><span>教育、引継ぎ、手順整備、委託先との調整 ／ 入社した時点ですべて移行できると置かない</span></li>
+    <li><strong>継続する体制</strong><span>人件費、手当、継続委託、管理等 ／ 採用前後で残る作業と契約を確認する</span></li>
+  </ul>
+</figure>
+
 ## 三つの費用を混ぜずに予算を作る
 
 予算は、採用活動、入社前後の移行、継続する体制の費用に分けて整理します。以下は自社で確認する項目例です。すべてが支援会社の請求に含まれるわけではありません。

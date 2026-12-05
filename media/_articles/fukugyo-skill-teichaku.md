@@ -26,6 +26,15 @@ related: ["fukugyo-skill-onboarding", "fukugyo-skill-agent-brief", "fukugyo-skil
 
 採用の成果は、入社ではなく、入社した人が「面接で聞いた役割を、実際に担っている」状態です。それを確かめるのが、定着まで見ることです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの節目で見ること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三か月</strong><span>求人票の「最初の三か月」の到達点に届いたか。「思っていたのと違うこと」は何か ／ 求人票と面接で渡した見通しと、実際のずれ</span></li>
+    <li><strong>半年</strong><span>求人票の「任せる仕事」を一人で回しているか。面接で「迷う」だった観点がどう見えているか ／ 要件と面接の基準の確かめ</span></li>
+    <li><strong>一年</strong><span>役割が広がっているか、固定されているか。本人が「次」をどう見ているか（現場の責任者の見立て） ／ ターゲット像の「動く理由」が満たされているか。求人票の「得られるもの」の実態</span></li>
+  </ul>
+</figure>
+
 ## 三つの節目で見ること
 
 | 節目 | 見ること | 何のために |

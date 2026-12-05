@@ -46,6 +46,15 @@ serviceConfirm_helpyou: "利用環境と権限、連絡・日程・入力の範�
 
 最後の行が実務に関わります。無料掲載のみでの利用は案内していないとされているので、掲載するなら有料配信を前提に予算を置くことになります。費用の分け方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>費用はクリック課金だけ</strong><span>無料掲載のみでの利用は案内していないとされているので、掲載するなら有料配信を前提に予算を置くことになります。</span></li>
+    <li><strong>クリック単価から採用単価へ三段で換算する</strong><span>1. クリック単価を置く（1クリック20円から。</span></li>
+    <li><strong>上限額の決め方</strong><span>有料配信は日ごと、月ごとの上限額設定ができるとされています。</span></li>
+  </ul>
+</figure>
+
 ## クリック単価から採用単価へ三段で換算する
 
 予算を立てる手順は三段です。

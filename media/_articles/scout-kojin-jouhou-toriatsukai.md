@@ -47,6 +47,16 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 区分の要点は、「持ち出す必要が低いものは、持ち出さない」ことです。スカウトの段階で連絡先は要りません。経歴の全文も要りません。送信ログには、識別と送信の記録と、経歴の要約（層の区分）だけを持ち、連絡先と評価は面談以降に、権限を絞った場所に置きます。持っていなければ、漏れません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決めておく四つの項目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を</strong><span>区分ごとに、持つ項目と持たない項目 ／ 送信ログは識別と記録と層の区分。連絡先は持たない</span></li>
+    <li><strong>どこに</strong><span>置く場所。自社の管理下か、代行の手元か、媒体の中か ／ 送信ログは自社の管理下の表。面談の記録は権限付きの場所。媒体の中の情報は媒体の中で見る</span></li>
+    <li><strong>誰が</strong><span>見られる人と、書ける人。区分ごとに ／ 送信ログは人事と担当者。評価は人事と面接官。連絡先は人事</span></li>
+    <li><strong>いつまで</strong><span>保管の期間と、消す条件。区分ごとに ／ 送信の記録は再送の判断に要る期間。評価は選考の終了後に短く。「連絡不要」の意思の表明は再送を防ぐために長く</span></li>
+  </ul>
+</figure>
+
 ## 決めておく四つの項目
 
 区分ごとに、四つを決めます。

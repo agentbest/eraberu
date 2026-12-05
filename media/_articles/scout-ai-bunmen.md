@@ -83,6 +83,15 @@ AIと人の分担を、一通の文面の中で決めた型です。
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送る前に人が見る三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>名前と経歴の一点</strong><span>名前が正しいか。一段落目で触れた経歴の一点が、その人の経歴にあるか ／ 「別の人宛て」と見える。最も信頼を落とす</span></li>
+    <li><strong>会社の名前と条件</strong><span>自社の名前、役割の名前、条件（書いている場合）が正しいか ／ 誤った条件の提示</span></li>
+    <li><strong>属性と表現</strong><span>年齢、性別、国籍などを推測した表現が無いか。「若い」「女性ならでは」「日本人らしい」など ／ 差別的表現。差別的表現になっていないかの確認</span></li>
+  </ul>
+</figure>
+
 ## 送る前に人が見る三つ
 
 AIの下書きを、送る前に人が見る箇所です。三つに絞れば、一通一分で見られます。

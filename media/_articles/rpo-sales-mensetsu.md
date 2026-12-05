@@ -35,6 +35,16 @@ related: ["rpo-sales-kyujin", "rpo-sales-naitei", "rpo-sales-agent", "rpo-sales-
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失注と未達の場面を聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失注の受け止め方</strong><span>最近の失注で、原因は何だったと考えていますか ／ 原因を顧客や商材だけに求めず、自分の動きを振り返っているか</span></li>
+    <li><strong>失注の後の行動</strong><span>その失注の後、次の商談で変えたことは何ですか ／ 振り返りが次の行動につながっているか</span></li>
+    <li><strong>未達への対応</strong><span>目標に届かないと分かったとき、最初に何をしましたか ／ 数字を分解して、どこを増やすかを考えたか</span></li>
+    <li><strong>顧客の社内の把握</strong><span>顧客の中で、決める人に届かなかった経験はありますか ／ 決める人を早めに確かめる意識があるか</span></li>
+  </ul>
+</figure>
+
 ## 失注と未達の場面を聞く
 
 次に、うまくいかなかった場面を聞きます。営業は、受注よりも失注のほうが多い仕事です。失注や目標の未達の場面での動き方に、その人の営業の進め方が表れます。

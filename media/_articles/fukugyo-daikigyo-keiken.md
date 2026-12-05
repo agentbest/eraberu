@@ -38,6 +38,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社名が効く相手、効かない相手</strong><span>大手の社名がどれだけ効くかは、依頼側の会社の状況によって大きく変わります。</span></li>
+    <li><strong>大手の中でも、単価に効く経験と効きにくい経験</strong><span>「大手の人事」とひとことで言っても、担当してきた仕事は人によって大きく違います。</span></li>
+    <li><strong>大手の経験を単価に変える手順</strong><span>大手の経験を副業の単価に結びつけるには、経験を依頼側の言葉に置き換える作業が要ります。</span></li>
+  </ul>
+</figure>
+
 ## 大手の中でも、単価に効く経験と効きにくい経験
 
 「大手の人事」とひとことで言っても、担当してきた仕事は人によって大きく違います。大手は人事の仕事が細かく分かれているので、**どの部分を担当していたか**で副業での値段の付き方が変わります。

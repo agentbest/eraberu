@@ -29,6 +29,16 @@ related: ["rpo-iryo-houjin-rpo", "rpo-iryo-houjin-shippai", "rpo-iryo-houjin-tai
 
 医師の採用は、大学の医局との関係や人のつながりで決まることが多く、法人の計画どおりに進めにくい群です。計画の中では、ほかの群と同じ一年の単位ではなく、数年の見通しの中で位置づけておくと扱いやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職種を群に分け、群ごとに決め方を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>医師</strong><span>院長、診療科の責任者、理事長 ／ 大学の医局や人のつながり、紹介会社 ／ 採れる時期が読みにくく、長い期間で見る</span></li>
+    <li><strong>看護職</strong><span>看護部の責任者 ／ 新卒の採用、経験者の求人、紹介会社 ／ 人数が多く、新卒の入職の時期に合わせる</span></li>
+    <li><strong>医療の技術職</strong><span>各部門の責任者 ／ 新卒の採用、経験者の求人 ／ 部門ごとの人数は少なく、一人の欠員の影響が大きい</span></li>
+    <li><strong>事務・補助の職種</strong><span>事務の責任者 ／ 求人の掲載、地域のつながり ／ 欠員が出やすく、採用の回数が多い</span></li>
+  </ul>
+</figure>
+
 ## 出発点は、配置の基準と実際の配置を並べること
 
 病院や診療所では、病床の数や診療の内容に応じて、配置する職員の数や資格に関わる基準があり、診療報酬の算定の要件に関わるものもあります。採用計画の出発点は、これらの基準と、実際に配置している職員の数を部署ごとに並べることです。

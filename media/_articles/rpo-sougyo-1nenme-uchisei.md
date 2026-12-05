@@ -23,6 +23,16 @@ serviceProfile: "team"
 
 内製化を考えるときの全体の考え方は[採用代行から内製化へ移るときの進め方](/media/rpo-uchisei-ikou/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜内製化に向く条件を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用が続く見込み</strong><span>今後も同じ職種を繰り返し採る予定があるか ／ 採用が単発なら外部に頼んだままでよい</span></li>
+    <li><strong>担当できる人がいる</strong><span>採用に週のうち一定の時間を割ける社員がいるか ／ 先に社長の手元の作業を減らす</span></li>
+    <li><strong>基準が言葉になっている</strong><span>合否の基準や面接で聞く項目が書かれているか ／ 内製化の前に基準を書き出す</span></li>
+    <li><strong>記録が手元にある</strong><span>候補者とのやりとりや選考の記録を会社が持っているか ／ 外部の記録を引き取る段取りを決める</span></li>
+  </ul>
+</figure>
+
 ## 内製化に向く条件を確かめる
 
 内製化を始める時期は、会社の状況で判断します。次のような条件がそろっていると、社内に移しても回りやすくなります。

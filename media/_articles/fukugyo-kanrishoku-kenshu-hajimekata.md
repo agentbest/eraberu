@@ -27,6 +27,16 @@ related: ["fukugyo-kanrishoku-kenshu-fukugyo", "fukugyo-kanrishoku-kenshu-shigot
 
 法令との距離は、特に大事な観点です。労働時間の管理やハラスメントの防止のように法令に関わる内容を中心にすると、誤った内容を教えたときの影響が大きく、専門家の確認や専門家への講師の依頼が欠かせません。最初の1件は、法令の解釈に深く踏み込まずに扱える場面から始めるほうが安全です。法令に関わる内容を扱う場合の考え方は[管理職研修の副業案件](/media/fukugyo-kanrishoku-kenshu-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決める：扱う場面を絞る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自分の経験</strong><span>その場面で、自分が苦労し、工夫し、何かが変わった経験があるか</span></li>
+    <li><strong>依頼する側の困りごと</strong><span>その場面で困っている会社が多いと感じられるか</span></li>
+    <li><strong>演習のしやすさ</strong><span>研修の場で練習でき、職場で試せる行動に落とせるか</span></li>
+    <li><strong>法令との距離</strong><span>法令の解釈に深く踏み込まずに扱えるか</span></li>
+  </ul>
+</figure>
+
 ## 経験を言葉にする：その場面で何が変わったか
 
 扱う場面を決めたら、その場面での経験を書き出します。書くのは、困ったこと、試したこと、変わったことの三つです。たとえば評価面談なら、「評価の理由をうまく伝えられず部下が納得しなかった」「評価の項目ごとに具体的な場面を挙げて伝えるようにした」「部下から次に何をすればよいかが分かったと言われるようになった」のように書きます。

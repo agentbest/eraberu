@@ -47,6 +47,15 @@ serviceConfirm_myrefer: "対象社員と採用区分、紹介と進捗共有の�
 
 八つのうち、一の決定、四、六の感謝、七の明言、八の判定は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「頼む・戻す」と「回す」を分ける</strong><span>リファラル採用を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「社員に頼む」が責任者であることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、制度はあるが紹介がほぼ無く、社員が動かない理由が分からないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

@@ -84,6 +84,14 @@ Forkwellには、スカウトのほかに「いいね！」があります。ヘ
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜2か月目｜通知の届き方を確かめてから時間帯を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企業向けサイト「選ばれる理由」</strong><span>1日1回と記載 ／ 記載なし</span></li>
+    <li><strong>ヘルプセンター（2026年4月15日更新）</strong><span>受信ごとに即時 ／ 毎日1回 19:00</span></li>
+  </ul>
+</figure>
+
 ## 2か月目｜通知の届き方を確かめてから時間帯を決める
 
 送信の時間帯を設計するとき、この媒体には確かめておくべき記載の食い違いがあります。企業向けサイトの「選ばれる理由」のページは、スパム化させない仕組みの一つとして「スカウトメールの通知は1日1回」と書いています。一方、候補者向けヘルプセンターの「いいね！機能とは？」の記事（2026年4月15日更新）には通知タイミングの表があり、スカウトは受信ごとに即時、いいね！は毎日1回19:00とされています。

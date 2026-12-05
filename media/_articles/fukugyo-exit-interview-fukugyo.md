@@ -20,6 +20,15 @@ related: ["fukugyo-exit-interview-hajimekata", "fukugyo-exit-interview-shigoto",
 
 引き止めの面談は、会社の処遇や配置の判断を伴います。外部の担当者が条件を示すことはできませんし、示したように受け取られると、あとで会社と本人の間に食い違いが生まれます。退職日、有給休暇、社会保険や離職票などの手続きは、会社の人事や労務の担当、社会保険労務士が扱う領域です。退職をすすめる面談は、外部の担当者が関わるべきではない領域と考えます。退職勧奨の基本は[退職勧奨の整理](/media/fukugyo-law-taishoku-kanshou/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜退職面談の案件の三つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>面談の実施</strong><span>社内の人には言いにくい理由を聞きたい ／ 面談の実施、記録、理由の分類 ／ 面談の時期、本人への説明、返す範囲</span></li>
+    <li><strong>聞き方と記録の型づくり</strong><span>社内で面談をしているが、理由がいつも「一身上の都合」で終わる ／ 問いの設計、記録の型、面談する人への説明 ／ 誰が面談するか、記録の置き場</span></li>
+    <li><strong>理由の分類と報告</strong><span>面談の記録はあるが、活かせていない ／ 分類の軸、集計、報告、打ち手の選択肢 ／ 記録を見せてもらう範囲、匿名化の方法</span></li>
+  </ul>
+</figure>
+
 ## 退職面談の案件の三つの型
 
 引き止めと手続きを外したうえで、退職面談の案件は三つの型に分かれます。下の表は、型ごとに会社が何を求め、受ける側が何を出すかを並べたものです。自分の経験に近い型から受けると、最初の数件で実績を作りやすくなります。

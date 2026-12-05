@@ -30,6 +30,16 @@ serviceProfile: "operations"
 
 表は、紹介会社に伝える情報と、伝えると変わることを並べたものです。求人票に書いてある情報も含まれますが、担当者が候補者に説明しやすい言葉で伝え直すことに意味があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜紹介会社が推薦の前に知りたいこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の中身</strong><span>任せる業務の範囲、診療の対象、手術や入院の多さ ／ 経験が合う人を推薦しやすくなる</span></li>
+    <li><strong>勤務の条件</strong><span>当番の決まり方、休み、急患の扱い ／ 条件で合わない人の推薦が減る</span></li>
+    <li><strong>求める人</strong><span>必須の経験、歓迎の経験、院長が重視すること ／ 推薦の判断の基準がそろう</span></li>
+    <li><strong>病院の雰囲気</strong><span>スタッフの層、教え方、合わなかった人の傾向 ／ 雰囲気で合わない推薦が減る</span></li>
+  </ul>
+</figure>
+
 ## 最初に渡す資料を一枚にまとめる
 
 紹介会社と取引を始めるときは、求人票とは別に、推薦の判断に使う資料を一枚にまとめて渡します。資料には、病院の紹介、任せる業務の範囲、求める人の必須と歓迎、勤務の条件、教える体制、選考の流れ、を入れます。

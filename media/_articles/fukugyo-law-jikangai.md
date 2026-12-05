@@ -46,6 +46,15 @@ sources:
 
 **適用されない業務。**第36条第11項は「第三項から第五項まで及び第六項（第二号及び第三号に係る部分に限る。）の規定は、**新たな技術、商品又は役務の研究開発に係る業務**については適用しない」と定めています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つの階層</strong><span>上限は、三つの層で考えると整理できます。</span></li>
+    <li><strong>事業・業務によって扱いが違う</strong><span>附則に、三六協定の適用を読み替える規定が置かれています。</span></li>
+    <li><strong>指針が定める留意事項</strong><span>指針（平成30年厚生労働省告示第323号）は、第36条第7項に基づいて定められています。</span></li>
+  </ul>
+</figure>
+
 ## 事業・業務によって扱いが違う
 
 附則に、三六協定の適用を読み替える規定が置かれています。

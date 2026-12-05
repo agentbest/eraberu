@@ -22,6 +22,16 @@ related: ["scout-kobai-bunmen", "scout-kobai-henshin-go", "scout-backend-enginee
 
 この三つが決まると、「同じ品目で、同じ型の調達をしてきた人」が最も近い候補者になり、そこから外れる人をどこまで含めるかを判断できるようになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「購買経験〇年」で組むと何が混ざるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>発注事務が中心の人</strong><span>職種名は購買だが、取引先の選定や交渉は他の人が担っている ／ 職務経歴に「選定」「交渉」「見積比較」の記述があるか</span></li>
+    <li><strong>品目が大きく違う人</strong><span>設備・工事の購買と、量産部品の購買が同じ職種名でくくられる ／ 扱った品目の名前、取引先の業種</span></li>
+    <li><strong>商社の営業</strong><span>調達の言葉を使うが、売る側の立場の経験が中心 ／ 社名の業種と、顧客が社内か社外か</span></li>
+    <li><strong>間接材の担当者</strong><span>事務用品やITサービスの集約は、直接材の調達と勘所が違う ／ 「間接材」「集約」「全社」の言葉</span></li>
+  </ul>
+</figure>
+
 ## 「購買経験〇年」で組むと何が混ざるか
 
 職種名と年数で検索したときに混ざりやすい人の型を、見分け方とあわせて並べます。表にしたのは、混ざる理由と見分ける場所が型ごとに違うためです。

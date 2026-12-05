@@ -28,6 +28,15 @@ related: ["rpo-tsushin-boshuudan", "rpo-tsushin-jirei", "rpo-tsushin-kadai", "rp
 
 三つの型は、必要な代行の技能も違います。量の採用では処理の速さと仕組み、専門の採用では技術の言葉が分かることと声かけの質、現場の採用では資格と勤務地の整理が求められます。一つの代行会社にすべてを任せる場合も、型ごとに担当や手順を分けられるかを確かめるのが出発点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜通信業界の採用構造：量・専門・現場の三つが混ざる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>量の採用</strong><span>ショップ、コールセンター、サポート ／ 応募対応、面接の処理 ／ 一次連絡、日程調整、説明会の運営</span></li>
+    <li><strong>専門の採用</strong><span>ネットワーク、セキュリティ、クラウド ／ 候補者の探索、口説き ／ スカウト送信、紹介会社との連絡</span></li>
+    <li><strong>現場の採用</strong><span>施工管理、設備保守 ／ 資格・経験の確認、勤務地の調整 ／ 募集の運用、資格情報の照合</span></li>
+  </ul>
+</figure>
+
 ## よくある詰まり方：型ごとに止まる場所が違う
 
 量の採用で詰まりやすいのは、応募から最初の連絡までの時間です。ショップやコールセンターの候補者は複数の求人に同時に応募していることが多く、連絡が遅れると面接に来ません。店舗やセンターの責任者が面接を担う場合、その都合で日程が延びることもあります。

@@ -39,6 +39,16 @@ related: ["fukugyo-saiyo-site-fk-fukugyo", "fukugyo-saiyo-site-fk-hajimekata", "
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条件や実態を盛った表現を求められる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「残業はほとんどありません」</strong><span>部署や時期で実態が違い、入社後に不満が出る ／ 部署ごとの実態を会社に確かめ、時期による違いも書く</span></li>
+    <li><strong>「誰でも活躍できます」</strong><span>求める経験や適性が伝わらず、合わない応募が増える ／ 活躍している人に共通する経験や姿勢を具体的に書く</span></li>
+    <li><strong>「風通しの良い職場」</strong><span>何を指すか分からず、どの会社でも同じに見える ／ 意見が通った場面や、相談の仕組みを具体的に書く</span></li>
+    <li><strong>制度の利用を実態以上に示す</strong><span>制度はあっても使われていないと、信頼を損なう ／ 制度の中身と、使われ方を会社に確かめて書く</span></li>
+  </ul>
+</figure>
+
 ## 条件や実態を盛った表現を求められる
 
 採用サイトは応募を集めるためのものなので、会社の側から「もっと良く見せてほしい」という要望が出ることがあります。表現の工夫は受ける側の仕事ですが、事実や条件と違う書き方をすると、入社後の行き違いや、求人の表示の正確さの面での問題につながりかねません。

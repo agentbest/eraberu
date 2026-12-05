@@ -31,6 +31,16 @@ related: ["rpo-kankon-sousai-jirei", "rpo-kankon-sousai-kadai", "rpo-kankon-sous
 
 表のように、職種のまとまりごとに決めておくことが違います。採用代行に依頼する前に、どの職種を何人、いつまでに採るかを分けて決めておくと、依頼内容がぶれにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜婚礼と葬祭で異なる採用構造</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>婚礼のプランナー</strong><span>週末の施行、平日の打ち合わせ、長い準備期間 ／ 休日の取り方、担当件数、成約の目標 ／ 新卒・中途の比重、育て方、評価の仕組み</span></li>
+    <li><strong>婚礼のサービス</strong><span>週末中心、短時間の勤務も多い ／ 勤務日の選びやすさ、仕事の覚え方 ／ 必要な人数と曜日、教える人</span></li>
+    <li><strong>葬祭の担当者</strong><span>予定が立たない、夜間の待機や当番 ／ 当番の頻度、休みの確保、精神的な負担 ／ 当番の仕組み、独り立ちまでの流れ</span></li>
+    <li><strong>互助会の営業</strong><span>会員の募集と継続の対応 ／ 目標の持ち方、給与の仕組み ／ 担当地域、評価と給与の決め方</span></li>
+  </ul>
+</figure>
+
 ## 冠婚葬祭の採用でよくある詰まり方
 
 婚礼の採用でよく見られるのは、仕事の華やかさに惹かれて応募した人が、週末の勤務や長時間の準備、成約の目標といった実態を知って辞退したり、入社後に辞めたりすることです。説明会や面接で、仕事の魅力だけでなく、大変な場面も具体的に伝えられているかが、入社後の定着を左右します。

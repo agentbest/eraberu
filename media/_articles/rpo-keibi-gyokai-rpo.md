@@ -56,6 +56,16 @@ related: ["rpo-keibi-gyokai-boshuudan", "rpo-keibi-gyokai-kyujin", "rpo-keibi-gy
 
 その次に、入社前の手続きの案内を見直します。必要な書類、入社前の教育の日程と場所、初日の流れを一枚にまとめ、内定の連絡と一緒に渡します。最後に、業務の区分ごとに求人票を書き分け、募集の経路を見直します。経路を増やすのは、応募後の流れが回るようになってからのほうが、取りこぼしが少なくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の使いどころと社内に残す判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募への最初の連絡</strong><span>返信の文面と、答えてよい質問の範囲を渡す ／ 文面の承認</span></li>
+    <li><strong>面接日程・前日の確認</strong><span>面接枠の共有方法と変更の手順を決める ／ 面接官の確保</span></li>
+    <li><strong>入社前の手続きの案内</strong><span>案内文と必要書類の一覧を渡す ／ 法令上の確認と教育の実施</span></li>
+    <li><strong>合否と配置</strong><span>任せない ／ 評価の基準、配置先と勤務形態の決定</span></li>
+  </ul>
+</figure>
+
 ## 外注の使いどころと社内に残す判断
 
 外部に任せやすいのは、応募への最初の連絡、面接の日程調整、前日の確認連絡、求人原稿の更新、応募状況の集計です。夜間や休日の応募に対応できる体制を持つ依頼先であれば、社内では手が回らない時間帯を補えます。

@@ -42,6 +42,15 @@ serviceConfirm_somethingfun: "撮る場面と場所、社内が用意する素�
 
 構造の大半は、「作るべきか」から入っていることです。「伝わらないものがあるか」から入ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜動画でしか伝わらないもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、人の話し方と空気</strong><span>社員や経営者が、どういう話し方で、どういう表情で、どういう空気で話すか ／ 「この人と一緒に働けるか」「この経営者についていけるか」</span></li>
+    <li><strong>二、場所の動きと音</strong><span>オフィスや現場が、実際にどう動いているか。音、人の動き、時間の流れ ／ 「この場所で働く自分を想像できるか」</span></li>
+    <li><strong>三、手順の流れ</strong><span>仕事の一連の流れ。手を動かす様子、道具の使い方、作業の進み方 ／ 「この仕事を、自分がやっているところを想像できるか」</span></li>
+  </ul>
+</figure>
+
 ## 動画でしか伝わらないもの
 
 文章と写真で伝わらず、動画で伝わるものは、三つに絞られます。

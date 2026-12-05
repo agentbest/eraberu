@@ -28,6 +28,15 @@ related: ["fukugyo-kyuyo-keisan-fukugyo", "fukugyo-kyuyo-keisan-hajimekata", "fu
 
 表の右の列のとおり、受けやすいのは、会社が決めた決まりに沿って作業が正しく行われているかを点検する仕事や、手順を整える仕事です。計算の決まりそのもの、たとえば割増の賃金の計算の方法や、手当を何の算定に含めるかの判断は、会社が決め、迷う部分は専門家に確かめます。どの工程が業務に触れるかは事案によるため、受ける前に会社が専門家に確かめる形をとると安心です。社会保険労務士の業務の考え方は[社会保険労務士の副業](/media/fukugyo-sharoushi-fukugyo/)に、労務の副業全般の線引きは[労務実務の副業案件](/media/fukugyo-roumu-jitsumu-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>給与計算は、どこまで受けられるか</strong><span>給与計算の作業は、いくつかの工程に分かれます。</span></li>
+    <li><strong>計算の誤りの責任を一人で負う</strong><span>給与計算で最も重いのは、誤りの影響です。</span></li>
+    <li><strong>締め日に稼働が集中する</strong><span>給与計算は、勤怠の締めから支給日までの短い期間に作業が集中します。</span></li>
+  </ul>
+</figure>
+
 ## 計算の誤りの責任を一人で負う
 
 給与計算で最も重いのは、誤りの影響です。支給額を誤れば社員の生活に響き、控除を誤れば後から精算が要り、税や社会保険の手続きにも影響が出ます。受ける側が計算の全工程を担い、確認する人がいない形になると、誤りが見つかったときの責任が受ける側に集中します。

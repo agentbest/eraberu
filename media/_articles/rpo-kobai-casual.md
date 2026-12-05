@@ -20,6 +20,16 @@ related: ["rpo-kobai-kyujin", "rpo-kobai-agent", "rpo-kobai-mensetsu", "rpo-koba
 
 この三つのうち、求人票で伝わりにくいのが一つ目です。求人票には「サプライヤーとの交渉」「コスト削減の推進」と書けても、社内での位置づけは書きにくいからです。カジュアル面談は、この部分を伝えるのに向いた場です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜前半は会社の側から話す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>購買部門の位置づけ</strong><span>開発の段階から会議に入り、取引先の候補を出している ／ 意見が通る部門かどうか</span></li>
+    <li><strong>最近の取り組み</strong><span>取引先の集約を進めており、いまは品目ごとの見直しの途中 ／ 入社後に関わる仕事の姿</span></li>
+    <li><strong>品目と取引の形</strong><span>量産の電子部品が中心で、試作の手配もある ／ 経験が生かせるか</span></li>
+    <li><strong>部門の人と働き方</strong><span>上司を含めて少人数で、品目ごとに分担している ／ 一緒に働く人の姿</span></li>
+  </ul>
+</figure>
+
 ## 前半は会社の側から話す
 
 カジュアル面談の前半は、会社の側から話します。候補者は経歴を確かめられるつもりで来ていないため、最初に会社の側が話すことで、選考ではない場だと伝わります。

@@ -22,6 +22,16 @@ related: ["rpo-annai-mail", "rpo-hyouka-setsumei", "rpo-inshou-chigau", "rpo-men
 
 あわせて、面接官がそうした質問にどう答えているかを確かめます。答えに詰まる、あいまいに答える、話をそらす、といった対応になっていると、候補者は会社が何かを隠していると感じます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：なぜ厳しく見られていると感じるのか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者が事前に多くの情報を得ている</strong><span>口コミや評判を調べたうえで、確かめに来ている ／ 外に出ている情報を知り、それに答えられるようにする</span></li>
+    <li><strong>答えを用意していない</strong><span>聞かれやすい質問の答えが社内でまとまっていない ／ 答えを事実で用意する</span></li>
+    <li><strong>課題を隠そうとしている</strong><span>都合の悪い質問をあいまいにし、かえって疑われる ／ 課題を認め、取り組みとあわせて伝える</span></li>
+    <li><strong>面接を見極めの場とだけ考えている</strong><span>候補者が会社を見る時間を想定していない ／ 候補者が会社を見る時間を組み込む</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：なぜ厳しく見られていると感じるのか
 
 候補者から厳しく見られていると感じる理由は、次のようなものが多くあります。

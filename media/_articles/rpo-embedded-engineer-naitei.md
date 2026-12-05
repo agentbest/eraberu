@@ -29,6 +29,16 @@ related: ["rpo-embedded-engineer-casual", "rpo-embedded-engineer-kyujin", "rpo-e
 | 勤務地や出社が合わない | 内定の前後 | 出社の理由と頻度、家族の事情 |
 | 現職に引き止められた | 内定の後 | 現職の担当製品の状況と、退職までの見通し |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜組み込みエンジニアの辞退は、どの段階で決まっているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の中身が思っていたのと違う</strong><span>書類選考から一次面接 ／ 担う層と、入社後に最初に任せる仕事</span></li>
+    <li><strong>開発の環境に不安がある</strong><span>二次面接 ／ ハードとの距離、実機や道具の状況</span></li>
+    <li><strong>勤務地や出社が合わない</strong><span>内定の前後 ／ 出社の理由と頻度、家族の事情</span></li>
+    <li><strong>現職に引き止められた</strong><span>内定の後 ／ 現職の担当製品の状況と、退職までの見通し</span></li>
+  </ul>
+</figure>
+
 ## 書類選考から一次面接まで：製品と層のずれを早めに解く
 
 最初に解いておきたいのは、仕事の中身のずれです。組み込みエンジニアは、応募の時点では求人票の言葉から仕事を想像しています。その想像が、会社が考えている仕事と違っていると、選考が進むほど違和感が大きくなります。

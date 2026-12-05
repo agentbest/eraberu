@@ -51,6 +51,15 @@ AMBIは「若手ハイキャリアのスカウト転職」をうたうサービ�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>AMBIの運用は「送る」と「返す」の二つに分かれる</strong><span>AMBIは「若手ハイキャリアのスカウト転職」をうたうサービスで、トップページでは年収500万円以上の案件が多数あると案内されています。</span></li>
+    <li><strong>工程ごとに、外に出せるかを決める</strong><span>二つの仕事を工程に分けると、外に出しやすいところと、社内に残したほうがよいところが見えてきます。</span></li>
+    <li><strong>◎を付ける判断は社内に残す</strong><span>合格可能性のマーク付けは、作業に見えて、実際には選考の入口の判断です。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、外に出せるかを決める
 
 二つの仕事を工程に分けると、外に出しやすいところと、社内に残したほうがよいところが見えてきます。下の表は、AMBIの運用の主な工程を並べ、代行に出すときの扱いを整理したものです。

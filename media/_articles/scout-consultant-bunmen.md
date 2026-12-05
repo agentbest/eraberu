@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「幅広い案件」「成長できる」と書いて、実態を書かないときです。コンサルタントは「どのファームも同じことを書いている」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「領域と職位と案件の種類」「昇進と評価とアサインの実態」「面接の回数と期間」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域と職位と案件</strong><span>「〇〇（領域）のマネージャー。案件は〇〇（業界）の〇〇（課題の種類）が中心。詳細は面談で守秘のもとで」</span></li>
+    <li><strong>稼働と昇進</strong><span>「稼働は週〇〇時間程度の幅。昇進はマネージャーまで〇年が目安で、基準は〇〇。上がれなかった場合は〇〇の扱い」</span></li>
+    <li><strong>評価とアサイン</strong><span>「評価は〇〇と〇〇で年〇回。アサインは希望を聞いて〇〇が決める。昨年は希望の〇割が通った」</span></li>
+    <li><strong>面接</strong><span>「面接は〇回、〇週間で結果を出す。ケースは〇回目に」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 コンサルタントが件名で見るのは、「自分の案件か役割を見ているか」「どの領域のどの職位か」の二つです。

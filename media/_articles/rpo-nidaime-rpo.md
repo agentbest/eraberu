@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 この三つのうち、どこが一番詰まっているかによって、最初に外へ出す業務が変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外注の前に、先代のやり方を棚卸しする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の経路</strong><span>紹介・公的な職業紹介・求人媒体などのうち、どこから人が来ていたか ／ 続ける経路と、新しく足す経路を決める</span></li>
+    <li><strong>定着の状況</strong><span>入った人が何年続いているか、辞めた理由 ／ 求人で伝えるべきことを決める</span></li>
+    <li><strong>使っている書類</strong><span>求人票、面接で使う質問、条件の書面 ／ 作り直すものと、そのまま使えるものを分ける</span></li>
+    <li><strong>判断していた人</strong><span>先代が一人で決めていたか、幹部の意見を聞いていたか ／ 今後の決め方を決める</span></li>
+  </ul>
+</figure>
+
 ## 外注の前に、先代のやり方を棚卸しする
 
 代行会社に依頼する前に、これまでの採用がどう行われてきたかを書き出します。この棚卸し自体を代行会社に手伝ってもらうこともできます。社長や古参の社員から話を聞き、過去の採用の経路、採った人の定着、使っていた書類を一覧にしてもらいます。

@@ -49,6 +49,16 @@ related: ["rpo-seisan-gijutsu-agent", "rpo-seisan-gijutsu-casual", "rpo-seisan-g
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の数か月の進め方：現場に入るところから</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場に入る</strong><span>ラインを見て回り、現場の人の話を聞き、記録を読む ／ 窓口の人が現場の人を紹介し、過去の改善の経緯を話す</span></li>
+    <li><strong>小さな改善</strong><span>現場の困りごとを一つ取り上げ、現場の人と一緒に直す ／ 改善に必要な予算や時間の手配を手伝う</span></li>
+    <li><strong>一つのテーマ</strong><span>採用の段階で決めたテーマに取り組む ／ 定期的に進み具合を聞き、他部門との調整を手伝う</span></li>
+    <li><strong>範囲を広げる</strong><span>立ち上げや複数のラインの改善に関わる ／ 振り返りの場で、次に任せる範囲を話し合う</span></li>
+  </ul>
+</figure>
+
 ## 最初の数か月の進め方：現場に入るところから
 
 最初の数か月は、現場に入るところから始め、少しずつ取り組む範囲を広げていきます。段階を決めておくと、本人も受け入れる側も、今どこにいるかが分かりやすくなります。下の表は、段階ごとにすることと、受け入れる側がすることの例です。期間は本人の経験や工場の状況によって変わるため、順番を大事にします。

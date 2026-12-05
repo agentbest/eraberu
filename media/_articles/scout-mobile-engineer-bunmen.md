@@ -23,6 +23,15 @@ serviceProfile: "engineer"
 
 OSの指定が無い「モバイルエンジニア募集」のような件名は、多くの候補者にとって判断の材料が足りません。両方のOSの担当を探している場合も、どちらを主にするのかを件名で示すほうが、合う人に開いてもらいやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名にはOSと担う範囲を入れる</strong><span>モバイルアプリエンジニアに送るスカウトの件名では、OSと開発の方法、担う範囲を入れることを基本にします。</span></li>
+    <li><strong>本文の冒頭：公開アプリや担当機能に触れる</strong><span>本文の冒頭では、候補者の経歴の具体的な一点に触れます。</span></li>
+    <li><strong>文面例：iOS向けとクロスプラットフォーム向け</strong><span>同じ会社でも、送る相手の経験によって文面を変えます。</span></li>
+  </ul>
+</figure>
+
 ## 本文の冒頭：公開アプリや担当機能に触れる
 
 本文の冒頭では、候補者の経歴の具体的な一点に触れます。モバイルの候補者の場合、触れやすいのは、担当した公開アプリや、そのアプリの中で担当した機能です。

@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「生産技術業務全般」「工場勤務」と書くときです。生産技術は「何を任されるか分からない」「どこの工場か分からない」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「製品と加工」「任せる工程と裁量」「現場との関係」「勤務地」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製品と加工</strong><span>「〇〇（製品）の〇〇（加工）のライン。〇ライン、〇〇（規模）」</span></li>
+    <li><strong>任せる工程と裁量</strong><span>「工程設計から設備の選定、立ち上げまで。〇〇規模までの投資は生産技術が起案して工場長が承認。昨年は〇〇の設備を提案から導入まで」</span></li>
+    <li><strong>現場との関係</strong><span>「製造の班長と週に一度の改善の場。改善は現場と一緒に決める」</span></li>
+    <li><strong>勤務地</strong><span>「〇〇工場。転勤無し」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 生産技術が件名で見るのは、「自分のラインと工程を見ているか」「何の製品の工場で、どこにあるか」の二つです。

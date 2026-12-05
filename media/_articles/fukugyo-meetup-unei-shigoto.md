@@ -56,6 +56,16 @@ related: ["fukugyo-meetup-unei-fukugyo", "fukugyo-meetup-unei-hajimekata", "fuku
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一週間前から当日：共有、手配、前日の案内、進行、立ち話</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>申込内容の社員への共有（誰が来て、何に関心があり、何を聞きたいか）</strong><span>一週間前と前日 ／ 社員が参加者を知らずに当日を迎える</span></li>
+    <li><strong>手配（会場、機材、飲食、名札、オンラインの接続先。費用は会社の流れで）</strong><span>一週間前まで ／ 自分で立て替える</span></li>
+    <li><strong>終了後の立ち話（社員と参加者が個別に話す時間を取る。担当者は片付けと記録）</strong><span>当日 ／ 終了と同時に解散</span></li>
+    <li><strong>当日の記録（誰が誰と話し、何を聞き、何に関心を示したか。評価は書かない）</strong><span>当日中 ／ 記録せずに帰る</span></li>
+  </ul>
+</figure>
+
 ## 一週間前から当日：共有、手配、前日の案内、進行、立ち話
 
 | やること | 頻度の目安 | 落とし穴 |

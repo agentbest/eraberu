@@ -51,6 +51,15 @@ related: ["rpo-tsushin-boshuudan", "rpo-tsushin-rpo", "rpo-tsushin-kadai", "rpo-
 
 機能する形では、最初の数週間、代行が声をかける前の候補者の一部を技術の責任者が確かめ、「この経験なら会いたい」「この経験は違う」と伝えます。代行はそのやりとりから観点を学び、対象の選び方を調整します。サポート担当では、応募から一次連絡までの時間と、面接の枠の押さえ方を、この時期に決めておきます。立ち上げの進め方は[キックオフで決めること](/media/rpo-kickoff/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二か月目：返事の数より、返事の中身と面談の結果を見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>返事をくれた人の経験</strong><span>対象の選び方が合っているか ／ 観点、検索の条件</span></li>
+    <li><strong>面談での関心と迷い</strong><span>仕事の言葉が伝わっているか ／ 文面、面談での説明</span></li>
+    <li><strong>選考に進んだ割合</strong><span>観点と社内の評価が合っているか ／ 観点、面接の基準</span></li>
+  </ul>
+</figure>
+
 ## 二か月目：返事の数より、返事の中身と面談の結果を見る
 
 二か月目になると、スカウトへの返事が集まり始めます。機能しない形では、返事の数だけを報告で受け取り、多ければ順調、少なければ不調と判断します。返事の数は、文面の工夫で増やせても、会いたい候補者が増えたとは限りません。

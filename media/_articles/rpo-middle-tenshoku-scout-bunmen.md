@@ -45,6 +45,16 @@ serviceConfirm_caster: "媒体の受託可否、現場への質問と材料の�
 
 一行目に使うのは最初の二つです。役職名だけでは役割の実態が分からないので、何を決めていたかが書かれている部分を探します。見つかった一点を一行目に置き、それが自社の仕事のどこと接するかを続けると、読み進める理由になります。四つ目は条件の書き方に関わります。業界をまたいで同じ役割を担ってきた人なら、業界の前提を強く書かないほうが届きます。条件の組み方は[検索条件の組み方](/media/scout-middle-tenshoku-kensaku-jouken/)に分岐として整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜レジュメの記述を、文面の部品に変換する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担当業務の範囲</strong><span>何を決めていたか ／ 一行目</span></li>
+    <li><strong>組織や事業の規模</strong><span>見ていた範囲の広さ ／ 一行目の後半</span></li>
+    <li><strong>直近の取り組み</strong><span>いま何に関わっているか ／ 自社の仕事との接点</span></li>
+    <li><strong>経験してきた業界の並び</strong><span>業界をまたげる人かどうか ／ 条件の提示のしかた</span></li>
+  </ul>
+</figure>
+
 ## 件名は職種と役割で作る
 
 求職者向けのページは、専門分野に精通したエージェントや優良企業からスカウトが届くとしており、エージェントの数として2500社という表示があります。同じ受信箱に並ぶので、件名が条件の羅列だと埋もれます。

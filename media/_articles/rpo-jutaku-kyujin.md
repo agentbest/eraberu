@@ -54,6 +54,16 @@ serviceProfile: "attraction"
 
 目標の書き方は、数字の大きさより、目標がどう決まり、達成できなかったときにどう扱われるかを書きます。目標を個人で持つのか、チームで持つのか、上司がどう支えるのかが分かると、読む人は目標の重さを自分で判断できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担う範囲は、一軒の家の流れの中で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の相談と土地探し</strong><span>中心となって対応 ／ 必要に応じて同席 ／ 関わらない</span></li>
+    <li><strong>間取りと仕様の打ち合わせ</strong><span>同席して全体を調整 ／ 中心となって提案 ／ 工事の観点で確認</span></li>
+    <li><strong>工事</strong><span>お客様との連絡の窓口 ／ 図面の変更に対応 ／ 中心となって工程と品質を管理</span></li>
+    <li><strong>引き渡しとその後</strong><span>お客様との関係を続ける ／ 関わらない ／ 引き渡しの確認、アフターへ引き継ぐ</span></li>
+  </ul>
+</figure>
+
 ## 担う範囲は、一軒の家の流れの中で書く
 
 担う範囲は、一軒の家の流れの中で、どこからどこまでを担うかで書きます。下の表は、営業・設計・施工管理の担う範囲を書き分ける例です。自社の分担に合わせて、どの職種がどの段階に関わるかを書き込みます。

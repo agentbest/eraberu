@@ -43,6 +43,16 @@ related: ["fukugyo-teinen-jinji-hajimekata", "fukugyo-teinen-jinji-fukugyo", "fu
 
 進め方には、管理職への聞き取り一回、手引きの案の提示一回、使ってみたあとの見直し一回、のように打ち合わせの回数を書きます。依頼主にお願いすることには「管理職の何人かに、聞き取りの時間を取ってもらう」を書きます。範囲に入れないことは、後の節で書く内容を並べます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜強みの書き方を言い換える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事一筋で長く勤めてきました</strong><span>社員が増える時期に起きやすい揉めごとを、先に洗い出します</span></li>
+    <li><strong>何千人もの面接をしてきました</strong><span>面接で聞くことと見る点を、御社の職種に合わせて一枚にします</span></li>
+    <li><strong>管理職研修を担当してきました</strong><span>管理職が部下との面談で使える手引きを作ります</span></li>
+    <li><strong>人事制度の見直しを何度も担いました</strong><span>今の決めごとのうち、抜けているものと急ぐものを分けます</span></li>
+  </ul>
+</figure>
+
 ## 強みの書き方を言い換える
 
 経歴の説明で終わる書き方と、依頼主に伝わる書き方の違いを並べます。

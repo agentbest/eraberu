@@ -26,6 +26,15 @@ related: ["rpo-task-entry-form-daikou", "rpo-task-entry-form-hikitsugi", "rpo-ta
 
 数字を取れる仕組みがない場合でも、社内の誰かがスマートフォンで実際に応募してみるだけで、多くの失敗は見つかります。求人を読み始めてから受付の通知が届くまでを、応募者と同じ順番でたどることが、最初の点検になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜応募フォームの失敗を、起きる場所で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入力の前</strong><span>項目の多さや所要時間が分からず、開いた時点で離れる ／ フォームを開いた数と、入力を始めた数の差</span></li>
+    <li><strong>入力の途中</strong><span>履歴書の添付が必須、スマートフォンで選びにくい選択肢、自由記述の多さ ／ どの項目で入力が止まっているか</span></li>
+    <li><strong>送信の後</strong><span>受付の通知が届かない、次に何が起きるか分からない、社内の誰にも届かない ／ 応募から最初の連絡までの間、問い合わせの内容</span></li>
+  </ul>
+</figure>
+
 ## 項目を入れすぎる失敗
 
 最も多いのは、項目の入れすぎです。応募の時点で、職務経歴の詳細、志望動機、希望年収、転職の時期、家族構成に近い情報まで聞いてしまうフォームがあります。それぞれの項目には、誰かが「あると便利」と考えた理由がありますが、応募者にとっては一項目ずつが負担です。

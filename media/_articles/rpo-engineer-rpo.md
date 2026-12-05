@@ -56,6 +56,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割と現状から、相談する工程を選ぶ</strong><span>開発・運用等の担当範囲、技術環境、意思決定と支援体制、必要時期を整理します。</span></li>
+    <li><strong>作業・確認・承認を、工程ごとに割り振る</strong><span>すべてを一つのサービスで実施できるとは限りません。</span></li>
+    <li><strong>書類照合と実際の技能評価を区別する</strong><span>承認した要件と経歴を照合する作業と、今回の仕事を担えるかを評価する作業は分けます。</span></li>
+  </ul>
+</figure>
+
 ## 作業・確認・承認を、工程ごとに割り振る
 
 | 工程 | 相談できる作業 | 合意する確認と承認 |

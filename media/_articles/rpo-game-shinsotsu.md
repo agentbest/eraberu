@@ -20,6 +20,16 @@ related: ["rpo-game-boshuudan", "rpo-game-hiyou", "rpo-game-jirei", "rpo-game-ka
 
 この偏りは、学生が職種の違いを知らないことから生まれます。どの職種も、ゲームを届けるために欠かせない仕事だと伝えられれば、偏りは小さくなります。職種の存在を知ったうえで、自分の得意なことに合う職種を選んでもらうことが目標です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜遊ぶことと、つくることの違いを見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>企画</strong><span>仕様書を書き、エンジニアやアーティストと相談し、遊んで調整する ／ アイデアを出す時間より、文書を書き調整する時間が長い</span></li>
+    <li><strong>エンジニア</strong><span>仕様書をもとに仕組みをつくり、不具合を直す ／ 画面に見えない仕組みの仕事が多い</span></li>
+    <li><strong>アーティスト</strong><span>資料をもとに絵や形をつくり、指摘を受けて直す ／ 自分の好きな絵ではなく、世界観に合わせて描く</span></li>
+    <li><strong>運営</strong><span>遊ぶ人の反応と数字を見て、催しや施策を考える ／ 発売後も長く続く仕事がある</span></li>
+  </ul>
+</figure>
+
 ## 遊ぶことと、つくることの違いを見せる
 
 学生に最初に伝えたいのは、遊ぶことと、つくることの違いです。遊ぶ側から見えるのは完成したゲームですが、つくる側の毎日は、決まった仕様に沿った作業、細かな調整、不具合の確認、チームでの話し合いの積み重ねです。

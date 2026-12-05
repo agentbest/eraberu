@@ -39,6 +39,15 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 五つのうち、代行で解決できるのは母集団形成と速さと運用で、要件・評価・相性・受け入れは社内の関わりが要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>広告業界の採用が難しい五つの理由</strong><span>五つのうち、代行で解決できるのは母集団形成と速さと運用で、要件・評価・相性・受け入れは社内の関わりが要ります。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>「ポートフォリオの評価」と「担当のクライアントとの相性」は、広告に特有の残す工程です。</span></li>
+    <li><strong>代行に出す前に社内で確認すること</strong><span>「評価が揃っているか」と「実態を責任者が語れるか」が要です。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 任せられるか | 理由 |

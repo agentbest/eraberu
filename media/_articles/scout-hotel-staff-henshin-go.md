@@ -30,6 +30,16 @@ serviceProfile: "scout"
 
 表のとおり、遠方の人は、来館の回数をできるだけ少なくするように組みます。何度も来てもらうと、移動の負担が大きく、選考の途中で止まりやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信の後の流れを、住む場所で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の返事</strong><span>希望の部門と、連絡しやすい時間帯を聞く ／ 希望の部門と、移る時期の見通しを聞く</span></li>
+    <li><strong>面談</strong><span>館内の案内つきの面談 ／ オンラインの面談で、仕事と住まいの両方を話す</span></li>
+    <li><strong>面談の後</strong><span>職場の見学か、そのまま選考へ ／ 寮や生活の環境の資料を送り、見学の日程を相談する</span></li>
+    <li><strong>選考</strong><span>面接と職場の見学を同じ日に ／ オンラインの面接、最終の段階で来館して見学</span></li>
+  </ul>
+</figure>
+
 ## 最初の返事で確かめること
 
 返信が来たら、その日のうちに短く返事をします。返事には、返信へのお礼、スカウトで触れた点への一言、確かめたいことを二つ程度入れます。

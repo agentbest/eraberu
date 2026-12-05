@@ -29,6 +29,15 @@ related: ["fukugyo-anken-sagashi", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-
 
 仕組みの要点は、「突き合わせは、登録内容の粒度で決まる」ことです。「人事全般、週十時間程度、応相談」と書かれていると、運営はどの案件に当ててよいか分かりません。「スカウト運用の一次対応まで、火木の夜と土曜午前で週六時間、まず三か月」と書かれていれば、その条件の案件が来たときに当てられます。登録は、運営が当てるための情報を渡す作業です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>登録型サービスの仕組み</strong><span>登録型サービスがどう動いているかを知っておくと、何を書けばよいかが見えます。</span></li>
+    <li><strong>登録の前に用意する五つのもの</strong><span>登録の画面を開く前に、次の五つを手元に用意します。</span></li>
+    <li><strong>登録の手順</strong><span>サービスによって入力欄の名前は違いますが、書く中身は同じです。</span></li>
+  </ul>
+</figure>
+
 ## 登録の前に用意する五つのもの
 
 登録の画面を開く前に、次の五つを手元に用意します。これがそろっていれば、登録は入力するだけで終わります。

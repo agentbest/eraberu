@@ -29,6 +29,16 @@ related: ["rpo-gaishi-rpo", "rpo-gaishi-shippai", "rpo-gaishi-taisei", "rpo-gais
 
 表の右の列を見ると、止まる理由の多くが「本社の確認待ち」と「時差」にあることが分かります。工程そのものの重さより、確認待ちで手が止まる時間を減らすほうが、全体の工数は下がりやすいと考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜スカウトに使える時間を、本社とのやり取りと分けて見積もる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検索条件の作成</strong><span>職務記述書を読み、媒体の条件に置き換える時間 ／ 英語の職務名と日本の職種名が一致しない</span></li>
+    <li><strong>候補者の選定と送信</strong><span>毎日のプロフィール確認と送信 ／ 会議や出張で日が空く</span></li>
+    <li><strong>返信への対応</strong><span>質問への回答、面談の案内 ／ 年収や職位の質問に、本社の確認が要る</span></li>
+    <li><strong>日程調整</strong><span>面接官と候補者の予定合わせ ／ 面接官が海外にいて時差がある</span></li>
+  </ul>
+</figure>
+
 ## 職務記述書を、日本の媒体の検索条件に置き換える
 
 外資系企業のスカウトで最初に詰まるのは、英語の職務記述書を、日本の媒体で使える検索条件に置き換える作業です。英語の職務名は、日本の媒体の職種分類とそのまま対応しないことが多く、同じ仕事を別の名前で書いている候補者を取りこぼします。

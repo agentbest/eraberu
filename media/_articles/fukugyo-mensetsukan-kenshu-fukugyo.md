@@ -27,6 +27,16 @@ related: ["fukugyo-mensetsukan-kenshu-hajimekata", "fukugyo-mensetsukan-kenshu-s
 
 止まりやすいのは、講義型で受けたのに、研修後に「面接官の評価がそろわない」と言われるときです。講義だけでは、面接官は自分のものさしに戻ります。講義型の依頼でも、短い演習や、ものさしの読み合わせを一部に入れる提案をしておくと、結果に責任を持てる範囲が広がります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面接官研修の案件の四つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>講義型</strong><span>面接の目的、質問の組み立て方、避けるべき質問を一回の講義で伝える ／ 研修後の運用 ／ 当日の稼働が中心。効果が残りにくい</span></li>
+    <li><strong>演習型</strong><span>模擬面接と相互の評価で、面接官同士の評価のずれを体験させる ／ 演習に使う職種と人物像の情報 ／ 演習の素材づくりに時間がかかる</span></li>
+    <li><strong>ものさしづくりと読み合わせ型</strong><span>評価の項目と段階の言葉を会社と一緒に整え、面接官と読み合わせる ／ ものさしの最終の決定 ／ 事前の打ち合わせが多い。現場の責任者の時間が要る</span></li>
+    <li><strong>同席と振り返り型</strong><span>実際の面接に同席し、記録をもとに面接官と振り返る ／ 合否の判断 ／ 面接の日程に合わせる。候補者の情報に触れる</span></li>
+  </ul>
+</figure>
+
 ## 求められる経験を棚卸しする
 
 依頼側が見ているのは、「面接を何回したか」より、「面接官をそろえたことがあるか」です。社内での経験を四つに分けて書き出します。

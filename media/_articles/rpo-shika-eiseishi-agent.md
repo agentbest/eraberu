@@ -23,6 +23,15 @@ serviceProfile: "team"
 
 この三つは、医院の側の伝え方と返し方で改善できます。紹介会社の仕組みの違いは[人材紹介と採用代行の違い](/media/rpo-agent-tono-chigai/)でも整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>歯科医院が紹介会社と組むときに起きやすい行き違い</strong><span>歯科医院と紹介会社の間では、次のような行き違いが起きやすくなります。</span></li>
+    <li><strong>紹介会社に渡す「医院の説明書」をつくる</strong><span>求人票は、候補者に見せる前提で書かれているため、医院の事情を詳しく書けないことがあります。</span></li>
+    <li><strong>院長の考えを、紹介会社の担当者に直接話す</strong><span>説明書を渡すだけでなく、紹介会社の担当者と院長が直接話す機会を一度つくると、推薦の質が上がりやすくなります。</span></li>
+  </ul>
+</figure>
+
 ## 紹介会社に渡す「医院の説明書」をつくる
 
 求人票は、候補者に見せる前提で書かれているため、医院の事情を詳しく書けないことがあります。そこで、紹介会社の担当者向けに、医院の説明書を別につくります。説明書には、担当者が候補者に医院を勧めるときに使える材料をまとめます。

@@ -30,6 +30,16 @@ serviceProfile: "process"
 | 試験に受かるか | 二次面接から最終面接 | 研修の流れ、試験の勉強の支え方、つまずいたときの対応 |
 | 周りにどう思われるか | 最終面接から内定の前後 | 家族に説明するための資料、似た経歴で入った人と話す場 |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜内定を受けた候補者が、自分に投げかける四つの問い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客を見つけられるか</strong><span>一次面接 ／ 顧客の見つけ方、知り合いへの提案を前提にするか</span></li>
+    <li><strong>収入はどうなるか</strong><span>二次面接 ／ 固定給と歩合の組み合わせ、研修の期間と成果が出るまでの見込みの考え方</span></li>
+    <li><strong>試験に受かるか</strong><span>二次面接から最終面接 ／ 研修の流れ、試験の勉強の支え方、つまずいたときの対応</span></li>
+    <li><strong>周りにどう思われるか</strong><span>最終面接から内定の前後 ／ 家族に説明するための資料、似た経歴で入った人と話す場</span></li>
+  </ul>
+</figure>
+
 ## 顧客の見つけ方は、選考の早い段階で答える
 
 一つ目の問いは、選考の早い段階で答えます。顧客の見つけ方への不安は、保険営業を考える人のほとんどが持っているもので、これが解けないまま選考を進めると、どこかで辞退につながります。

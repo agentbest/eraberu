@@ -37,6 +37,16 @@ related: ["rpo-sekou-kanri-agent", "rpo-sekou-kanri-hiyou", "rpo-sekou-kanri-kyu
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に話す四つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工事の種類と規模</strong><span>最近担当している現場の例と、多い工事の種類</span></li>
+    <li><strong>現場の場所</strong><span>通勤の範囲の現場が中心か、遠方の現場や出張があるか</span></li>
+    <li><strong>休日と残業の実態</strong><span>現場の休みの決め方、繁忙の時期の扱い</span></li>
+    <li><strong>体制と道筋</strong><span>一つの現場の人数、所長になるまでの道筋</span></li>
+  </ul>
+</figure>
+
 ## 最初に話す四つのこと
 
 面談の前半では、会社の側から次の四つを話します。候補者が知りたいことを先に話すと、短い時間でも面談の意味を感じてもらえます。

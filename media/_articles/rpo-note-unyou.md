@@ -43,6 +43,15 @@ serviceConfirm_bsearch: "採用広報のみの依頼可否、対象の公開先�
 
 構造の大半は、「書く」ことを重くしていることです。軽くすれば、続きます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>続かない構造</strong><span>採用のnoteやブログが続かないのは、次の構造で起きます。</span></li>
+    <li><strong>続く記事の型</strong><span>「良い記事」ではなく、「型に埋める記事」にします。</span></li>
+    <li><strong>頻度と長さの決め方</strong><span>月に二本を三か月続けてから、増やすかを決めます。</span></li>
+  </ul>
+</figure>
+
 ## 続く記事の型
 
 「良い記事」ではなく、「型に埋める記事」にします。型があれば、構成を考えなくて済みます。

@@ -44,6 +44,16 @@ serviceProfile: "process"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社前にそろえておく資料</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資金繰りの資料</strong><span>資金繰りの表、入出金の見通し、口座の一覧 ／ 経理の担当者か経営者</span></li>
+    <li><strong>借入と調達の資料</strong><span>借入の一覧と条件、過去の調達の契約書、約束事項 ／ 経営者か管理部門の責任者</span></li>
+    <li><strong>予算の資料</strong><span>今期の予算、予算と実績の比較、事業計画 ／ 経営企画か経営者</span></li>
+    <li><strong>社外の相手の一覧</strong><span>金融機関や投資家、専門家の担当者と連絡先、関係の経緯 ／ 経営者</span></li>
+  </ul>
+</figure>
+
 ## 入社前にそろえておく資料
 
 内定から入社までの間に、資金に関わる資料を一か所に集めておきます。完璧に整理されている必要はなく、どこに何があるかが分かる状態であれば十分です。

@@ -43,6 +43,16 @@ related: ["rpo-soumu-agent", "rpo-soumu-casual", "rpo-soumu-hiyou", "rpo-soumu-k
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社前に整えておく準備</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務の一覧と手順書</strong><span>一覧を整え、手順書の無い業務に印をつける ／ 総務の責任者・前任者</span></li>
+    <li><strong>権限とアカウント</strong><span>社内システム、購買の申請、設備の管理画面などの権限 ／ 情報システムの担当</span></li>
+    <li><strong>紹介の予定</strong><span>最初の週に会う社内外の人と時間 ／ 総務の責任者</span></li>
+    <li><strong>判断の範囲</strong><span>本人の判断で進めてよい金額や業務の範囲 ／ 管理部門の責任者</span></li>
+  </ul>
+</figure>
+
 ## 入社前に整えておく準備
 
 内定の承諾を受けた後、入社日までに整えておく準備があります。次の表は、準備する内容と担当の一例です。

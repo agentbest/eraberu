@@ -72,6 +72,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 評価は社内で直す部分で、代行は記録の型を担えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜枠の課題：撮影と案件で面接が入らない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>候補者が出てからディレクターの空きを探す</strong><span>枠を週に一つ（撮影の無い日、朝一番、オンライン）先に預かり、即日で確定</span></li>
+    <li><strong>課題の講評と面接が別の日</strong><span>同じ日に組む</span></li>
+    <li><strong>部長とディレクターが全段に出る</strong><span>最終だけに絞り、一次はマネージャーが観点で見る</span></li>
+    <li><strong>辞退の理由を記録していない</strong><span>「他社」「遅い」「稼働」「条件」に分けて記録</span></li>
+  </ul>
+</figure>
+
 ## 枠の課題：撮影と案件で面接が入らない
 
 | 状態 | 直し方 |

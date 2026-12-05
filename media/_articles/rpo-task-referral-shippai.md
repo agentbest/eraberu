@@ -30,6 +30,15 @@ related: ["rpo-task-referral-daikou", "rpo-task-referral-hikitsugi", "rpo-task-r
 
 五つのうち、どれが自社で決まっていないかを確かめてください。決まっていない項目は、運用を始めた後に、最初の事例が起きたときに慌てて決めることになり、その事例の当事者に不満が残ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗の多くは設計の段階で決まっている</strong><span>リファラル採用の失敗は、運用の段階で目に見えるようになります。</span></li>
+    <li><strong>決め漏れ一：紹介の経路が重なったときの扱い</strong><span>一つ目の決め漏れは、同じ候補者が複数の経路から届いたときの扱いです。</span></li>
+    <li><strong>決め漏れ二：選考の基準</strong><span>二つ目の決め漏れは、紹介された人の選考の基準です。</span></li>
+  </ul>
+</figure>
+
 ## 決め漏れ一：紹介の経路が重なったときの扱い
 
 一つ目の決め漏れは、同じ候補者が複数の経路から届いたときの扱いです。社員が紹介した候補者が、すでに求人媒体から応募していた、人材紹介会社からも推薦されていた、ということは珍しくありません。どの経路を優先するかが決まっていないと、紹介した社員への報奨と、人材紹介会社への費用の扱いで、社内外ともにもめることがあります。

@@ -26,6 +26,16 @@ related: ["fukugyo-skill-gaikokujin", "fukugyo-skill-agent-brief", "fukugyo-skil
 
 数は、四つが回った結果として満たされます。数から始めると、採用と離職を繰り返します。法令上の義務（雇用率など）の内容と適用は、依頼側と専門家で確認し、担当者が断定しません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜回す四つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役割を作る</strong><span>部署の仕事を聞き取り、担ってもらう仕事を決める。「切り出し」ではなく「役割」として ／ 担当者が聞き取りと一覧、依頼側が決定</span></li>
+    <li><strong>受け入れを整える</strong><span>受け入れの担当（毎日短く話す人）、環境、一緒に働く人への共有（本人の同意の範囲で） ／ 依頼側の現場と人事。担当者は設計</span></li>
+    <li><strong>配慮の窓口を決める</strong><span>配慮に関する相談と情報を扱う人を、会社の中で一人に決める ／ 依頼側の人事。担当者は扱わない</span></li>
+    <li><strong>続ける仕組みを置く</strong><span>定着の面談の型、支援機関との連携の型、見直しの周期 ／ 担当者が型、会社の人が実施</span></li>
+  </ul>
+</figure>
+
 ## 回す四つ
 
 | 回すこと | 中身 | 担当 |

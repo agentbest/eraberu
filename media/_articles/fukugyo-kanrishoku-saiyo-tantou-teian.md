@@ -22,6 +22,15 @@ related: ["fukugyo-kanrishoku-saiyo-tantou-fukugyo", "fukugyo-kanrishoku-saiyo-t
 
 提案では、この状態を経営者の言葉で示します。「候補者に会う前に、入社後の最初の一年で任せたい成果と権限を一枚にすると、面接での判断がぶれにくくなります」のような見立てです。最初の打ち合わせでは、経営者に直接話を聞けるかを確かめます。打ち合わせの進め方は[初回打ち合わせの進め方](/media/fukugyo-shodan/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼主の困りごとは「決めきれない」ことにある</strong><span>管理職の採用で外部の人を探す依頼主は、多くの場合、経営者自身です。</span></li>
+    <li><strong>採用の言葉を、経営者の判断の言葉に書き換える</strong><span>管理職採用の担当の経験を、依頼主に伝わる言葉に書き換える例を並べます。</span></li>
+    <li><strong>提案書の組み立て方：経営者が数分で読める形にする</strong><span>管理職採用の副業の提案書は、経営者が数分で読んで判断できる形にします。</span></li>
+  </ul>
+</figure>
+
 ## 採用の言葉を、経営者の判断の言葉に書き換える
 
 管理職採用の担当の経験を、依頼主に伝わる言葉に書き換える例を並べます。左が採用の担当者がよく使う書き方、右が経営者に伝わる書き方です。右の列は、経営者の判断の困りごとから書き始め、整えるものと変わる状態を続けています。

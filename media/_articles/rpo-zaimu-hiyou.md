@@ -49,6 +49,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経理との違いと、財務の役割の幅</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資金調達</strong><span>金融機関との交渉、出資の受け入れ、資金繰りの計画 ／ 調達の規模と手段、交渉の相手</span></li>
+    <li><strong>予算・管理会計</strong><span>予算の策定と実績の管理、事業ごとの採算の分析 ／ 経営への報告の仕方と、意思決定への関わり方</span></li>
+    <li><strong>上場準備</strong><span>内部統制の整備、開示の体制づくり、監査法人との調整 ／ 上場準備の段階と、担った範囲</span></li>
+  </ul>
+</figure>
+
 ## 外部の支援と、判断の遅れから逆算する
 
 財務の担当者がいない会社では、多くの場合、次のような方法で仕事をまかなっています。払える額の手がかりは、そこにかかっている費用です。

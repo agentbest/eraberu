@@ -26,6 +26,15 @@ related: ["fukugyo-fukugyo-kinshi", "fukugyo-fukusuu-anken", "fukugyo-ikkyuu", "
 
 退職後の期間は、時間があるからこそ、位置づけを決めてから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>退職後の副業の位置づけ</strong><span>退職後に副業を始めるとき、位置づけで、その後が変わります。</span></li>
+    <li><strong>時間があるからこそ起きる失敗</strong><span>本業がある人の副業と違い、退職後は時間があります。</span></li>
+    <li><strong>最初の案件の選び方</strong><span>退職後の最初の案件は、「実績を作る」基準で選びます。</span></li>
+  </ul>
+</figure>
+
 ## 時間があるからこそ起きる失敗
 
 本業がある人の副業と違い、退職後は時間があります。時間があるからこそ、起きる失敗があります。

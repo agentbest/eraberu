@@ -22,6 +22,16 @@ related: ["rpo-renraku-todae", "rpo-gyaku-mensetsu", "rpo-mensetsukan-taido", "r
 
 あわせて、実際に送っている案内メールを読み返します。採用担当が書いたものを、候補者になったつもりで読んでみると、分かりにくさに気づくことがあります。社内の別の人に読んでもらい、「当日どう動けばよいか」を答えてもらうのも、確かめ方の一つです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：分かりにくくなる理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>大事な情報が文章に埋もれている</strong><span>挨拶や会社の説明の中に、日時や場所が散らばっている ／ 冒頭に必要な情報を箇条で置く</span></li>
+    <li><strong>書き手しか知らない前提がある</strong><span>社内の呼び方や、行ったことのある人しか分からない道順で書いている ／ 初めての人が読む前提で書き直す</span></li>
+    <li><strong>毎回違う形で書いている</strong><span>担当者や回によって、情報の順番や書き方が違う ／ 段階ごとに案内の型を作る</span></li>
+    <li><strong>一度に情報を詰め込みすぎている</strong><span>選考全体の説明と当日の案内が混ざっている ／ 当日の案内と、それ以外の説明を分ける</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：分かりにくくなる理由
 
 案内メールが分かりにくくなる理由は、次のようなものが多くあります。

@@ -27,6 +27,16 @@ related: ["rpo-task-online-mensetsu-daikou", "rpo-task-online-mensetsu-hikitsugi
 
 表の四つの時間のうち、運営の担当が手順として決められるのは、前日まで、開始の直前、終了の後の三つです。面接中の途切れも、代わりの手段を事前に決めておけば、影響を小さくできます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜失敗は面接の前後に集まる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>前日まで</strong><span>接続の方法、使うツール、当日の連絡先が案内されていない ／ 準備ができず、当日に不安を抱えたまま臨む</span></li>
+    <li><strong>開始の直前</strong><span>面接官が入室しない、招待のリンクが違う ／ 待たされ、会社への印象が下がる</span></li>
+    <li><strong>面接中</strong><span>音声や映像が途切れたときの代わりの手段がない ／ 話が途中で終わり、評価も不十分になる</span></li>
+    <li><strong>終了の後</strong><span>評価の記録が遅れる、次の連絡が来ない ／ 結果を待つ間に他社の選考が進む</span></li>
+  </ul>
+</figure>
+
 ## 前日までの案内が足りない失敗
 
 最も多いのは、案内の不足です。招待のリンクだけが送られ、使うツール、事前に必要な準備、当日つながらないときの連絡先が書かれていない、という案内です。候補者は、当日になってツールの導入に戸惑ったり、つながらないときに誰に連絡すればよいか分からなかったりします。

@@ -54,6 +54,15 @@ serviceConfirm_agentbest: "対象プランと送信条件、機能別の範囲�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ビズリーチの運用を支える三つの手段</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体の専任担当者</strong><span>東京・静岡・名古屋・大阪・福岡・広島の6拠点の専任担当者が、要件定義、スカウト文面作成、面接ノウハウなどを支援する ／ 利用の中で受けられる支援として案内されている</span></li>
+    <li><strong>媒体のRPO</strong><span>ビズリーチを利用中の企業向けに、プロのリクルーターが要件定義・スカウト送信・面談対応をニーズに合わせて行う ／ 詳細は問い合わせ</span></li>
+    <li><strong>外部の代行会社</strong><span>媒体側の情報ではない ／ 会社ごとに異なる</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、任せられる手段と社内に残す判断を分ける
 
 ビズリーチの運用は、おおむね次の七つの工程に分かれます。工程ごとに、任せられる手段と、それでも社内に残る判断を並べます。

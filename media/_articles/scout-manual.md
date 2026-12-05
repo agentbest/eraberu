@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「一つの文書に全部を入れようとする」ことです。五つの部品に分け、それぞれを一枚から始めれば、書けて、読まれて、更新されます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>マニュアルが機能しない構造</strong><span>作ったマニュアルが使われない、または作れないのは、次の構造で起きます。</span></li>
+    <li><strong>五つの部品</strong><span>スカウト運用のマニュアルを、五つの部品に分けます。</span></li>
+    <li><strong>部品ごとの中身</strong><span>五つの部品それぞれに、最低限入れる中身です。</span></li>
+  </ul>
+</figure>
+
 ## 五つの部品
 
 スカウト運用のマニュアルを、五つの部品に分けます。それぞれ、役割と形が違います。

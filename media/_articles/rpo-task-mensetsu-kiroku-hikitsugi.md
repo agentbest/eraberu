@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 三つは急ぎの度合いが違います。進行中の選考の記録は、引き継ぎの間も選考が止まらないよう、最初に移します。決まりごとは、次の担当が記録を扱う前に読み合わせます。過去の記録は、移す範囲と時期を決めてから、落ち着いて移します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜引き継ぎ資料に書く項目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決まりごと</strong><span>評価の項目と書き方の例、提出の期限、置き場所、見られる人、保管の期間 ／ 見られる人の範囲が、いまの体制に合っているか</span></li>
+    <li><strong>進行中の選考</strong><span>候補者ごとの記録、未提出の記録、合否の判断待ちの一覧 ／ 未提出の記録と、その面接官</span></li>
+    <li><strong>過去の記録</strong><span>保管している記録の件数と期間、保管の期間を過ぎた記録の扱い ／ 移す範囲と、移さない記録の扱い</span></li>
+    <li><strong>運用の記録</strong><span>督促の履歴、中身の薄い記録への働きかけの記録 ／ 面接官ごとの提出の傾向</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぎ資料に書く項目
 
 引き継ぎ資料に入れる項目を、三つの区分ごとに並べます。表の右の列は、受け取った側が最初に確かめるべき点です。

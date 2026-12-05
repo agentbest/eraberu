@@ -41,6 +41,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜大手の経験が値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>選考の段階・基準・記録が整った仕組み</strong><span>小さい会社向けの選考の流れと評価の基準を軽くしてつくる ／ 職種が多い、関わる面接官が多い</span></li>
+    <li><strong>大量の応募を漏れなく回す運用</strong><span>応募の管理と連絡の手順、記録の型をつくる ／ 応募の経路が多い、使っている道具がない</span></li>
+    <li><strong>多くの関係者との調整と合意</strong><span>経営者・現場・人事の意見が割れる採用で、誰が何を決めるかを整理する ／ 関係者が多い、方針が定まっていない</span></li>
+    <li><strong>手順と記録で品質を保つ運用</strong><span>面接の記録と決めた理由を残す型をつくる ／ 過去の記録がばらばら</span></li>
+  </ul>
+</figure>
+
 ## 時間から単価を組み立てる
 
 単価は、次の手順で組み立てます。

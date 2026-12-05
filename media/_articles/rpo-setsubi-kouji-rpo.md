@@ -30,6 +30,15 @@ related: ["rpo-setsubi-kouji-boshuudan", "rpo-setsubi-kouji-kyujin", "rpo-setsub
 
 表のとおり、区分によって候補者が見ている点が違います。採用代行に依頼する前に、どの区分を何人、いつまでに採りたいのかを社内で決めておくと、依頼内容がぶれにくくなります。施工管理の採用代行については[施工管理の採用代行](/media/rpo-sekou-kanri-rpo/)、電気工事士については[電気工事士の採用代行](/media/rpo-denki-koujishi-rpo/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜設備工事業界の採用構造を整理する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>施工管理</strong><span>同業の施工管理経験者、ゼネコン・サブコン出身者 ／ 担当する現場の規模と数、残業と休日、資格手当 ／ 担当現場の範囲、資格の要否、評価の基準</span></li>
+    <li><strong>技能職</strong><span>同業の職人、近い業種の作業員、未経験の若手 ／ 日給か月給か、現場への移動、道具・車両の扱い ／ 経験年数の目安、教育の担当者、独り立ちまでの流れ</span></li>
+    <li><strong>未経験の若手</strong><span>他業種からの転職者、高卒・専門卒 ／ 教わる環境、資格取得の支援、将来の見通し ／ 最初の配属先、教える人、資格取得の支援内容</span></li>
+  </ul>
+</figure>
+
 ## 設備工事の採用でよくある詰まり方
 
 設備工事会社の採用でよく見られる詰まり方は、応募が少ないことよりも、応募があっても選考が進まないことです。応募者への最初の連絡が遅れる、面接の日程が現場の予定で何度も動く、合否の連絡が数日空く、といった遅れが重なると、候補者は待っている間に他社の選考を進めます。

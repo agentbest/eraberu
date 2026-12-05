@@ -52,6 +52,16 @@ related: ["rpo-apparel-kadai", "rpo-apparel-rpo", "rpo-apparel-boshuudan", "rpo-
 
 機能する会社は、ブランドの言葉を残しつつ、仕事の中身を具体的な言葉に置き換えたものを代行に渡しています。たとえば、接客と品出しと在庫の作業の割合、個人の目標があるか店全体の目標か、社販や着用の決まりがあるか、といった点です。置き換えを代行に任せると、ブランドの意図とずれる表現が出やすいため、元になる言葉は社内で作るのが安全です。求人票の見直しは[求人原稿が古いまま使われている](/media/rpo-kyujin-genkou-furui/)も参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜条件三：本部の専門職は、評価を社内に残して作品と日程を外に出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>要件の決定</strong><span>担う範囲と必要な経験の定義 ／ 決まった要件の求人文面への反映</span></li>
+    <li><strong>書類と作品</strong><span>作品・経歴の評価 ／ 回収、形式の確認、観点に沿った整理</span></li>
+    <li><strong>面接</strong><span>合否の判断、条件の決定 ／ 日程の調整、事前の案内、面接後の連絡</span></li>
+    <li><strong>内定後</strong><span>条件の提示と最終の意思確認 ／ 入社までの連絡の管理</span></li>
+  </ul>
+</figure>
+
 ## 条件三：本部の専門職は、評価を社内に残して作品と日程を外に出す
 
 MD、デザイナー、パタンナー、EC運営などの本部の専門職では、職種名が同じでも中身が会社ごとに違います。MDが数量の計画まで担うのか、企画の一部だけなのか。デザイナーがどの価格帯、どの品目を手がけてきたのか。この見極めは、ブランドと商品を知る社内の人でなければできません。

@@ -22,6 +22,15 @@ related: ["rpo-shakai-fukushi-scout", "rpo-shakai-fukushi-uchisei", "rpo-shakai-
 
 配置の基準は、事業の種類や、施設のある自治体によって異なることがあり、制度の改正で変わることもあります。基準の読み方に迷う場合は、所管の行政の窓口に確かめ、個別の判断は社会保険労務士などの専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜施設と職種ごとに、欠員の見込みを数える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格が必要な職種</strong><span>配置の基準に直結し、欠員の影響が大きい ／ 新卒と経験者の両方で探す。採るまでに時間がかかりやすい</span></li>
+    <li><strong>資格が無くても始められる職種</strong><span>人数が多く、欠員も出やすい ／ 未経験者を採り、法人の中で育てる</span></li>
+    <li><strong>管理や事務の職種</strong><span>人数は少ないが、法人全体を支える ／ 欠員が出たときに探す。法人内の異動も検討する</span></li>
+  </ul>
+</figure>
+
 ## 施設と職種ごとに、欠員の見込みを数える
 
 次に、施設と職種ごとに、この一年で出そうな欠員を見積もります。過去の退職の傾向を、施設・職種・時期ごとに並べると、どの施設のどの職種で、どの時期に辞める人が出やすいかが見えてきます。

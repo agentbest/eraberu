@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「月収〇〇万可能」「ドライバー業務全般」と書くときです。ドライバーは「長時間の拘束と歩合を隠している」「何の車に乗るか分からない」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「車両と免許の区分」「運行の形と手積み」「拘束と休みと内訳」「事故の扱い」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>車両と免許と営業所</strong><span>「〇トン車。〇〇免許で運転できる。営業所は〇〇」</span></li>
+    <li><strong>運行と荷物と手積み</strong><span>「地場の固定ルート。荷物は〇〇で、手積みは〇割程度。フォークリフトあり」</span></li>
+    <li><strong>拘束と休みと内訳</strong><span>「拘束は一日〇〇時間程度の幅。週休〇日で希望休あり。給与は基本給〇〇と手当〇〇の内訳で、歩合は無し」</span></li>
+    <li><strong>事故と車両</strong><span>「事故の自己負担は無し。車両は〇年式が中心で、整備は〇〇。配車は運行管理者が拘束を見て組む」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 ドライバーが件名で見るのは、「自分の免許で運転できる車両か」「運行の形と営業所の場所」の二つです。

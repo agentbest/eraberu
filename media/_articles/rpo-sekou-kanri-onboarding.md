@@ -41,6 +41,16 @@ related: ["rpo-sekou-kanri-agent", "rpo-sekou-kanri-casual", "rpo-sekou-kanri-hi
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社前に整えておく準備</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場の資料</strong><span>配属する現場の図面、工程表、これまでの打ち合わせの記録 ／ 所長</span></li>
+    <li><strong>書類の見本</strong><span>自社の書式で書かれた施工計画書、日報、検査の記録の見本 ／ 工事部の担当者</span></li>
+    <li><strong>関係者の一覧</strong><span>協力会社の職長、施主や設計の担当者、社内の承認者 ／ 所長</span></li>
+    <li><strong>道具と権限</strong><span>現場で使う機器、社内システムや写真管理の権限 ／ 工事部・情報システムの担当</span></li>
+  </ul>
+</figure>
+
 ## 入社前に整えておく準備
 
 内定の承諾を受けた後、入社日までに整えておく準備を表にまとめます。

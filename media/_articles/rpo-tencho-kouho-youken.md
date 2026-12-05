@@ -37,6 +37,15 @@ related: ["rpo-tencho-kouho-scout", "rpo-tencho-kouho-agent", "rpo-tencho-kouho-
 
 書き出した業務ごとに、「入社後の研修や現場で教えられるか」「教えるのに時間がかかるか」「教えるのが難しいか」を、人事と店舗運営の責任者で話し合います。発注の手順やシステムの操作は教えられることが多く、スタッフとの関わり方や、忙しい場面での判断の仕方は、教えるのに時間がかかったり、本人の向き不向きが出やすかったりします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜必須と歓迎を分ける基準</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>必須</strong><span>入社後に教えるのが難しく、店長の役割に欠かせない ／ 人と関わる仕事への前向きさ、決めたことを続ける力、勤務条件への同意</span></li>
+    <li><strong>歓迎</strong><span>教えられるが、経験があると早く立ち上がる ／ 店舗での勤務経験、シフト作成や新人教育の経験、数字を見て動いた経験</span></li>
+    <li><strong>不要</strong><span>自社の研修で身につけられ、選考で見る必要がない ／ 自社のシステム操作、自社商品の知識、社内の報告の書式</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 業務ごとの話し合いを終えたら、必須と歓迎を分けます。下の表は、分けるときの基準を三段階で示したものです。

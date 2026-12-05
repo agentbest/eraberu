@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 問題なく進む例、情報が欠けた例、直前に変更が入った例を一件ずつ用意します。「未確認の評価項目と判断担当者」はテスト用に作り、実在の候補者や依頼先に通知が飛ばない経路で試します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜試行から本番までの流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>テスト用に用意</strong><span>未確認の評価項目と判断担当者</span></li>
+    <li><strong>試行で実施</strong><span>追加確認の期限と次に判断する人を記録する</span></li>
+    <li><strong>本番前の確認</strong><span>期限で未決案件を抽出できる</span></li>
+  </ol>
+</figure>
+
 ## 試行の記録を残す
 
 各ケースで「追加確認の期限と次に判断する人を記録する」を実施し、期待した結果と実際の結果を並べます。手順を聞かなければ進めなかった箇所も未合格とし、記録した担当者以外にもう一度試してもらいます。

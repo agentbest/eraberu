@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 年末年始の運用は、候補者の動きと社内の動きの両方を考えて設計します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年末年始に起きること</strong><span>年末年始の前後で、候補者と社内の動きは、次のように変わります。</span></li>
+    <li><strong>年内：関係づくりの時期</strong><span>年末の数週間は、返信率が下がることがあります。</span></li>
+    <li><strong>休暇中：送信を絞り、返信対応を保つ</strong><span>休暇明けに他社の文面と一緒に読まれるより、休暇明けに送ったほうが目に留まります。</span></li>
+  </ul>
+</figure>
+
 ## 年内：関係づくりの時期
 
 年末の数週間は、返信率が下がることがあります。この時期に合う動きは、年明けに向けた関係づくりです。

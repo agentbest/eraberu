@@ -21,6 +21,15 @@ serviceProfile: "scout"
 
 これらを件名と本文に振り分けると、会社名が無くても、受け取った人は自分に合う仕事かを判断できます。反対に、伏せる情報が多いからといって中身まで抽象的にすると、ほかのスカウトとの違いが無くなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>秘書のスカウトは「伏せる」ことを前提に組む</strong><span>秘書のスカウトでは、誰の秘書かを伏せることが前提になることが多いため、伏せたままで何を伝えるかを先に決めておきます。</span></li>
+    <li><strong>件名に入れる言葉と入れない言葉</strong><span>件名は、受け取った人が開くかどうかを決める場所です。</span></li>
+    <li><strong>本文は四つの段落で組む</strong><span>秘書のスカウトでは、役員との働き方を伝える段落が最も重要になります。</span></li>
+  </ul>
+</figure>
+
 ## 件名に入れる言葉と入れない言葉
 
 件名は、受け取った人が開くかどうかを決める場所です。秘書のスカウトでは、件名に入れる言葉と入れない言葉を分けておきます。

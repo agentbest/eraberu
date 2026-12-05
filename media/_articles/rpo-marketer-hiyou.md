@@ -50,6 +50,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜領域を絞らないと、探す人が定まらない</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>広告運用</strong><span>検索広告やSNS広告などの設計と運用、効果の改善 ／ 扱ってきた予算の規模と、改善の打ち手</span></li>
+    <li><strong>コンテンツ・集客</strong><span>記事や動画、SEO、SNSでの集客 ／ 継続して成果を出した企画と、その数字の追い方</span></li>
+    <li><strong>CRM・顧客育成</strong><span>メールやアプリでの顧客との接点づくり、継続の促進 ／ 顧客の分け方と、施策ごとの効果の見方</span></li>
+    <li><strong>ブランド・戦略</strong><span>市場や顧客の調査、ポジショニング、全体の計画 ／ 調査から計画、実行までの筋道</span></li>
+  </ul>
+</figure>
+
 ## 外部に払っている費用から逆算する
 
 払える額の手がかりは、今マーケティングにかかっている外部の費用と、社内の時間です。

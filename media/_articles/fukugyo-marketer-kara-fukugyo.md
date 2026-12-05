@@ -31,6 +31,15 @@ related: ["fukugyo-marketer-kara-tanka", "fukugyo-chuushoukigyou-shindanshi-fuku
 
 売れるものの要点は、「候補者を顧客として見る」という一つの視点で、マーケの技能がほぼ全部、採用の工程に置き換わることです。求人票は商品の説明、スカウト文面は初回の接触、採用の漏斗は顧客の獲得の漏斗、辞退の理由は顧客の離脱の理由。この置き換えができれば、人事の肩書きが無くても、依頼側にとっての価値は明確です。文章の技能は[文章力をどう磨くか](/media/fukugyo-writing/)に、数字の設計は[KPIを設計する](/media/fukugyo-kpi-sekkei-skill/)に、データの扱いは[データを扱うスキル](/media/fukugyo-data-skill/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜売りにくい点とその扱い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の判断の経験が無い</strong><span>「候補者の良し悪しを判断できるのか」 ／ 判断を売らない。文面、数字、経路の工程を売り、候補者の判断は依頼側が持つと線を引く</span></li>
+    <li><strong>候補者を「顧客」と同じに扱う線</strong><span>「候補者を数字だけで見て、一人の人として扱わないのでは」「個人情報を広告のデータのように扱うのでは」 ／ 候補者は顧客とは違う点を、最初に示す。個人情報の扱いの線を守る。数字は段階の数で見て、個人を数字で扱わない</span></li>
+    <li><strong>人事の仕組みと言葉を知らない</strong><span>「採用管理の仕組み、面接の進め方、内定の出し方が分からないのでは」 ／ 主要な工程と言葉を一通り学ぶ。分からないことは聞く。自分の範囲を文面と数字と経路に絞り、仕組みの運用は依頼側に置く</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点とその扱い
 
 マーケターの転身で売りにくい点は三つあり、扱い方があります。

@@ -27,6 +27,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 四つのうち、最初に決めるのは不採用のときの扱いです。社員が紹介をためらう一番の理由は、知人が落ちたときに気まずくなることで、ここが決まっていないと、頼み方をいくら工夫しても紹介は出ません。以下、場面ごとに直す前と直した後を具体的に見ていきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜直す前と直した後を、四つの場面で見比べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>頼み方</strong><span>全社メールで「知り合いを紹介してください」 ／ 役割に近い、いまうまくやっている三人に、要件の必須の言葉で個別に</span></li>
+    <li><strong>紹介された人の選考</strong><span>「紹介だから」と段を飛ばす、または通常と同じ速さで放置 ／ 基準は通常と同じ。日程と返事だけ通常より速く</span></li>
+    <li><strong>不採用のとき</strong><span>本人にだけ通常の不採用連絡。紹介した社員には伝わらない ／ 紹介した社員に先に、要件との照合の結果を一行。感謝を明示</span></li>
+    <li><strong>紹介する側の手間</strong><span>長い申請書式。知人にいきなり応募を勧める ／ 申請は名前と連絡先と一言。「まず話を聞くだけ」の入口を用意</span></li>
+  </ul>
+</figure>
+
 ## 頼み方：全社への告知を、三人への個別の依頼に直す
 
 直す前の頼み方は、たとえば次のような全社メールです。

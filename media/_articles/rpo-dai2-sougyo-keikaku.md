@@ -28,6 +28,16 @@ related: ["rpo-dai2-sougyo-rpo", "rpo-dai2-sougyo-shippai", "rpo-dai2-sougyo-uch
 
 補充の時期は、辞める人が出やすい時期の少し前に募集を始めるように置きます。経験者を補充する場合は、募集から入社までに時間がかかるため、引き継ぎの期間も含めて逆算します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二本目：新しい事業の採用は節目から逆算する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人数の決め方</strong><span>過去の退職の傾向と、辞める可能性のある人から ／ 事業の節目までに欠かせない役割から</span></li>
+    <li><strong>時期の決め方</strong><span>辞める人が出やすい時期の少し前から ／ 節目から、募集と引き継ぎの期間を逆算</span></li>
+    <li><strong>要件を決める人</strong><span>現場の責任者 ／ 経営者と、最初に入る責任者</span></li>
+    <li><strong>遅れたときの影響</strong><span>既存の現場の負担が増える ／ 事業の立ち上げがずれる</span></li>
+  </ul>
+</figure>
+
 ## 二本目：新しい事業の採用は節目から逆算する
 
 新しい事業の採用は、事業計画の節目から逆算します。たとえば「この時期までに最初の顧客に提供を始める」「この時期までに拠点を開く」という節目があれば、その時点で誰がいないと節目に届かないかを考えます。

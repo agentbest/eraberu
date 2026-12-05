@@ -22,6 +22,15 @@ related: ["rpo-editor-writer-agent", "rpo-editor-writer-casual", "rpo-editor-wri
 
 三つ目は、取材先や社内の詳しい人とつながれない場面です。製品や業界のことを書くには、社内の詳しい人に話を聞く必要がありますが、誰に聞けばよいか分からず、聞いても時間を取ってもらえないと、記事の材料が集まりません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決めておく三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の記事</strong><span>媒体の責任者 ／ テーマ、読者、公開の目安の時期</span></li>
+    <li><strong>原稿を確かめる人と順番</strong><span>媒体の責任者と関係部署 ／ 誰が何を確かめ、最後に誰が決めるか</span></li>
+    <li><strong>取材先・社内の詳しい人との窓口</strong><span>媒体の責任者と各部署の責任者 ／ 話を聞く相手と、時間を取ってもらう頼み方</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 三つの場面は、入社してから整えようとすると時間がかかります。採用の段階で、遅くとも内定を出す前に、次の表の三つを決めておきます。

@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 問題なく進む例、情報が欠けた例、直前に変更が入った例を一件ずつ用意します。「評価項目ごとの根拠と未確認点」はテスト用に作り、実在の候補者や依頼先に通知が飛ばない経路で試します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜試行から本番までの流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>テスト用に用意</strong><span>評価項目ごとの根拠と未確認点</span></li>
+    <li><strong>試行で実施</strong><span>評価が割れた項目を面接記録から特定する</span></li>
+    <li><strong>本番前の確認</strong><span>追加確認の有無と担当が議事録に残る</span></li>
+  </ol>
+</figure>
+
 ## 試行の記録を残す
 
 各ケースで「評価が割れた項目を面接記録から特定する」を実施し、期待した結果と実際の結果を並べます。手順を聞かなければ進めなかった箇所も未合格とし、記録した担当者以外にもう一度試してもらいます。

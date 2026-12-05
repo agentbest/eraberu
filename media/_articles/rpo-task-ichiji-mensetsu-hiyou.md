@@ -50,6 +50,16 @@ serviceConfirm_leggenda: "一次面接だけの依頼可否、基準共有と記
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一次面接を工程に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>準備</strong><span>候補者の書類を読み、面接で確かめることを決める ／ 外部が担える</span></li>
+    <li><strong>実施</strong><span>面接を行い、候補者の経験や考え方を聞く ／ 外部が担える</span></li>
+    <li><strong>評価の記録</strong><span>評価の基準に沿って、候補者の評価と理由を記録する ／ 外部が担える</span></li>
+    <li><strong>合否の判断</strong><span>評価の記録を見て、次の選考に進めるかを決める ／ 社内が担う</span></li>
+  </ul>
+</figure>
+
 ## 評価の基準を共有する手間
 
 一次面接の外注で、最初に工数がかかるのが、**評価の基準の共有**です。外部の面接官が自社の基準で候補者を評価できるようにするには、次のものを用意する必要があります。

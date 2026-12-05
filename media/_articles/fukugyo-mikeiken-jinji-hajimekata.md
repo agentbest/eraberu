@@ -28,6 +28,16 @@ related: ["fukugyo-mikeiken-jinji-teian", "fukugyo-mikeiken-jinji-fukugyo", "fuk
 
 もう一つ確かめたいのが時間です。採用の補助の作業は、候補者や依頼側とのやり取りが平日の日中に発生することもあります。本業の勤務時間と重ならずに対応できる範囲を先に決めておくと、引き受けられる仕事が見えてきます。時間の作り方は[副業の時間の確保](/media/fukugyo-jikan-kakuho/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜人事の肩書きがなくても見せられる経歴</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社外の人との日程を調整してきた</strong><span>候補者と面接官の日程の調整 ／ 面接の日程の調整と連絡</span></li>
+    <li><strong>会議の記録や資料をまとめてきた</strong><span>面接の記録や選考の進み具合の整理 ／ 選考の記録表の更新と整理</span></li>
+    <li><strong>社内外向けの文章を書いてきた</strong><span>求人原稿や候補者への連絡文の作成 ／ 求人原稿や連絡文の下書き</span></li>
+    <li><strong>新しく来た人に仕事を教えてきた</strong><span>入社した人の受け入れの段取り ／ 受け入れの手順の書き起こし</span></li>
+  </ul>
+</figure>
+
 ## 人事の肩書きがなくても見せられる経歴
 
 人事の経験がなくても、採用の工程と接点のある経験を持っている人は多くいます。大切なのは、その経験を「人事の仕事をしていた」と言い換えるのではなく、「採用を支える作業のどこで役に立つか」を正直に示すことです。

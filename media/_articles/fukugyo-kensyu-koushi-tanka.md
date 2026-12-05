@@ -37,6 +37,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜作業の時間から1回の単価を組み立てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事前の打ち合わせ</strong><span>研修の目的、受講する人、依頼先の課題を聞く ／ 依頼先の課題の複雑さで変わる</span></li>
+    <li><strong>内容と資料の作成</strong><span>研修の進め方、資料、演習の題材をつくる ／ 新しくつくるか、既存の資料を直すかで大きく変わる</span></li>
+    <li><strong>登壇</strong><span>研修を行う。会場への移動を含む場合もある ／ 研修の長さと、会場かオンラインかで変わる</span></li>
+    <li><strong>事後の対応</strong><span>アンケートのまとめ、依頼先への報告、受講した人からの質問への回答 ／ 含める範囲で変わる</span></li>
+  </ul>
+</figure>
+
 ## 資料の使い回しと権利の扱い
 
 研修講師の単価を決めるときに、最初に確かめておきたいのが、研修の資料の扱いです。

@@ -47,6 +47,15 @@ serviceConfirm_leggenda: "初期データの整備、スケジュールと工程
 
 止まりやすいのは、来期の事業計画が無いときです。この場合は、「来期に変わることは何か」を経営者に一つだけ聞きます。「拠点を出す」「新しいサービスを始める」「大きな顧客が増える」。一つあれば、そこから要員が出ます。何も変わらないなら、要員は「退職の補充」だけです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順二：退職と異動を引いて、採用で埋める数と時期を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>営業</strong><span>七名 ／ 四名 ／ 一名 ／ 〇 ／ 四名 ／ 拠点の開設に合わせて上期に二名、下期に二名</span></li>
+    <li><strong>エンジニア</strong><span>五名 ／ 三名 ／ 〇 ／ 〇 ／ 二名 ／ 新サービスの開発に合わせて上期</span></li>
+    <li><strong>事務</strong><span>二名 ／ 二名 ／ 一名 ／ 〇 ／ 一名 ／ 退職の時期に合わせて</span></li>
+  </ul>
+</figure>
+
 ## 手順二：退職と異動を引いて、採用で埋める数と時期を決める
 
 要員から、退職の見込みと社内の異動を引きます。

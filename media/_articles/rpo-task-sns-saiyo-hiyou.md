@@ -51,6 +51,15 @@ SNS採用の運用は、次の工程に分けられます。
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程に分ける</strong><span>SNS採用の運用は、次の工程に分けられます。</span></li>
+    <li><strong>続けることに工数がかかる</strong><span>SNS採用の工数で大きいのは、続けることです。</span></li>
+    <li><strong>投稿の内容で気をつけること</strong><span>SNSで仕事の内容や働き方、募集の情報に触れる場合は、内容の正確さに気をつけてください。</span></li>
+  </ul>
+</figure>
+
 ## 続けることに工数がかかる
 
 SNS採用の工数で大きいのは、**続けること**です。投稿の本数を多く約束する見積もりよりも、無理なく続けられる頻度で、社員の素材を集め続ける体制をつくるほうが、長い目で見て成果につながります。

@@ -31,6 +31,15 @@ related: ["fukugyo-gaikokujin-roumu-fukugyo", "fukugyo-gaikokujin-roumu-hajimeka
 
 止まりやすいのは、「来月入社する人がいるので、その手続きを」で始めるときです。手続きは受けられない範囲で、来月の入社は、一覧と受け入れの型を作る最初の一人にします。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、労務の線は[労務実務の副業案件](/media/fukugyo-roumu-jitsumu-fukugyo/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜第1週：いまの流れと詰まりの整理</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>落としかけた期日と詰まり（更新の時期の把握、届出、条件の伝達、生活の面）</strong><span>担当者と上司の記憶 ／ 詰まりを担当者の責任にする</span></li>
+    <li><strong>専門家との往復の実態（何を誰に聞いていて、何を聞いていないか）</strong><span>専門家とのやり取りの記録 ／ 専門家がいない</span></li>
+    <li><strong>個人情報の置き場（在留の情報がどこにあり、誰が見られるか）</strong><span>置き場の確認 ／ 自分が全部見られる権限をもらう</span></li>
+  </ul>
+</figure>
+
 ## 第1週：いまの流れと詰まりの整理
 
 第1週は、一覧を作らず、判断もしません。いまの流れと詰まりを整理します。

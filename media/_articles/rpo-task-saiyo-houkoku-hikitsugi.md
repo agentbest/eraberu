@@ -22,6 +22,15 @@ related: ["rpo-task-saiyo-houkoku-shippai", "rpo-task-saiyo-houkoku-daikou", "rp
 
 もう一つ失われやすいのは、報告先との関係の中で積み上がった約束です。この役員には先に口頭で伝えてから資料を送る、この部署には毎回この数字を添える、といった約束は、資料には残りません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報告の引き継ぎでずれが生まれる場所</strong><span>報告の担当が変わると、多くの場合、数字が少しずつずれます。</span></li>
+    <li><strong>代行へ渡すときに用意する資料</strong><span>社内から代行へ渡すときは、代行が社内と同じ数字を出し、同じ相手に同じ意図で伝えられる材料を揃えます。</span></li>
+    <li><strong>代行から戻すときに受け取る資料</strong><span>契約の終了や内製化で社内に戻すときは、代行が報告を作る中で使っていた道具と手順を受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 代行へ渡すときに用意する資料
 
 社内から代行へ渡すときは、代行が社内と同じ数字を出し、同じ相手に同じ意図で伝えられる材料を揃えます。次の表は、渡す資料と、渡さないと起きるずれを並べたものです。

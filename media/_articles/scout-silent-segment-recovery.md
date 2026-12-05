@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 まず「対象の問題と送信設定の問題を区別できない」状態がいつから起きたかを調べます。最終正常時点以降の記録を「送信成功・未達・観測期間内の返信件数」から取り出し、実行済み・未実行・結果不明に分けます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜対応漏れからの復旧</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>影響の兆候</strong><span>対象の問題と送信設定の問題を区別できない</span></li>
+    <li><strong>状況の照合</strong><span>送信成功・未達・観測期間内の返信件数</span></li>
+    <li><strong>復旧した状態</strong><span>返信をまだ待つ群と見直す群を判別できる</span></li>
+  </ol>
+</figure>
+
 ## 再実行の前に照合する
 
 結果不明のものは対象を確定するまで再実行を控えます。未実行のものは期限順に並べ、最も影響の大きい一件で「正常に届いた配信群を媒体内で分ける」を行い、処理結果を確認してから範囲を広げます。

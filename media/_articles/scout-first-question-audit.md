@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 月末直前に変更した件、担当交代を含む件、判断保留の期間が長かった件から確認します。「候補者の質問と承認済みの求人情報」を起点に、処理の前後でIDや担当がつながるかを見ます。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜月末点検の流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認する記録</strong><span>候補者の質問と承認済みの求人情報</span></li>
+    <li><strong>修正する作業</strong><span>暫定返信を用意して職務責任者に確認する</span></li>
+    <li><strong>点検完了の条件</strong><span>確定回答の根拠と送信者が記録される</span></li>
+  </ol>
+</figure>
+
 ## 点検結果を次の作業に結び付ける
 
 漏れを見つけたら当月中に修正する項目と翌月の手順変更に回す項目に分けます。「暫定返信を用意して職務責任者に確認する」が必要なら、対象・修正担当・確認担当・期限をそれぞれ別欄に記録します。

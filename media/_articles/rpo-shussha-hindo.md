@@ -22,6 +22,16 @@ related: ["rpo-annai-mail", "rpo-baitai-katayori", "rpo-blank-oubo", "rpo-busho-
 
 あわせて、社内の出社の実態を確かめます。会社の方針と、実際の部署ごとの出社の状況が違うこともあります。方針では週三日の出社でも、実際には部署によって週一日の部署も毎日の部署もある、という状態では、候補者に正確に伝えられません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：食い違う理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人の言葉に幅がある</strong><span>「リモート可」「出社とリモートの組み合わせ」が、候補者によって違う意味で受け取られる ／ 具体的な頻度で書く</span></li>
+    <li><strong>伝える時期が遅い</strong><span>選考の後半で初めて頻度を伝え、合わずに辞退される ／ 選考の早い段階で伝える</span></li>
+    <li><strong>方針と実態が違う</strong><span>会社の方針と部署の実態が違い、入社後に食い違う ／ ポジションごとの実態を整理する</span></li>
+    <li><strong>理由が伝わっていない</strong><span>出社を求める理由が分からず、候補者が納得できない ／ 出社を求める理由を伝える</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：食い違う理由
 
 出社の頻度で食い違う理由は、次のようなものが多くあります。

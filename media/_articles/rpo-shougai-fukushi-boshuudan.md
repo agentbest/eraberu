@@ -22,6 +22,15 @@ related: ["rpo-shougai-fukushi-kyujin", "rpo-shougai-fukushi-jirei", "rpo-shouga
 
 時期も確かめます。欠員が出てから外の人を探すと、未経験の人を育てる時間がありません。退職の予定や事業の拡大の見込みから、いつまでに何人を迎えたいかを逆算し、育てる期間を含めて募集を始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に、外から迎えられる職種と時期を確かめる</strong><span>業界の外から人を迎える前に、どの職種なら未経験の人を受け入れられるかを確かめます。</span></li>
+    <li><strong>業界の外にいる人を、種類ごとに分ける</strong><span>業界の外にいる人と言っても、前の経験によって、支援の仕事のどこにつながるかが違います。</span></li>
+    <li><strong>「福祉の仕事」という言葉の段差を下げる</strong><span>業界の外の人は、「福祉の仕事」という言葉から、身体の介助や重い責任を思い浮かべ、自分には難しいと感じることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 業界の外にいる人を、種類ごとに分ける
 
 業界の外にいる人と言っても、前の経験によって、支援の仕事のどこにつながるかが違います。種類ごとに分けて、それぞれに向けた伝え方を考えます。次の表は、よく見られる種類と、つながりやすい仕事の例です。

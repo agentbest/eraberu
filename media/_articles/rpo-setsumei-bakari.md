@@ -22,6 +22,16 @@ related: ["rpo-inshou-chigau", "rpo-gyaku-mensetsu", "rpo-hyouka-setsumei", "rpo
 
 あわせて、合否を決めるときに、判断の材料が足りなかった面接がどれくらいあるかを確かめます。説明が長い面接と、材料が足りない面接が重なっているなら、時間の配分を見直す必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：説明が長くなる理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>説明しないと伝わらないと思っている</strong><span>会社の情報が候補者に届いていないと感じ、面接で全部伝えようとする ／ 面接の前に情報を届ける</span></li>
+    <li><strong>確かめることが決まっていない</strong><span>何を聞けばよいかが決まっておらず、説明で時間を埋めている ／ 確かめる項目と質問を決める</span></li>
+    <li><strong>惹きつけと見極めを同じ場でやっている</strong><span>候補者の志望度を上げたい気持ちから、説明に力が入る ／ 惹きつけの場と見極めの場を分ける</span></li>
+    <li><strong>時間の配分が決まっていない</strong><span>面接の流れが面接官に任されている ／ 時間の配分を決めて共有する</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：説明が長くなる理由
 
 説明が長くなる理由は、次のようなものが多くあります。

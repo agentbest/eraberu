@@ -22,6 +22,15 @@ related: ["scout-backend-engineer-henshin-go", "scout-data-scientist-henshin-go"
 
 三つ目の理由は、面談の時間と場所です。日中の面談や、会社の会議室での面談を提案すると、現場を休まなければ来られないため、候補者はためらいます。現場を休んでまで行くほどの関心が、返信の段階ではまだ無いことが多いからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜連絡の手段を候補者に選んでもらう</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体のメッセージ</strong><span>候補者が休みの日にまとめて確かめる ／ 返事に時間がかかるため、候補日は先の日程も入れる</span></li>
+    <li><strong>電話</strong><span>候補者が夕方以降に話せる ／ 候補者が指定した時間帯にだけかける。留守電には用件を短く残す</span></li>
+    <li><strong>ショートメッセージ</strong><span>仕事の合間に短く返したい ／ 連絡先を使ってよいか候補者の了承を得てから使う</span></li>
+  </ul>
+</figure>
+
 ## 連絡の手段を候補者に選んでもらう
 
 返信が来たら、最初の返事の中で、この後の連絡の手段と時間帯を候補者に選んでもらいます。媒体のメッセージを続けるのか、電話がよいのか、ショートメッセージがよいのかは、候補者によって違います。会社の側で決めずに、候補者に聞くのがよいと考えます。

@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「一人ひとりを大切に」「アットホーム」と書いて、実態を書かないときです。保育士は「実態を隠している」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「園の種類と方針」「担任の形と持ち帰りと書類」「園長の言葉と離職」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>園の種類と方針</strong><span>「〇〇（種類）、〇〇名定員。園長は『〇〇』を大切にしていると話す」</span></li>
+    <li><strong>担任と持ち帰りと書類</strong><span>「〇歳児は複数担任。持ち帰りは原則無しで、書類は〇〇の仕組みで園内の時間に。行事は年〇回で、準備は〇〇の形」</span></li>
+    <li><strong>園長と離職</strong><span>「園長は〇〇の経験で、保育士の意見を聞いて決める人。昨年の離職は〇名で、〇〇の対策をした」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 保育士が件名で見るのは、「自分の園の経験を見ているか」「どんな園で、方針は何か」の二つです。

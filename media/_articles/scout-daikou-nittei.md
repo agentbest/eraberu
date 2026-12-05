@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この三つが決まっていないと、日程調整は任せられません**。**代行は面接官の予定を知る手段がないためです**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に決める三つ</strong><span>空いている時間を探す形か、あらかじめ枠を押さえる形か。</span></li>
+    <li><strong>面接官の枠の確保</strong><span>「この曜日のこの時間帯は面談用」と決めておく</span></li>
+    <li><strong>カレンダーの権限</strong><span>多くの場合は、後者のほうが運用は速くなります。</span></li>
+  </ul>
+</figure>
+
 ## 面接官の枠の確保
 
 **枠を先に押さえる形**

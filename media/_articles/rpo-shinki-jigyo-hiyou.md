@@ -49,6 +49,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内の異動・外部採用・業務委託を使い分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内の異動</strong><span>会社の事情や既存の顧客を知る人が要る役割 ／ 採用の費用はかからないが、元の部署に穴が空く</span></li>
+    <li><strong>外部からの採用</strong><span>社内にない経験が要る役割 ／ 採用の費用がかかる。見直しになったときの配置を考えておく必要がある</span></li>
+    <li><strong>業務委託</strong><span>検証の段階で一時的に要る専門の作業 ／ 必要な期間だけ頼める。条件を書面などで示す必要がある</span></li>
+  </ul>
+</figure>
+
 ## 社内の異動・外部採用・業務委託を使い分ける
 
 新規事業に人を集める方法は三つあり、費用と見直しになったときの影響が違います。

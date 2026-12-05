@@ -26,6 +26,15 @@ related: ["fukugyo-mensetsu-daikou-fukugyo", "fukugyo-mensetsu-daikou-shigoto", 
 
 いちばん差がつくのは三つ目です。「見る目には自信があります」ではなく、「一人で担当したと話した人が実際は補助だった例が続いたので、『その案件で自分が決めたことと、上司が決めたことを分けて』と掘る質問を足したら、入社後のずれが減った」と、直したことと変わったことの組で書きます。数字は会社の許可の範囲で。数字の見せ方は[数字で語る](/media/fukugyo-suuji/)に、実績の示し方は[実績の示し方](/media/fukugyo-jisseki-shimeshikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を棚卸しする：職種・記録の型・型を直した経験</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職種</strong><span>面接した職種と、経歴のどこを、どこまで掘って聞いてきたか ／ 自社の職種を、話をそのまま受け取らずに掘れるか</span></li>
+    <li><strong>記録の型</strong><span>面接をどう記録してきたか。事実と所感を分けていたか。誰が読んで判断したか ／ 会社が判断できる記録を渡せるか</span></li>
+    <li><strong>型を直した経験</strong><span>通した人が入社後にずれたとき、質問の何を足し、掘る深さをどう変えたか ／ 感覚ではなく型で直せるか</span></li>
+  </ul>
+</figure>
+
 ## 見本を作る：質問表と記録の型
 
 面接代行の案件は、面接そのものを見せられないので、「質問表」と「記録の型」を見本にします。会社が特定できない形で、一つの職種について作ります。

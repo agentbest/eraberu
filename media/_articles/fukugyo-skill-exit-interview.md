@@ -27,6 +27,16 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-engagement", "fukugyo-skill-grade
 
 本音が出るのは、「聞く人が上司でない」「引き止めの場でない」「記録が上司に渡らない」「言ったことが次の人のために使われる」の四つが揃ったときです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜目的は「次の人のための材料」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>引き止め</strong><span>引き止めは別の場で、上司と経営者が。面談に持ち込まない</span></li>
+    <li><strong>本人の評価や責任の追及</strong><span>本人の言葉を、そのまま材料として受け取る</span></li>
+    <li><strong>手続きの説明</strong><span>手続きは人事の別の場で</span></li>
+    <li><strong>上司へのフィードバック</strong><span>個人の話は上司に渡さず、傾向として仕組みに戻す</span></li>
+  </ul>
+</figure>
+
 ## 目的は「次の人のための材料」
 
 | 目的にしないこと | 目的にすること |

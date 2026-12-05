@@ -30,6 +30,16 @@ related: ["rpo-seisou-staff-agent", "rpo-seisou-staff-boshuudan", "rpo-seisou-st
 
 書き出した業務ごとに、入社後の研修や現場で教えられるか、教えるのに時間がかかるか、教えるのが難しいかを話し合います。あわせて、その作業をする時間帯と、一人で作業するのか複数で作業するのかも確かめておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜必須と歓迎を分ける基準</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日常清掃</strong><span>決められた手順を守り続けること、勤務の時間帯への同意、通える範囲 ／ 清掃の経験、同じ種類の建物での経験</span></li>
+    <li><strong>定期清掃</strong><span>体を動かす作業への同意、周りと声をかけ合って動くこと、勤務の時間帯への同意 ／ 機械を扱った経験、清掃に関わる技能の資格</span></li>
+    <li><strong>客室清掃</strong><span>決められた時間内に作業を終える段取り、手順を守ること、勤務の時間帯への同意 ／ ホテルでの清掃の経験</span></li>
+    <li><strong>現場のリーダー</strong><span>清掃の経験、人に教えた経験 ／ リーダーとしての経験、技能の資格</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎を分ける基準
 
 業務の書き出しと話し合いを終えたら、作業の種類ごとに必須と歓迎を分けます。下の表は、分けた例です。自社の作業に合わせて書き換えて使ってください。

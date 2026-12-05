@@ -50,6 +50,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人材紹介の手数料の仕組み</strong><span>人材紹介（有料職業紹介）の手数料には、職業安定法で決まりがあります。</span></li>
+    <li><strong>費用に含まれている作業の範囲をそろえる</strong><span>人材紹介の手数料には、紹介会社が担っている作業の費用が含まれています。</span></li>
+    <li><strong>自社の数字で比べる手順</strong><span>スカウトと人材紹介を自社の数字で比べるには、次の手順で進めます。</span></li>
+  </ul>
+</figure>
+
 ## 費用に含まれている作業の範囲をそろえる
 
 人材紹介の手数料には、紹介会社が担っている作業の費用が含まれています。スカウトでは、同じ作業を社内か代行会社が担います。比べるときは、この作業の範囲をそろえてください。

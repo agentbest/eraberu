@@ -47,6 +47,15 @@ related: ["fukugyo-kyuyo-tantou-fukugyo", "fukugyo-kyuyo-tantou-teian", "fukugyo
 
 見本も用意します。架空の会社を想定して、締めから支給までの段取り表や、計算後の照合の一覧を一から作ります。前の勤め先の手順書や書式は使いません。経歴書の組み替え方は[副業用の職務経歴書](/media/fukugyo-shokumu-keirekisho/)に、見本の作り方は[ポートフォリオの作り方](/media/fukugyo-portfolio/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の1件の候補を比べる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>締めから支給までの段取り表</strong><span>誰が何をいつまでにするかの一枚 ／ 担当者が一人で、段取りが頭の中にある会社 ／ 計算の方法そのものには踏み込まない</span></li>
+    <li><strong>計算後の照合の一覧</strong><span>支給前に確かめる項目と順番の一覧 ／ 支給後の修正がたびたび起きる会社 ／ 照合の結果の判断は社内の担当者が行う</span></li>
+    <li><strong>給与システムの設定の確認表</strong><span>入退社や制度の変更時に見直す設定の一覧 ／ システムを入れたが設定の見直しが漏れる会社 ／ システムの操作の代行にならないようにする</span></li>
+  </ul>
+</figure>
+
 ## 最初の1件の候補を比べる
 
 給与計算の担当の経験で受けやすい最初の1件には、いくつかの形があります。下の表は、代表的な三つの形を、成果物の分かりやすさと、線を越えにくいかどうかで比べたものです。どれを選ぶかは、依頼主の困りごとと自分の経験の強い部分で決めます。

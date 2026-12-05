@@ -22,6 +22,15 @@ related: ["rpo-shakai-fukushi-keikaku", "rpo-shakai-fukushi-uchisei", "rpo-shaka
 
 使う職種を絞ったら、法人本部と施設のどちらが送るのかを決めます。法人本部の採用担当が送る場合は、施設長から施設の様子を聞き取っておく必要があります。施設長が送る場合は、施設長の時間をどう確保するかを決めておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜通える範囲と資格で、送る相手を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一つの施設に絞って送る</strong><span>欠員の出ている施設がはっきりしている ／ 候補者の希望と合わなければ、別の施設を面談で示す</span></li>
+    <li><strong>通える範囲の施設をいくつか示す</strong><span>候補者の経験が複数の事業に合う ／ 施設ごとの違いを短く書き、並べすぎない</span></li>
+    <li><strong>法人として声をかける</strong><span>責任者の候補など、配属先を相談で決めたい ／ 法人の中での役割の広がりを具体的に書く</span></li>
+  </ul>
+</figure>
+
 ## 通える範囲と資格で、送る相手を選ぶ
 
 福祉の仕事は、交代勤務や夜勤があることも多く、通勤の負担が働き続けられるかどうかに影響します。送る相手を選ぶときは、施設に通える範囲に住んでいるかを最初に確かめます。

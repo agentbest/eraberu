@@ -22,6 +22,15 @@ related: ["rpo-roumu-agent", "rpo-roumu-casual", "rpo-roumu-hiyou", "rpo-roumu-k
 
 三つ目は、引き継ぎの状態です。前任者が退職する、あるいは既に退職しているために採用をする場合、候補者は「誰から、何を、どれだけ教われるのか」を気にします。引き継ぎが成り立たない状態で入社して、最初の締めでつまずくことを心配するのです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜理由ごとに選考中に確かめること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社の時期</strong><span>いまの職場の締めや繁忙の時期、抜けられる時期 ／ 会社が入社を望む時期と、その理由 ／ 一次面接</span></li>
+    <li><strong>業務の量</strong><span>これまで担ってきた業務の量 ／ 毎月の業務の流れと量、繁忙の時期 ／ 二次面接</span></li>
+    <li><strong>引き継ぎの状態</strong><span>引き継ぎで不安に思っていること ／ 前任者の状況、資料の有無、相談できる相手 ／ 最終面接の前後</span></li>
+  </ul>
+</figure>
+
 ## 理由ごとに選考中に確かめること
 
 三つの理由ごとに、選考中に確かめることと、会社が伝えることを表にまとめます。どの段階で確かめるかも決めておくと、確かめ漏れを防げます。

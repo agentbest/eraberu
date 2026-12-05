@@ -25,6 +25,15 @@ serviceProfile: "process"
 
 三つ目は、勤務の条件です。シフトの時間帯、在宅での勤務の可否、研修の期間などは、生活と両立できるかを左右します。ただし、カジュアル面談の場で条件を細かく聞くのは気が引ける、と感じる候補者もいます。会社の側から、話せる範囲で伝えておくと安心されます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜誰が面談に出るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>窓口の指導役や先輩</strong><span>一日の流れ、問い合わせの実際、困ったときの相談の仕方 ／ 候補者の不安に答える役として、人事と組んで出る</span></li>
+    <li><strong>サポートの責任者</strong><span>窓口の方針、大切にしている対応、今後の体制 ／ 経験者の候補者や、指導役を任せたい候補者の場合</span></li>
+    <li><strong>人事</strong><span>選考の流れ、勤務の条件、制度 ／ 面談の進行と、最後の案内を担う</span></li>
+  </ul>
+</figure>
+
 ## 誰が面談に出るか
 
 カスタマーサポートのカジュアル面談には、窓口で働く人が出ることが大切です。人事だけでは、窓口の一日や雰囲気を具体的に伝えにくいからです。

@@ -20,6 +20,16 @@ related: ["fukugyo-kaigai-jinji-hajimekata", "fukugyo-kaigai-jinji-fukugyo", "fu
 
 つまり、依頼主が対価を払うのは、困りごとが小さくなることです。提案では、自分がどの国で何をしたかではなく、依頼主の困りごとを依頼主の言葉で書き、それを直すために何を作るかを先に示します。経歴は「なぜそれが作れるのか」の裏付けとして、最後に短く添えます。提案の全体の型は[提案のまとめ方](/media/fukugyo-teian/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を、提案に書ける型と書かない情報に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現地の社員を採用してきた</strong><span>前提が違う候補者に、仕事の進め方と評価の仕方を先に伝える面接の組み方 ／ 拠点ごとの採用の条件や給与の水準</span></li>
+    <li><strong>本社と拠点の間で人事を調整してきた</strong><span>上司と部下の間で、期待を言葉にしてそろえる手順 ／ 拠点の人員計画や組織の再編の情報</span></li>
+    <li><strong>現地の社員の退職に向き合ってきた</strong><span>入社後の早い時期に、行き違いを拾う面談の型 ／ 個々の社員の退職の理由や評価</span></li>
+    <li><strong>各国の制度の違いに対応してきた</strong><span>（国ごとの制度の解説は書かない） ／ 現地の法律や制度についての具体的な助言</span></li>
+  </ul>
+</figure>
+
 ## 経験を、提案に書ける型と書かない情報に分ける
 
 提案を書く前に、海外勤務での経験を分けておきます。どの会社でも通じる進め方は提案に書けますが、本業の会社や駐在先の拠点に属する情報は書きません。

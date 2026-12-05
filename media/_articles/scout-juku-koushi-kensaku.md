@@ -22,6 +22,16 @@ related: ["scout-juku-koushi-bunmen", "scout-juku-koushi-henshin-go", "scout-bac
 
 勤務地を広げるのは、層を広げても候補者が尽きたときの最後の手段にします。通えない候補者に送っても、面談の段階で話が止まるからです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜層ごとに検索条件を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>集団指導の経験者</strong><span>職種と授業形式 ／ 講師の職種経験＋自由記述に「集団」「クラス」など</span></li>
+    <li><strong>個別指導の経験者</strong><span>職種と授業形式 ／ 講師の職種経験＋自由記述に「個別」「マンツーマン」など</span></li>
+    <li><strong>教室長の経験者</strong><span>役割 ／ 教室長・校舎責任者などの役職、運営の記載</span></li>
+    <li><strong>異業種の人</strong><span>近い経験と希望 ／ 接客・営業・事務の経験＋希望職種に教育関連</span></li>
+  </ul>
+</figure>
+
 ## 層ごとに検索条件を分ける
 
 勤務地を固定したら、送る相手の層ごとに検索条件を作ります。一つの条件にすべての層を混ぜると、出てきた候補者ごとに文面を大きく変える必要があり、手間が増えます。層を分けておけば、層ごとの文面の型を使えます。次の表は、層ごとの検索の組み方の例です。媒体によって使える項目は違うため、近い項目に置き換えてください。

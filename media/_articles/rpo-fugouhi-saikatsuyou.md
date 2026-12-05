@@ -42,6 +42,15 @@ serviceConfirm_hrmos: "対象の採用区分と提供プラン、過去データ
 
 構造の大半は、「当時の理由の記録」と「伝え方」と「同意」が無いことです。三つがあれば、声をかけられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>声をかけにくい構造</strong><span>不採用にした人に声をかけにくいのは、次の構造で起きます。</span></li>
+    <li><strong>声をかけてよい人とかけないほうがよい人</strong><span>不採用にした人の全員に声をかけるのではなく、分けます。</span></li>
+    <li><strong>伝え方の型</strong><span>伝え方の要点は、「前回の経緯を隠さず、当時の理由を正直に、今回なぜ合うかを具体的に」です。</span></li>
+  </ul>
+</figure>
+
 ## 声をかけてよい人とかけないほうがよい人
 
 不採用にした人の全員に声をかけるのではなく、分けます。

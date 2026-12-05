@@ -22,6 +22,15 @@ related: ["rpo-seizou-operator-boshuudan", "rpo-seizou-operator-rpo", "rpo-seizo
 
 使えるスカウトの機能や、送れる数、候補者の検索の条件は、媒体とプランによって異なります。使っている媒体の仕様は、契約しているプランの説明で確かめてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製造オペレーターにスカウトを送るときの前提</strong><span>製造オペレーターにスカウトを送るときは、専門職へのスカウトとは前提が違います。</span></li>
+    <li><strong>刺さる訴求と、外す訴求</strong><span>製造オペレーター向けのスカウトでよく使われる訴求を、外す書き方と刺さる書き方に分けて並べます。</span></li>
+    <li><strong>短い文面の組み方</strong><span>製造オペレーター向けのスカウトは、三つのまとまりで組むと短く収まります。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と、外す訴求
 
 製造オペレーター向けのスカウトでよく使われる訴求を、外す書き方と刺さる書き方に分けて並べます。

@@ -29,6 +29,16 @@ serviceProfile: "scout"
 
 経験者には他のサロンからも多くのスカウトが届いているため、文面では今の職場との違いを具体的に示します。どのようなメニューを担当できるか、販売の位置づけはどうか、勤務の形はどうかなど、比べられる情報を入れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜段階2：美容の別職種へ広げる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>美容部員</strong><span>肌の悩みを聞く接客、商品の提案 ／ 施術を学ぶ順番と研修の期間</span></li>
+    <li><strong>リラクゼーションのセラピスト</strong><span>手技、お客様の体に触れる施術 ／ 美容の施術との違い、新しく覚えるメニュー</span></li>
+    <li><strong>ネイリスト・アイリスト</strong><span>サロンでの接客、指名の獲得 ／ 施術の対象が変わることと、研修の内容</span></li>
+    <li><strong>美容師</strong><span>サロンでの接客、技術を磨く姿勢 ／ 勤務の形の違い、施術の研修</span></li>
+  </ul>
+</figure>
+
 ## 段階2：美容の別職種へ広げる
 
 経験者の候補者が尽きてきたら、美容の別職種に広げます。美容部員、ネイリスト、アイリスト、美容師、整体やリラクゼーションのセラピストなどです。これらの職種の人は、接客や施術の経験を持っており、エステの仕事に移る人もいます。

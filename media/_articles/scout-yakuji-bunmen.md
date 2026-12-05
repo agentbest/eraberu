@@ -31,6 +31,15 @@ related: ["scout-yakuji-kensaku", "scout-yakuji-henshin-go", "scout-backend-engi
 
 避けたいのは、「急募」「好待遇」「未経験歓迎」のように、薬事の仕事の中身と関係のない言葉を件名の中心に置くことです。また、製品を「ヘルスケア製品」のように広く書くと、候補者は医薬品なのか化粧品なのかを判断できず、開く理由がなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文は三部で組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社の事実</strong><span>製品の領域、担う手続き、担う段階、部署の体制 ／ 循環器の医療機器を扱い、薬事は三人の部署です</span></li>
+    <li><strong>あなたに送った理由</strong><span>経歴のどこが、事実のどこと重なるか ／ 届出と変更の手続きのご経験が、新しい品目の申請の準備に生きると考えました</span></li>
+    <li><strong>次の一歩</strong><span>面談の形、誰が話すか、書けなかった情報をいつ伝えるか ／ 薬事の責任者と三十分ほどお話しし、品目の詳細もその場でお伝えします</span></li>
+  </ul>
+</figure>
+
 ## 本文は三部で組む
 
 本文は、「自社の事実」「あなたに送った理由」「次の一歩」の三部で組みます。他の職種のスカウトでは「あなたに送った理由」を先に書くことが多いのですが、薬事の経験者は製品と手続きの事実を先に確かめたい人が多いため、事実を先に置く組み方が読まれやすい傾向があります。

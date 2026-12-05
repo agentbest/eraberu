@@ -29,6 +29,16 @@ related: ["fukugyo-kaigo-ryouritsu-jinji-hajimekata", "fukugyo-kaigo-ryouritsu-j
 
 当事者としての目線も売れます。介護を理由に辞める社員を減らしたい会社は少なくありませんが、両立している社員が実際に何に困るか、どの時点で相談しにくくなるかは、当事者でないと見えにくい部分です。ただし、自分の経験をすべての人に当てはめず、「こういう場面で相談をためらう人がいる」という形で示すほうが、依頼側は受け止めやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜介護と両立中の人事経験者が売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採用の流れを整理してきた</strong><span>応募から入社までの流れと担当の一覧 ／ 誰が何をするか曖昧なまま採用している</span></li>
+    <li><strong>面接の基準をそろえてきた</strong><span>評価の項目と質問例の一式 ／ 面接官によって判断がばらつく</span></li>
+    <li><strong>手順書や引き継ぎ書を作ってきた</strong><span>採用業務の手順書の作成 ／ 担当者が辞めると採用が止まる</span></li>
+    <li><strong>社員の両立の相談を受けてきた</strong><span>両立する社員に向けた社内の案内資料の構成案 ／ 制度はあるが社員に伝わっていない</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 売りにくいのは、予定が読めないこと、終わりが見えないこと、気力や体力に波があることです。依頼側から見ると「途中で連絡が取れなくなるのでは」が一番の不安になります。

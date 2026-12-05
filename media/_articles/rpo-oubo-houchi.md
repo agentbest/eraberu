@@ -41,6 +41,15 @@ serviceConfirm_caster: "対象の管理環境、連絡・入力の範囲、結�
 
 放置は、怠慢ではなく、仕組みが無いことの結果です。仕組みを作ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募が放置される構造</strong><span>応募が放置されるのは、次の構造で起きます。</span></li>
+    <li><strong>放置の損失</strong><span> 応募から三日で、候補者は他社に進みます。</span></li>
+    <li><strong>放置を止める三つ</strong><span>人事か、採用代行の担当者か、兼務者。</span></li>
+  </ul>
+</figure>
+
 ## 放置の損失
 
 応募を放置することの損失です。

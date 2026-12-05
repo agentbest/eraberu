@@ -28,6 +28,15 @@ related: ["fukugyo-qa-1", "fukugyo-honngyou-eikyou", "fukugyo-honngyou-hanei", "
 
 足りない理由の要点は、「人事の副業は、依頼側の事業ではなく、依頼側の採用に関わる」ことです。本業の会社と依頼側が事業で競合していなくても、採用で競合していれば、自分が両方の採用に関わることになり、候補者の情報や採用の進め方が、意図せずどちらかに流れます。採用の市場で見る視点は[本業と利益相反になる案件](/media/fukugyo-riekisouhan/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの軸で見る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の重なり</strong><span>本業の会社と同じ商品やサービスを、同じ顧客に売っている。親会社や関連会社が同じ ／ 商品も顧客も違う。資本の関係も無い</span></li>
+    <li><strong>候補者の重なり</strong><span>同じ職種を、同じ地域で、同じ時期に、同じ媒体で採用している。本業で接した候補者が、依頼側の候補者にもなり得る ／ 職種が違う。地域が違う。本業では採用していない職種</span></li>
+    <li><strong>情報の流れ</strong><span>本業で知った採用の進め方、候補者の傾向、媒体の運用の工夫が、依頼側で使える。逆に依頼側で知ったことが本業で使える ／ 本業の採用と依頼側の採用が、進め方も市場も違い、一方で知ったことがもう一方で役に立たない</span></li>
+  </ul>
+</figure>
+
 ## 三つの軸で見る
 
 競合かどうかは、三つの軸で見ます。どれか一つでも重なれば、確認が要ります。

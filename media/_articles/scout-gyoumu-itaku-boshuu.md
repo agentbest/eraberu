@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 四つが揃えば、スカウトは効きます。逆に、「正社員で採れないから業務委託で」という理由だけなら、候補者の層も動機も違うので、うまくいきません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務委託でスカウトが効く場面</strong><span>業務委託の人材を探すのにスカウトが効くのは、次の場面です。</span></li>
+    <li><strong>先に決めておくこと</strong><span>業務委託の人材を探す前に、社内で決めておくことがあります。</span></li>
+    <li><strong>文面と対応の違い</strong><span>業務委託の候補者への文面は、正社員向けと順番が違います。</span></li>
+  </ul>
+</figure>
+
 ## 先に決めておくこと
 
 業務委託の人材を探す前に、社内で決めておくことがあります。正社員の「担う範囲」に当たるものです。

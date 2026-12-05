@@ -40,6 +40,16 @@ serviceConfirm_leggenda: "クロージング設計と実務の分担、面談資
 
 手順の要点は、二と三が「提示の前」にあることです。多くの会社は四以降だけをやっていて、二と三が無いので、提示の場で初めて候補者のことを知ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：募集ごとの年収の幅と内訳を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>下限と上限</strong><span>募集の要件に対する会社の給与の仕組みで</span></li>
+    <li><strong>内訳</strong><span>基本給、賞与の有無と考え方、手当</span></li>
+    <li><strong>幅の中の決め方</strong><span>役割の大きさか、経験の中身か、現年収を基準にするか</span></li>
+    <li><strong>候補者に伝えてよい範囲</strong><span>幅を伝えるか、下限だけか、内訳まで伝えるか</span></li>
+  </ul>
+</figure>
+
 ## 手順一：募集ごとの年収の幅と内訳を決める
 
 募集ごとに、下限と上限、基本給と賞与と手当の内訳、幅の中でどう決めるか（経験年数か、役割か、現年収か）を決めます。幅が無いと、候補者ごとに一から考えることになり、提示までの日数が延び、既存社員との整合も崩れます。

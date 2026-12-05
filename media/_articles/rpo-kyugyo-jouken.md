@@ -41,6 +41,15 @@ serviceConfirm_leggenda: "対象職種と比較先、分析の出典・成果物
 
 待遇で勝てないことは、事実です。事実を変えるより、勝負する場所を変えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>待遇で大手に勝てない会社で起きていること</strong><span>待遇で大手に勝てない会社の採用では、次のことが起きています。</span></li>
+    <li><strong>大手と比べられる構造</strong><span>候補者が大手と自社を比べるのは、次の構造です。</span></li>
+    <li><strong>大手にはない条件の見つけ方</strong><span>待遇以外で、大手にはない条件を見つけます。</span></li>
+  </ul>
+</figure>
+
 ## 大手と比べられる構造
 
 候補者が大手と自社を比べるのは、次の構造です。

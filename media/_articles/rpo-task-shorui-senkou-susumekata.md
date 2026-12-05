@@ -39,6 +39,16 @@ serviceConfirm_neo: "基準共有と初期調整の範囲、確認項目、社�
 
 手順の要点は、一から五が「最初に一度」で、六と七が「回す」ことです。多くの会社は一から五を飛ばして、届いた書類をその都度見ています。最初に一度、基準と型と表を作っておくと、あとは回すだけになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：要件から基準を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>既存顧客の対応の経験</strong><span>職務経歴の担当業務で読める ／ あれば通す</span></li>
+    <li><strong>勤務地に通えること</strong><span>現住所と希望勤務地で読める ／ 無ければ断る</span></li>
+    <li><strong>提案の中身を自分で組み立てた経験</strong><span>書いてあっても程度は読めない ／ 面接で確かめる</span></li>
+    <li><strong>大手の一部門での経験</strong><span>会社名と部署で読める ／ 迷う。責任者に渡す</span></li>
+  </ul>
+</figure>
+
 ## 手順一：要件から基準を三つに分ける
 
 採用要件のうち、経歴で確かめられるものを取り出し、「これがあれば通す」「これが無ければ断る」「これは面接で確かめる」の三つに分けます。要件がまだ無い場合は、先に[採用要件の定義の進め方](/media/rpo-task-youken-teigi-susumekata/)で決めます。

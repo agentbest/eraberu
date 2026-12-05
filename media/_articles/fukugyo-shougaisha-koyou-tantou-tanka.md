@@ -43,6 +43,16 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜値付けにつながる作業</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内で任せられる仕事を切り出してきた</strong><span>部署の作業の洗い出しと、まとめて一人分の仕事にする手順 ／ 部署が多い、業務が人についている</span></li>
+    <li><strong>支援機関と連携して募集してきた</strong><span>地域の支援機関やハローワークとのつなぎ方と、募集の流れ ／ 地域に支援機関の情報が少ない</span></li>
+    <li><strong>本人と配慮の内容を話し合ってきた</strong><span>配慮を話し合う場の進め方と、記録の書式 ／ 配属先が多い</span></li>
+    <li><strong>入社後の定着を見守ってきた</strong><span>入社後の面談の時期と、上司が一人で抱えない相談の流れ ／ 事業所が多い</span></li>
+  </ul>
+</figure>
+
 ## 立ち上げと伴走を分けて組み立てる
 
 単価は、仕組みをつくる立ち上げと、採用と定着に付き合う伴走に分けて組み立てます。

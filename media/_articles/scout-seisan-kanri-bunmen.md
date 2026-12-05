@@ -27,6 +27,15 @@ related: ["scout-seisan-kanri-kensaku", "scout-seisan-kanri-henshin-go", "scout-
 
 このうち、決める範囲と調整の場は、責任者に聞かないと分かりません。人事や外部の担当者が書く場合は、最初にここを聞く時間を取ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の三つの型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>多品種の受注生産</strong><span>多品種の受注生産で計画を組まれてきた方へ｜当社でも週の計画をお任せしたい ／ 生産方式と担当範囲</span></li>
+    <li><strong>量産の見込み生産</strong><span>需要の予測から在庫の水準を決めてこられた方へ｜〇〇（製品）の計画担当として ／ 判断してきた内容</span></li>
+    <li><strong>工場の班長や購買から生産管理に入った人</strong><span>現場の段取りから生産管理に移られたご経歴へ｜〇〇工場の計画づくりを一緒に ／ 経歴の移り方</span></li>
+  </ul>
+</figure>
+
 ## 件名の三つの型
 
 件名は、相手の経歴の一点に触れる前半と、自社で任せる範囲を示す後半で組みます。表は、相手の経歴の型ごとに、件名の組み方を並べたものです。

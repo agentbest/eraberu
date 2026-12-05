@@ -26,6 +26,15 @@ related: ["fukugyo-skill-shinsotsu", "fukugyo-skill-agent-brief", "fukugyo-skill
 
 目的が一つに決まれば、期間・中身・受け入れ・選考との関係が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜目的は三つから一つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知ってもらう</strong><span>会社と仕事の実態を知る。社員と話す ／ 短い。一日から数日 ／ 選考とは別。参加は選考に影響しないと明示</span></li>
+    <li><strong>体験してもらう</strong><span>実際の仕事の一部を、社員と一緒にやる ／ 数日から数週間 ／ 選考とは別が基本。関係を持たせるなら明示し、依頼側と専門家で確認</span></li>
+    <li><strong>見極める</strong><span>課題や実務で、場面を見る ／ 目的に応じて ／ 選考の一部として明示。慣行と法令の整理を依頼側と専門家で確認</span></li>
+  </ul>
+</figure>
+
 ## 目的は三つから一つ
 
 | 目的 | 中身 | 期間の考え方 | 選考との関係 |

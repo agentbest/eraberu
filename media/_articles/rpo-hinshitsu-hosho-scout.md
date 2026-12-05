@@ -42,6 +42,15 @@ related: ["rpo-hinshitsu-hosho-boshuudan", "rpo-hinshitsu-hosho-rpo", "rpo-hinsh
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>品質保証の経験者が文面で探していること</strong><span>品質保証の経験者がスカウトを読むとき、文面の中で探しているのは主に四つです。</span></li>
+    <li><strong>刺さる訴求：品質の求めることが通る仕組み</strong><span>品質保証の経験者に刺さりやすいのは、品質の求めることが社内で通る仕組みが見える訴求です。</span></li>
+    <li><strong>外す訴求：姿勢と規模を語る言葉</strong><span>一方で、品質保証の経験者に響きにくい訴求もあります。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求：品質の求めることが通る仕組み
 
 品質保証の経験者に刺さりやすいのは、品質の求めることが社内で通る仕組みが見える訴求です。たとえば次のようなものがあります。

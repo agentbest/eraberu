@@ -26,6 +26,15 @@ related: ["scout-keibiin-henshin-go", "scout-keibiin-kensaku", "scout-backend-en
 
 どの件名にも共通しているのは、相手の資格や経験の一点と、配置する現場の種類または役割を入れていることです。「高収入」「大募集」のような言葉は、どの会社の案内にも使われるため、件名に入れても違いになりにくくなります。待遇を件名に入れたい場合も、経験や現場と組み合わせ、実際の条件と合っているかを確かめてから入れます。件名全般の考え方は[スカウトの件名](/media/scout-kenmei/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名は相手の種類ごとに作り分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検定の資格を持つ人</strong><span>施設警備の検定をお持ちの方へ｜〇〇（地域）の商業施設の配置 ／ 資格と配置する現場の種類</span></li>
+    <li><strong>隊長・責任者の経験者</strong><span>隊長のご経験を、〇〇（地域）の施設の責任者として ／ 経験と任せる役割</span></li>
+    <li><strong>施設警備の経験者</strong><span>病院の施設警備のご経験を拝見しました｜固定の現場です ／ 経験と配置の安定</span></li>
+  </ul>
+</figure>
+
 ## 本文の型：責任者の経験者に送る例
 
 本文は、冒頭で送った理由を書き、その後、配置、勤務、経験の扱われ方の順に事実を並べ、最後に次の一歩を示します。次の例は、隊長や責任者の経験がある人に送る場合の型です。【】の中は相手ごとに差し替えます。

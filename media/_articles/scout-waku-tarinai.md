@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 三だけが、プランを上げる理由になります。一と二は、運用の問題です。四は、枠の分け方の問題です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>枠が足りなくなる理由</strong><span>枠が足りなくなる理由は、次のどれかです。</span></li>
+    <li><strong>誰に送らないかを決める</strong><span>枠が足りないときに最初にやるのは、送る相手の優先順位をつけることです。</span></li>
+    <li><strong>優先順位をつけると起きること</strong><span>優先順位をつけて上から送ると、次のことが起きます。</span></li>
+  </ul>
+</figure>
+
 ## 誰に送らないかを決める
 
 枠が足りないときに最初にやるのは、送る相手の優先順位をつけることです。枠の中で、上から順に送り、下は送りません。

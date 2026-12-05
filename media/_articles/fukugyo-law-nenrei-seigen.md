@@ -31,6 +31,15 @@ sources:
 
 対象は「労働者の募集及び採用」です。応募の受付、書類選考、面接、採否の判断まで含みます。求人票に年齢を書かなくても、書類選考で生年月日を見て落としているなら、条文の求めているところからは外れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条文の組み立て方が変わっている</strong><span>この条文は、読み方に少しコツがあります。</span></li>
+    <li><strong>省令が列挙する例外</strong><span>施行規則第1条の3第1項が挙げているのは、次のとおりです。</span></li>
+    <li><strong>理由を示す義務と、求人票の点検</strong><span>例外に当たる場合でも、それで終わりではありません。</span></li>
+  </ul>
+</figure>
+
 ## 省令が列挙する例外
 
 施行規則第1条の3第1項が挙げているのは、次のとおりです。

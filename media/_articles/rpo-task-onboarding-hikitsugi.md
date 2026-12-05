@@ -20,6 +20,16 @@ related: ["rpo-task-onboarding-daikou", "rpo-task-onboarding-shippai", "rpo-task
 
 この二つを一つの資料にまとめると、仕組みの説明の中に個人の記録が混ざり、資料を共有できる範囲が狭くなります。仕組みの資料は配属先にも見せられるものにし、個人の記録は必要な人だけが見られる場所に置く、というように分けておくと扱いやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕組みの資料に入れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>準備の一覧と担当・期限</strong><span>社内の部署が担う準備と外部が担う準備の線 ／ 外部が担っていた準備を社内の誰が引き取るか</span></li>
+    <li><strong>研修の資料と予定</strong><span>社内の人が話す回と外部が進行する回の分け方 ／ 資料の最新版と、使う権利の範囲</span></li>
+    <li><strong>面談の型</strong><span>面談で聞く項目と、共有してよい範囲の決まり ／ 運用中に足した質問や変えた時期</span></li>
+    <li><strong>配属先への依頼の文面</strong><span>受け入れの責任者への依頼の内容 ／ 配属先ごとの受け入れの様子の記録</span></li>
+  </ul>
+</figure>
+
 ## 仕組みの資料に入れるもの
 
 仕組みの資料は、次の入社者を迎える担当が、資料だけで準備から面談まで進められる状態を目指します。次の表は、仕組みの資料に入れる項目と、代行へ渡すとき・代行から戻すときにそれぞれ確かめることを並べたものです。

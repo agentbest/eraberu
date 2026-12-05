@@ -101,6 +101,16 @@ SV（スーパーバイザー）等への取材は仕事内容・支援の確認
 
 定着も原稿や連絡だけで決まるものではありません。入社後の業務と教育・支援、条件の運用と本人に確認できた事情を分け、記録の利用範囲を確認して見直しへ反映します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜外部に頼む工程と情報・費用を確認する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>職務・原稿</strong><span>取材整理、制作と更新 ／ 実態と条件、公開変更の承認</span></li>
+    <li><strong>経路</strong><span>媒体比較と運用、集計 ／ 契約と予算、外部利用条件</span></li>
+    <li><strong>応募対応</strong><span>承認済み案内、日程と入力 ／ 期限と例外回答、不在代替と権限</span></li>
+    <li><strong>選考・報告</strong><span>質問票等と記録整理 ／ 対応経験と作業範囲、採否承認と品質確認</span></li>
+  </ul>
+</figure>
+
 ## 外部に頼む工程と情報・費用を確認する
 
 | 工程 | 相談する実務の例 | 社内で確認すること |

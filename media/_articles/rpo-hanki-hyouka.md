@@ -39,6 +39,15 @@ serviceConfirm_bsearch: "媒体費・運用費と選考結果、変更履歴、�
 
 **この五つのうち、一番目と四番目が半期でしか見えません**。月次では件数が少なく、傾向が読めないためです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>半期で見る五つ</strong><span>媒体、スカウト、紹介、リファラル、自社サイト。</span></li>
+    <li><strong>経路別の一名あたり費用</strong><span>1. 経路ごとに、かかった費用を集計する（媒体費、紹介手数料、従量課金）</span></li>
+    <li><strong>社内の時間の変化</strong><span>1. 採用に関わる人を挙げる（採用担当、面接官、意思決定者）</span></li>
+  </ul>
+</figure>
+
 ## 経路別の一名あたり費用
 
 **計算の手順です**。

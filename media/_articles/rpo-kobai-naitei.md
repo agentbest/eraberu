@@ -62,6 +62,15 @@ related: ["rpo-kobai-agent", "rpo-kobai-casual", "rpo-kobai-kyujin", "rpo-kobai-
 
 引き止めにあったときに相談できる相手がいることも伝えておきます。内定の後、退職の交渉中に連絡を取り合える担当者を決めておくと、候補者が一人で迷う時間を短くできます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社の時期を現職の繁忙と合わせて決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>価格の改定・年度の切り替え</strong><span>取引先との価格の見直しはいつ頃ですか ／ 見直しが終わった後に入社日を置く</span></li>
+    <li><strong>棚卸し・決算</strong><span>棚卸しや決算に関わっていますか ／ 関わる場合はその後にする</span></li>
+    <li><strong>新製品の立ち上げ</strong><span>いま立ち上げ中の案件はありますか ／ 立ち上げの区切りを聞いて合わせる</span></li>
+  </ul>
+</figure>
+
 ## 入社の時期を現職の繁忙と合わせて決める
 
 購買の仕事には、価格の改定、年度の切り替え、棚卸し、新製品の立ち上げといった、担当者が抜けにくい時期があります。入社の時期をこうした時期と重ねると、候補者は現職を離れにくくなり、辞退や入社の延期につながります。

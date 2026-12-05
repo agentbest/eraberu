@@ -22,6 +22,16 @@ related: ["rpo-apparel-rpo", "rpo-apparel-jirei", "rpo-apparel-boshuudan", "rpo-
 
 本部の職種は、店舗とは別に並べます。本部の欠員が、店舗から登用できずに外から探しているのか、そもそも登用の仕組みが無いのかも確かめます。数字の見方は[採用ファネルの見方](/media/rpo-funnel/)、辞める人の見方は[早期離職の確認](/media/rpo-souki-rishoku/)が参考になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：四つの段に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入口</strong><span>応募が少ない、季節の直前に人が足りない ／ 求人の閲覧と応募、店舗ごとの条件の書き方、募集を始めた時期</span></li>
+    <li><strong>選考</strong><span>応募はあるのに面接に進まない、面接の後に辞退が出る ／ 応募から初回連絡、面接の日程が決まるまでの日数</span></li>
+    <li><strong>定着</strong><span>入社しても早く辞め、欠員が繰り返される ／ 入社からの在籍、本人が伝えた退職理由、入社前の説明</span></li>
+    <li><strong>育成</strong><span>店長候補が育たず、本部の職種を外から探し続けている ／ 店長や本部への登用の数、登用の仕組みの有無</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：四つの段に分ける
 
 欠員の生まれ方と選考の数字がそろったら、原因を四つの段に分けます。下の表は、段ごとに表に出やすい症状と、確かめる記録を並べたものです。

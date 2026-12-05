@@ -37,6 +37,15 @@ serviceConfirm_leggenda: "接点の設計と運用、辞退理由の確認方法
 
 直近の辞退を、時点と理由で並べます。どこに集中しているかで、三点のどれを先に直すかが決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>辞退の時点と理由を分ける</strong><span>分けないと、直す場所が分かりません。</span></li>
+    <li><strong>見直す一点目：内定までの速さ</strong><span>辞退の理由で最も多いのは、「他社が先に決まった」です。</span></li>
+    <li><strong>見直す二点目：条件の出し方</strong><span>「条件が合わない」で辞退されるとき、多くは条件そのものより、条件の出し方に原因があります。</span></li>
+  </ul>
+</figure>
+
 ## 見直す一点目：内定までの速さ
 
 辞退の理由で最も多いのは、「他社が先に決まった」です。速さで負けています。

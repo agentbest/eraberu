@@ -22,6 +22,16 @@ related: ["rpo-jugyoin-1000-keikaku", "rpo-jugyoin-1000-rpo", "rpo-jugyoin-1000-
 
 最初に移す単位は、採用の数がそれほど多くなく、事業部の責任者が内製化に協力的なところを選ぶことを勧めます。最初の単位で手順と体制を固め、その経験を次の単位に生かします。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜引き継ぐ資産を棚卸しする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>手順</strong><span>応募の受付から内定までの手順書、連絡の文面、例外の扱い ／ 文書になっているか、外部の担当者の頭の中にしかないか</span></li>
+    <li><strong>記録</strong><span>応募者の記録、経路ごとの数字、辞退の理由 ／ 自社の置き場にあるか、外部の仕組みにあるか</span></li>
+    <li><strong>仕組み</strong><span>応募者を管理する仕組み、媒体のアカウント ／ 契約の名義は誰か、契約が終わった後も使えるか</span></li>
+    <li><strong>関係</strong><span>媒体の担当者、紹介会社の窓口、大学とのつながり ／ 窓口が外部の担当者になっていないか</span></li>
+  </ul>
+</figure>
+
 ## 引き継ぐ資産を棚卸しする
 
 外部に長く任せていると、採用の運営に必要な手順や記録、仕組みが外部の側にあることが多くなります。移行を始める前に、何がどこにあるかを棚卸しします。

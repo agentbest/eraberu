@@ -23,6 +23,15 @@ serviceProfile: "parttime"
 
 自社がどの場面にあるかによって、代行に出す範囲は変わります。立ち上げなら期間を区切った依頼、常時補充なら継続的な依頼、連絡の多さが問題なら応募対応だけの依頼、というように考えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行に出すかを決める三つの問い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募への最初の連絡が遅れていないか</strong><span>応募から連絡までに日が空き、その間に他社に決まる ／ 応募直後の連絡と日程調整を一定の速さで回す</span></li>
+    <li><strong>採用担当が面接以外の作業に追われていないか</strong><span>原稿の更新、日程変更の連絡、書類の管理で一日が終わる ／ 定型作業をまとめて引き受け、面接と判断に時間を空ける</span></li>
+    <li><strong>採用の量が時期によって大きく変わるか</strong><span>立ち上げや繁忙期だけ採用が集中する ／ 必要な時期だけ人手を増やす</span></li>
+  </ul>
+</figure>
+
 ## 代行に出すかを決める三つの問い
 
 代行に出すかどうかは、次の三つの問いで判断すると整理しやすくなります。三つのうち二つ以上に当てはまる場合は、代行を検討する価値があります。

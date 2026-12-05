@@ -42,6 +42,16 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜使っている道具は、役割ごとに分けて書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>主に使っているクラウド</strong><span>主なクラウドの名前と、一部で使っている別のクラウドがあればその範囲</span></li>
+    <li><strong>環境の管理の仕方</strong><span>コードで管理している範囲と、手作業が残っている範囲</span></li>
+    <li><strong>変更の反映の流れ</strong><span>変更を誰が確かめ、どう反映しているか</span></li>
+    <li><strong>監視と記録</strong><span>何を見て、異常をどう知らせているか</span></li>
+  </ul>
+</figure>
+
 ## 使っている道具は、役割ごとに分けて書く
 
 使っているクラウドや道具の名前は、候補者にとって大切な情報です。ただし、名前を一列に並べると、どれが中心で、どれが一部でしか使われていないのかが分かりません。役割ごとに分けて書くと、環境の姿が伝わります。

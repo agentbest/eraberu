@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 推薦を合う方向に寄せるには、担当者が候補者に確かめる手がかりを増やす必要があります。製品と手続きの段階を具体的に伝えることで、担当者は候補者に「どの製品で、どの段階を担ってきましたか」と聞けるようになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>薬事の推薦が経験年数と資格で選ばれる理由</strong><span>紹介会社の担当者が薬事の候補者を探すとき、手がかりにしやすいのは、経験年数と資格です。</span></li>
+    <li><strong>製品と手続きの段階で、求める位置を示す</strong><span>紹介会社に渡す情報の中心は、製品と手続きの段階の組み合わせです。</span></li>
+    <li><strong>体制と社内での立場を伝える</strong><span>薬事の候補者は、体制と社内での立場を強く気にします。</span></li>
+  </ul>
+</figure>
+
 ## 製品と手続きの段階で、求める位置を示す
 
 紹介会社に渡す情報の中心は、製品と手続きの段階の組み合わせです。製品の種類と、担ってほしい手続きの段階を組み合わせて、求める位置を示します。

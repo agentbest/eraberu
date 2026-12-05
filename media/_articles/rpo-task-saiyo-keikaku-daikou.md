@@ -45,6 +45,15 @@ serviceConfirm_leggenda: "初期データの整備、スケジュールと工程
 
 七つのうち、一と二は会社にしかできず、三から六は外に出せ、七は判断が会社で材料が外です。「代行に出せるか」の答えは、この分け方で決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決める」と「逆算する」を分ける</strong><span>採用計画の設計を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「過去の数字を集める」が外に出せることと、その結果が「何人・いつまでに」の現実性を示すことです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、計画が「何人」の一行で止まっていて、月ごとの工程になっていないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

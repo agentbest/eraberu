@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この四つから、文面の型が決まります。予算を書く、領域を示す、段階を正直に、形容詞を使わない。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>マーケターがスカウトを読まない理由</strong><span>他の職種と共通する理由（定型文は読まれない）に加えて、マーケターに特有の理由があります。</span></li>
+    <li><strong>先に決めるのは対象：領域と段階で絞る</strong><span>マーケターでは、「領域」と「実行か戦略か」の決定が対象の絞り込みの中心です。</span></li>
+    <li><strong>文面の型：一行目は候補者の領域と数字、二行目は自社の課題と予算</strong><span>型の要点は、「二で課題と予算を、会社の紹介より前に書く」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 先に決めるのは対象：領域と段階で絞る
 
 文面の前に、誰に送るかを決めます。マーケターでは、「領域」と「実行か戦略か」の決定が対象の絞り込みの中心です。

@@ -26,6 +26,16 @@ related: ["fukugyo-skill-jitai-boushi", "fukugyo-skill-mikiwame", "fukugyo-skill
 
 リファレンスチェックは、「調査」ではなく、「本人の同意のもとで、面接で確かめた観点を、第三者の事実で補う」ものです。この位置づけを依頼側と共有してから始めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜前提：本人の同意と依頼側の決まり</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>本人の同意</strong><span>実施すること、聞く相手、聞く項目、結果の用途を本人に説明し、同意を得る。書面の形は依頼側の決まりに従う</span></li>
+    <li><strong>依頼側の決まり</strong><span>実施するかどうか、どの段階で、誰が、どう記録し、どう保管するか。依頼側の規程と専門家の確認に従う</span></li>
+    <li><strong>聞く相手の指定</strong><span>本人が指定した人（前職の上司・同僚など）。依頼側が指定しない</span></li>
+    <li><strong>現職への配慮</strong><span>現職に聞く場合は、本人の転職活動が現職に知られる。本人の意向を優先</span></li>
+  </ul>
+</figure>
+
 ## 前提：本人の同意と依頼側の決まり
 
 | 前提 | 中身 |

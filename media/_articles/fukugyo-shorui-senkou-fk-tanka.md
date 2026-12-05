@@ -36,6 +36,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜判定の深さで時間が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条件の確認</strong><span>必須の資格や経験年数などの条件に合うかを見る ／ 短い</span></li>
+    <li><strong>経歴の読み取り</strong><span>経歴の中身から、求める経験に近いかを判断する ／ 長くなる</span></li>
+    <li><strong>理由の記録</strong><span>通した理由、見送った理由を依頼先に分かる形で書く ／ さらに長くなる</span></li>
+  </ul>
+</figure>
+
 ## 基準のすり合わせの時間を単価に入れる
 
 書類選考の代行で見落としやすいのが、**依頼先と基準をすり合わせる時間**です。最初のうちは、自分の判定と依頼先の判断がずれることがあります。そのずれを確かめ、基準の言葉を直すために、依頼先とやりとりする時間がかかります。

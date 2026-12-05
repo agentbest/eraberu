@@ -41,6 +41,16 @@ related: ["fukugyo-jd-sakusei-fukugyo", "fukugyo-jd-sakusei-hajimekata", "fukugy
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜承認の工程：何度も直しが入り、労働条件の記載が混ざる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>材料集め</strong><span>材料が出てこず、空白を想像で埋める ／ 話を聞ける相手、見せてもらう資料</span></li>
+    <li><strong>書く</strong><span>実態より良く書く、言葉づかいが合わない ／ 負担の大きい業務も書く方針、参考にする文書</span></li>
+    <li><strong>承認</strong><span>直しが続く、労働条件の記載が混ざる ／ 承認する人と順番、直しの回数、自分が決めない記載</span></li>
+    <li><strong>公開後</strong><span>実績として出せない、更新を頼まれる ／ 成果物の扱い、更新を含むかどうか</span></li>
+  </ul>
+</figure>
+
 ## 承認の工程：何度も直しが入り、労働条件の記載が混ざる
 
 下書きを出すと、人事、配属先の責任者、経営者と、何人もの確認を経ることになります。それぞれが別の観点で直しを入れ、ある人の直しを反映すると別の人が元に戻す、ということが起こります。直しの回数が増えると、稼働時間が当初の見込みを大きく超えます。受ける前に、承認する人と順番、直しを受け付ける回数を決めておきます。直しの意見が食い違ったときに、どの人の判断を優先するかも決めておくと、行き来が減ります。

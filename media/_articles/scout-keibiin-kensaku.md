@@ -30,6 +30,15 @@ related: ["scout-keibiin-bunmen", "scout-keibiin-henshin-go", "scout-backend-eng
 
 三つを同じ条件で混ぜて探すと、一覧に目的の違う人が並び、文面も送る順も決めにくくなります。探し方ごとに条件を分けて保存しておくと、募集に合わせて使い分けやすくなります。訴求の選び方は[警備員向けスカウト文面の型](/media/rpo-keibiin-scout/)で整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの探し方を使い分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格で探す</strong><span>資格を持つ人を配置する現場の募集 ／ 配置する現場と、資格の扱われ方</span></li>
+    <li><strong>警備の経験で探す</strong><span>責任者の募集、経験者を中心にした募集 ／ 任せる役割と、勤務の組み方</span></li>
+    <li><strong>近い仕事の経験で探す</strong><span>施設警備などで対象を広げたい募集 ／ 入社後の教育と、最初に担当する業務</span></li>
+  </ul>
+</figure>
+
 ## 通える範囲は、現場の場所と勤務の時間帯で決める
 
 探し方を決めたら、通える範囲で絞ります。警備員の場合、通える範囲の決め方は業務の種類によって変わります。

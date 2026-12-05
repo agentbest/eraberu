@@ -21,6 +21,16 @@ serviceProfile: "scout"
 
 こうした事情は、条件の良さでは解決しません。次の職場で、どんな役員と、どのように働けるのかが分からないと、転職を考える材料になりません。スカウトの訴求は、この事情の裏返しとして選びます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜刺さりやすい訴求と外しやすい訴求</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>役員の仕事の進め方と、秘書に期待すること</strong><span>働き方が合うかを判断できる ／ 経営者の近くで働ける ／ 誰の近くか、どう働くかが分からない</span></li>
+    <li><strong>任される範囲（予定の管理だけか、資料作成や社外との調整もか）</strong><span>仕事が広がるかを判断できる ／ 幅広い業務をお任せ ／ 何でも頼まれるのではと受け取られる</span></li>
+    <li><strong>秘書の仕事をどう評価しているか</strong><span>評価されにくさを避けたい ／ やりがいのある仕事 ／ どの会社でも書ける</span></li>
+    <li><strong>秘書室の体制と、休みの取り方</strong><span>一人で抱え込むかを判断できる ／ 落ち着いた職場 ／ 中身が分からない</span></li>
+  </ul>
+</figure>
+
 ## 刺さりやすい訴求と外しやすい訴求
 
 秘書の経験者に向けた訴求を、刺さりやすいものと外しやすいものに分けると、次のようになります。

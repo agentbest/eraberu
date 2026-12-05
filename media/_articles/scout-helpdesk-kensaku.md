@@ -20,6 +20,16 @@ related: ["scout-helpdesk-bunmen", "scout-helpdesk-henshin-go", "scout-backend-e
 
 小規模な会社では、一人の担当者がヘルプデスクから機器の管理、システムの運用までを兼ねていることもあり、その人は社内SEや情報システムとして登録していることが多くあります。職種の分類で一つだけを選ぶと、こうした人を取りこぼします。分類は隣接する呼び方まで含めて広めにとり、経歴の記述で絞り込みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜対応の相手と段階で検索条件を組む</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社内ヘルプデスクの一次対応</strong><span>社員、社内、従業員 ／ 受付、問い合わせ対応、記録</span></li>
+    <li><strong>社内ヘルプデスクの二次対応</strong><span>社員、社内、情報システム ／ 切り分け、障害対応、調査</span></li>
+    <li><strong>運用まで担う人</strong><span>社内、情報システム ／ アカウント管理、キッティング、手順書</span></li>
+    <li><strong>製品のテクニカルサポート</strong><span>顧客、ユーザー、利用者 ／ 技術問い合わせ、エスカレーション</span></li>
+  </ul>
+</figure>
+
 ## 対応の相手と段階で検索条件を組む
 
 検索条件は、対応の相手と対応の段階の二つの軸で組みます。対応の相手は、社員か、外部の利用者か。対応の段階は、受付と記録が中心か、切り分けと解決まで担うか、運用や改善まで担うか、です。この二つを組み合わせると、探す人の姿がはっきりします。

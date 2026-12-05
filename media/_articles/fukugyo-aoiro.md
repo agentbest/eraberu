@@ -36,6 +36,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜控除額は三段階、要件がそれぞれ違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>55万円</strong><span>事業所得などを生じる事業を営んでいる／取引を正規の簿記の原則（一般的には複式簿記）で記帳している／貸借対照表と損益計算書などを確定申告書に添付し、期限内に提出する</span></li>
+    <li><strong>65万円</strong><span>55万円の要件をすべて満たし、さらに仕訳帳と総勘定元帳を一定の要件で電子帳簿保存しているか、確定申告書や決算書類をe-Taxで期限内に送信している</span></li>
+    <li><strong>10万円</strong><span>55万円・65万円の要件に当てはまらない青色申告者</span></li>
+  </ul>
+</figure>
+
 ## 控除額は三段階、要件がそれぞれ違う
 
 国税庁のタックスアンサーNo.2072によると、青色申告特別控除には65万円、55万円、10万円の三段階があります。控除額が大きいほど、求められる記帳と提出の方法が厳しくなります。

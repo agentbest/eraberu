@@ -20,6 +20,16 @@ related: ["rpo-doubutsu-byoin-kyujin", "rpo-doubutsu-byoin-shinsotsu", "rpo-doub
 
 「動物が好き」という言葉だけで募集すると、こうした現実を知らない人が多く集まります。選考の手間が増えるうえ、入職後に「思っていた仕事と違う」と感じて離れる人が出ると、教えた時間が無駄になり、残った職員の負担も増えます。母集団を広げるときは、数を増やすことよりも、仕事の現実を知ったうえで応募する人を増やすことを目指します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事を、資格と動物への関わり方で分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>獣医師</strong><span>国家資格が必要 ／ 診療の中心を担う ／ 診療の分野や働き方の違う獣医師</span></li>
+    <li><strong>愛玩動物看護師</strong><span>国家資格が必要な業務がある ／ 診療の補助、看護、入院の世話 ／ 資格を持ちながら別の業界にいる人</span></li>
+    <li><strong>動物看護の補助</strong><span>担える範囲を確かめる必要がある ／ 保定、清掃、世話の補助 ／ トリミングやペットショップ、ペットホテルの経験者</span></li>
+    <li><strong>受付・事務</strong><span>資格は不要 ／ 飼い主さんとの接点が中心 ／ 医療機関の受付、接客、事務の経験者</span></li>
+  </ul>
+</figure>
+
 ## 仕事を、資格と動物への関わり方で分ける
 
 動物病院の仕事は、資格が必要かどうか、動物にどのくらい関わるかで、いくつかに分かれます。分けることで、それぞれの仕事に近い経験を持つ人がどこにいるかが見えてきます。

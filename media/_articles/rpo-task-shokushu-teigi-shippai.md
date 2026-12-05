@@ -66,6 +66,14 @@ JDを作った後に起きる失敗は、作ったJDが使われないことで�
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>JDの失敗は、書く作業の前後で起きる</strong><span>JDの作成というと、決まった書式に沿って文章を書く作業を思い浮かべます。</span></li>
+    <li><strong>外部に任せる前に社内で決めておくこと</strong><span>ここまでの失敗を避けるために、外部に任せる前に社内で決めておきたいのは、聞き取りの相手と時間、必須の条件を最終的に決める人、JDを使う場面、更新の担当の四つです。</span></li>
+  </ul>
+</figure>
+
 ## 外部に任せる前に社内で決めておくこと
 
 ここまでの失敗を避けるために、外部に任せる前に社内で決めておきたいのは、聞き取りの相手と時間、必須の条件を最終的に決める人、JDを使う場面、更新の担当の四つです。これらは会社の判断であり、外部が代わりに決めることはできません。

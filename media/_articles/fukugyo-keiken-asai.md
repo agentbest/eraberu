@@ -29,6 +29,16 @@ related: ["fukugyo-chokusetsu", "fukugyo-manager", "fukugyo-nani-kara", "fukugyo
 
 構造の大半は、「探す軸が自分の経験になっている」ことです。軸を「案件の条件」に変えると、受けられる案件が見えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験が浅くても受けられる案件の四つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼側に型がある</strong><span>文面の型、対象の基準、手順、記録の表が、依頼側にある ／ 型に沿って動けばよく、型を作る経験は要らない</span></li>
+    <li><strong>成果物が明確</strong><span>「求人票の初稿」「スカウト〇通の送信と一次返信」「面接の質問の一覧」など、出すものが決まっている ／ 「うまくやる」ではなく「これを出す」なので、経験の深さで評価されない</span></li>
+    <li><strong>期間が短い</strong><span>一〜三か月で終わる ／ 途中で合わなくても、期間で区切れる。長期の伴走は経験が要る</span></li>
+    <li><strong>判断を含まない</strong><span>合否、条件、優先順位の判断は依頼側。自分は作業と素案 ／ 判断は経験者でも外部からは受けにくい。含まなければ、経験の差が出にくい</span></li>
+  </ul>
+</figure>
+
 ## 経験が浅くても受けられる案件の四つの条件
 
 経験の深さに関わらず受けられる案件の、四つの条件です。

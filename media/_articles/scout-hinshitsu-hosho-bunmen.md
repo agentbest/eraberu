@@ -20,6 +20,15 @@ related: ["scout-hinshitsu-hosho-kensaku", "scout-hinshitsu-hosho-henshin-go", "
 
 相手が書かれていると、候補者は自分の得意な仕事かどうかを判断できます。段階が書かれていると、仕組みづくりに関わりたいのか、整った環境で専門を深めたいのかという自分の志向と照らし合わせられます。この二つが件名で分かると、合う人が開き、合わない人は開かないため、開封の後の返信の割合が上がりやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>件名に入れるのは「相手」と「段階」</strong><span>品質保証の経験者が件名を見て開くかどうかを決めるとき、手がかりになるのは、どの相手と向き合う仕事かと、品質の仕組みがどの段階にあるかです。</span></li>
+    <li><strong>件名の作り方</strong><span>件名は、一通ごとに一から考えるのではなく、相手と段階の組み合わせごとに型を作っておき、候補者に合わせて選びます。</span></li>
+    <li><strong>本文は四つの問いに順に答える</strong><span>本文は、品質保証の経験者がスカウトを読みながら抱く四つの問いに、順に答える形で組みます。</span></li>
+  </ul>
+</figure>
+
 ## 件名の作り方
 
 件名は、一通ごとに一から考えるのではなく、相手と段階の組み合わせごとに型を作っておき、候補者に合わせて選びます。たとえば次のような型です。

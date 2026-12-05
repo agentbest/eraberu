@@ -23,6 +23,15 @@ serviceProfile: "process"
 
 三つ目は、忙しさの波です。不具合の連絡や顧客の監査が重なると、報告の期限に向けて対応が集中します。どのくらいの頻度で波が来て、そのときにどう分担しているのかが分からないと、候補者は入社後の生活を思い描けません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜転職の理由を選考の早い段階で聞く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>顧客の前で一人で背負うこと</strong><span>顧客対応の分担と、最近の一件の進め方 ／ 品質保証の責任者</span></li>
+    <li><strong>判断を覆されること</strong><span>判断の権限と、経営や製造の受け止め方 ／ 経営、製造の責任者</span></li>
+    <li><strong>忙しさの波に飲まれること</strong><span>波の頻度と、そのときの分担の仕方 ／ 品質保証の責任者、人事</span></li>
+  </ul>
+</figure>
+
 ## 転職の理由を選考の早い段階で聞く
 
 三つの不安のうち、候補者がどれを最も気にしているかは、人によって違います。それを知るために、選考の早い段階で転職の理由を聞きます。「今の職場で、続けるのが難しいと感じたのはどんな点ですか」と聞き、候補者が何を避けたいのかを知ります。

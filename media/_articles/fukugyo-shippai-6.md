@@ -40,6 +40,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>単価が上がらない五つの原因</strong><span>単価が上がらない原因は、次の五つに分けられます。</span></li>
+    <li><strong>原因ごとの直し方</strong><span>まず、作業ごとにかかった時間を記録してください。</span></li>
+    <li><strong>作業者の立場から抜け出す</strong><span>作業者の立場のままでは、単価は作業の時間でしか決まらず、上がりにくくなります。</span></li>
+  </ul>
+</figure>
+
 ## 原因ごとの直し方
 
 ### 時間が見えていない場合

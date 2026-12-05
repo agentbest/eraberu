@@ -93,6 +93,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜その後の接点</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>当日の最後</strong><span>「まず話を聞くだけ」のカジュアル面談の入口を案内。希望する人だけ。押さない</span></li>
+    <li><strong>翌日</strong><span>参加への礼と、面談の入口の再案内。一度だけ。同意の範囲で</span></li>
+    <li><strong>面談</strong><span>カジュアル面談の型で。イベントで出た迷いに答える</span></li>
+    <li><strong>面談に進まなかった人</strong><span>同意の範囲でタレントプールに入れるか、情報を出す。依頼側の決まりで</span></li>
+  </ul>
+</figure>
+
 ## その後の接点
 
 | 時期 | 中身 |

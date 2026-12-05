@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「設計経験者」で用途を決めないときです。一覧が混ざり、文面も混ざります。用途は絞ったまま、段階と転向元を広げるのが順番です。決め方は[建築設計の採用要件の作り方](/media/rpo-kenchiku-sekkei-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「分野」「用途」「任せる段階」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分野</strong><span>意匠と構造と設備は別の職種。分野が違う人には送らない</span></li>
+    <li><strong>用途</strong><span>住宅の設計者と商業や公共の設計者は、経験も関心も違う。用途は絞る</span></li>
+    <li><strong>任せる段階</strong><span>基本設計から任せるなら基本設計の経験者。実施設計が主なら実施の経験者。段階は広げられる</span></li>
+  </ul>
+</figure>
+
 ## 資格や年数ではなく経験で組む
 
 条件に入れるのは、資格や年数ではなく、要件の必須に当たる経験です。資格は、業務に法令上必要な場合だけ必須にし、それ以外は歓迎にします。肩書は「または」で複数（建築設計、意匠設計、設計、設計監理、設計事務所、設計部）を入れるか、入れずにプロフィールの言葉で読みます。

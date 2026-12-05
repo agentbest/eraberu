@@ -26,6 +26,15 @@ related: ["fukugyo-choka-kadou", "fukugyo-koushin", "fukugyo-mibarai", "fukugyo-
 
 依頼側の会社には、それぞれの締め日と支払日の慣行があり、副業の受ける側にも同じ条件が適用されることが多い。慣行は変えにくいので、確認して、自分の資金繰りに組み込みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>支払いサイトの仕組み</strong><span>支払いサイトは、「いつまでの稼働を、いつ払うか」の取り決めです。</span></li>
+    <li><strong>契約前に確認する四つ</strong><span>契約の前に、次の四つを確認し、書面に残します。</span></li>
+    <li><strong>依頼側の都合と、受ける側の都合</strong><span>支払いサイトには、依頼側と受ける側で、それぞれの都合があります。</span></li>
+  </ul>
+</figure>
+
 ## 契約前に確認する四つ
 
 契約の前に、次の四つを確認し、書面に残します。

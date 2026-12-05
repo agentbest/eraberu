@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 これらは面接で聞かれれば答えるものの、聞かれなければ話さないまま内定に至ることがあります。候補者は内定の後に、答えの無い疑問を抱えたまま他社と比べることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の段階ごとに見せるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>カジュアル面談</strong><span>データの所在と、モデルの使われ方の全体 ／ 概要の図を画面で見せる</span></li>
+    <li><strong>一回目の面接</strong><span>現場の機械学習エンジニアの仕事の実際 ／ 最近の案件の進め方を話す</span></li>
+    <li><strong>二回目の面接</strong><span>事業の側から見た機械学習への期待 ／ 事業の担当者が面接に加わる</span></li>
+    <li><strong>最終面接</strong><span>入社後に最初に担う仕事と、計算の環境 ／ 開発の責任者が具体的に話す</span></li>
+  </ul>
+</figure>
+
 ## 選考の段階ごとに見せるもの
 
 見通しを立ててもらうには、選考の段階ごとに何を見せるかを決めておきます。内定の後にまとめて説明するより、段階ごとに少しずつ見せるほうが、候補者は理解を積み上げやすくなります。

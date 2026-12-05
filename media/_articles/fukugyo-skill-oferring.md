@@ -26,6 +26,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 オファー面談は、選考の最後の段であって、選考の後の事務ではありません。動機づけの設計の最後の段として置きます。動機づけの型は[動機づけの設計](/media/fukugyo-skill-douki-zuke/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの目的</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>条件の説明</strong><span>書面のとおりに、何がどう決まっているか。質問に答える ／ 依頼側の人事</span></li>
+    <li><strong>残っている迷いへの答え</strong><span>選考の各段で記録した「候補者の質問と迷い」のうち、まだ答えていないもの ／ 現場の責任者（役割・人）、人事（制度）</span></li>
+    <li><strong>入社後の見通し</strong><span>最初の三か月、一緒に働く人、入社日までの流れ ／ 現場の責任者</span></li>
+    <li><strong>決め方と期限の合意</strong><span>何を確かめれば決められるか。期限。期限までの接点 ／ 人事</span></li>
+  </ul>
+</figure>
+
 ## 四つの目的
 
 | 目的 | 中身 | 担う人 |

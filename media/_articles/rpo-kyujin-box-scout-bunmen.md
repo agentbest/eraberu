@@ -43,6 +43,14 @@ serviceConfirm_helpyou: "管理環境と更新可否、求人材料・原稿作�
 
 この違いが文面の作り方に効きます。求人ボックス上で作る場合は、自分で項目を埋める形になります。連携の場合は、掲載される内容が独自の整形を経るため、直す対象は自社サイトのページです。**自社サイトを持っていない段階なら、求人ボックス上で作るほうが書いた内容が反映されやすくなります。** 経路の選び方は[運用代行とは](/media/rpo-kyujin-box-unyou-daikou/)に整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜書く場所は経路で変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人情報ページを持たない</strong><span>求人ボックス上で求人票を作成 ／ 求人投稿まで5分で、最短当日から掲載可能。応募者は求人ボックス上で管理できる</span></li>
+    <li><strong>求人情報ページを持つ</strong><span>自社サイトの求人ページ（連携） ／ クロールやXMLフィードから取得した情報を独自の整形を施した上で掲載</span></li>
+  </ul>
+</figure>
+
 ## 書く四項目
 
 クリック課金の媒体なので、クリックした人が応募しない求人票は費用だけが出ます。読んだ人が判断できる状態にするために、四つを具体にします。

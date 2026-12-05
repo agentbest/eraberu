@@ -46,6 +46,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **そして、「条件次第」の三つが判断の分かれ目になります**。候補者の選定、書き分け、返信対応。**ここを任せるかどうかで、費用も結果も変わります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程ごとの切り分け</strong><span>判断の少ない工程は任せやすく、多い工程は条件が要ります。</span></li>
+    <li><strong>自社の状態で決める</strong><span>要件を検索条件に翻訳できる人がいるか</span></li>
+    <li><strong>任せやすい組み合わせ</strong><span>社内に設計できる人がいて、手が足りない場合に噛み合います。</span></li>
+  </ul>
+</figure>
+
 ## 自社の状態で決める
 
 **要件を検索条件に翻訳できる人がいるか**

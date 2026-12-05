@@ -42,6 +42,15 @@ serviceProfile: "engineer"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の関心の向きに合わせて話を深める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>新しい手法を試したい</strong><span>試す時間と自由があるか ／ 手法を選ぶ流れ、試した例、外部での発表の扱い</span></li>
+    <li><strong>事業の課題を解きたい</strong><span>モデルが事業で使われるか ／ 事業の側とのやりとり、使われ方の具体、成果の測り方</span></li>
+    <li><strong>仕組みを作りたい</strong><span>本番で動かし続ける基盤があるか ／ いまの基盤の状態、手作業で回している部分、整えたい部分</span></li>
+  </ul>
+</figure>
+
 ## 候補者の関心の向きに合わせて話を深める
 
 三つの事実を話した後は、候補者の関心の向きに合わせて話を深めます。機械学習の候補者の関心は、大きく三つの向きに分かれることが多くあります。向きごとに、深めるとよい話を表にまとめます。

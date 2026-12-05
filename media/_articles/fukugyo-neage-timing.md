@@ -30,6 +30,15 @@ related: ["fukugyo-tanka-agekata", "fukugyo-daikigyo-keiken", "fukugyo-honnngyou
 
 サインが無いのに値上げを申し出ると、「なぜ」に答えられません。サインを、まず自分で確認します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>値上げを考える四つのサイン</strong><span>一.実際の稼働が、見積もりを上回っている。</span></li>
+    <li><strong>申し出るタイミング</strong><span>値上げを申し出るタイミングは、契約の節目です。</span></li>
+    <li><strong>根拠の作り方</strong><span>感情や、他の人との比較ではなく、自分の案件の数字です。</span></li>
+  </ul>
+</figure>
+
 ## 申し出るタイミング
 
 値上げを申し出るタイミングは、契約の節目です。節目でない時期に申し出ると、「なぜ今」となります。

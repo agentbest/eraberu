@@ -30,6 +30,16 @@ serviceProfile: "process"
 
 表は、四つの理由を、選考のどの段階で確かめるかに割り振ったものです。どの理由も、内定を出した後に初めて分かるのではなく、選考の途中で確かめられます。確かめる段階を決めておかないと、面接する人によって聞いたり聞かなかったりになり、兆しを見逃します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜辞退の理由を四つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の中身の思い違い</strong><span>面接・見学 ／ 担ってほしい業務の範囲を伝え、候補者の期待と合うか</span></li>
+    <li><strong>勤務の条件</strong><span>最初の面接 ／ 当番、休日、急患の扱いを伝え、受け止め方を聞く</span></li>
+    <li><strong>今の病院との関係</strong><span>最終面接・条件の提示 ／ 退職の申し出の時期、引き止めの見込み、入職できる時期</span></li>
+    <li><strong>他院との比較</strong><span>選考の途中ずっと ／ 他の病院の選考の状況、比べている点</span></li>
+  </ul>
+</figure>
+
 ## 仕事の中身と条件は、早い段階ですり合わせる
 
 仕事の中身と勤務の条件の思い違いは、選考の早い段階で解消できます。最初の面接や見学の場で、担ってほしい業務の範囲と、当番や休みの条件を具体的に伝え、候補者の受け止め方を聞きます。

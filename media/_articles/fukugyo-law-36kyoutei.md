@@ -42,6 +42,15 @@ sources:
 
 **単位は事業場です。**第36条第1項は「当該事業場に」と書いています。本社と支店、店舗ごとに、それぞれの事業場で締結し、**所轄労働基準監督署長**に届け出ます。届出先も事業場ごとに変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜協定に定める事項</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>通常の三六協定</strong><span>様式第九号</span></li>
+    <li><strong>特別条項（第36条第5項に規定する事項の定めをする場合）</strong><span>様式第九号の二</span></li>
+    <li><strong>第36条第11項に規定する業務（新たな技術、商品又は役務の研究開発に係る業務）</strong><span>様式第九号の三</span></li>
+  </ul>
+</figure>
+
 ## 協定に定める事項
 
 **法定事項（第36条第2項）。**

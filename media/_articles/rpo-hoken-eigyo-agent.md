@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 紹介会社に依頼するときは、推薦してほしい人の条件を伝えるだけでなく、紹介会社の担当者が候補者に自信を持って説明できる材料を渡すことが、最初の一歩になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者に説明できる材料を渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>知り合いに売り込む仕事ですか</strong><span>顧客の見つけ方、知り合いへの提案を前提にするか ／ 候補者の最初の不安にその場で答える</span></li>
+    <li><strong>収入は安定しますか</strong><span>固定給と歩合の組み合わせ、研修の期間の扱い ／ 候補者の今の収入と比べる材料にする</span></li>
+    <li><strong>未経験でもできますか</strong><span>研修と募集人の登録までの流れ、試験の勉強の支え方 ／ 未経験の候補者に入社後の見通しを示す</span></li>
+    <li><strong>どんな人が続いていますか</strong><span>似た経歴で入社して続いている人の傾向 ／ 候補者が自分に合うかを判断する材料にする</span></li>
+  </ul>
+</figure>
+
 ## 候補者に説明できる材料を渡す
 
 紹介会社の担当者が候補者から受けやすい質問と、それに答えるための材料を、一枚にまとめて渡します。

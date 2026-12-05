@@ -27,6 +27,16 @@ related: ["fukugyo-kotowaru", "fukugyo-marunage", "fukugyo-taishoku-kanyo", "fuk
 
 四つの要点は、「どれも、役に立ちたい気持ちが越えさせる」ことです。範囲を広げるのは頼られたから、判断を引き受けるのは止まっているのが見えたから、社内に入るのは早く動きたいから、法令の線に近づくのは依頼側が困っているから。動機は善意で、結果は崩れです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの線</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一 範囲</strong><span>書面に書いた業務。含むこと ／ 「ついでに」「これも」で足された業務 ／ 時間が崩れ、単価が時間あたりで下がり、型が残らない</span></li>
+    <li><strong>二 判断</strong><span>判断の材料を選択肢の形で用意する ／ 合否・条件・優先順位を自分が決める ／ 判断の責任を負う。結果が悪いと自分に向く</span></li>
+    <li><strong>三 社内</strong><span>担当を窓口に、担当が出せる材料を作る ／ 現場に直接頼む、経営者に直接報告する、社内の人間関係に入る ／ 担当の立場を崩し、担当の協力を失う</span></li>
+    <li><strong>四 法令</strong><span>採用活動の補助。依頼側の環境の中で情報を扱う ／ 候補者との間に立つ、情報を自分の側に持つ、本業の情報を持ち込む ／ 職業安定法・個人情報・本業の規定に触れる可能性</span></li>
+  </ul>
+</figure>
+
 ## 踏み込みが起きる場面
 
 四つの線を越える場面は、決まっています。場面ごとに、越える瞬間を整理します。

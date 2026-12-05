@@ -26,6 +26,15 @@ serviceProfile: "process"
 
 これらは求人票に書いてあることもありますが、候補者は、求人票の言葉が実態とどれだけ合っているかを、現場の人の話から確かめたいと考えています。カジュアル面談は、この確かめのための場です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜誰が面談に出るか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場のマネージャー</strong><span>案件の中身、チームの動き方、配属の実態 ／ 候補者を評価する目線にならないよう、見せる側に徹する</span></li>
+    <li><strong>候補者に近い年次の社員</strong><span>入社後の実感、働き方の波、評価のされ方 ／ 良い話だけでなく、大変なことも話してよいと伝える</span></li>
+    <li><strong>採用担当</strong><span>選考の流れ、条件の考え方 ／ 案件の中身は現場の人に任せる</span></li>
+  </ul>
+</figure>
+
 ## 誰が面談に出るか
 
 カジュアル面談に誰が出るかで、伝わるものが変わります。採用担当だけが出ると、制度の説明はできても、案件の中身や働く実感は伝えにくくなります。コンサルタントの候補者にとっては、現場で案件を担っている人の話が最も知りたい情報です。

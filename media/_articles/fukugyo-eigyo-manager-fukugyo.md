@@ -27,6 +27,16 @@ related: ["fukugyo-eigyo-manager-hajimekata", "fukugyo-eigyo-manager-teian", "fu
 
 表から読み取ってほしいのは、どれも「人事の担当者と現場の間」にある工程だという点です。依頼側の会社では、人事の担当者が営業の仕事をよく知らず、営業の責任者は採用に時間を割けない、ということがよくあります。その間を埋められる人は、人事の経験しかない人より、現場の言葉で話せる分だけ頼りにされやすくなります。面接の基準の作り方は[構造化面接の設計](/media/fukugyo-skill-kouzou-mensetsu/)に、育成の段取りは[オンボーディングの設計](/media/fukugyo-skill-onboarding/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜営業マネージャーの経験のうち、人事の副業で売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>チームで活躍する人と苦戦する人を見てきた</strong><span>営業職の採用要件を、現場で見える行動の言葉にする ／ 要件が「コミュニケーション力」のように曖昧</span></li>
+    <li><strong>面接官として候補者を見てきた</strong><span>営業職の面接で聞く質問と、評価の基準をつくる ／ 面接官ごとに見る点がばらつく</span></li>
+    <li><strong>目標と進み具合を数字で追ってきた</strong><span>採用の各段階の数字を週ごとに追う運用を整える ／ 採用の進み具合を数字で見ていない</span></li>
+    <li><strong>新人を育ててきた</strong><span>営業職の入社後の育成の段取りと、最初の期間の目標づくり ／ 採っても育たずに辞めてしまう</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 営業マネージャー経験者が売りにくいのは、人事の実務の経験がないこと、労務や制度の知識が少ないこと、そして営業の成功の型を候補者や依頼側に押しつけてしまうおそれがあることです。

@@ -26,6 +26,15 @@ related: ["fukugyo-sharoushi-fukugyo", "fukugyo-sharoushi-teian", "fukugyo-sharo
 
 本業で知った情報は持ち込みません。社員の給与や社会保険の情報、労務の問題の経緯、就業規則の中身などは、本業の会社のものです。副業では、それらを含まない進め方や考え方だけを使います。分け方は[案件ごとの情報の分け方](/media/fukugyo-jouhou-bunri/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜資格の業務と、人事の副業を分けて準備する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格の業務として受けるもの</strong><span>社会保険の手続き、就業規則の作成、労務の相談など ／ 登録の区分と、勤務先に所属したまま受けられるかを公式の情報で確認</span></li>
+    <li><strong>人事の副業として受けるもの</strong><span>採用の段取りの整理、面接の観点づくり、評価の仕組みの整理など ／ 本業の兼業規定</span></li>
+    <li><strong>どちらでも受けないもの</strong><span>人を紹介して採用につなげること ／ 有料職業紹介の許可が必要になるおそれがあるため範囲外</span></li>
+  </ul>
+</figure>
+
 ## 資格の業務と、人事の副業を分けて準備する
 
 登録と兼業の要件を確かめたら、副業で受けるものを二つに分けて準備します。一つは、社会保険労務士の資格の業務として受けるもの。もう一つは、資格の有無にかかわらず受けられる人事の副業です。確かめた結果、資格の業務を副業で受けられない、あるいは準備に時間がかかると分かった場合は、まず人事の副業から始める道もあります。

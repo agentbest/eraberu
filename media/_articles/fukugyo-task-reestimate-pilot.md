@@ -18,6 +18,15 @@ reviewedAt: 2026-12-05
 
 問題なく進む例、情報が欠けた例、直前に変更が入った例を一件ずつ用意します。「着手時の前提と実際の作業時間」はテスト用に作り、実在の候補者や依頼先に通知が飛ばない経路で試します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜試行から本番までの流れ</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>テスト用に用意</strong><span>着手時の前提と実際の作業時間</span></li>
+    <li><strong>試行で実施</strong><span>調査・実作業・修正に分けて差分を示す</span></li>
+    <li><strong>本番前の確認</strong><span>優先順位変更か追加作業かを着手前に合意できる</span></li>
+  </ol>
+</figure>
+
 ## 試行の記録を残す
 
 各ケースで「調査・実作業・修正に分けて差分を示す」を実施し、期待した結果と実際の結果を並べます。手順を聞かなければ進めなかった箇所も未合格とし、記録した担当者以外にもう一度試してもらいます。

@@ -47,6 +47,15 @@ serviceConfirm_caster: "候補者選定・文面・配信の分担、現場へ�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜型づくりと、一人ひとりへの調整</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>型づくり</strong><span>職種ごとに、件名、冒頭、仕事の説明、会社の魅力、次の一歩の誘い方の骨組みを作る ／ 最初に時間がかかる。職種が多いほど増える</span></li>
+    <li><strong>一人ひとりへの調整</strong><span>候補者の経歴を読み、冒頭や仕事の説明の一部を候補者に合わせて変える ／ 送る人数に比例して増える</span></li>
+    <li><strong>見直し</strong><span>返信の数や中身を見て、型や調整の仕方を変える ／ 一定の頻度で発生する</span></li>
+  </ul>
+</figure>
+
 ## 料金の形ごとの考え方
 
 スカウト文面の作成を外部に頼むときの料金の形は、主に次のように分かれます。

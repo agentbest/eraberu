@@ -26,6 +26,15 @@ related: ["fukugyo-skill-1on1", "fukugyo-skill-engagement", "fukugyo-skill-exit-
 
 率は「結果」で、直す場所は「時期・段階・理由」の中にあります。率を出すなら、三つを並べた後の参考です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜並べる三つ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>辞めた時期</strong><span>入社後の節目（三か月以内・半年以内・一年以内・それ以降） ／ 早期は採用と受け入れ、それ以降は仕事と上司と見通し</span></li>
+    <li><strong>採用のどの段階のずれか</strong><span>要件・求人票・面接・内定後・受け入れ・その後 ／ 直す場所</span></li>
+    <li><strong>理由の分類</strong><span>仕事の中身・上司との関係・見通し（役割、処遇）・働き方・私的な事情・その他 ／ どの箇所か。「その後」の中の内訳</span></li>
+  </ul>
+</figure>
+
 ## 並べる三つ
 
 | 軸 | 分け方 | 見えること |

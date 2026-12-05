@@ -27,6 +27,16 @@ related: ["fukugyo-eigyo-kara-fukugyo", "fukugyo-eigyo-kara-teian", "fukugyo-eig
 
 表で伝えたいのは、四つの段階のどこにも「本業との関係」が付いてくることです。営業の人脈が広いほど、副業の相手が本業の顧客と重なりやすくなります。最初にこの点を整理しておくと、後の段階で迷う場面が減ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の1件までを四つの段階に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>確認</strong><span>就業規則・兼業の規定を読み、守秘の範囲を確かめる ／ 顧客や取引先にあたる会社を相手にしてよいか</span></li>
+    <li><strong>見せ方</strong><span>営業の経験を採用の工程の言葉に置き換える ／ 本業の顧客名や成績の数字を書かない</span></li>
+    <li><strong>探す</strong><span>営業の型が効く工程の案件に絞って当たる ／ 本業の顧客から直接依頼を受けない</span></li>
+    <li><strong>受ける</strong><span>範囲の狭い成果物で区切って引き受ける ／ 本業の勤務時間と重ならない進め方にする</span></li>
+  </ul>
+</figure>
+
 ## 規定と守秘：営業の顧客情報は持ち出さない
 
 最初に就業規則と兼業の規定を読みます。副業が届出制か許可制か、同業や取引先との関わりを制限しているかは、会社によって異なります。規定の読み方は[就業規則で副業がどう扱われるか](/media/fukugyo-law-shugyo-kisoku/)に整理しています。

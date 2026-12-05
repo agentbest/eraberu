@@ -37,6 +37,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 見積もりに一つの数字しか無いとき、それが両方を含むのか、代行費だけなのかを最初に確認します。含んでいる場合は、内訳を出してもらいます。内訳が無いと、媒体を替えたときや、プランを変えたときに、費用がどう動くかが読めません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>費用は二層でできている</strong><span>スカウト代行にかかる費用は、性質の違う二つに分かれます。</span></li>
+    <li><strong>契約の形は三つ</strong><span>媒体との契約を誰が結ぶかで、形は三つに分かれます。</span></li>
+    <li><strong>判断の軸：記録・関係・切り替えの自由</strong><span> 誰に、いつ、何を送り、どう返ってきたか。</span></li>
+  </ul>
+</figure>
+
 ## 契約の形は三つ
 
 媒体との契約を誰が結ぶかで、形は三つに分かれます。

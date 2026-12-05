@@ -22,6 +22,15 @@ related: ["rpo-task-senkou-flow-daikou", "rpo-task-senkou-flow-shippai", "rpo-ta
 
 もう一つ引き継がれにくいのは、運用の中で変わってきたことです。設計した当初のフロー図と、今実際に動いているフローが違っていることは珍しくありません。図が古いまま引き継ぐと、新しい担当者は図と実態の違いに戸惑います。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>フロー図だけでは引き継げない理由</strong><span>選考フローの図は、書類選考、一次面接、二次面接、最終面接、内定、という段階の並びを示します。</span></li>
+    <li><strong>代行へ渡すときに用意する資料</strong><span>社内から代行へ渡すときは、代行が今のフローを正しく理解し、改善の案を出せる材料を揃えます。</span></li>
+    <li><strong>代行から戻すときに受け取る資料</strong><span>契約の終了や内製化で社内に戻すときは、代行が契約期間中に変えたことと、その理由を受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 代行へ渡すときに用意する資料
 
 社内から代行へ渡すときは、代行が今のフローを正しく理解し、改善の案を出せる材料を揃えます。次の表は、渡す資料と、それを基に代行が何をできるようになるかを並べたものです。

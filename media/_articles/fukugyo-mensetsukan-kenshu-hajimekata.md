@@ -20,6 +20,15 @@ related: ["fukugyo-mensetsukan-kenshu-fukugyo", "fukugyo-mensetsukan-kenshu-shig
 
 一方で、講師の経験が浅い人が気をつけたいのは、人前で話すことに意識が向きすぎて、講義の比重が大きい研修を作ってしまうことです。最初の1件では、話す時間を短くし、面接官に評価を付けてもらい、割れたところを話し合う時間を長くする形を選ぶと、話す力の差が目立ちにくく、結果も残りやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を書き出す：ずれを見つけた場面、そろえた方法、変わったこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ずれを見つけた場面</strong><span>同じ候補者で、一次と二次の面接官の評価が逆になった ／ ずれに気づける目があるか</span></li>
+    <li><strong>そろえた方法</strong><span>項目の言葉を、面接で出る話の形に言い換え、段階ごとの例を書いた ／ ものさしを作り直せるか</span></li>
+    <li><strong>変わったこと</strong><span>評価の理由が記録に書かれるようになり、面接官同士の話し合いが短くなった ／ 研修のあとに何が残るか</span></li>
+  </ul>
+</figure>
+
 ## 経験を書き出す：ずれを見つけた場面、そろえた方法、変わったこと
 
 社内の経験を、場面・方法・変化の三つの組で書き出します。

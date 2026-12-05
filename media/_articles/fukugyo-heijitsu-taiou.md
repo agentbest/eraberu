@@ -30,6 +30,15 @@ related: ["fukugyo-renraku-sokudo", "fukugyo-choki", "fukugyo-fukusuu-kanri", "f
 
 理由の要点は、「日中に返すことは、返した一回の問題ではなく、依頼側の期待を変える」ことです。一度返せば、依頼側は次も日中に返ってくると期待し、期待に応え続けると本業が削れ、応えられないと「前は返してくれたのに」となります。最初から返さない形にすれば、期待は最初から「夜に返る」で固まります。本業への影響は[本業のパフォーマンスへの影響](/media/fukugyo-honngyou-eikyou/)に、端末の分け方は[私物端末で作業してよいか](/media/fukugyo-tanmatsu/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に伝える三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、返せない時間帯</strong><span>「平日の九時から十八時は、本業のため返せません。連絡は夜の稼働時間にまとめて返します」 ／ 依頼側は日中に返ってくると思い、返らないと不安になる</span></li>
+    <li><strong>二、急ぎの定義</strong><span>「急ぎとは、候補者の当日の辞退や面接の当日の変更など、その日のうちに依頼側の採用が止まるものです。それ以外は夜に返します」 ／ 依頼側の「急ぎ」が、担当者の「急ぎ」と違い、全部が急ぎになる</span></li>
+    <li><strong>三、急ぎの経路</strong><span>「急ぎの場合だけ、この電話（または特定のチャット）に。それ以外の経路は日中は見ません」 ／ 全部の経路を日中に見ることになる</span></li>
+  </ul>
+</figure>
+
 ## 先に伝える三つのこと
 
 平日日中の連絡の対応は、契約の前に三つを伝えることで決まります。

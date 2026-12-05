@@ -55,6 +55,15 @@ related: ["rpo-family-business-keikaku", "rpo-family-business-rpo", "rpo-family-
 
 よく見られるのは、カジュアル面談の後、選考に進む意思を確かめた候補者とだけオーナーが話す形です。オーナーが話す時間を週のうち決まった枠に置いておけば、日程調整も簡単になります。オーナーが話す場面を早い段階に置くか、最後に置くかは、オーナーの時間と候補者の数を見て決めます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜週の運用を一枚の表にする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>週のはじめ</strong><span>新しく登録された候補者の確認と送信 ／ 条件を絞っているので短時間で終わる量にする</span></li>
+    <li><strong>週の半ば</strong><span>返信への対応とカジュアル面談の案内 ／ 返信はその日のうちに一次の回答を返す</span></li>
+    <li><strong>週の後半</strong><span>オーナー面談の枠の調整と記録の更新 ／ オーナーの枠に合わせて候補者を案内する</span></li>
+  </ul>
+</figure>
+
 ## 週の運用を一枚の表にする
 
 兼務の担当者がスカウトを続けるには、毎週何をするかを一枚の表にしておくと迷いません。曜日ごとに作業を決めておくと、他の仕事が入っても、どこまで進んでいるかが分かります。

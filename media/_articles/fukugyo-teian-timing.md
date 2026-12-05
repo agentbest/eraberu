@@ -29,6 +29,15 @@ related: ["fukugyo-hantai-sareta", "fukugyo-shinrai", "fukugyo-shoukai-tanomu", 
 
 理由の要点は、「依頼側が提案を聞く姿勢になっているか」です。姿勢が無いときに出した提案は、内容がどれだけ正しくても、聞かれません。姿勢ができるのは、外部の担当者が何かを見せた後か、依頼側が自分で困りごとに気づいたときか、依頼側が計画を組み直す時期です。信頼を作る順番は[短期成果と中長期施策のバランス](/media/fukugyo-tanki-choki/)に、依頼側の社内の構造は[外部の立場だからできること](/media/fukugyo-gaibu-tachiba/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出してよい三つのタイミング</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の成果が出た直後</strong><span>「この人に頼んでよかった」と担当者が感じている。次の提案を聞く姿勢がある ／ 成果の結果が示した次の課題。「返信は来るようになったので、次は面接の設定率を上げるために、面接官の枠の固定を」</span></li>
+    <li><strong>依頼側が困りごとを自分から口にした直後</strong><span>担当者が「何とかしたい」と思っている。提案は答えになる ／ その困りごとに直接答える提案。「日程が組めないとおっしゃっていた件、候補者に複数の候補日を最初から提示する形にできます」</span></li>
+    <li><strong>契約の更新の二か月前</strong><span>依頼側が次の期の範囲と予算を考える時期。提案が計画に乗る ／ 次の期の範囲に関わる提案。「次の期は、求人票の見直しを範囲に入れてはどうか」。更新時の条件見直し</span></li>
+  </ul>
+</figure>
+
 ## 出してよい三つのタイミング
 
 三つのタイミングは、依頼側が提案を聞く姿勢になっている瞬間です。

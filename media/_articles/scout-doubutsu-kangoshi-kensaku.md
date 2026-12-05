@@ -59,6 +59,16 @@ serviceProfile: "scout"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者の層ごとに見る点を変える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現役で動物病院に勤めている人</strong><span>担ってきた業務、病院の規模や診療の分野 ／ 任せる業務と、今の職場との違い</span></li>
+    <li><strong>ブランクがあり復職を考えている人</strong><span>以前の業務、希望の勤務日数や時間 ／ 最初の期間の教え方、勤務の相談の可否</span></li>
+    <li><strong>資格を持ち、動物病院以外で働いてきた人</strong><span>ペット関連の仕事での経験、病院で働く意欲 ／ 病院の業務で教える内容と順番</span></li>
+    <li><strong>学校で学んだが別の仕事に就いた人</strong><span>学んだ内容、今の仕事を選んだ事情 ／ 未経験から始める場合の段階</span></li>
+  </ul>
+</figure>
+
 ## 候補者の層ごとに見る点を変える
 
 検索結果に並ぶ候補者は、経歴によっていくつかの層に分かれます。層ごとに見る点を変えると、プロフィールを読む時間を減らせます。

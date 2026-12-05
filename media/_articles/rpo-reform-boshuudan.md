@@ -23,6 +23,15 @@ serviceProfile: "attraction"
 
 こうした事情から、リフォームの母集団は実際より小さく見えます。リフォームの仕事に向く経験を持つ人は、業界の外にも多くいますが、その人たちに求人が届いていないことが多いのです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜分岐一：探している人の検索の言葉に載っているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>リフォームアドバイザー</strong><span>お客様の家を見て提案し、見積もりと契約まで担う ／ リフォーム営業、住宅営業、提案営業</span></li>
+    <li><strong>工事担当</strong><span>職人の手配と工程の管理、現場の確認 ／ 施工管理、現場管理、リフォーム施工管理</span></li>
+    <li><strong>営業兼現場管理</strong><span>提案から工事の完了までを一人で受け持つ ／ リフォーム営業、施工管理、住宅の営業と現場管理</span></li>
+  </ul>
+</figure>
+
 ## 分岐一：探している人の検索の言葉に載っているか
 
 最初に確かめるのは、求人が求職者の検索の言葉に載っているかです。社内での呼び名がそのまま職種名になっていると、求職者が検索する言葉と合わず、見つけてもらえません。

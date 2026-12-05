@@ -26,6 +26,16 @@ related: ["fukugyo-shakai-hoken-fukugyo", "fukugyo-shakai-hoken-hajimekata", "fu
 
 あわせて、過去の抜けや遅れを集めます。聞き取りで見えてくることが多いのは、場面の発生そのものに担当者が気づいていないケースです。社員が結婚して扶養の家族が増えたのに会社に知らせていなかった、現場の判断で勤務時間が変わったのに担当者に伝わっていなかった、といった形です。抜けは担当者の責任として扱わず、どの受け渡しで落ちたかを記録します。聞き取りの進め方は[ヒアリングの技能](/media/fukugyo-hearing-skill/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜場面の一覧と情報の集め方をつくる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>扶養の変更</strong><span>社員本人 ／ 社員が知らせる案内と、集める情報の一覧 ／ 扱いの判断、届出</span></li>
+    <li><strong>報酬の変更</strong><span>人事、現場の上長 ／ 変更が担当者に届く流れ ／ 届出が要るかの判断、届出</span></li>
+    <li><strong>退職</strong><span>現場の上長、人事 ／ 退職が決まった時点で担当者に知らせる流れ ／ 届出、本人への案内の中身</span></li>
+    <li><strong>休業と復帰</strong><span>社員本人、現場の上長 ／ 休業の予定が担当者に届く流れ ／ 扱いの判断、届出</span></li>
+  </ul>
+</figure>
+
 ## 場面の一覧と情報の集め方をつくる
 
 聞き取りをもとに、手続きが発生する場面の一覧を作ります。一覧は、場面ごとに、きっかけ（誰が何を知ったときに発生するか）、社員から集める情報、集める期日の目安、情報を受け取る担当、社会保険労務士に渡す担当、を一行ずつ書きます。期日の目安や集める情報の項目は、自分の記憶で埋めず、社会保険労務士に確かめてから書きます。

@@ -29,6 +29,16 @@ related: ["fukugyo-shakaihoken-tantou-hajimekata", "fukugyo-shakaihoken-tantou-t
 
 表の右の列は、どれも社内の準備や流れに関わるもので、届出の書類の作成や提出とは切り分けられます。ただし、手順書の中身が手続きの判断に踏み込む場合や、個別の社員の加入や給付について答える場合は、専門家の領域に近づきます。手順書は「社内で誰が何をいつまでにするか」に絞り、手続きの判断は専門家に委ねる構成にします。業務の線引きの考え方は[社会保険の手続きの副業](/media/fukugyo-shakai-hoken-fukugyo/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手続きの前後で、会社の中で起きていること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社員の状況の変化が伝わらない</strong><span>社員が何を伝えるべきか知らない ／ 社員向けの案内と、伝える窓口の一本化</span></li>
+    <li><strong>入社時の書類がそろわない</strong><span>何をいつまでに出すかが伝わっていない ／ 入社前の書類の一覧と、回収の段取り</span></li>
+    <li><strong>期日を見落とす</strong><span>手続きごとの期日が担当者の記憶頼み ／ 手続きの種類ごとの期日の管理表</span></li>
+    <li><strong>担当者が替わると回らない</strong><span>手順が文書になっていない ／ 社内側の準備の手順書</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点：依頼側の期待とのずれ
 
 社会保険の担当の経歴で売りにくいのは、依頼側が「手続きを代わりにやってほしい」と期待していることが多い点です。人手の足りない会社ほど、書類の作成や提出をまるごと任せたいと考えます。この期待にそのまま応えると、資格に触れる範囲に入ります。

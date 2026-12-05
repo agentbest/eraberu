@@ -40,6 +40,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「ドライバー経験者」で運行の形と車両を決めないときと、免許の区分を任せる車両より上に設定して対象を狭めるときです。決め方は[ドライバーの採用要件の作り方](/media/rpo-driver-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「車両と免許の区分」「運行の形」「営業所」「拘束と休みの実態」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>車両と免許の区分</strong><span>免許で運転できない車両には応募できない。区分は必須。任せる車両より上の区分を求めない</span></li>
+    <li><strong>運行の形</strong><span>地場と長距離は生活の形が違う。地場の日帰りを望む人に長距離は合わない</span></li>
+    <li><strong>営業所</strong><span>通える範囲の人。始業が早いことが多く、通勤の手段も影響する</span></li>
+    <li><strong>拘束と休みの実態</strong><span>いまの条件より悪い会社には動かない。自社の実態が「その人のいまより良い」人に送る</span></li>
+  </ul>
+</figure>
+
 ## 年数ではなく経験で組む
 
 条件に入れるのは、年数ではなく、要件の必須に当たる経験です。免許の区分は必須ですが、任せる車両に必要な区分にとどめます。未経験を採るなら、免許の区分の条件を「取得の道筋がある」に緩めます。

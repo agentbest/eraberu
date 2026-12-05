@@ -47,6 +47,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜常勤・非常勤・学生講師で物差しを分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>常勤の教員・講師</strong><span>方針への共感と長く続けることが前提 ／ 1人あたりは高くても、長く続けば年あたりの費用は下がる</span></li>
+    <li><strong>非常勤の講師</strong><span>担当のコマ数と時間帯で決まり、掛け持ちも多い ／ コマ数あたりの費用で見る。時間帯が合うかで決まる</span></li>
+    <li><strong>学生のアルバイト講師</strong><span>時給と通いやすさ、試験期間の扱いで選ばれる ／ 件数が多く、入れ替わりで年間の合計が大きくなる</span></li>
+  </ul>
+</figure>
+
 ## 常勤・非常勤・学生講師で物差しを分ける
 
 教育業界では、働き方の型によって、採用の費用を何と比べるかが変わります。

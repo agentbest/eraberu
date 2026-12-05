@@ -37,6 +37,15 @@ serviceConfirm_marugoto: "任せる実務と社内工数、報告の項目・頻
 
 **そして、一番目と二番目を比べた結果を一文で言います**。「社内の時間が月にこれだけ空いて、費用はこれだけです」。**金額の大小より、何と何を交換するかが伝わればよい**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に示す三つの数字</strong><span>一.いま採用に使っている社内の時間を、金額にしたもの。</span></li>
+    <li><strong>説明の順番</strong><span>採用が進んでいない、社内の時間が足りない、判断が滞っている。</span></li>
+    <li><strong>質問への答え方</strong><span>社内の時間が減ることは、工程を示せば説明できます。</span></li>
+  </ul>
+</figure>
+
 ## 説明の順番
 
 **一.いま何が起きているか**。採用が進んでいない、社内の時間が足りない、判断が滞っている。**現状を先に共有します**。

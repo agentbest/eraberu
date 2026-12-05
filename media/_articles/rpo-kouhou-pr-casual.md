@@ -37,6 +37,15 @@ related: ["rpo-kouhou-pr-naitei", "rpo-kouhou-pr-agent", "rpo-kouhou-pr-boshuuda
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経営者が出るかどうかの判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者が出る</strong><span>経営者の考えを直接聞ける ／ 経営者が話しすぎない。評価の場に見せない</span></li>
+    <li><strong>経営者は出ず、社内の担当が出る</strong><span>気軽に質問しやすい ／ 経営者の考えを具体的な言葉で伝えられるよう準備する</span></li>
+    <li><strong>前半を担当、後半に経営者</strong><span>気軽さと経営者の考えの両方 ／ 経営者が加わる前に、候補者の関心を経営者に伝える</span></li>
+  </ul>
+</figure>
+
 ## 経営者が出るかどうかの判断
 
 広報の面談に経営者が出るかどうかは、候補者の関心と、会社の事情で決めます。広報の候補者の多くは経営者の考えを知りたがるため、経営者が出ると面談の価値が上がります。一方で、経営者が出ると候補者が身構え、選考の場に感じられることもあります。

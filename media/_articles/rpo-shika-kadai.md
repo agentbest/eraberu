@@ -22,6 +22,15 @@ related: ["rpo-shika-rpo", "rpo-shika-boshuudan", "rpo-shika-jirei", "rpo-shika-
 
 課題の形が分かったら、それが院内で直せるものか、院外の手を借りられるものかを考えます。この区別を先にしておくと、採用代行のような外部の手を使うかどうかの判断もしやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>症状の確認：職種ごとに段階を並べる</strong><span>最初に、歯科衛生士、歯科助手、受付、歯科医師のそれぞれについて、直近の募集の応募・見学・面接・入職と、入職後の在籍の状況を書き出します。</span></li>
+    <li><strong>原因の切り分け：段階ごとに確かめる</strong><span>人が減っている段階ごとに、確かめることと、歯科医院でよくある原因を並べます。</span></li>
+    <li><strong>原因ごとの打ち手</strong><span>入職後の離職が多い場合は、業務の範囲と覚える順番を書き出し、入職前に伝えます。</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：段階ごとに確かめる
 
 人が減っている段階ごとに、確かめることと、歯科医院でよくある原因を並べます。順番は、院内の人間関係や業務の範囲のように時間のかかる原因を見落とさないよう、入職後から確かめます。

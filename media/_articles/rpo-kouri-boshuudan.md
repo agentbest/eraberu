@@ -21,6 +21,15 @@ serviceProfile: "attraction"
 
 求人媒体で店舗の外から人を集めることは大切ですが、店舗の中の母集団は、店の商品や働き方をすでに知っているため、入社後のずれが小さく、定着しやすい傾向があります。店舗の外と中の両方を母集団として考え、それぞれに合った呼びかけ方を用意します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの源泉を分けて育てる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店のお客様</strong><span>商品や店の雰囲気が好きな人 ／ 店頭やレシート、会員向けの案内での募集の告知</span></li>
+    <li><strong>アルバイトやパートからの登用</strong><span>店の仕事をすでに知っている人 ／ 社員への登用の道筋と条件を店舗で示す</span></li>
+    <li><strong>他の接客業の経験者</strong><span>飲食、ホテル、携帯電話の販売などで接客してきた人 ／ 接客の経験が生きることを求人で伝える</span></li>
+  </ul>
+</figure>
+
 ## 三つの源泉を分けて育てる
 
 小売の母集団は、次の三つの源泉に分けて考えると、それぞれの育て方が見えてきます。

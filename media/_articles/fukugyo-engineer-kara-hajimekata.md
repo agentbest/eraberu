@@ -22,6 +22,16 @@ related: ["fukugyo-engineer-kara-teian", "fukugyo-engineer-kara-fukugyo", "fukug
 
 守秘の範囲も確かめます。本業のシステムの構成、技術選定の理由、開発チームの体制や人数、社内の技術面接の問題は、会社の情報として扱うのが一般的です。副業で使ってよいのは、「技術者が求人のどこを見るか」「面接で何を聞けば経験の深さが分かるか」といった、会社の情報を含まない見方だけです。判断に迷う場合は、個別の判断は専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴の見せ方：技術者の目で採用を見直せること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人を見て転職を考えたことがある</strong><span>技術者が求人票のどこで読むのをやめるかが分かる ／ 技術職の求人票の見直し案</span></li>
+    <li><strong>技術面接の面接官を務めてきた</strong><span>経験の深さを確かめる質問の立て方が分かる ／ 職種ごとの面接の観点と質問の一覧</span></li>
+    <li><strong>社内の技術を外向けに説明してきた</strong><span>開発の環境や仕事の中身を、技術者に伝わる言葉にできる ／ 開発環境と仕事内容の説明文</span></li>
+    <li><strong>チームに新しい人を迎えてきた</strong><span>入社直後の技術者が何に困るかが分かる ／ 技術者の受け入れの手順の下書き</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：技術者の目で採用を見直せること
 
 エンジニアの経歴は、そのまま書くと依頼側に「技術の仕事をする人」と受け取られます。人事の副業では、技術の経験が採用のどの工程で役に立つかを書きます。

@@ -49,6 +49,16 @@ related: ["rpo-denki-sekkei-agent", "rpo-denki-sekkei-casual", "rpo-denki-sekkei
 
 これらの手配は、情報システムや総務など設計部門以外が担うことが多く、入社日が決まってから頼むと間に合わないことがあります。内定の承諾があった時点で、手配の一覧を関係する部署に渡しておきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の数か月の進め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>既存の設計を読む</strong><span>過去の図面と設計資料を読み、構成の理由を聞く ／ 経緯を説明できる人が質問に答える時間を取る</span></li>
+    <li><strong>一部を直す</strong><span>既存装置の改造や、設計の一部の修正を担う ／ 出図の前の確認で、社内の決まりとの違いを伝える</span></li>
+    <li><strong>一件を通して担う</strong><span>規模の小さい案件を仕様から立ち上げまで担う ／ 他部門との調整の場に同席し、必要なら手助けする</span></li>
+    <li><strong>任せる範囲を広げる</strong><span>新規の案件や、より大きな案件を担う ／ 定期的に振り返り、次に任せる範囲を話し合う</span></li>
+  </ul>
+</figure>
+
 ## 最初の数か月の進め方
 
 最初の数か月は、任せる仕事を段階に分けて広げていきます。段階を決めておくと、受け入れる側も本人も、今どこにいるかが分かりやすくなります。下の表は段階の分け方の例です。期間は本人の経験や案件の状況によって変わるため、段階の順番を大事にします。

@@ -69,6 +69,14 @@ related: ["rpo-jugyoin-300-keikaku", "rpo-jugyoin-300-hiyou", "rpo-jugyoin-300-r
 
 現場の責任者には、自分が印をつけた候補者がどうなったかを伝えます。面談に来た、選考に進んだ、採用が決まった、という結果が見えると、協力を続ける理由になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜代行先の置き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業部の層に置く</strong><span>特定の事業部の検索、送信、返信への対応 ／ 候補者の確認、面談、文面の個別部分の確認</span></li>
+    <li><strong>全社の層に置く</strong><span>重複の確認、数字の集約、横断職種の窓口 ／ 品質基準の決定、媒体契約の判断</span></li>
+  </ul>
+</figure>
+
 ## 代行先の置き方
 
 この規模で代行先を使う場合は、二層のどちらに置くかを決めます。事業部の層に置くなら、特定の事業部の検索と送信を任せる形になります。全社の層に置くなら、重複の確認や数字の集約、事業部をまたぐ職種の窓口を任せる形になります。

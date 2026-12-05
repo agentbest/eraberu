@@ -22,6 +22,15 @@ related: ["scout-seisan-kanri-bunmen", "scout-seisan-kanri-henshin-go", "scout-b
 
 このため、職種の分類だけに頼ると、生産管理の仕事をしてきたのに別の名前で書いている人が漏れ、生産管理ではない人が混ざります。検索の言葉を、候補者の書き方に合わせて組み直す必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>生産管理の検索が難しい理由</strong><span>生産管理の検索が難しい理由は、二つあります。</span></li>
+    <li><strong>候補者が経歴に書く言葉に置き換える</strong><span>社内での呼び方と、候補者が経歴に書きがちな言葉を対応させて、検索語を組みます。</span></li>
+    <li><strong>出てきた人を生産方式で読み分ける</strong><span>検索で出てきた人は、まず生産方式で読み分けます。</span></li>
+  </ul>
+</figure>
+
 ## 候補者が経歴に書く言葉に置き換える
 
 社内での呼び方と、候補者が経歴に書きがちな言葉を対応させて、検索語を組みます。表は、生産管理の仕事の部分ごとに、候補者が使いがちな言葉を並べたものです。

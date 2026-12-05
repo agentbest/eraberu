@@ -31,6 +31,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 違いの要点は、「幅広は、経験が厚い人が選べる形」ということです。採用全体を回し、どこまでが自分の範囲でどこからが依頼側の判断かを線引きできる人なら、幅広で受けられます。経験が浅い人が幅広を選ぶと、範囲が曖昧になり、判断まで求められ、時間が読めなくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>特化と幅広の違い</strong><span>まず、二つの形が何を意味するかを整理します。</span></li>
+    <li><strong>時期と相手で答えが変わる</strong><span>特化か幅広かは、固定の答えではなく、三つの条件で変わります。</span></li>
+    <li><strong>特化から始めて広げる手順</strong><span>始めは特化、あとから広げる順番を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 時期と相手で答えが変わる
 
 特化か幅広かは、固定の答えではなく、三つの条件で変わります。

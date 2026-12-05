@@ -22,6 +22,16 @@ related: ["rpo-igyoushu-oubo", "rpo-inshou-chigau", "rpo-shorui-kijun-bara", "rp
 
 あわせて、書類選考の担当者や面接官に、ブランクをどう見ているかを聞きます。「何か問題があったのではないか」「仕事の勘が鈍っているのではないか」といった心配が出てくることが多くあります。その心配が、仕事に必要な力とどう関係するのかを確かめることが、見方を整える出発点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：ブランクの何を心配しているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕事の力が落ちているのではないか</strong><span>仕事に必要な経験と力が、今もあるか ／ ブランクの前の経験と、今の状態を具体的に聞く</span></li>
+    <li><strong>最新の知識に追いついていないのではないか</strong><span>仕事に必要な知識を、今どれくらい持っているか、どう補えるか ／ ブランクの間の学びや、知識の補い方を聞く</span></li>
+    <li><strong>長く働き続けられるか</strong><span>入社後の働き方の希望と、会社の働き方が合うか ／ 働き方の希望と条件を確かめる</span></li>
+    <li><strong>理由が分からず不安</strong><span>採否の判断に、理由の詳細は本当に必要か ／ 本人が話せる範囲にとどめ、仕事の力で判断する</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：ブランクの何を心配しているか
 
 ブランクのある応募者を見送る理由になりやすい心配を、次のように分けて確かめます。

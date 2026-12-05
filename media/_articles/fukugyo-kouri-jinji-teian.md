@@ -20,6 +20,16 @@ related: ["fukugyo-kouri-jinji-fukugyo", "fukugyo-kouri-jinji-hajimekata", "fuku
 
 提案を書く前に、依頼主の話を聞き、抜けている場所を一つに絞ります。経営者は「応募が少ない」と言うことが多いのですが、話を聞くと、応募はあるのに連絡が遅れて取りこぼしている、という場合も少なくありません。店長に話を聞ける場合は、最近の応募者がどこで話が止まったかを、二、三人分思い出してもらうだけでも見当がつきます。聞き取りの型は[ヒアリングで押さえる項目](/media/fukugyo-hearing/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を、提案に書ける型と書かない情報に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募の連絡を速くしてきた</strong><span>応募に誰が、いつまでに、どう連絡するかを決める流れ ／ 本業の応募の数や連絡の記録</span></li>
+    <li><strong>店長向けの面接の手引きを作ってきた</strong><span>店長が面接で聞くこと・伝えることを一冊にまとめる手順 ／ 本業の手引きそのもの</span></li>
+    <li><strong>初出勤までの連絡を整えてきた</strong><span>採用から初出勤までに伝えることを決める流れ ／ 本業の連絡の文面、個別の事例</span></li>
+    <li><strong>最初の時期の受け入れを整えてきた</strong><span>初日から最初の時期までに誰が声をかけるかを決める型 ／ 本業の離職の状況、店舗ごとの事情</span></li>
+  </ul>
+</figure>
+
 ## 経験を、提案に書ける型と書かない情報に分ける
 
 抜けている場所が見えたら、自分の経験から使えるものを選び、提案に書ける型と、本業の会社に属する情報に分けます。

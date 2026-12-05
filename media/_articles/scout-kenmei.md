@@ -44,6 +44,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「候補者の受信箱で、どう見えるか」を考えていないことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜開封される三つの条件</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、自分宛てだと分かる</strong><span>相手の経歴、経験、いまの状況に触れている。「〇〇のご経験」「△△を担当されている」 ／ 「一斉送信だ」と判断され、開かれない</span></li>
+    <li><strong>二、役割が見える</strong><span>何をする役割か、何を決める役割かが、一言で分かる。「□□を決める役割」「◇◇の立ち上げ」 ／ 「何の話か分からない」で、開かれない</span></li>
+    <li><strong>三、誰からか分かる</strong><span>送り主が、会社名と人の名前と肩書で見える。「〇〇社の事業責任者△△」 ／ 「誰だか分からない」で、開かれない</span></li>
+  </ul>
+</figure>
+
 ## 開封される三つの条件
 
 候補者が受信箱で件名を見て、開くかどうかを決める条件は、三つです。

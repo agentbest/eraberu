@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 英語の文面が要らない場面もあります。候補者の経歴が日本語で書かれていて、業務も日本語なら、日本語の文面で足ります。「グローバル」の印象のために英語で送ることは、避けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>英語の文面が要る場面</strong><span>英語の文面が要るのは、次の場面です。</span></li>
+    <li><strong>日本語の型を、そのまま使う</strong><span>スカウトの文面の型は、言語を超えて同じです。</span></li>
+    <li><strong>英語で書くときに変わる点</strong><span>型は同じでも、英語で書くときに変わる点があります。</span></li>
+  </ul>
+</figure>
+
 ## 日本語の型を、そのまま使う
 
 スカウトの文面の型は、言語を超えて同じです。

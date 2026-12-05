@@ -54,6 +54,16 @@ related: ["fukugyo-suuji", "fukugyo-ats-skill", "fukugyo-data-skill", "fukugyo-f
 
 見ていて差がつくのは、資料を作る前に「この資料は、誰が、読んだ後に何をするか」を決めているかです。決めている人は、「上長が、来期の予算を判断する」と決め、その判断に要ることだけを一枚に入れます。決めていない人は、「提案の資料」として、経緯も根拠も選択肢も全部入れ、長くなります。資料の価値は、作った量ではなく、回された先で判断が進むかで決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜読む人と次の動きを先に決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>読む人</strong><span>担当者か、担当者が回す上長か、面接官か、経理か ／ 「担当者が上長に回す。上長は採用の経緯を知らない」</span></li>
+    <li><strong>次の動き</strong><span>読んだ人が、読んだ後に何をするか ／ 「上長が、面接官の枠の固定を承認するか判断する」</span></li>
+    <li><strong>その判断に要るもの</strong><span>次の動きをするために、読む人が知る必要のあること ／ 「現状の事実（日程の確定までの日数と辞退）、選択肢（固定する・しない）、それぞれの手間と効果」</span></li>
+    <li><strong>要らないもの</strong><span>読む人の判断に関係ないこと ／ 「案件の経緯、自分の稼働の詳細、他の工程の状況」</span></li>
+  </ul>
+</figure>
+
 ## 読む人と次の動きを先に決める
 
 「一」の、資料を作る前に決めることです。この二つが決まれば、入れるものと入れないものが決まります。

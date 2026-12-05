@@ -45,6 +45,15 @@ doda ダイレクトの運用代行会社を選ぶとき、見積もりの額だ
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>費用は二つに分けて受け取る</strong><span>見積もりは、dodaに払う利用料と、代行会社に払う代行費の二つに分けて受け取ってください。</span></li>
+    <li><strong>見積もりで確認する項目</strong><span>見積もりでは、次の項目を確かめてください。</span></li>
+    <li><strong>自社の件数から、必要な時間を見積もる</strong><span>代行会社の見積もりが妥当かを判断するには、自社の採用に必要な作業の時間を、ざっくり出しておくと役に立ちます。</span></li>
+  </ul>
+</figure>
+
 ## 見積もりで確認する項目
 
 見積もりでは、次の項目を確かめてください。

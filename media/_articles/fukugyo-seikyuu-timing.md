@@ -29,6 +29,15 @@ related: ["fukugyo-qa-6", "fukugyo-kadou-houkoku", "fukugyo-qa-15", "fukugyo-rep
 
 遅れの要点は、「依頼側の経理は月ごとに動いている」ことです。副業の報酬は、自分にとっては数か月に一度まとめて受け取っても構わない感覚でも、依頼側の経理にとっては毎月の処理の一つで、月をまたぐと処理が止まります。報酬が遅れたときの対処は[報酬が支払われないときの対処](/media/fukugyo-mibarai/)に書いていますが、その多くは請求の遅れから始まっています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>請求が遅れると起きること</strong><span>請求のタイミングを軽く見ていると、報酬が遅れるだけでなく、依頼側との関係にも影響します。</span></li>
+    <li><strong>依頼側の締め日から逆算する</strong><span>請求の日は、自分の都合ではなく、依頼側の締め日から逆算して決めます。</span></li>
+    <li><strong>稼働の報告と請求を一緒に出す理由</strong><span>請求書は、単独で出すより、その月の稼働の報告に添えて出すほうが、依頼側の処理が早くなります。</span></li>
+  </ul>
+</figure>
+
 ## 依頼側の締め日から逆算する
 
 請求の日は、自分の都合ではなく、依頼側の締め日から逆算して決めます。契約の最初に締め日を聞いていなければ、最初の請求の前に聞きます。

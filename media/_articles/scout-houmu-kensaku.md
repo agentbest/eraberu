@@ -46,6 +46,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「法務経験者」で中身を決めないときと、資格を必須にして対象が無くなるときです。決め方は[法務の採用要件の作り方](/media/rpo-houmu-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「中身を一つ」「委ねる範囲」「資格の要否」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>契約</strong><span>契約の審査と作成。事業の種類が近いとなお ／ 「契約審査」「契約書作成」「〇〇契約」「交渉」</span></li>
+    <li><strong>コンプライアンス</strong><span>規程と研修の体制を作り、事業部門と調整した ／ 「コンプライアンス」「規程」「研修」「内部通報」</span></li>
+    <li><strong>知財</strong><span>出願と管理。弁理士との連携 ／ 「知財」「特許」「商標」「出願」</span></li>
+    <li><strong>ガバナンス</strong><span>株主総会・取締役会の運営、開示 ／ 「株主総会」「取締役会」「開示」「機関」</span></li>
+  </ul>
+</figure>
+
 ## 資格や年数ではなく経験で組む
 
 条件に入れるのは、資格や年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（法務、企業法務、契約担当、コンプライアンス、知財、法律事務所、パラリーガル）を入れるか、入れずにプロフィールの言葉で読みます。

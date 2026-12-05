@@ -28,6 +28,16 @@ related: ["rpo-hisho-agent", "rpo-hisho-boshuudan", "rpo-hisho-casual", "rpo-his
 
 複数の秘書がいる場合は、秘書の体制も書きます。秘書が一人で全てを担うのか、秘書室があって先輩の秘書がいるのかは、未経験に近い人ほど気にする情報です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業務の範囲は「含む」と「含まない」で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>主な業務</strong><span>予定の調整、来客と電話の対応、出張と会食の手配、経費の精算 ／ 一日の時間の多くを使う仕事を先に示す</span></li>
+    <li><strong>ときどき行う業務</strong><span>役員会議の資料の取りまとめ、社外への礼状の作成 ／ 頻度は低いが、経験の有無で差が出る仕事を示す</span></li>
+    <li><strong>含まない業務</strong><span>役員の私的な用事、他部署の事務の代行 ／ 何でも頼まれるのではという不安を減らす</span></li>
+    <li><strong>今後任せたい業務</strong><span>慣れた後に、会議の議事録や社内の調整を任せたい ／ 成長の道筋を示し、経験者の関心を引く</span></li>
+  </ul>
+</figure>
+
 ## 業務の範囲は「含む」と「含まない」で書く
 
 秘書の求人で候補者が警戒するのは、何でも頼まれる立場になることです。「役員のサポート業務全般」という書き方は、役員の私的な用事や、他の部署の雑務まで背負わされるのではないかという不安を生みます。そこで、業務の範囲を、含むものと含まないものに分けて書きます。

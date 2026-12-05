@@ -20,6 +20,16 @@ related: ["rpo-yousetsu-agent", "rpo-yousetsu-boshuudan", "rpo-yousetsu-casual",
 
 変わらないのは、条件の強さと、腕の確かめの質です。給与や休日が周りの工場と比べて弱い場合、連絡を速くしても、比べられたときに選ばれにくい状況は残ります。腕の確かめは、自社の班長が実技を見て判断するしかなく、代行が代わることはできません。代行に頼めることと頼めないことを分けておくと、期待と結果のずれが小さくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職場のかたちで、詰まり方が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>製缶や架台など一品ものの工場</strong><span>求める腕が高く、経験者に届いていない ／ 経験者に向けたスカウト、実技の日程調整</span></li>
+    <li><strong>鉄骨の製作工場</strong><span>資格を持つ人の取り合いになりやすい ／ 資格者に絞った検索、応募への即日の連絡</span></li>
+    <li><strong>配管やプラントの現場への出張</strong><span>出張や宿泊の条件で辞退が出やすい ／ 条件の事前説明、辞退の理由の記録</span></li>
+    <li><strong>量産部品のラインやロボット溶接</strong><span>未経験者を多く採るが、定着しにくい ／ 説明会や見学の運営、入社前の連絡</span></li>
+  </ul>
+</figure>
+
 ## 職場のかたちで、詰まり方が変わる
 
 同じ溶接工の募集でも、工場で作っているものと働く場所によって、採用の詰まり方と代行の使いどころが変わります。表は、主な職場のかたちごとに、採用で詰まりやすい点と、代行に出して効きやすい工程を比べたものです。

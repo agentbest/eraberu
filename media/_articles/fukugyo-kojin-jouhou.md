@@ -28,6 +28,15 @@ related: ["fukugyo-security", "fukugyo-chuui-kigyou", "fukugyo-kankyou", "fukugy
 
 全体像の要点は、「五段階とも主体は依頼側で、副業の人は利用の段階で作業を担うだけ」ということです。取得も保管も共有も削除も、依頼側の判断です。副業の人が主体になる段階はありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>五段階の全体像</strong><span>個人情報は、取得されてから削除されるまでの流れがあります。</span></li>
+    <li><strong>段階ごとの扱い</strong><span>各段階で、副業の人がすること・しないことを整理します。</span></li>
+    <li><strong>依頼側の規程を確認する項目</strong><span>案件の開始時に、依頼側の個人情報の規程について確認する項目を、番号付きで整理します。</span></li>
+  </ul>
+</figure>
+
 ## 段階ごとの扱い
 
 各段階で、副業の人がすること・しないことを整理します。

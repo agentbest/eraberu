@@ -34,6 +34,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手続きの業務と採用の支援を分けて値付けする</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格の要る業務</strong><span>届出の書類の作成と提出、帳簿書類の作成 ／ 件数や従業員数に応じて、継続の顧問の形で受ける</span></li>
+    <li><strong>労務の相談</strong><span>労務管理についての相談・指導 ／ 月の時間や相談の回数で受ける</span></li>
+    <li><strong>採用の支援</strong><span>求人の書き方、面接の進め方、採用の手順づくり ／ 成果物ごと、または月の時間で受ける</span></li>
+  </ul>
+</figure>
+
 ## 手続きの業務と採用の支援を分けて値付けする
 
 社会保険労務士が副業で受けられる仕事は、資格の要る業務と、資格がなくてもできる業務に分かれます。社会保険労務士法第2条は、社会保険労務士の業務として、労働社会保険諸法令に基づく申請書等の作成、その提出の代行、事務代理、帳簿書類の作成、労務管理などの相談・指導などを定め、同法第27条は、社会保険労務士でない者がこのうち一定の事務を報酬を得て業として行うことを禁じています。

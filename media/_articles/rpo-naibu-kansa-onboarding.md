@@ -20,6 +20,15 @@ related: ["rpo-naibu-kansa-casual", "rpo-naibu-kansa-kyujin", "rpo-naibu-kansa-m
 
 ほかの職種であれば、配属先の同僚から少しずつ教わることができます。内部監査は、配属先そのものが小さく、担当が一人の会社もあります。各部署とは、監査する側とされる側の関係になるため、気軽に聞きにくい面もあります。だからこそ、受け入れる側が地図を用意しておく必要があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜採用の段階で決めておく三つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報告の流れ</strong><span>誰に何をいつ報告するか分からず、監査の結果が宙に浮く ／ 経営者・報告先の役員</span></li>
+    <li><strong>資料を見る権限</strong><span>必要な資料を頼むたびに承認が要り、監査が進まない ／ 報告先と各部署の責任者</span></li>
+    <li><strong>各部署への紹介</strong><span>何をしに来た人か分からず、警戒されて話が進まない ／ 経営者または報告先</span></li>
+  </ul>
+</figure>
+
 ## 採用の段階で決めておく三つのこと
 
 入社日が近づいてから準備を始めると、間に合わないものがあります。次の三つは、内定を出す前後の段階で決めておきたい事項です。

@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 辞退を減らすには、内定の後に引き止めるより、選考の途中で候補者が確かめたいことを確かめられるようにする方が効果があります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜選考の途中で確かめる四つのこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>現場の範囲と移動</strong><span>一次面接 ／ 実務の分かる社員</span></li>
+    <li><strong>繁忙の時期の働き方</strong><span>一次面接か二次面接 ／ 実務の分かる社員か班長</span></li>
+    <li><strong>班の組み方と最初に任せる工程</strong><span>二次面接 ／ 配属先の責任者</span></li>
+    <li><strong>資格と処遇</strong><span>二次面接か内定の前の面談 ／ 人事か責任者</span></li>
+  </ul>
+</figure>
+
 ## 選考の途中で確かめる四つのこと
 
 候補者が内定の前に確かめたいことを、四つに分けて次の表にまとめました。それぞれ、どの段階で、誰が話すかの例も載せています。

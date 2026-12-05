@@ -52,6 +52,16 @@ QAエンジニアの母集団形成では、媒体選びより先に、求人票
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜見直す順番の三番目：出し先が求める層のいる場所か</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人媒体への掲載</strong><span>応募を広く集めたい ／ 応募は多いが通過が少ないなら、求人票の言葉を見直す</span></li>
+    <li><strong>スカウト</strong><span>設計や自動化の経験者を狙って探したい ／ 検索の条件と文面が、実行と設計を分けているか</span></li>
+    <li><strong>紹介会社</strong><span>経歴の深い人を推薦してほしい ／ 担当者に、四つの仕事のどこを求めるかを伝えているか</span></li>
+    <li><strong>社員の紹介</strong><span>開発者のつながりから探したい ／ 開発チームに、求める経験を具体的に伝えているか</span></li>
+  </ul>
+</figure>
+
 ## 見直す順番の三番目：出し先が求める層のいる場所か
 
 求人票の中身と言葉を直したら、出し先を確かめます。出し先ごとに、どんな経験の人が多くいるかは違います。出し先ごとに、応募の数と書類の通過の数を並べると、どこに求める層がいるかが見えてきます。

@@ -31,6 +31,16 @@ related: ["fukugyo-hyouka-seido-fukugyo", "fukugyo-hyouka-seido-hajimekata", "fu
 
 止まりやすいのは、「まずシートの案を見せてほしい」で始めるときです。何を評価するかが決まっていない案は、一般的なシートになり、その会社に合いません。範囲の決め方は[業務範囲の決め方](/media/fukugyo-scope/)に、見積もりの出し方は[見積もりの出し方](/media/fukugyo-mitsumori/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜実態の整理：いまの評価の決まり方、評価者の困りごと、社員の納得していないこと</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営者</strong><span>高く評価した人とそうでない人の違い。評価で見ているもの。評価の結果がいまどう使われているか（昇給、賞与、昇格、何も無い） ／ 「頑張っている人」で終わる。一段掘る</span></li>
+    <li><strong>評価者（管理職、別々に）</strong><span>評価で困ること。部下に説明できないこと。他の評価者との差を感じる場面。時間 ／ 一緒に聞いて本音が出ない</span></li>
+    <li><strong>社員（別々に、または匿名で）</strong><span>何が評価されていると感じるか。納得していないこと。理由を聞いたことがあるか ／ 個人が特定される形で共有する</span></li>
+    <li><strong>過去の評価の記録（個人が特定されない形で）</strong><span>分布、評価者ごとの傾向、理由の書かれ方 ／ 記録が無い。無いなら「無い」が実態</span></li>
+  </ul>
+</figure>
+
 ## 実態の整理：いまの評価の決まり方、評価者の困りごと、社員の納得していないこと
 
 制度が無い会社にも、評価は実態として行われています。まず、それを見ます。

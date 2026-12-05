@@ -45,6 +45,14 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、権限を「任せる」の一言で済ませるときです。PjMは「何を決められて、何は承認が要るか」を具体で見ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「プロジェクトの型と権限」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>受託</strong><span>顧客との関係、納期の決め方、契約の型 ／ 受託のPjM経験者</span></li>
+    <li><strong>社内</strong><span>目的（何のために）、関係部署、経営との距離 ／ 社内のPjM経験者、受託からの転向層</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 PjMが件名で見るのは、「自分のプロジェクトの型と規模を見ているか」「何のプロジェクトか」の二つです。

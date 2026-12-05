@@ -20,6 +20,16 @@ related: ["fukugyo-sharoushi-fukugyo", "fukugyo-sharoushi-hajimekata", "fukugyo-
 
 あわせて、本業の兼業規定も確かめます。本業の会社が同業の事務所である場合や、本業の会社の取引先を依頼主にする場合は、規定で制限されていることがあります。読み方は[就業規則で副業がどう扱われるか](/media/fukugyo-law-shugyo-kisoku/)にまとめています。確かめた結果によって、提案は「資格の業務を含むもの」と「人事の副業に限るもの」のどちらかになります。この記事では、主に後者の書き方を中心に整理し、前者を含む場合の注意を添えます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜資格を「線引きの力」として見せる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>入社のたびに準備が漏れる</strong><span>入社前後の段取りと担当の整理 ／ 手続きの内容や書類の作成</span></li>
+    <li><strong>採用の条件の伝え方が場当たり</strong><span>面接や内定の場面で伝える内容の整理 ／ 労働条件の書面の内容の確認</span></li>
+    <li><strong>評価や面談の進め方が決まっていない</strong><span>面談の段取りや記録の残し方の整理 ／ 規程の作成や変更</span></li>
+    <li><strong>社員との話し合いがこじれそう</strong><span>事実の確認と記録の残し方の整理 ／ 個別の対応の判断</span></li>
+  </ul>
+</figure>
+
 ## 資格を「線引きの力」として見せる
 
 人事の副業として提案する場合でも、資格の知識は強みになります。ただ、強みになるのは手続きを代わりに行うことではなく、依頼主の困りごとのどこまでが人事の段取りで解決でき、どこから先が専門家に相談すべきことかを見分けられることです。依頼主の多くは、この見分けがつかず、どこに相談すればよいか分からないまま止まっています。

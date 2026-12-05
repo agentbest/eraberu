@@ -42,6 +42,16 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 四つとも、代行の担当者には答えられない問いです。逆に言えば、四つに答えが出ていれば、残りの工程は代行に任せられます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜総務の兼務の担当者が、「全部」を頼もうとしていた</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>資格の区分を三つに分けて言えるか</strong><span>採った後に配置できないと分かる ／ 会社と専門家</span></li>
+    <li><strong>施工管理の要件を一文で言えるか</strong><span>書類の段で代行が何を見ればよいか分からない ／ 現場の責任者と担当者</span></li>
+    <li><strong>責任者の三十分を、夕方かオンラインで出せるか</strong><span>集めた候補者が日程を取れず他社で決まる ／ 現場の責任者</span></li>
+    <li><strong>現場の実態と育てる体制を見せられるか</strong><span>入社後に「聞いていない」で離れる ／ 現場の責任者と会社</span></li>
+  </ul>
+</figure>
+
 ## 一つ目の問い：資格の区分を三つに分けて言えるか
 
 この会社の求人票には「資格があれば尚可」とだけありました。面接まで資格を確かめず、採った後に配置の可否が分かる例が出ていました。若手や未経験の人には、入社後に取得の支援の話が出て揉めることもありました。

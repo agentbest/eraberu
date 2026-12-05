@@ -38,6 +38,15 @@ serviceConfirm_proscout: "対象の技術領域・媒体への対応、現場と
 
 構造の大半は、「エンジニアの視点で組んでいない」ことです。組み直せば、変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>採れない構造</strong><span>エンジニアが採れないのは、次の構造で起きます。</span></li>
+    <li><strong>エンジニアに届く経路</strong><span>エンジニアは、他の職種と探す場所が違います。</span></li>
+    <li><strong>エンジニアが読む求人票</strong><span>エンジニアは、求人票の「技術の情報」を読みます。</span></li>
+  </ul>
+</figure>
+
 ## エンジニアに届く経路
 
 エンジニアは、他の職種と探す場所が違います。

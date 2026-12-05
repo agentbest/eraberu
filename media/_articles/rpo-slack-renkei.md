@@ -41,6 +41,15 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
 
 一番目と二番目の切り分けも決めておきます。すべてを即時扱いにすると、代行側は常に反応する体制を求められ、その分の稼働が発生します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜連絡を三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>即時の確認</strong><span>候補者から急ぎの連絡が来た、日程が崩れた ／ 当日中 ／ チャットまたは電話</span></li>
+    <li><strong>通常の確認</strong><span>文面の確認、条件の相談、書類の判断 ／ 数日以内 ／ チャットまたはメール</span></li>
+    <li><strong>判断・変更</strong><span>範囲の変更、稼働量の調整、要件の見直し ／ 定例で決める ／ 定例会</span></li>
+  </ul>
+</figure>
+
 ## チャットを使うときの線引き
 
 チャットで連絡する形は速くて便利ですが、注意する点があります。

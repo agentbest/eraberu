@@ -20,6 +20,16 @@ related: ["fukugyo-ikuji-fukushoku-fukugyo", "fukugyo-ikuji-fukushoku-hajimekata
 
 育児と本業を抱えていることは、依頼主にとって必ずしも不利な情報ではありません。むしろ、使える時間が限られていることを本人が把握し、その中で約束できることだけを書いている提案は、依頼主にとって見通しが立てやすいものです。不利なのは、稼働の枠をあいまいにしたまま引き受け、後で連絡が途切れることです。提案の全体の考え方は[副業の提案の組み立て方](/media/fukugyo-teian/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜強みの書き方：離れる前の経験と、今の稼働の枠</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>離れる前に担っていた作業</strong><span>中途採用の求人原稿の作成、面接の質問の整理、選考の記録の管理 ／ 任せられる作業の種類</span></li>
+    <li><strong>その作業の進め方</strong><span>現場の責任者に要件を聞き、原稿の下書きを作り、確認を受けて直していた ／ 作業の質と手順</span></li>
+    <li><strong>今の稼働の枠</strong><span>対応できる曜日と時間帯、作業に使える時間の目安の考え方 ／ 任せられる量</span></li>
+    <li><strong>予定が変わったときの扱い</strong><span>分かった時点で連絡し、代わりの日程を示す ／ 止まったときの見通し</span></li>
+  </ul>
+</figure>
+
 ## 強みの書き方：離れる前の経験と、今の稼働の枠
 
 提案の中で強みを書くときは、離れる前の経験と、今の稼働の枠を組み合わせて書きます。どちらか片方だけでは、依頼主は任せられる作業を判断できません。

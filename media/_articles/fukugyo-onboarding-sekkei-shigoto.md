@@ -56,6 +56,15 @@ related: ["fukugyo-onboarding-sekkei-fukugyo", "fukugyo-onboarding-sekkei-hajime
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜入社前：連絡、準備の段取り、面談の日程の確保、上司への共有</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>初日の準備の段取り（一覧に沿って、担当に期限を伝え、前日に確認）</strong><span>準備の実行（担当） ／ 自分が準備をする。手続きを持つ</span></li>
+    <li><strong>面談の日程の確保（一週目、一か月、三か月の面談を、上司の予定に先に入れる）</strong><span>上司の予定 ／ 「落ち着いたら」で後回し</span></li>
+    <li><strong>窓口の案内の準備（新しい人に渡す、いつ何をどこに聞くかの一枚）</strong><span>窓口の名義 ／ 窓口を私的な連絡先にする</span></li>
+  </ul>
+</figure>
+
 ## 入社前：連絡、準備の段取り、面談の日程の確保、上司への共有
 
 入社が決まったら、初日までに整えます。

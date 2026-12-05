@@ -31,6 +31,14 @@ serviceProfile: "attraction"
 
 職種ごとの書き方は、[施工管理の求人票](/media/rpo-sekou-kanri-kyujin/)や[電気工事士の求人票](/media/rpo-denki-koujishi-kyujin/)にもまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一日の流れを文章で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務を並べた書き方</strong><span>朝礼、KY活動、工程・品質・安全・原価管理、協力会社との打ち合わせ、書類作成</span></li>
+    <li><strong>流れで書いた書き方</strong><span>朝は現場で職人さんたちと集まり、その日の作業と危ない場所を確かめます。日中は現場を回りながら、作業が予定どおり進んでいるか、図面のとおりにできているかを確かめ、協力会社の担当と翌日の段取りを話し合います。夕方は現場事務所で写真の整理や書類の作成を行います。</span></li>
+  </ul>
+</figure>
+
 ## 一日の流れを文章で書く
 
 一日の流れは、外の人が働く姿を想像するために最も役に立つ情報です。時刻を細かく並べるより、朝から夕方までの流れを文章で書くほうが伝わりやすくなります。

@@ -40,6 +40,15 @@ serviceProfile: "newgrad"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ものづくり・デザイン・提案の三つの入口を用意する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ものづくり</strong><span>機械や工場の仕事に関心のある学生、工業系の学生 ／ 印刷機や加工の機械の操作、品質の確認、生産管理</span></li>
+    <li><strong>デザイン</strong><span>デザインや美術を学ぶ学生、制作に関心のある学生 ／ 印刷物やウェブのデータの作成、紙面の組み立て</span></li>
+    <li><strong>提案</strong><span>人と話すことが好きな学生、文系の学生 ／ 顧客の販促の課題を聞き、印刷物とデジタルを組み合わせた提案</span></li>
+  </ul>
+</figure>
+
 ## ものづくり・デザイン・提案の三つの入口を用意する
 
 印刷の会社の仕事には、大きく三つの面があります。機械を動かして物を作るものづくりの面、データや紙面を作るデザインの面、顧客の課題を聞いて提案する面です。学生によって関心を持ちやすい面が違うため、三つの入口を用意します。

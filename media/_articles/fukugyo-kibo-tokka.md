@@ -111,6 +111,15 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜規模を広げるとき</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>小規模へ</strong><span>数件を終え、採用全体を回した経験があり、判断の線引きができ、契約と請求を自分で回せる ／ 一件目が終わっていない。範囲が広がると時間が読めない</span></li>
+    <li><strong>大規模へ</strong><span>書類の手続きに慣れ、型と数で単価を説明でき、個人契約の可否を先に確認できる ／ 手続きに時間が消える。稼働の対価で安く見られる</span></li>
+    <li><strong>中規模のまま深める</strong><span>一つの業務で複数の会社を受け、型を横に展開する ／ —</span></li>
+  </ul>
+</figure>
+
 ## 規模を広げるとき
 
 中規模で始めて、小規模や大規模に広げるときの判断です。

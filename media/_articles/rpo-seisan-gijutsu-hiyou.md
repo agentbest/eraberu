@@ -50,6 +50,16 @@ serviceConfirm_helpyou: "今回の作業と件数、手順・利用環境・権�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜役割で、探す人が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>工程設計</strong><span>製品をどの順番、どの方法でつくるかを決める ／ 扱ってきた製品と工程の種類</span></li>
+    <li><strong>設備導入</strong><span>生産設備の仕様を決め、導入し、立ち上げる ／ 導入した設備の種類と規模、設備メーカーとの調整</span></li>
+    <li><strong>量産の立ち上げ</strong><span>新製品を工場で安定してつくれる状態にする ／ 立ち上げた製品の数と、立ち上げで起きた問題への対処</span></li>
+    <li><strong>改善</strong><span>工程の無駄や不良を減らし、生産性を上げる ／ 改善の取り組みと、その結果を示す数字</span></li>
+  </ul>
+</figure>
+
 ## 立ち上げの遅れと不良の費用から逆算する
 
 生産技術の価値は、工場の数字に表れます。払える額の手がかりは、生産技術の担当者が足りないことで生じている費用です。

@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「機械設計経験者」で対象を決めないときです。一覧が混ざり、文面も混ざります。決め方は[機械設計の採用要件の作り方](/media/rpo-kikai-sekkei-youken/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に「装置（対象）」「任せる工程」「作る側との関係」を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>装置の対象</strong><span>自動機と量産の製品と部品は、考え方（一品か量産か、コストか精度か）が違う。隣の対象は文面で触れれば対象</span></li>
+    <li><strong>任せる工程</strong><span>構想から任せるなら構想の経験者。詳細と図面化が主なら詳細の経験者</span></li>
+    <li><strong>作る側との関係</strong><span>製造と設計の段階から一緒に見る環境なら、作る側と関わった経験を重く</span></li>
+  </ul>
+</figure>
+
 ## CADや年数ではなく経験で組む
 
 条件に入れるのは、CADや年数ではなく、要件の必須に当たる経験です。肩書は「または」で複数（機械設計、機構設計、装置設計、製品設計、設計技術者）を入れるか、入れずにプロフィールの言葉で読みます。

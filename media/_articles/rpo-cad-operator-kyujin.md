@@ -23,6 +23,16 @@ CADオペレーターが求人票を読むとき、確かめたいことは大�
 
 多くの求人票は、ソフトの名前と、給与や休日の条件は書かれていても、この三つの中身が薄くなっています。ここを具体的に書くだけで、ほかの求人票との違いが出ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜仕事内容は「分野・図面・ソフト・描き始める段階」で書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>分野</strong><span>建築関連 ／ 住宅の設備（給排水と空調）の図面</span></li>
+    <li><strong>図面の種類</strong><span>図面作成 ／ 施工図と、設備機器の配置図が中心</span></li>
+    <li><strong>ソフト</strong><span>AutoCAD ／ AutoCADが中心、一部の案件でRevitを使い始めている</span></li>
+    <li><strong>描き始める段階</strong><span>設計者の指示に基づく作図 ／ 設計者の手描きのスケッチと打ち合わせのメモから、図面の構成を考えて描く</span></li>
+  </ul>
+</figure>
+
 ## 仕事内容は「分野・図面・ソフト・描き始める段階」で書く
 
 仕事内容の欄には、四つの要素を書きます。

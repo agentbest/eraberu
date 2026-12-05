@@ -47,6 +47,15 @@ serviceConfirm_caster: "職務記述書の支援可否、すり合わせと文�
 
 八つのうち、四の判断、五の承認、六の評価基準の決定、八の判断は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「決める」と「聞いて書いて展開する」を分ける</strong><span>ジョブディスクリプションの作成を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「ずれをどちらに寄せるか」が会社の側にあることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、ジョブディスクリプションが無く、求人票が業務の箇条書きで、面接官ごとに聞くことが違うときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

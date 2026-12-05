@@ -30,6 +30,16 @@ serviceProfile: "scout"
 
 表は、段階ごとに誰が担い、何を決めておくかの例です。病院の人数や体制によって担う人は変わりますが、段階ごとに担う人を決めておくことで、院長が手術に入っている日でも返事が止まりにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信から応募までの段階を、病院の側で決めておく</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の返事</strong><span>受付のスタッフや採用の担当 ／ 文面の型、返事を返す期限、不在時の代わり</span></li>
+    <li><strong>見学・面談の設定</strong><span>受付や採用の担当 ／ 見学できる時間帯、院長の予定の確認方法</span></li>
+    <li><strong>見学・面談</strong><span>院長と先輩の動物看護師 ／ 案内する場所、話す中身、時間の長さ</span></li>
+    <li><strong>応募の案内</strong><span>採用の担当 ／ 応募の手続き、選考の流れの説明</span></li>
+  </ul>
+</figure>
+
 ## 最初の返事を、診療の合間でも止めない
 
 返信への最初の返事は、候補者が病院への関心を保てるかどうかを左右します。スカウトを受けた動物看護師は、同じ時期に複数の病院から連絡を受けていることがあり、返事の早い病院から話が進みます。診療が忙しい日でも返事を止めないために、文面の型と、返す人を決めておきます。

@@ -23,6 +23,15 @@ serviceProfile: "operations"
 
 このずれは、担当者の努力不足ではなく、研究の分野どうしの近さを判断する材料がないことから起きます。その材料を渡せるのは、研究の中身を知っている依頼する側だけです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜専門分野の近さを地図にして渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>近い</strong><span>有機合成、高分子の合成 ／ 経歴が合えば推薦してほしい</span></li>
+    <li><strong>生かせる</strong><span>医薬や農薬の合成、触媒の研究、材料の評価 ／ 研究の進め方を確かめたうえで推薦してほしい</span></li>
+    <li><strong>遠い</strong><span>生化学、分析だけを専門にしてきた経験 ／ 本人の希望が強い場合のみ相談してほしい</span></li>
+  </ul>
+</figure>
+
 ## 専門分野の近さを地図にして渡す
 
 紹介会社に渡す資料の中心は、自社の研究に対して、どの分野の経験がどれくらい近いかを整理した「分野の地図」です。研究の責任者に聞き取り、近い分野、生かせる分野、遠い分野の三つに分けて書きます。

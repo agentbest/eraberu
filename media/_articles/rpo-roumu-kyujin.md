@@ -22,6 +22,15 @@ related: ["rpo-roumu-boshuudan", "rpo-roumu-agent", "rpo-roumu-casual", "rpo-rou
 
 もう一つ、候補者が気にするのは、自分が一人で担うのか、誰かと一緒に担うのかです。労務は、手続きの期限が決まっている仕事が多く、一人で担う場合は、休みを取りにくい、相談相手がいない、といった負担が生まれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜具体的に書く三つの情報</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>従業員の規模と雇用形態</strong><span>正社員とパート・アルバイトが半々。拠点は本社と店舗が複数。入退社は毎月ある ／ 成長中の企業で従業員数が増えています</span></li>
+    <li><strong>内製と外部委託の分担</strong><span>給与計算は社内で行い、手続きの一部と相談は外部の専門家に依頼 ／ 専門家と連携しながら進めます</span></li>
+    <li><strong>繁忙の時期と回し方</strong><span>年末と夏に業務が重なる。その時期は上司と分担し、残業が増えることがある ／ 繁忙期あり</span></li>
+  </ul>
+</figure>
+
 ## 具体的に書く三つの情報
 
 求人票で具体的に書く三つの情報と、書き方の例を表にまとめます。右の列は、抽象的になりがちな書き方です。自社の求人票の記載がどちらに近いかを確かめてください。

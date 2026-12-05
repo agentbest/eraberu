@@ -21,6 +21,15 @@ serviceProfile: "process"
 
 この前提で、依頼から最初の一か月、二か月目、三か月目と順にたどります。それぞれの時期に、止まりやすい分かれ目が一つずつあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初の一か月：要件が「部署の言葉」のまま渡される</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の一か月</strong><span>部署の言葉のまま文面を作り、返信が来ない ／ 聞き取りで担当する業務を言葉にし、文面に入れる</span></li>
+    <li><strong>二か月目</strong><span>候補者の処遇の質問に誰も答えられない ／ 処遇の決まり方の説明を人事が用意しておく</span></li>
+    <li><strong>三か月目</strong><span>面接の日程が部署の都合で延び、辞退が続く ／ 面接官の枠を月の初めに押さえておく</span></li>
+  </ul>
+</figure>
+
 ## 最初の一か月：要件が「部署の言葉」のまま渡される
 
 最初の分かれ目は、代行会社に渡す要件です。デジタルの部署が書いた要件には、「DX推進」「データ利活用の高度化」のような部署の言葉が並んでいることがよくあります。代行会社はこの言葉でスカウトの文面を作りますが、候補者には何をする仕事かが伝わらず、返信が集まりません。

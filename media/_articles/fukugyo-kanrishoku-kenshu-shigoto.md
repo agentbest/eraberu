@@ -32,6 +32,15 @@ related: ["fukugyo-kanrishoku-kenshu-fukugyo", "fukugyo-kanrishoku-kenshu-hajime
 
 聞き取りでよく分かるのは、人事や経営の見立てと、管理職本人の困りごとのずれです。人事は「部下の育成ができていない」と見ていても、管理職本人は「自分の業務が多すぎて部下と話す時間がない」と感じていることがあります。ずれは研修の中で扱う材料になります。聞き取りの進め方は[ヒアリングの技能](/media/fukugyo-hearing-skill/)を参考にしてください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜変える行動を決める：二つか三つに絞る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>行動で書く</strong><span>評価面談で、評価の理由を具体的な場面で伝える ／ 部下の評価を公正に行う</span></li>
+    <li><strong>確かめられる</strong><span>部下との面談の時間を決めて取る ／ 部下との関係を良くする</span></li>
+    <li><strong>会社の制度とつながる</strong><span>会社の評価の項目に沿って面談を進める ／ 自分なりの評価の基準で話す</span></li>
+  </ul>
+</figure>
+
 ## 変える行動を決める：二つか三つに絞る
 
 聞き取りをもとに、研修の後に管理職が変える行動を決めます。行動は、職場で確かめられる形で書きます。たとえば「部下の話を聞く」ではなく、「月に一度、部下と業務以外の話もできる面談の時間を取る」「評価面談で、評価の理由を具体的な場面で伝える」のように書きます。

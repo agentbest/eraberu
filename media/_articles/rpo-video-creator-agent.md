@@ -23,6 +23,16 @@ serviceProfile: "operations"
 
 もう一つのずれは、作品があっても、本人がどの工程を担ったかが分からないことです。チームで作った動画であれば、本人の担当は編集だけかもしれず、撮影や構成は別の人かもしれません。担当工程の説明が無いと、作品の見た目だけで判断することになり、入社後のずれにつながります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜最初に頼むこと：作品集と担当工程の説明を添える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作品集</strong><span>見られる場所、または提出用の資料 ／ 書類選考の判断を早めるため</span></li>
+    <li><strong>担当工程の説明</strong><span>作品ごとに、企画、構成、撮影、編集、仕上げのどれを担ったか ／ 作品の見た目だけで判断しないため</span></li>
+    <li><strong>作品の目的</strong><span>誰に何をしてもらうための動画だったか ／ 目的から作る力を見るため</span></li>
+    <li><strong>外に出せない作品の扱い</strong><span>出せない作品は口頭で説明してもらう ／ 候補者に無理をさせないため</span></li>
+  </ul>
+</figure>
+
 ## 最初に頼むこと：作品集と担当工程の説明を添える
 
 紹介会社に依頼するときは、推薦の時点で作品集と担当工程の説明を添えてもらうよう、最初に頼みます。

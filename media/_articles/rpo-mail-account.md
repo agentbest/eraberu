@@ -29,6 +29,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 一方で、自社ドメインを渡すということは、自社の名前で外部の人が連絡を出せる状態を作るということです。だから、範囲と管理の設計が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの選択肢</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>自社ドメインの共有アドレス</strong><span>自社からの連絡に見える ／ 中（一つを共有） ／ 応募者対応、事務連絡</span></li>
+    <li><strong>自社ドメインの個別アドレス</strong><span>自社の担当者からに見える ／ 高（個別に管理） ／ 継続的な候補者対応</span></li>
+    <li><strong>代行会社のアドレス</strong><span>外部からの連絡に見える ／ 高（自社の管理外） ／ 限定的な業務</span></li>
+  </ul>
+</figure>
+
 ## 共有アドレスと個別アドレス
 
 **共有アドレス**（採用窓口のような一つのアドレス）は、次の特徴があります。

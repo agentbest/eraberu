@@ -20,6 +20,15 @@ related: ["rpo-task-kyougou-chousa-daikou", "rpo-task-kyougou-chousa-shippai", "
 
 一方で、調査の型は時間がたっても使えます。どんな問いを立て、どの基準で相手を選び、どの項目を比べたかが分かれば、新しい担当者は同じ型で最新の求人を集め直し、前の調査と比べられます。比べられることで、競合の変化や、自社が直した箇所の効果が見えるようになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>調査の一覧が引き継ぎに向かない理由</strong><span>競合求人の一覧は、作った時点では価値がありますが、求人は掲載が終わったり、内容が変わったりします。</span></li>
+    <li><strong>代行へ渡すときに用意する資料</strong><span>社内から代行へ渡すときは、代行が問いに沿って調査できる材料を揃えます。</span></li>
+    <li><strong>代行から戻すときに受け取る資料</strong><span>契約の終了や内製化で社内に戻すときは、調査の型を受け取ります。</span></li>
+  </ul>
+</figure>
+
 ## 代行へ渡すときに用意する資料
 
 社内から代行へ渡すときは、代行が問いに沿って調査できる材料を揃えます。次の表は、渡す資料と、それぞれが調査のどの段階で使われるかを並べたものです。

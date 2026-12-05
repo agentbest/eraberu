@@ -22,6 +22,15 @@ related: ["rpo-rigaku-ryouhoushi-agent", "rpo-rigaku-ryouhoushi-casual", "rpo-ri
 
 三つ目は、学び方です。新しく入った人に誰が付くのか、症例検討や勉強会はどのように行っているか、外部の研修や学会への参加をどう扱っているか。理学療法士は資格を取った後も学び続ける職種なので、ここが具体に書かれていると、職場を選ぶ理由になります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>理学療法士がスカウトで確かめたいこと</strong><span>理学療法士が職場を移るとき、まず気にするのは「どの分野のリハビリを続けられるか」です。</span></li>
+    <li><strong>刺さる訴求：仕事の中身が見える書き方</strong><span>刺さる訴求は、読み手が「自分の経験がこの職場で生きるか」を判断できるものです。</span></li>
+    <li><strong>外す訴求：読み手が警戒する書き方</strong><span>一方で、書くと逆効果になりやすい訴求があります。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求：仕事の中身が見える書き方
 
 刺さる訴求は、読み手が「自分の経験がこの職場で生きるか」を判断できるものです。下の表は、訴求の種類ごとに、文面に書く中身と、読み手がそこから判断できることを並べたものです。表のとおりに全部を書く必要はなく、相手の経歴に合わせて二つか三つを選びます。

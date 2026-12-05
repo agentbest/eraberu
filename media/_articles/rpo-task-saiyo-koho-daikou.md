@@ -47,6 +47,15 @@ serviceConfirm_bsearch: "採用広報だけの依頼可否、取材と撮影の�
 
 八つのうち、一の決定、三の語ること、五の承認、八の判断は会社が持ち、それ以外は外に出せます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「語る」と「出す」を分ける</strong><span>採用広報を工程に分けると、次のようになります。</span></li>
+    <li><strong>代行に出せる工程と出せない工程</strong><span>表の要点は、「社員への取材」で語るのが社員であることです。</span></li>
+    <li><strong>代行に出したほうがよい状況</strong><span>一つ目は、伝えたいことは決まっているが、取材と原稿化に社内の時間が取れず、出せていないときです。</span></li>
+  </ul>
+</figure>
+
 ## 代行に出せる工程と出せない工程
 
 | 工程 | 会社が持つ | 代行に出せる |

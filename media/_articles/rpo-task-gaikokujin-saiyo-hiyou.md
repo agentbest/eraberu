@@ -52,6 +52,16 @@ serviceConfirm_worlding: "企画・実務の委託費、専門家の担当と別
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜工程に分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>募集</strong><span>外国人の候補者に届く媒体や経路で求人を出す。必要に応じて多言語で書く ／ 外部が担える</span></li>
+    <li><strong>選考</strong><span>書類選考、面接、日本語の力や仕事の経験の確認 ／ 外部が一部を担える。合否は社内</span></li>
+    <li><strong>在留資格の確認</strong><span>候補者の在留資格で、予定している仕事ができるかを確かめる ／ 社内が責任を持つ。専門家の確認を受ける</span></li>
+    <li><strong>入社後の手続き</strong><span>外国人雇用状況の届出、生活の立ち上げの支援 ／ 社内が届出の責任を持つ。支援は外部が担える</span></li>
+  </ul>
+</figure>
+
 ## 雇う会社に残る責任
 
 外国人を雇う会社には、法律で定められた責任があります。

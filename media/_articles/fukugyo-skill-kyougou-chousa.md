@@ -24,6 +24,15 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 調べる対象は、ターゲット像の一枚の「比べる相手」から決めます。ターゲット像が無いときは、媒体で職種の言葉を検索し、一覧の上位に並ぶ求人を対象にします。それが、候補者の目に実際に並んでいる競合です。ターゲット像の作り方は[ターゲット像を1枚にまとめる](/media/fukugyo-skill-persona/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜競合は「同業」ではなく「同じ人を取り合っている求人」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>同業の大手、同じ製品を作っている会社</strong><span>同じ職種の言葉で検索したときに一覧に並ぶ求人</span></li>
+    <li><strong>商談で負ける相手</strong><span>候補者が同時に応募している会社。業種は違うことが多い</span></li>
+    <li><strong>規模が同じ会社</strong><span>動く理由が同じ人が比べる会社。「裁量」を求める人は、業種より規模と段階で比べる</span></li>
+  </ul>
+</figure>
+
 ## 目的を三つに絞る
 
 | 目的 | 何を見るか | 何に使うか |

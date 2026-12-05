@@ -55,6 +55,16 @@ related: ["rpo-task-baitai-unyou-daikou", "rpo-task-baitai-unyou-shippai", "rpo-
 
 代行へ渡すときも同じです。社内でこれまで運用してきた媒体の数字と変更の記録を渡すと、代行は最初から同じ失敗を避けた運用を組めます。記録が無い場合は、無いことを伝えたうえで、最初の期間は数字を揃える期間として位置づけてもらいます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜運用の決めごとを文書にして渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一.契約と権限</strong><span>媒体ごとの名義・期間・アカウント・通知先の一覧 ／ 引き継ぎの開始時</span></li>
+    <li><strong>二.選考中の応募者</strong><span>応募者ごとの状況と次の行動の一覧 ／ 契約終了日より前</span></li>
+    <li><strong>三.原稿と数字</strong><span>掲載中の原稿、期間ごとの数字、変更の記録 ／ 権限の切り替え前</span></li>
+    <li><strong>四.運用の決めごと</strong><span>届けたい人、連絡の期限、直す基準の文書 ／ 並行期間の終わりまで</span></li>
+  </ul>
+</figure>
+
 ## 運用の決めごとを文書にして渡す
 
 最後に、運用の決めごとを文書にします。媒体ごとに届けたい人、応募後に誰が何日以内に連絡するか、どの段階で現場に回すか、どんな数字になったら原稿を直すか、といった基準です。これらは担当者の頭の中にあることが多く、文書にしないと引き継ぎで消えます。

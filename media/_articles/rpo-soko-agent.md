@@ -28,6 +28,16 @@ serviceProfile: "process"
 
 どれも、会社の側では当たり前すぎて求人票に書いていない情報です。紹介会社の担当者は、求人票に書かれたことをもとに候補者に説明するため、書かれていない条件は候補者にも伝わりません。推薦が合わないと感じたら、まず渡している情報を見直します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜推薦が合わない原因はどこにあるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>勤務の時間帯と交代の仕組み</strong><span>日勤だけを希望する人が推薦され、面接で条件が合わない</span></li>
+    <li><strong>倉庫の場所と通勤手段</strong><span>車を持たない人が推薦され、通えないと分かって辞退される</span></li>
+    <li><strong>扱う荷物と温度帯</strong><span>軽作業を想定した人が推薦され、見学の後に辞退される</span></li>
+    <li><strong>リーダー候補に求める役割</strong><span>作業の経験だけを見て推薦され、人をまとめた経験が足りない</span></li>
+  </ul>
+</figure>
+
 ## 伝える情報1：時間帯・通勤・作業の実態
 
 倉庫の仕事は、働く条件が合うかどうかが続けられるかを決めやすい仕事です。紹介会社には、時間帯と交代の仕組み、休日の決まり方、繁忙期の残業の傾向、通勤の手段と駐車場や送迎の有無を、具体的に伝えます。

@@ -20,6 +20,15 @@ related: ["rpo-shougai-fukushi-boshuudan", "rpo-shougai-fukushi-kadai", "rpo-sho
 
 この想定例の法人は、支援の現場を担う職員の採用で、応募者への連絡が遅れがちなことと、事業ごとの原稿を作り分けられていないことに困っています。そこで、原稿の作成、媒体の運用、応募者への連絡と日程の調整、見学の段取りを外部に任せることを考えています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>この記事の想定例について</strong><span>ここで使うのは、日中の通所の事業、児童向けの通所の事業、住まいの場を支える事業を運営している法人を想定した、一般化した例です。</span></li>
+    <li><strong>想定例で外部に任せる範囲と、法人に残す範囲</strong><span>外部に任せるのは作業の部分で、支援の中身を語ることと、判断に関わる部分は法人に残します。</span></li>
+    <li><strong>機能する条件1：事業ごとに外部が話を聞ける窓口がある</strong><span>想定例の法人で外部が機能しやすいのは、事業ごとに、外部が話を聞ける窓口が決まっている場合です。</span></li>
+  </ul>
+</figure>
+
 ## 想定例で外部に任せる範囲と、法人に残す範囲
 
 想定例で考える分担を先に示します。外部に任せるのは作業の部分で、支援の中身を語ることと、判断に関わる部分は法人に残します。

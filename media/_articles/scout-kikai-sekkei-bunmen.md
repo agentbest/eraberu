@@ -39,6 +39,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「機械設計業務全般」「3D CADを使った設計」と書くときです。機械設計は「何を設計するか分からない」「道具しか見ていない」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に決めるのは「何を設計するか」「任せる工程」「作る側との関係」</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を設計するか</strong><span>「〇〇（用途）の自動機。〇〇（部位）の機構が主」</span></li>
+    <li><strong>任せる工程</strong><span>「構想から詳細設計、試作の立ち会いまで。図面化は一部を外部と」</span></li>
+    <li><strong>作る側との関係</strong><span>「製造は社内。加工の担当と設計の段階から一緒に見る。試作は設計者が判断して出せる」</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 機械設計が件名で見るのは、「自分の装置と工程を見ているか」「構想から関われる会社か」の二つです。

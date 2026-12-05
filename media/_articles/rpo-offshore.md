@@ -29,6 +29,15 @@ serviceReviewMethod: "fulltext-rule-audit"
 
 **この三つが小さい工程ほど、切り出しやすくなります**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何が判断を分けるか</strong><span>工程ごとの向き不向きは、次の三つで決まります。</span></li>
+    <li><strong>切り出しやすい工程</strong><span>採用管理システムへの登録、重複の整理</span></li>
+    <li><strong>切り出しにくい工程</strong><span>スカウトの文面作成、候補者ごとの書き分け</span></li>
+  </ul>
+</figure>
+
 ## 切り出しやすい工程
 
 - 応募者データの入力と整備

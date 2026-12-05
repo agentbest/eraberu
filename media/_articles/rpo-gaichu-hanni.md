@@ -42,6 +42,15 @@ serviceConfirm_caster: "工程ごとの範囲と必要時間、含まれない�
 
 構造の大半は、「判断と作業を分けていない」ことです。分ければ、線は引けます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三分割の考え方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断</strong><span>誰を採るか（役割と要件の決定）、通すか通さないか（書類と面接の判定）、いくらで（条件の決定）、誰が面接官か、内定を出すか、契約の可否 ／ 社内。外に出さない</span></li>
+    <li><strong>作業</strong><span>応募の受付、返信、日程調整、案内、記録、集計、連絡の文面の作成と送信、媒体の管理、紹介会社との連絡、面接の同席（進行として） ／ 外に出せる。判断を含まない工程</span></li>
+    <li><strong>判断の材料を作る作業</strong><span>要件の案、基準の案、求人票の案、候補者の絞り込み（基準に沿って）、面接の観点と質問の案、報告の一枚、市場の情報の整理、経路の提案 ／ 一緒にやる。担当者が案を作り、社内が決める</span></li>
+  </ul>
+</figure>
+
 ## 三分割の考え方
 
 外注の線を、三つに分けて考えます。

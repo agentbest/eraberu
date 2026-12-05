@@ -26,6 +26,15 @@ related: ["fukugyo-skill-hyouka-sheet", "fukugyo-skill-kouzou-mensetsu", "fukugy
 
 面接官が欲しいのは、自分が次に出る面接で使える一枚と、それを使ってみた後に「これでよかったか」を確かめる場です。トレーニングは、その二つを渡すことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三つの中身</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一枚の読み合わせ</strong><span>段ごとの一枚（役割・観点・聞き方・基準・聞かないこと・記録の形）を、面接官と一緒に読む ／ 短く。面接の直前でもできる</span></li>
+    <li><strong>模擬の場面で掘る練習</strong><span>担当者が候補者役で、一般論の答えを返す。面接官が掘る問い（状況・役割・判断・行動・結果）で事実に戻す ／ 観点一つ分でよい</span></li>
+    <li><strong>実際の記録の振り返り</strong><span>面接官が書いた評価シートを、面接官と一緒に読む。事実の欄が事実か、判断が基準に照らしているか ／ 月に一度。一人分でよい</span></li>
+  </ul>
+</figure>
+
 ## 三つの中身
 
 | 中身 | やること | 時間の考え方 |

@@ -22,6 +22,15 @@ related: ["rpo-rinsho-kensa-agent", "rpo-rinsho-kensa-boshuudan", "rpo-rinsho-ke
 
 そして、学べることです。新しい分野の検査を覚えられるか、認定資格の取得を支援してもらえるか、経験の浅い分野を教えてもらえるか。いまの職場で経験の幅が広がらないことに悩んでいる人もいます。この三つの軸のどれかに具体的に触れていないスカウトは、判断の材料にならず、閉じられやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>臨床検査技師がスカウトを開いて確かめること</strong><span>臨床検査技師がスカウトを開いて最初に確かめるのは、自分の経験した分野を見て送ってきたかどうかです。</span></li>
+    <li><strong>三つの軸ごとの、刺さる書き方と外す書き方</strong><span>同じ軸でも、書き方によって刺さるか外すかが分かれます。</span></li>
+    <li><strong>経歴に合わせて、どの軸を前に出すか</strong><span>三つの軸のうち、どれを前に出すかは、候補者の経歴から選びます。</span></li>
+  </ul>
+</figure>
+
 ## 三つの軸ごとの、刺さる書き方と外す書き方
 
 同じ軸でも、書き方によって刺さるか外すかが分かれます。下の表は、三つの軸ごとに、刺さる書き方と外す書き方を並べたものです。

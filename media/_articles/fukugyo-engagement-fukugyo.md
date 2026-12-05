@@ -27,6 +27,16 @@ related: ["fukugyo-engagement-hajimekata", "fukugyo-engagement-shigoto", "fukugy
 
 効きにくいのは、「イベント」「グッズ」「福利厚生の追加」「社内報の充実」を、上の四つと切り離して行う施策です。悪くはありませんが、日常が変わらないので、三か月後には戻ります。受ける前に、会社が「イベントをやりたい」のか「日常を変えたい」のかを確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜先に確かめる：施策の四つの型と、効きにくい施策</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上司</strong><span>上司の1on1の型、期待の伝え方、面談の頻度、フィードバックの型 ／ 管理職</span></li>
+    <li><strong>役割</strong><span>役割と期待の明確化（JD）、決めてよいことの範囲、最初の三か月の設計 ／ 管理職と本人</span></li>
+    <li><strong>情報</strong><span>会社の向かう先と決定の共有、部署をまたぐ情報の流れ、なぜそう決めたかの説明 ／ 経営者と管理職</span></li>
+    <li><strong>承認</strong><span>良い仕事が本人に伝わる仕組み（面談での言葉、同僚からの言葉、成果の共有の場） ／ 管理職と同僚</span></li>
+  </ul>
+</figure>
+
 ## エンゲージメント施策の案件の四つの型
 
 募集文は「エンゲージメント向上施策の企画」「組織活性化」「社内コミュニケーションの改善」と書かれていることが多いですが、任される範囲は四つに分かれます。受ける前に、どの型かを確かめます。

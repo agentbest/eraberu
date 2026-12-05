@@ -49,6 +49,15 @@ serviceConfirm_caster: "利用ATSと業務別受託可否、広告運用担当�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜比べる前に、判断の軸を三つに絞る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>仕組みの理解</strong><span>Indeed PLUS経由の掲載とクリック課金を前提に話しているか ／ 以前の掲載枠型の前提で提案されると、費用も運用もずれる</span></li>
+    <li><strong>予算の扱い</strong><span>予算の上限・配分・停止を誰が判断する設計か ／ 費用はクリックされた分だけ発生し、いつでも止められる仕組みのため</span></li>
+    <li><strong>担当者の固定</strong><span>誰が週に何時間入るかを書面で出せるか ／ 求人ごとの予算判断が毎週出るので、担当の交代で判断が途切れやすい</span></li>
+  </ul>
+</figure>
+
 ## 仕組みの理解を確かめる質問
 
 ### 質問1　投稿はどのATSから行い、その費用は見積もりに入っていますか

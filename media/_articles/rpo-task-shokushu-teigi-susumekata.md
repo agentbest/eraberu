@@ -76,6 +76,14 @@ serviceConfirm_caster: "職務記述書の支援可否、すり合わせと文�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順四：ずれを並べて責任者が寄せ方を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を決めてよいか</strong><span>提案まで決めてよい ／ 実際は上司の承認が要る ／ 決めさせる（承認の流れを変える）／承認ありと書く</span></li>
+    <li><strong>誰と最も話すか</strong><span>顧客 ／ 社内の技術部門 ／ 顧客と書く（技術との調整は減らす）／両方と書く</span></li>
+  </ul>
+</figure>
+
 ## 手順四：ずれを並べて責任者が寄せ方を決める
 
 責任者の答えと担当者の答えを、六つの問いごとに並べます。ずれている項目について、「これから採る人にはどうしてほしいか」を責任者（決める人）が決めます。寄せ方によって、求人票と面接がどう変わるかを添えると決めやすくなります。

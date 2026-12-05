@@ -47,6 +47,15 @@ related: ["fukugyo-skill-kensaku", "fukugyo-skill-list", "fukugyo-skill-soushin-
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜優先度による使い分け</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>上</strong><span>四つの段落を個別に書く。特に一と三 ／ 一人ずつ。ここに時間を使う</span></li>
+    <li><strong>中</strong><span>型（二と四は共通）に、一を個別に足す。三は共通でよい ／ 一段落だけ書く</span></li>
+    <li><strong>下</strong><span>送らない ／ 使わない</span></li>
+  </ul>
+</figure>
+
 ## 優先度による使い分け
 
 | 優先度 | 文面 | 時間の使い方 |

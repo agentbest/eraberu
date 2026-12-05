@@ -52,6 +52,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 **この三つのうち、三番目が結果に効くことがあります**。**返信対応は面談化率を分ける工程です**。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>三つのパターン</strong><span>社内：検索条件の設計、文面の型、ターゲットの判断</span></li>
+    <li><strong>三番目が噛み合う理由</strong><span>返信は、既に関心を示している候補者です。</span></li>
+    <li><strong>受け渡しの設計</strong><span>分けると、工程間の受け渡しが発生します。</span></li>
+  </ul>
+</figure>
+
 ## 三番目が噛み合う理由
 
 **返信は、既に関心を示している候補者です**。ここでの一往復が、面談に至るかどうかを決めます。

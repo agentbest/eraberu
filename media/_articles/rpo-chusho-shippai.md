@@ -34,6 +34,15 @@ serviceCheckedAt: "2026-11-09"
 
 **見直し方。**仕事内容・待遇、教育や権限を実態に沿って示し、社内で原稿を確認します。裁量や社長との距離が魅力とは推定しません。社員紹介・地域経路、媒体・スカウトや紹介を職務への到達と時期、予算から比較し、既知の経路を先に使うと固定しません。[知名度](/media/rpo-chimeido-nai/)、[社員紹介](/media/rpo-task-referral-daikou/)、[応募不足](/media/rpo-ouboga-konai/)も参照できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>想定例一：原稿・募集経路が今回の職務に合っていない</strong><span>媒体や送信量を増やしても応募・返信が増えず、費用や対応負担が増える場面です。</span></li>
+    <li><strong>想定例二：社内の承認・変更連絡が滞る</strong><span>承認者と窓口の役割が共有されず、確認待ちや記録されない指示変更が生じる場面です。</span></li>
+    <li><strong>想定例三：紹介対応と募集経路整備の分担が目的とずれる</strong><span>新しい募集経路を整備する依頼だったのに、推薦受付や日程等だけに稼働が使われる場面です。</span></li>
+  </ul>
+</figure>
+
 ## 想定例二：社内の承認・変更連絡が滞る
 
 **状況の例。**承認者と窓口の役割が共有されず、確認待ちや記録されない指示変更が生じる場面です。候補者への返信や再調整が止まっていないかを確認します。兼務担当や複数窓口であること自体を失敗としません。

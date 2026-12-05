@@ -49,6 +49,16 @@ related: ["rpo-seisan-gijutsu-agent", "rpo-seisan-gijutsu-casual", "rpo-seisan-g
 
 あわせて、入社後に最初に担当する仕事を伝えます。「最初は既存ラインの改善を担当してもらい、来年予定している新ラインの立ち上げにも関わってもらう予定です」のように、時期と仕事の流れが分かるように話します。決まっていない部分は決まっていないと伝え、決め方を説明します。保全の対応がある場合は、誰とどう分担しているか、呼び出しの頻度の目安はどうかを、実態に近く話します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜家族の判断を支える情報を渡す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>住まいと生活</strong><span>工場の場所、周辺の住まいの探し方、会社の転居の支援の内容</span></li>
+    <li><strong>休日の過ごし方</strong><span>休日の設備工事の頻度の目安と、その後の休みの取り方</span></li>
+    <li><strong>出張</strong><span>出張先、期間の目安、出張の担当の決め方</span></li>
+    <li><strong>帰宅の時間</strong><span>普段の勤務の時間帯、繁忙の時期の違い</span></li>
+  </ul>
+</figure>
+
 ## 家族の判断を支える情報を渡す
 
 生産技術の候補者は、転居や休日の工事、出張について、家族と相談して判断することが多くあります。家族は面接に出ないため、候補者が会社から聞いた話を家族に伝えることになります。そのとき、口頭の話だけでは伝わりにくいため、家族が判断に使える情報を書面で渡すと役立ちます。下の表は、家族が気にしやすい点と、渡す情報の例です。

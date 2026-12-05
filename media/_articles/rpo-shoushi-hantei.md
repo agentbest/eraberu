@@ -37,6 +37,15 @@ serviceConfirm_helpyou: "残す事務と件数、手順と権限、引き継ぎ�
 
 **このうち、二番目と三番目が判断しやすい項目です**。数字は市場の要因にも左右されますが、この二つは運用の質を反映します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>判断の材料は四つ</strong><span>外注の効果として最も測りやすい指標です。</span></li>
+    <li><strong>継続の条件</strong><span>代行費用と、減った時間の金額を比べてください。</span></li>
+    <li><strong>停止の条件</strong><span>次が続いているなら、停止か体制の見直しを検討します。</span></li>
+  </ul>
+</figure>
+
 ## 継続の条件
 
 次のいずれかが当てはまるなら、継続の方向で考えられます。

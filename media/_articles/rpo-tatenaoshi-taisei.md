@@ -40,6 +40,16 @@ serviceProfile: "team"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜決める・回す・確かめるの三つに分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決める</strong><span>採る職種と人数、優先の順番、条件の上限、最終の合否 ／ 経営陣（立て直しの会議）</span></li>
+    <li><strong>回す</strong><span>求人の掲載、応募の対応、日程調整、選考の記録 ／ 外部の依頼先、または人事の担当者</span></li>
+    <li><strong>確かめる</strong><span>進み具合と費用の確認、会議への報告、外部との窓口 ／ 人事の担当者</span></li>
+    <li><strong>見極める</strong><span>面接での実務の確認 ／ 現場の責任者</span></li>
+  </ul>
+</figure>
+
 ## 決める・回す・確かめるの三つに分ける
 
 採用の役割を、決める・回す・確かめるの三つに分けて、誰が持つかを決めます。人手が少ない会社でも、役割を分けておけば、誰が何を抱えているかが見えやすくなります。

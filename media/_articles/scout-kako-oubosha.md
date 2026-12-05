@@ -39,6 +39,15 @@ serviceConfirm_hrmos: "対象の採用区分と提供プラン、過去データ
 
 一方で、前回の経緯があるので、送り方を間違えると「前に断ったのに、また来た」と受け取られます。経緯に沿った送り方が要ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>過去の応募者が「近い」理由</strong><span>過去に接点のあった候補者は、通常のスカウトの対象と比べて、次の点で近い候補者です。</span></li>
+    <li><strong>再アプローチで効く相手</strong><span>過去の応募者のうち、再アプローチで効くのは、次の人たちです。</span></li>
+    <li><strong>送ってはいけない相手</strong><span>一方で、再アプローチしてはいけない人もいます。</span></li>
+  </ul>
+</figure>
+
 ## 再アプローチで効く相手
 
 過去の応募者のうち、再アプローチで効くのは、次の人たちです。

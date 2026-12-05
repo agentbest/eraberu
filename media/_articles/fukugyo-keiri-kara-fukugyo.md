@@ -27,6 +27,16 @@ related: ["fukugyo-keiri-kara-hajimekata", "fukugyo-keiri-kara-teian", "fukugyo-
 
 表から読み取ってほしいのは、依頼側の困りごとが「人を採れない」ではなく「採用にいくらかけてよいか分からない」の形で出てくる点です。採用の担当者は、候補者を集めることや面接を回すことに追われ、費用を全体で見る余裕がないことが多くあります。経理出身の人は、その空白を埋められます。費用の集計の型は[採用予算の組み方](/media/fukugyo-skill-yosan/)に、数字の見せ方は[ダッシュボードの作り方](/media/fukugyo-skill-dashboard/)にあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経理から人事に移った人が売れるもの</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>費用を科目ごとに集計してきた</strong><span>採用にかかる費用を、媒体・紹介・外注・社内の手間に分けて集計する ／ 採用に全体でいくらかかっているか分からない</span></li>
+    <li><strong>予算と実績を比べてきた</strong><span>採用の予算と実績を月ごとに比べる表を作る ／ 予算を決めずに採用している</span></li>
+    <li><strong>請求書と契約を照らし合わせてきた</strong><span>外注先の請求の中身を契約と照らし合わせて確認する手順を作る ／ 外注先への支払いが妥当か確かめていない</span></li>
+    <li><strong>経営者に数字を報告してきた</strong><span>採用の数字と費用を一枚で報告する資料を作る ／ 経営者が採用の状況を数字で見られない</span></li>
+  </ul>
+</figure>
+
 ## 売りにくい点と、その扱い方
 
 経理から人事に移った人が売りにくいのは、人事としての年数が浅いこと、候補者と話す経験が少ないこと、そして経理の経験が税務や給与の手続きの領域に近いことです。

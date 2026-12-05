@@ -55,6 +55,15 @@ related: ["rpo-shika-eiseishi-agent", "rpo-shika-eiseishi-boshuudan", "rpo-shika
 
 たとえば、予防を大切にしている医院なら、「患者さんに歯磨きの方法を説明するとき、相手に合わせて伝え方を変えている」という行動に置き換えられます。スタッフ同士の連携を大切にしている医院なら、「忙しいときに、自分の担当以外の準備や片付けにも手を貸している」という行動にできます。置き換えた行動は、面接で「患者さんに説明するとき、どんな工夫をしていますか」「忙しい日に、スタッフ同士でどう助け合っていましたか」のように質問にできます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜要件を見学と面接で確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募の書類</strong><span>国家資格、経験した医院の特徴と担当した仕事 ／ 担当していた仕事の範囲を書いてもらう</span></li>
+    <li><strong>見学</strong><span>医院の診療の進め方との相性、働き方の希望とのずれ ／ 先輩の歯科衛生士と話す時間を設ける</span></li>
+    <li><strong>面接</strong><span>患者さんへの向き合い方、スタッフとの連携 ／ 行動に置き換えた質問をする</span></li>
+  </ul>
+</figure>
+
 ## 要件を見学と面接で確かめる
 
 決めた要件は、見学と面接のどこで確かめるかを決めておきます。歯科衛生士の採用では、見学が大切な場になります。

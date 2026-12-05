@@ -26,6 +26,16 @@ related: ["fukugyo-skill-saiyo-site", "fukugyo-skill-shain-interview", "fukugyo-
 
 採用広報は、候補者が「この会社は実際どうか」を確かめるときの答えを、先に置いておくものです。答えるべき問いが決まれば、ネタは問いから出ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜出発点はターゲット像の二つの欄</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>迷う理由</strong><span>答える問い。「小さい会社に移って次の転職で不利にならないか」→「辞めた後の経験がどう活きているか」の記事</span></li>
+    <li><strong>情報の取り方</strong><span>場の選択。媒体で探す人には採用サイトと求人票、SNSで見る人にはSNS、知人経由ならリファラルの材料</span></li>
+    <li><strong>動く理由</strong><span>「この会社で働く理由」の記事。魅力の三つに対応</span></li>
+    <li><strong>比べる相手</strong><span>比べる相手との差が出る点を、実態で</span></li>
+  </ul>
+</figure>
+
 ## 出発点はターゲット像の二つの欄
 
 | ターゲット像の欄 | 企画での使い方 |

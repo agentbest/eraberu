@@ -49,6 +49,15 @@ related: ["rpo-kenchiku-sekkei-agent", "rpo-kenchiku-sekkei-boshuudan", "rpo-ken
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜設計部長と人事の役割を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>人事</strong><span>担当した段階と範囲、働き方の希望、入社先を決めるときに重視すること ／ 作品の話を聞く前に、体制と役割を整理して聞く</span></li>
+    <li><strong>設計部長・主任</strong><span>自分で決めた部分、制約の中での判断、図面や納まりの理解 ／ 作品を一つ選んでもらい、場面を掘り下げる</span></li>
+    <li><strong>経営</strong><span>任せたい用途や段階と、本人の志向が合うか ／ 自社の今後の仕事の方向を話し、反応を聞く</span></li>
+  </ul>
+</figure>
+
 ## 設計部長と人事の役割を分ける
 
 建築設計の面接では、設計の中身を見られる人と、それ以外を見る人の役割を分けます。下の表は、役割の分け方の一例です。

@@ -29,6 +29,16 @@ related: ["rpo-task-saiyo-houkoku-daikou", "rpo-task-saiyo-houkoku-hikitsugi", "
 
 表から読み取ってほしいのは、どの失敗も報告する側の善意から起きていることです。丁寧に、漏れなく、正確に伝えようとするほど、受け取る側にとっては判断しにくい報告になりがちです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜報告が読まれない理由を確かめる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>数字を並べるだけ</strong><span>状況を正確に伝えたい ／ 何をすればよいか分からず、読み流す</span></li>
+    <li><strong>全員に同じ報告を送る</strong><span>漏れなく共有したい ／ 自分に関係のある部分が探せない</span></li>
+    <li><strong>悪い知らせを先送りする</strong><span>手を打ってから報告したい ／ 急に目標に届かないと知らされ、不信感を持つ</span></li>
+    <li><strong>数字の定義が毎回違う</strong><span>その時々で分かりやすく伝えたい ／ 前回と比べられず、改善しているか判断できない</span></li>
+  </ul>
+</figure>
+
 ## 判断を求めない報告
 
 最も多いのは、数字を並べるだけで、判断を求めない報告です。応募が先月より減った、面接の通過が下がった、という事実は書かれていても、それを受けて誰に何を決めてほしいのかが書かれていません。受け取る側は、状況を知ったところで止まります。

@@ -42,6 +42,15 @@ serviceConfirm_bsearch: "取材と企画の範囲、制作だけの依頼可否�
 
 構造の大半は、「企画」で作ろうとしていることです。「実態」から拾えば、尽きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ネタが尽きる構造</strong><span>採用広報のネタが尽きるのは、次の構造で起きます。</span></li>
+    <li><strong>ネタの源を「企画」から「実態」に変える</strong><span> 「次に何を出すか」を、担当者や会議で考える。</span></li>
+    <li><strong>五つの問い</strong><span>実態からネタを拾う、五つの問いです。</span></li>
+  </ul>
+</figure>
+
 ## ネタの源を「企画」から「実態」に変える
 
 ネタの源を、変えます。

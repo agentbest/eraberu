@@ -38,6 +38,15 @@ ATS導入の支援の作業は、次のように分けられます。
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>作業の時間から単価を組み立てる</strong><span>ATS導入の支援の作業は、次のように分けられます。</span></li>
+    <li><strong>導入後の定着まで含めるか</strong><span>ATS導入の支援で、単価を大きく左右するのが、導入後の定着まで含めるかどうかです。</span></li>
+    <li><strong>個人情報の扱いで気をつけること</strong><span>ATSには、候補者の氏名、連絡先、経歴、選考の評価など、多くの個人情報が入ります。</span></li>
+  </ul>
+</figure>
+
 ## 導入後の定着まで含めるか
 
 ATS導入の支援で、単価を大きく左右するのが、**導入後の定着まで含めるかどうか**です。システムを設定して使い方を説明しただけでは、実際には使われないことがよくあります。面接官が評価を入力しない、人事が表計算の資料と二重に管理してしまう、といったことです。

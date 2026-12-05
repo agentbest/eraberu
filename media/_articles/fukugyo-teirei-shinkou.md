@@ -86,6 +86,16 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 進行の要点は、「四で、持ち帰りに期限を付ける」ことです。「持ち帰る」は判断の先送りで、期限が無いと次の定例会でも同じことが起きます。期限を決めれば、定例会の外で判断が出ます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜相手が忙しいときの短縮版</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>十分版</strong><span>判断待ちと、翌週のお願いだけ。書面は読んだ前提 ／ 担当が日中しか空かず、昼休みに</span></li>
+    <li><strong>書面版</strong><span>定例会を持たず、週ごとの一枚と判断待ちの一覧を送り、判断を書面で返してもらう。期限を書く ／ 担当が定例会に応じられない週</span></li>
+    <li><strong>隔週版</strong><span>二週に一度の三十分。間の週は書面版 ／ 稼働が週一回で、判断待ちが少ない</span></li>
+    <li><strong>月一版</strong><span>月に一度、判断する人も含めて。週ごとは書面版 ／ 判断する人が忙しい。担当が判断できる範囲が広い</span></li>
+  </ul>
+</figure>
+
 ## 相手が忙しいときの短縮版
 
 依頼側の担当が忙しく、三十分が取れないときの短縮版です。

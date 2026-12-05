@@ -27,6 +27,16 @@ related: ["fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-fuyasu", "fukugyo-a
 
 理由の要点は、「型と手順は、経験が無いと書けない」ことです。「スカウトの文面を四つに分けて、冒頭だけを候補者ごとに変える。件名は職種と一言の要約だけにして、本文の最初の二文で会社の状況を書く」といった手順は、実際にやった人にしか書けません。読む側は、社名が無くても、この具体性から経験を読み取ります。長文の場は、この具体性を一本にまとめて置いておける場所です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜長文の場が「実績の代わり」になる理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>社名と数値</strong><span>どこで、どれだけ ／ 本業の規定と支援先の情報で、出しにくい</span></li>
+    <li><strong>職務経歴書の一行</strong><span>何を担当したか ／ 担当の有無は伝わるが、どうやったかは伝わらない</span></li>
+    <li><strong>型と手順の記事</strong><span>どうやっているか、何を基準に判断しているか ／ 支援先を出さずに書ける。経験が無いと書けない具体性が信用になる</span></li>
+    <li><strong>面談での口頭説明</strong><span>相手の質問に答えられるか ／ 面談まで進まないと使えない</span></li>
+  </ul>
+</figure>
+
 ## 実績の代わりになる記事の型
 
 長文の場に何を書くか。実績の代わりになる記事には型があります。感想や意見ではなく、次のどれかで書きます。

@@ -28,6 +28,16 @@ related: ["scout-denki-koujishi-bunmen", "scout-backend-engineer-kensaku", "scou
 
 この層は人数が少なく、他社からも声がかかっています。送る数より一通の質を優先し、プロフィールを読んで、工事の分野と担っていた範囲に具体的に触れた文面を送ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜対象が尽きたら、順番を決めて広げる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一段目</strong><span>工事の分野を隣の分野まで広げる ／ 共通して生かせる作業と、最初に教わる作業を書く</span></li>
+    <li><strong>二段目</strong><span>資格はあるが実務の浅い人まで広げる ／ 最初の作業と教える人、受験の支え方を書く</span></li>
+    <li><strong>三段目</strong><span>通える範囲を広げる ／ 通い方、直行直帰や社用車の扱いを書く</span></li>
+    <li><strong>四段目</strong><span>電気以外の設備や建設の経験者まで広げる ／ 電気の仕事に移る理由に触れ、資格取得の道筋を書く</span></li>
+  </ul>
+</figure>
+
 ## 対象が尽きたら、順番を決めて広げる
 
 最初の検索で送る相手がいなくなったら、広げる順番を決めて一段ずつ条件を変えます。下の表は、広げる段階ごとに、変える条件と、送るときに気をつけることを並べたものです。

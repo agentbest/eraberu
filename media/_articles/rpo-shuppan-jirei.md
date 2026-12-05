@@ -20,6 +20,16 @@ related: ["rpo-shuppan-rpo", "rpo-shuppan-kadai", "rpo-shuppan-kyujin", "rpo-shu
 
 以下では、この出版社が取りうる二つの進め方を比べます。一つは、職種を分けずに「採用をお願いします」と依頼する進め方。もう一つは、職種を分け、評価の観点を社内で決めてから依頼する進め方です。どちらも想定上の話で、特定の会社の結果を示すものではありません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の段階：一括で頼むか、職種で分けるか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>依頼</strong><span>二つの職種をまとめて依頼 ／ 職種ごとに任せる工程を分ける</span></li>
+    <li><strong>要件</strong><span>以前の求人票をそのまま使う ／ 責任者に聞いて経験の言葉にする</span></li>
+    <li><strong>評価</strong><span>面接官の感覚に任せる ／ 観点を一枚にまとめて渡す</span></li>
+    <li><strong>報告</strong><span>応募数だけを受け取る ／ 職種ごとに段ごとの数字を見る</span></li>
+  </ul>
+</figure>
+
 ## 依頼の段階：一括で頼むか、職種で分けるか
 
 うまくいかない進め方では、担当者は代行会社に二つの職種の募集をまとめて伝えます。求人の要件は、以前の求人票をほぼそのまま使います。編集者の要件は「出版業界での編集経験」「本が好きな方」、デジタル担当は「Web媒体の運用経験」とだけ書かれています。代行は二つの職種に同じ手順を当てはめ、どちらも求人媒体に掲載して応募を待つ形で始めます。

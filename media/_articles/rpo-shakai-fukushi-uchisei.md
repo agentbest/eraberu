@@ -22,6 +22,15 @@ related: ["rpo-shakai-fukushi-keikaku", "rpo-shakai-fukushi-scout", "rpo-shakai-
 
 あわせて、施設ごと、職種ごとに、どの手段で採用できたかも並べておきます。紹介会社から採った職員、求人の掲載から採った職員、職員のつながりから採った職員のように分けると、法人の中で強化しやすい手段が見えてきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>外に頼っていた部分を工程ごとに棚卸しする</strong><span>内製化を始める前に、採用のどの工程を外に頼っていたかを書き出します。</span></li>
+    <li><strong>法人本部と施設の役割を分ける</strong><span>内製化した後、採用の工程を法人本部と施設のどちらが担うかを決めます。</span></li>
+    <li><strong>学校・地域・職員のつながりを、法人の採用の手段として整える</strong><span>社会福祉法人には、ほかの業種の会社にはない、候補者と出会う手段があります。</span></li>
+  </ul>
+</figure>
+
 ## 法人本部と施設の役割を分ける
 
 内製化した後、採用の工程を法人本部と施設のどちらが担うかを決めます。施設長が採用のすべてを担うと、施設の運営に使える時間が減ります。法人本部がすべてを担うと、施設の様子が採用に反映されにくくなります。

@@ -22,6 +22,16 @@ related: ["rpo-yousetsu-agent", "rpo-yousetsu-boshuudan", "rpo-yousetsu-casual",
 
 最後に、自分がどこまで任されるかを見ます。図面を読んで段取りから自分で組むのか、決められた手順で溶接だけを担うのか、歪み取りや仕上げ、検査への立ち会いまで関わるのか。任される範囲は、経験者にとって腕を伸ばせるかどうかの手がかりです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜刺さる訴求と外す訴求の違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>あなたの技術を活かせます</strong><span>どの技術か分からない ／ 半自動で鉄の構造物、一部ステンレスのTIGがあると書く</span></li>
+    <li><strong>ものづくりのやりがい</strong><span>どの工場も同じことを言う ／ 作る製品と、それがどこで使われるかを書く</span></li>
+    <li><strong>未経験の作業も教えます</strong><span>何を覚えるのかが分からない ／ 新しく覚える作業を一つ挙げ、誰がどう教えるかを書く</span></li>
+    <li><strong>安定した会社です</strong><span>判断材料にならない ／ 受注の中心と、繁忙期と閑散期の差を書く</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求と外す訴求の違い
 
 同じ工場の同じ仕事でも、書き方で受け取られ方は大きく変わります。外す訴求は、相手が判断に使えない言葉で書かれています。刺さる訴求は、相手が自分の経験と比べられる事実で書かれています。代表的な違いを表にまとめます。

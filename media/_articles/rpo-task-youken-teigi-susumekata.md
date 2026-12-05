@@ -55,6 +55,16 @@ serviceConfirm_caster: "要件整理だけの依頼可否、現場との打ち�
 
 止まりやすいのは、現場が「いい人なら誰でも」と答えるときです。この場合は、「前に入った人で辞めた人は、なぜ辞めたか」「いまの仕事で、一番時間を取られていることは何か」を聞きます。具体の困りごとから、要件が出てきます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順三：食い違いを一枚に並べて優先を決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>最初の三か月にしてほしいこと</strong><span>新規開拓の仕組み作り ／ 既存顧客の引き継ぎと対応</span></li>
+    <li><strong>抜けたら止まること</strong><span>将来の営業部長候補がいない ／ 既存顧客の担当が空く</span></li>
+    <li><strong>求める経験</strong><span>マネジメント、新規開拓 ／ 既存顧客の対応、引き継ぎ</span></li>
+    <li><strong>両方を満たす人</strong><span>市場にほとんどいない ／ ―</span></li>
+  </ul>
+</figure>
+
 ## 手順三：食い違いを一枚に並べて優先を決める
 
 経営者の要件と現場の要件を、一枚に並べます。

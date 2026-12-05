@@ -40,6 +40,16 @@ serviceConfirm_bsearch: "採用広報だけの依頼可否、取材と撮影の�
 
 手順の要点は、一から六が「型」で、七と八が「回す」ことです。多くの会社は型が無いまま一本書いて、二本目が続きません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜手順一：伝えることと伝えないことを決める</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日々の仕事の中身と割合</strong><span>顧客名、案件の詳細</span></li>
+    <li><strong>チームの人と話し方</strong><span>社員の個人的な事情</span></li>
+    <li><strong>大変なところと、それでも続ける理由</strong><span>社内の数字（売上、人数の細かい内訳）</span></li>
+    <li><strong>選考で何を見るか</strong><span>未公開の事業、他社への言及</span></li>
+  </ul>
+</figure>
+
 ## 手順一：伝えることと伝えないことを決める
 
 候補者に伝えることと、伝えない情報を決めます。伝えることは、事業の中身、日々の仕事、チームの人、良いところと大変なところ、選考で見ること。伝えない情報は、顧客名、未公開の事業、社内の数字、社員の個人的な事情、他社への言及。伝えない一覧を先に作ると、承認が速くなります。

@@ -80,6 +80,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
 
 「実態を責任者が語れるか」が要です。要件の言い換えは[採用要件の定義の進め方](/media/rpo-task-youken-teigi-susumekata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜型ごとに代行の型が違う</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>学校法人</strong><span>公募と規程と委員会。年度の暦で動く。教員と事務職の二つの人事 ／ 公募の運用、一次対応、書類の準備、記録</span></li>
+    <li><strong>塾と予備校</strong><span>教室ごとの速さ。非常勤と学生の講師が多い。学期の途中の欠員 ／ 非常勤の母集団形成と一次対応、教室をまたいだ日程と記録</span></li>
+    <li><strong>専門学校</strong><span>分野の実務の経験者を教員に。企業からの転身 ／ 実務の経験者に届く経路、要件の言い換え</span></li>
+    <li><strong>通信教育とオンライン</strong><span>教材の作成と配信の力。授業の場が無いので模擬授業の代わりが要る ／ 母集団形成、課題の運用、一次対応</span></li>
+  </ul>
+</figure>
+
 ## 型ごとに代行の型が違う
 
 | 型 | 採用の特徴 | 代行に出しやすい工程 |

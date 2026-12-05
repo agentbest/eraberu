@@ -26,6 +26,15 @@ related: ["fukugyo-engineer-kara-hajimekata", "fukugyo-engineer-kara-fukugyo", "
 
 表の右端の列は、どれも依頼主の心配に答えるための記述です。エンジニア出身の人は、提案で自分の技術力を示したくなりますが、依頼主はそれを評価する立場にないことが多くあります。心配に先回りして答えている提案のほうが、依頼主には安心して読めます。提案の全体の考え方は[副業の提案の組み立て方](/media/fukugyo-teian/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼主が技術出身の人に期待すること、心配すること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>技術者に伝わる求人票にしてほしい</strong><span>技術の話ばかりで、会社の事情を分かってもらえないのでは ／ 会社の現状を聞いてから書く手順</span></li>
+    <li><strong>面接で何を聞けばよいか教えてほしい</strong><span>技術の評価を任せきりになり、自社で判断できなくなるのでは ／ 観点を渡し、判断は依頼主が持つ形</span></li>
+    <li><strong>技術者が辞めない受け入れにしたい</strong><span>本業が忙しくなったら止まってしまうのでは ／ 期間と打ち合わせの回数、連絡の取り方</span></li>
+  </ul>
+</figure>
+
 ## 強みを「依頼主の困りごと」の順に書く
 
 エンジニアの経験を強みとして書くとき、「使ってきた言語」「関わった開発」の順に並べると、依頼主には関係が見えません。依頼主の困りごとを先に書き、その困りごとに自分のどの経験が効くかを後に書きます。

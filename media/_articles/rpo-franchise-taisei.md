@@ -28,6 +28,15 @@ related: ["rpo-franchise-rpo", "rpo-franchise-shippai", "rpo-franchise-keikaku",
 
 雇用の手続き、つまり雇用契約の締結、労働条件の明示、労働時間や社会保険の手続きは、雇い主である加盟店の責任です。誰が実務を担うとしても、責任はオーナーにあることを前提に、担当を決めておきます。手続きについて迷う点は、個別の判断は社会保険労務士など専門家にご確認ください。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜オーナー・店長・現場のリーダーの役割を分ける</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>オーナー</strong><span>採用の人数、時給などの条件の枠、雇用の手続きの責任 ／ 店長に任せる範囲、条件の枠</span></li>
+    <li><strong>店長</strong><span>求人の内容、面接、採否、シフトへの組み込み ／ 面接で確かめる項目、採否の基準</span></li>
+    <li><strong>現場のリーダー</strong><span>面接の同席、店内の案内、入店後の最初の教育 ／ 教える内容と順番</span></li>
+  </ul>
+</figure>
+
 ## 複数店舗を持つなら、採用のまとめ役を置く
 
 複数の店舗を持つオーナーの場合、店舗ごとに採用を任せていると、店舗によって求人の書き方や面接の基準が違い、入ってくる人の質や定着に差が出ることがあります。応募者が複数の店舗に同時に応募していても、気づかないこともあります。

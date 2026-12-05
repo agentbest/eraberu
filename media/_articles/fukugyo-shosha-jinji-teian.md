@@ -20,6 +20,16 @@ related: ["fukugyo-shosha-jinji-fukugyo", "fukugyo-shosha-jinji-hajimekata", "fu
 
 商社の人事の経験者の提案でよくあるのは、本業での仕組みを説明し、それを依頼主にも導入しようとする書き方です。依頼主から見ると、自社の事情を聞く前に答えが決まっているように見えます。提案では、仕組みの説明より先に、依頼主の困りごとと、その困りごとが変化のどの段階で起きているかを書きます。提案の全体の考え方は[副業の提案の組み立て方](/media/fukugyo-teian/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜強みを依頼主の変化の段階に合わせて書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業が増え、職種が分かれ始めた</strong><span>事業ごとに違う人材の像を言葉にしてきた ／ 職種ごとの人材像と面接の観点</span></li>
+    <li><strong>初めて社員を海外に出す</strong><span>赴任の前後で何を準備するかを段取りにしてきた ／ 赴任前後の準備の一覧表</span></li>
+    <li><strong>子会社や拠点を作った</strong><span>本社と拠点の人事の分担を決めてきた ／ 本社と拠点の役割分担の一枚</span></li>
+    <li><strong>新卒の採用を計画的に始める</strong><span>年間の計画で採用を回してきた ／ 一年分の採用の段取り表</span></li>
+  </ul>
+</figure>
+
 ## 強みを依頼主の変化の段階に合わせて書く
 
 商社の人事の経験の強みは、会社が変化するときの人事を扱ってきたことです。提案では、依頼主の変化の段階ごとに、どの経験を強みとして書くかを変えます。

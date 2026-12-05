@@ -20,6 +20,15 @@ related: ["rpo-shika-eiseishi-agent", "rpo-shika-eiseishi-boshuudan", "rpo-shika
 
 二つ目は、医院の方針です。予防を大切にしているのか、治療が中心なのか、患者さんにどう向き合っているのか。歯科衛生士は院長の方針のもとで働くので、方針が自分の考えと合うかどうかを気にします。三つ目は、働き方と人間関係です。勤務の時間帯や曜日を相談できるか、休みが取りやすいか、先輩の歯科衛生士がいるか、院長やスタッフとの関係はどうか。小さな職場が多いため、人間関係は働きやすさに直結します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>歯科衛生士が文面で比べている点</strong><span>歯科衛生士が医院を移るときに気にすることは、大きく三つあります。</span></li>
+    <li><strong>刺さる訴求</strong><span>刺さる訴求は、この三つの点について、読み手が判断できる材料を示すものです。</span></li>
+    <li><strong>外す訴求</strong><span>一方で、書くと逆効果になりやすい訴求があります。</span></li>
+  </ul>
+</figure>
+
 ## 刺さる訴求
 
 刺さる訴求は、この三つの点について、読み手が判断できる材料を示すものです。下の表は、訴求の種類と、文面での書き方の例です。事実と違うことは書かず、見学で確かめられることだけを書きます。

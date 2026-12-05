@@ -55,6 +55,16 @@ related: ["fukugyo-hantai-sareta", "fukugyo-kaizen-teian", "fukugyo-gijiroku", "
 
 見ていて差がつくのは、質問に仮の答えを添えているかです。仮の答えがあると、担当者は判断するだけで済み、答える時間が短くなります。仮の答えが正しければ「それで」の一言で終わり、違えば担当者が正しい答えを言い、その答えは記録に残ります。この形で質問する担当者は、質問が多くても、依頼側から「話が早い」と評価されています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜質問の四つの要素</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、自分で調べたこと</strong><span>何を見て、何が分かったか ／ 「求人票と、過去の採用者の経歴を確認しました。採用者の中には経験二年の方もいました」</span></li>
+    <li><strong>二、分からない一点</strong><span>調べても分からないことを、一つに絞る ／ 「『経験三年以上』は必須の条件か、目安かが分かりません」</span></li>
+    <li><strong>三、自分の仮の答え</strong><span>自分ならこう判断する、という案 ／ 「過去の採用者を見ると、目安と考え、二年以上でスカウトの対象に含めてよいかと思っています」</span></li>
+    <li><strong>四、返事の期限</strong><span>いつまでに返事がほしいか、返事が無い場合どうするか ／ 「〇日までにご返事いただければ、次の送信から反映します。ご返事が無い場合は、三年以上に絞って送ります」</span></li>
+  </ul>
+</figure>
+
 ## 質問の四つの要素
 
 質問は、四つの要素を一つの文面に入れます。口頭でも同じ順で話します。

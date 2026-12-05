@@ -47,6 +47,16 @@ serviceCheckedAt: "2026-11-15"
 
 採用計画には、現員と勤務可能な時間、退職・休職等の確定事項、未確定の見込みを区別して載せます。年度更新や新園開設、年度途中の補充等の期限を確認し、教育する担当と時間も見積もります。新卒なら四月、経験者なら欠員補充と固定せず、担当職務と受入体制に合わせます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜予算配分は園別の時期と実施量から考える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>準備</strong><span>要件整理、原稿、媒体・ツール設定、手順と承認の設計</span></li>
+    <li><strong>募集運用</strong><span>掲載、対象検索、送信、紹介会社や窓口との連絡</span></li>
+    <li><strong>応募後</strong><span>質問対応、日程、評価支援、承認・通知と実施報告</span></li>
+    <li><strong>変更・終了</strong><span>職務や数量の追加、延長、縮小・停止、引き継ぎ</span></li>
+  </ul>
+</figure>
+
 ## 予算配分は園別の時期と実施量から考える
 
 四月の入職を予定する募集でも、準備と掲載、連絡・面接、条件の決定、本人との入職時期の合意に作業が必要です。過去の記録があれば期間と件数、途中の選考を確認し、今回も同じ日数で採れると保証せず計画の材料にします。

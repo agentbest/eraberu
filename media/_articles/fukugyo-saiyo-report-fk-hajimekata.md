@@ -20,6 +20,15 @@ related: ["fukugyo-saiyo-report-fk-fukugyo", "fukugyo-saiyo-report-fk-shigoto", 
 
 ここから分かるのは、依頼側が求めているのは集計の速さではなく、毎月同じ物差しで比べられることと、数字から次に何をするかが読めることだという点です。最初の1件で見せるべきものも、この二つに合わせます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経験を三つに分けて書き出す</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>定義</strong><span>応募・書類通過・面接通過などを何で数えたか。辞退や重複をどう扱ったか。月をまたぐ候補者をどの月に入れたか ／ 毎月同じ物差しで数えられるか</span></li>
+    <li><strong>読み解き</strong><span>どの工程で候補者が減っていたか。媒体や職種で分けたら何が見えたか ／ 数字の並びから問題の場所を指せるか</span></li>
+    <li><strong>打ち手</strong><span>読み解きから何を提案し、翌月以降に何が変わったか ／ レポートが会議の判断につながるか</span></li>
+  </ul>
+</figure>
+
 ## 経験を三つに分けて書き出す
 
 社内での経験を、定義・読み解き・打ち手の三つに分けて書き出します。依頼側がどこを読むかを横に並べておくと、プロフィールと見本の材料になります。

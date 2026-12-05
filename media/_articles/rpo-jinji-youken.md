@@ -72,6 +72,16 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜経歴・質問・課題を、確認したい能力へ対応させる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>応募連絡の運用</strong><span>担当範囲の説明、仮想の連絡一覧を使う課題 ／ 対応順と理由、照会先、記録の扱いを見る</span></li>
+    <li><strong>採用工程の設計</strong><span>過去の役割の確認、仮想条件での工程案 ／ 本人の関与と周囲の支援を分ける</span></li>
+    <li><strong>関係者への提案</strong><span>提案場面の説明、条件付きの検討課題 ／ 話し方だけでなく、根拠と確認事項を見る</span></li>
+    <li><strong>労務に関わる対応</strong><span>今回の担当業務に沿った質問や専門確認 ／ 業務ごとに評価者の専門性も確認する</span></li>
+  </ul>
+</figure>
+
 ## 経歴・質問・課題を、確認したい能力へ対応させる
 
 職務経歴書では、本人が担当した業務、関与した範囲、期間、協力者などを確認します。書かれていない点は未確認として残し、経験がないと即断しないようにします。出身企業の種類から、転職動機や未経験領域への抵抗感も補わないでください。

@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 この点から、代行に出せる工程が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>建築設計採用が他の職種と違う点</strong><span>一つ目は、分野と用途と段階で市場が分かれることです。</span></li>
+    <li><strong>工程ごとの「任せられる・残す」</strong><span>線の要点は、「分野・用途・段階と、任せる範囲が、募集の前に社内で決まっているか」です。</span></li>
+    <li><strong>代行に出す前に社内で確認すること</strong><span>代行に出す前に、五つを社内で確認します。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとの「任せられる・残す」
 
 | 工程 | 任せられるか | 理由 |

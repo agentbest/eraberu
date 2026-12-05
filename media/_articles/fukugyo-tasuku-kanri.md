@@ -29,6 +29,15 @@ related: ["fukugyo-choki", "fukugyo-fukusuu-kanri", "fukugyo-honngyou-eikyou", "
 
 違いの要点は、「前回の続きを忘れる」ことと、「判断待ちで止まる」ことの二つが、副業のタスク管理の中心だということです。全部を書く管理は、副業では管理の時間が稼働を圧迫します。前回の続きが一目で分かり、判断待ちが何かが一目で分かる。この二つに絞った一枚が、副業のタスク管理です。稼働の細切れへの対処は[本業と両立する時間の作り方](/media/fukugyo-jikan-kakuho/)に、判断待ちの扱いは[分からないことの聞き方](/media/fukugyo-shitsumon-shikata/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜一枚で持つ三つの項目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>一、次の一手</strong><span>次の稼働で最初にやること。一つか二つ。「何を」「どこまで」 ／ 「求人票の構成を直す。仕事の中身を先頭に。今回で仕上げて送る」</span></li>
+    <li><strong>二、判断待ち</strong><span>依頼側の判断を待っていること。「何を」「いつ聞いたか」「期限」 ／ 「面接官の人選、〇日に依頼。期限△日。来なければ△日に催促」</span></li>
+    <li><strong>三、締め切り</strong><span>依頼側の採用の日程に紐づく締め切り。「何を」「いつまでに」「落とすと何が止まるか」 ／ 「スカウト文面、〇日まで。落とすと今週の送信が止まる」</span></li>
+  </ul>
+</figure>
+
 ## 一枚で持つ三つの項目
 
 副業のタスク管理は、依頼側ごとに三つの項目を一枚に持ちます。

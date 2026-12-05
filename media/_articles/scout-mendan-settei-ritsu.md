@@ -43,6 +43,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「返信から面談までの段階を分けていない」ことです。分ければ、落ちている箇所が見え、直す箇所が決まります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>設定率が上がらない構造</strong><span>返信は来るのに面談が決まらないのは、次の構造で起きます。</span></li>
+    <li><strong>設定率の定義と分解</strong><span>面談設定率を定義し、段階に分解します。</span></li>
+    <li><strong>五つの箇所と直し方</strong><span>直し方の要点は、「落ちている箇所だけ直す」ことです。</span></li>
+  </ul>
+</figure>
+
 ## 設定率の定義と分解
 
 面談設定率を定義し、段階に分解します。

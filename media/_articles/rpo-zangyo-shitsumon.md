@@ -22,6 +22,16 @@ related: ["rpo-gyaku-mensetsu", "rpo-hyouka-setsumei", "rpo-inshou-chigau", "rpo
 
 あわせて、入社後の声を確かめます。入社した人に、面接で聞いた話と実際の働き方に違いがあったかを聞くと、答えのずれが見えます。早い時期に辞めた人の理由に、残業や休日が挙がっていないかも確かめます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜原因の切り分け：答えにくくなる理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>実態の材料が無い</strong><span>面接官が全体の実態を知らず、自分の感覚で答えている ／ 時期・部署・役割ごとの実態をまとめる</span></li>
+    <li><strong>実態にばらつきが大きい</strong><span>部署や時期で大きく違い、一言で答えられない ／ 傾向と幅で答える</span></li>
+    <li><strong>答えると辞退されると思っている</strong><span>大変な面を隠そうとしてぼかす ／ 実態と会社の取り組みをあわせて伝える</span></li>
+    <li><strong>答え方が決まっていない</strong><span>面接官ごとに答えが違う ／ 答え方を社内でそろえる</span></li>
+  </ul>
+</figure>
+
 ## 原因の切り分け：答えにくくなる理由
 
 残業や休日の質問に答えにくくなる理由は、次のようなものが多くあります。

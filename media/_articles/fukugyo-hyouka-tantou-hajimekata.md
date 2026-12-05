@@ -22,6 +22,15 @@ related: ["fukugyo-hyouka-tantou-fukugyo", "fukugyo-hyouka-tantou-teian", "fukug
 
 人事制度の設計を事業とする会社や、本業の制度づくりを支援した会社からの依頼は、競合や取引先として制限されていることがあります。受ける前に規定と照らします。線の引き方は[本業と利益相反になる案件](/media/fukugyo-riekisouhan/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>先に確かめる：本業の規定と、評価の情報の重さ</strong><span>案件を探す前に、本業の就業規則と兼業・副業の規定を読みます。</span></li>
+    <li><strong>経歴の見せ方：設計ではなく「回る形にした経験」で書く</strong><span>評価制度の担当の多くは、制度を一から設計したのではなく、すでにある制度を毎期回してきた人です。</span></li>
+    <li><strong>踏み込まない範囲を決めておく</strong><span>評価制度の仕事は、賃金や昇格、規程とつながっています。</span></li>
+  </ul>
+</figure>
+
 ## 経歴の見せ方：設計ではなく「回る形にした経験」で書く
 
 評価制度の担当の多くは、制度を一から設計したのではなく、すでにある制度を毎期回してきた人です。この経験は、副業では弱みではありません。依頼主の困りごとの多くは、制度が無いことより、制度はあるのに現場で回っていないことにあるからです。

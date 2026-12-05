@@ -44,6 +44,14 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 構造の大半は、「二つの数字を分けていない」ことと「同時に変える」ことです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜二つの数字の意味の違い</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>開封率</strong><span>送ったスカウトのうち、開かれた割合 ／ 件名、送り主の名前と肩書、送る時間帯と曜日、媒体の表示の仕組み ／ 件名と送り主と時間帯は動かせる。媒体の仕組みは動かせない</span></li>
+    <li><strong>返信率</strong><span>開かれたスカウト（または送った全体）のうち、返信が来た割合 ／ 一段落目、本文の中身、対象の合い、条件、会社の見え方（検索された先） ／ 一段落目と本文と対象は動かせる。条件は判断が要る。会社の見え方は時間がかかる</span></li>
+  </ul>
+</figure>
+
 ## 二つの数字の意味の違い
 
 開封率と返信率は、別の段階の数字です。

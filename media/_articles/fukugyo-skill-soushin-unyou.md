@@ -47,6 +47,16 @@ related: ["fukugyo-skill-kensaku", "fukugyo-skill-list", "fukugyo-skill-scout-bu
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送る数の決め方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>媒体の送信上限まで送る</strong><span>返信対応が追いつかない。上限は媒体と契約で変わるので、確認せずに前提にしない</span></li>
+    <li><strong>依頼側が言った数を送る</strong><span>依頼側は返信対応の負荷を見ていないことが多い</span></li>
+    <li><strong>稼働で送れる最大数を送る</strong><span>見極めが流し見になり、返信が減る</span></li>
+    <li><strong>返信対応の時間から逆算する</strong><span>対応が追いつき、返信の質が保てる</span></li>
+  </ul>
+</figure>
+
 ## 送る数の決め方
 
 | 決め方 | 問題 |

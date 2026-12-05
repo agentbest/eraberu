@@ -34,6 +34,15 @@ sources:
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>業務委託で受ける場合</strong><span>人事の副業の多くは、業務委託契約で受ける形です。</span></li>
+    <li><strong>雇用で受ける場合の加入要件</strong><span>副業先と雇用契約を結んで働く場合は、副業先で社会保険の加入要件を満たすかどうかを判断します。</span></li>
+    <li><strong>複数の事業所で働く場合</strong><span>本業と副業の両方で雇用されている場合、社会保険の加入要件はどう判断されるのでしょうか。</span></li>
+  </ul>
+</figure>
+
 ## 雇用で受ける場合の加入要件
 
 副業先と雇用契約を結んで働く場合は、副業先で社会保険の加入要件を満たすかどうかを判断します。厚生年金保険と健康保険について、厚生労働省の「社会保険適用拡大特設サイト」のQ&Aでは、短時間で働く人が加入の対象になる要件として、次のような点が示されています。

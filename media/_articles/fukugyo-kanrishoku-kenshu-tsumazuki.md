@@ -35,6 +35,15 @@ related: ["fukugyo-kanrishoku-kenshu-fukugyo", "fukugyo-kanrishoku-kenshu-hajime
   <a href="/media/fukugyo/">人事副業の記事を探す</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>経営と受講者の期待がずれる</strong><span>管理職研修の依頼は、経営や人事責任者から来ます。</span></li>
+    <li><strong>研修の途中で、個別の問題を相談される</strong><span>研修で職場の場面を扱うと、受講者から「実は今、部下にこういう人がいて」と、個別の問題を相談されることがあります。</span></li>
+    <li><strong>受講者の評価を求められる</strong><span>研修の後に、経営や人事から「受講者の中で見込みのある人、心配な人を教えてほしい」と求められることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 研修の途中で、個別の問題を相談される
 
 研修で職場の場面を扱うと、受講者から「実は今、部下にこういう人がいて」と、個別の問題を相談されることがあります。休みがちな部下、指示に従わない部下、ほかの社員とのトラブルなどです。講師として力になりたいと感じますが、その場で助言すると、受講者がそれを会社の方針として受け取り、懲戒や配置の判断に影響することがあります。また、ほかの受講者の前で個別の事情が語られると、本人を特定できる形で情報が広がるおそれもあります。

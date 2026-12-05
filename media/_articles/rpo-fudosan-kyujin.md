@@ -28,6 +28,16 @@ serviceProfile: "attraction"
 | 管理 | 建物の持ち主、入居者 | 持ち主に代わって建物を管理し、入居者の暮らしを支えます |
 | 開発 | 土地の持ち主、建物を買う人や借りる人 | 土地を探して建物を企画し、完成まで関係者をまとめます |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜会社の事業の領域を冒頭で伝える</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>賃貸の仲介</strong><span>部屋を借りたい人、貸したい持ち主 ／ 部屋を借りたい方に物件をご紹介し、契約までお手伝いします</span></li>
+    <li><strong>売買の仲介</strong><span>家や土地を売りたい人、買いたい人 ／ 家を売りたい方と買いたい方の間に入り、条件を調整します</span></li>
+    <li><strong>管理</strong><span>建物の持ち主、入居者 ／ 持ち主に代わって建物を管理し、入居者の暮らしを支えます</span></li>
+    <li><strong>開発</strong><span>土地の持ち主、建物を買う人や借りる人 ／ 土地を探して建物を企画し、完成まで関係者をまとめます</span></li>
+  </ul>
+</figure>
+
 ## 業界の言葉を言い換える
 
 不動産の求人票には、業界の中でしか通じない言葉がよく出てきます。外の人が読んで意味の分からない言葉があると、そこで読むのをやめてしまうことがあります。

@@ -26,6 +26,15 @@ related: ["fukugyo-houkoku", "fukugyo-1nenme", "fukugyo-2kenme", "fukugyo-anken-
 
 三種類の要点は、「どれも一枚か、箇条書き」ということです。三種類とも、読む人が短時間で読んで、次に動くための資料です。飾りや経緯は、読む時間を増やすだけです。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜三種類の資料</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>報告</strong><span>動いていることと、数を伝える。相手が次に動ける ／ 担当（週ごとは判断する人も） ／ 稼働ごとは数行、週ごとは一枚の表 ／ 稼働ごと十五分、週ごと三十分</span></li>
+    <li><strong>提案</strong><span>依頼側が「やる・やらない」を決める ／ 判断する人 ／ 一枚。六つの項目 ／ 一〜二時間（一か月に一回）</span></li>
+    <li><strong>型</strong><span>直した仕組みを、依頼側が自分で回せるようにする ／ 担当（次の担当も） ／ 手順の箇条書きと、文面の雛形 ／ 二〜三時間（区切りに一回）</span></li>
+  </ul>
+</figure>
+
 ## 共通の作り方
 
 三種類に共通する、作り方の手順を番号付きで整理します。

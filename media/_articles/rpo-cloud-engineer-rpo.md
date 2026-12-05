@@ -20,6 +20,15 @@ related: ["rpo-cloud-engineer-agent", "rpo-cloud-engineer-boshuudan", "rpo-cloud
 
 この三つは、同じクラウドエンジニアという名前でも、経験の中身が違います。移行の経験が豊富な人が、新しい基盤の設計を得意とするとは限りません。職種名だけで代行に依頼すると、代行の担当者は三つの型のどれを探しているのかが分からず、幅広く候補者を集めることになります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜依頼の前に決める仕事の型と境目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>移行</strong><span>移す前の環境の理解、移行の計画と実施 ／ サーバーやネットワークの担当者</span></li>
+    <li><strong>新しい基盤の構築</strong><span>構成の設計、コードによる環境の管理 ／ アプリケーションの開発者</span></li>
+    <li><strong>運用の改善</strong><span>費用の見直し、権限の整理、監視の仕組みづくり ／ SRE、情報セキュリティの担当者</span></li>
+  </ul>
+</figure>
+
 ## 依頼の前に決める仕事の型と境目
 
 依頼の前に、自社の仕事がどの型に近いかを決めます。あわせて、近い職種との境目も決めます。クラウドの仕事は、サーバーやネットワークの担当者、SRE、アプリケーションの開発者の仕事と重なる部分が多く、境目を決めないと、どこまでを担ってもらうかが曖昧になります。下の表は、仕事の型ごとに、中心の作業と、境目を決めておきたい近い職種を並べたものです。

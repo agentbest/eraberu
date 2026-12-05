@@ -59,6 +59,15 @@ related: ["scout-sokuryoushi-kensaku", "scout-sokuryoushi-henshin-go", "scout-ba
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信がなかった人への二通目</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>繁忙が落ち着いた時期</strong><span>面談や見学の時間を取りやすいこと ／ 先日ご連絡した件で、現場の見学の日程を取りやすくなりました</span></li>
+    <li><strong>新しい案件が決まった時期</strong><span>案件の種類と、関われる役割 ／ 新たに地形測量の大きな案件が決まり、改めてご連絡しました</span></li>
+    <li><strong>働き方が変わった時期</strong><span>直行直帰や出張の減り方 ／ 直行直帰の運用を始めたため、改めてご案内します</span></li>
+  </ul>
+</figure>
+
 ## 返信がなかった人への二通目
 
 一通目で返信がなかった人に、時期を空けて二通目を送ることがあります。二通目で同じ文面を送っても、読まれる見込みは低くなります。二通目は、一通目にはなかった事実を一つ加えて送ります。

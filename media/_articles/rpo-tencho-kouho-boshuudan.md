@@ -45,6 +45,15 @@ related: ["rpo-tencho-kouho-kyujin", "rpo-tencho-kouho-agent", "rpo-tencho-kouho
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四番目：求人媒体の原稿に三つのことを書く</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>異動</strong><span>異動の範囲（エリア内か、広域か）と、異動の決め方 ／ 応募の前に離れる、内定後に辞退される</span></li>
+    <li><strong>休日</strong><span>休日の取り方（シフト制、土日の扱い、連休の取り方） ／ 面接で初めて知って辞退される</span></li>
+    <li><strong>店長になるまでの道筋</strong><span>入社後の段階、店長を任せる時期の決め方、評価の仕組み ／ 未経験の人が応募をためらう</span></li>
+  </ul>
+</figure>
+
 ## 四番目：求人媒体の原稿に三つのことを書く
 
 近い入口を見直した後に、求人媒体の原稿を見直します。店長候補の候補者が原稿で比べるのは、主に次の三つです。原稿にこの三つが具体的に書かれているかを確かめます。表は、書く内容と、書かれていないときに起きやすいことの対応です。

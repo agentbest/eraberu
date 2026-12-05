@@ -20,6 +20,16 @@ related: ["rpo-kanko-boshuudan", "rpo-kanko-kadai", "rpo-kanko-kyujin", "rpo-kan
 
 この想定例では、同じ依頼が二通りに進む場合を考えます。一つは、社内で必要人数と条件、寮の空き、面接官の枠をあらかじめ決めて渡した場合です。もう一つは、それらが決まらないまま依頼を始め、決まったものから順に伝えていった場合です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜機能する場合：決めたことを先に渡している</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>持ち場ごとの必要人数と期間</strong><span>持ち場ごとの原稿を分けて作れる</span></li>
+    <li><strong>寮・送迎・勤務時間の条件</strong><span>応募者の質問にその場で答えられる</span></li>
+    <li><strong>面接官の空き枠</strong><span>連絡と同時に面接の候補日を出せる</span></li>
+    <li><strong>採否の連絡を出す人と期限</strong><span>応募者に結果の時期を伝えられる</span></li>
+  </ul>
+</figure>
+
 ## 機能する場合：決めたことを先に渡している
 
 前者の進め方では、外部の担当者は依頼の初日から原稿づくりと応募者対応に入れます。応募者から寮や送迎、勤務時間について質問が来ても、渡された資料をもとにその場で答えられます。面接の枠が先に押さえてあるため、日程の候補をすぐに出せます。

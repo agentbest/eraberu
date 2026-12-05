@@ -51,6 +51,15 @@ MRの経験は、担当してきた領域と施設の種類で大きく違いま
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜担当する領域と施設で、求める経験が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>領域</strong><span>生活習慣病、がん、中枢神経、希少疾患など ／ 専門性の高い領域ほど、経験者は限られる</span></li>
+    <li><strong>施設</strong><span>大学病院・基幹病院、地域の病院、診療所、調剤薬局 ／ 関わる医療者や情報提供の進め方が違う</span></li>
+    <li><strong>担当の形</strong><span>エリア担当、施設担当、領域の専任 ／ 求める知識の深さや動き方が変わる</span></li>
+  </ul>
+</figure>
+
 ## 契約MRの費用と担当エリアから逆算する
 
 MRの採用にかけてよい額を考える手がかりは、次の数字です。

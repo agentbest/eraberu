@@ -77,6 +77,16 @@ serviceConfirm_caster: "Re就活の操作対応、返信後の一次連絡・日
 
 どの段階を提示したときに返信が来たかを記録しておくと、二か月目に文面を直す材料になります。文面の型そのものは[スカウトテンプレートの作り方](/media/scout-re-shukatsu-template/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜送信数を増やしてよいのはどの状態か</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>開封率が自社の先月を下回っている</strong><span>増やさない ／ 件名と宛先の条件を直す</span></li>
+    <li><strong>開封率は出ているが返信が少ない</strong><span>増やさない ／ 一行目と次の一歩を書き換える</span></li>
+    <li><strong>返信は来ているが日程が出ていない</strong><span>増やさない ／ 面談の枠を増やし、提示までの時間を決める</span></li>
+    <li><strong>返信から面談まで流れていて、枠に空きがある</strong><span>増やす ／ 手段の配分を決めてから総量を上げる</span></li>
+  </ul>
+</figure>
+
 ## 送信数を増やしてよいのはどの状態か
 
 三点を見直したうえで、送信数を増やしてよい状態は限られています。条件をまとめると次のようになります。

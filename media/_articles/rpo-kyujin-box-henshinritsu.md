@@ -42,6 +42,15 @@ serviceConfirm_helpyou: "管理環境と権限、初回連絡・日程・入力�
 
 一つ目と二つ目を出すには、応募数の計測が必要です。公式は、指定の計測タグを自社の求人サイトの「応募完了ページ」に埋め込むことでリスティング広告経由の応募数を計測することが可能としています。管理画面では日別、月別、キャンペーン別のパフォーマンスを確認できるとされているので、クリック数はそこで取れます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜測るのは二つに置き換わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>クリックから応募への率</strong><span>応募数÷クリック数 ／ 連携元の求人ページの出来</span></li>
+    <li><strong>応募単価</strong><span>広告費÷応募数 ／ 入札単価を上げ下げする判断</span></li>
+    <li><strong>初回連絡への反応</strong><span>返事が来た数÷応募数 ／ 応募後の対応の速さと内容</span></li>
+  </ul>
+</figure>
+
 ## 見直す1点目：計測タグで応募を数える
 
 改善の順番として、最初にやるのは計測です。応募数が分からないままクリック数だけを見ていると、入札単価を上げるべきか求人ページを直すべきかの判断ができません。

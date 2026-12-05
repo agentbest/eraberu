@@ -44,6 +44,15 @@ Eight Career Designで返信が来ないとき、送信数を増やす前に見�
 
 つながりスカウトについては、自社社員とつながってる人に限定して送ることで返信率が向上するとされています。経路ごとに反応が違う前提で記録すると、どこを増やすかが決まります。まとめて平均を出すと、通知起点の効果が検索の数字に埋もれます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜返信率は三つの経路で分けて測る</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>検索から送る</strong><span>その月に検索から送った通数 ／ 返信数と、返信の内容</span></li>
+    <li><strong>通知起点で送る</strong><span>通知を受けて送った通数 ／ 返信数と、通知から送信までの日数</span></li>
+    <li><strong>つながりスカウト</strong><span>社員のつながりから送った通数 ／ 返信数と、社員への影響</span></li>
+  </ul>
+</figure>
+
 ## 見直す1点目：通知からの時間
 
 通知は、相手の状態が動いた合図です。合図が出てから送るまでの日数が長いと、動いている時期を過ぎてしまいます。測るのは通知から送信までの平均日数です。

@@ -111,6 +111,16 @@ serviceConfirm_leggenda: "要件表・質問案・評価表と運用の成果物
   <a href="/media/hub/rpo-hiyou/">費用・契約の記事を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜社内で持つ工程と、外に出せる工程</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>求人票の中身</strong><span>業態と店舗と業務、処方箋の量と診療科と体制、在宅、管理薬剤師の方針、異動と勤務地、残業と土日の実態、工夫を薬局長と本社が出す ／ 聞き取って候補者に伝わる言葉にする。「薬剤師業務全般」を消す。紹介会社が伝える項目と同じ具体さに</span></li>
+    <li><strong>出し先</strong><span>予算と契約の判断。紹介会社との併用の設計。紹介の見返りの設計 ／ 業態と勤務地に合わせた経路の提案、運用、数の整理。復職とパートの層への届け方。紹介の仕組みの運用</span></li>
+    <li><strong>スカウト</strong><span>業態と業務と勤務地の確定 ／ 業態と勤務地で分けた検索、担当してきた店舗に触れた一行目の個別化、送信、当日の一次対応</span></li>
+    <li><strong>面接</strong><span>薬局長が店舗で面接し、店舗を見せ、実態を話し、調剤と服薬指導の質を聞く。合否 ／ 薬局長の予定と店舗見学の確保、当日の一次対応、業態と業務と経路の分類、内定後の連絡</span></li>
+  </ul>
+</figure>
+
 ## 社内で持つ工程と、外に出せる工程
 
 | 段階 | 社内で持つ | 外に出せる |

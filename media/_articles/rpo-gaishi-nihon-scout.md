@@ -47,6 +47,15 @@ related: ["rpo-gaishi-nihon-keikaku", "rpo-gaishi-nihon-uchisei", "rpo-gaishi-ni
 
 任せたい仕事は、立ち上げ期ならではの幅の広さを伝えつつ、何を中心に担ってほしいのかを一つ示します。「幅広くお任せします」だけでは、候補者は自分の役割を想像できません。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜面談で答える準備をしておく不安</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>日本から撤退しないか</strong><span>本社が日本に置いている位置づけと、投資の計画のうち話せる範囲 ／ 約束できないことを約束しない</span></li>
+    <li><strong>本社の指示ばかりにならないか</strong><span>日本法人の責任者が決められる範囲 ／ 実態と違う説明をしない</span></li>
+    <li><strong>自分の役割が途中で変わらないか</strong><span>立ち上げの段階ごとに想定している役割 ／ 変わる可能性があることも伝える</span></li>
+  </ul>
+</figure>
+
 ## 面談で答える準備をしておく不安
 
 立ち上げ期の日本法人に関心を持った候補者は、面談で、ほかの会社では聞かれないような質問をすることがあります。よく出るのは、日本での事業の見通し、本社が日本にどのくらい投資するつもりか、うまくいかなかった場合に日本法人はどうなるか、日本法人の責任者にどこまで決める権限があるか、といった質問です。

@@ -23,6 +23,16 @@ serviceProfile: "engineer"
 
 これらは、どれも会社によって大きく違う部分です。違いが出る部分を書くことで、候補者は自分に合うかを判断でき、比べられたときに自社の特徴が残ります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜データと環境の書き方</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>データ</strong><span>豊富なデータを活用できます ／ 自社の予約サービスに蓄積された利用の記録を使えます。整備はデータ基盤の担当が進めています</span></li>
+    <li><strong>本番での利用</strong><span>AIを活用したサービスを展開 ／ おすすめの表示に使うモデルが本番で動いており、その改善を担っていただきます</span></li>
+    <li><strong>研究と事業の比重</strong><span>研究開発にも挑戦できます ／ 仕事の中心は事業の課題を解くことで、新しい手法を試す時間も一部取れます</span></li>
+    <li><strong>計算の環境</strong><span>充実した開発環境 ／ 学習にはクラウドの計算資源を使い、必要に応じて増やせます</span></li>
+  </ul>
+</figure>
+
 ## データと環境の書き方
 
 データと環境は、書き方によって伝わり方が大きく変わります。弱い書き方と、伝わる書き方の例を表にまとめます。

@@ -25,6 +25,16 @@ related: ["fukugyo-skill-list", "fukugyo-skill-scout-bunmen", "fukugyo-skill-sou
 
 要件の必須は「経歴で読める言葉」で書いてあります。検索は「媒体の項目と、履歴書に書かれている言葉」で動きます。この二つは違うので、翻訳が要ります。要件の一枚の作り方は[採用要件を引き出すヒアリングの型](/media/fukugyo-skill-youken-hearing/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜「必須をそのまま入れる」で止まる問題</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>「〇〇を一人で回した経験」をフリーワードに</strong><span>履歴書にその言葉で書いている人はいない。ゼロ件</span></li>
+    <li><strong>必須を五つ全部AND条件に</strong><span>全部を満たす人は極端に少ない。ゼロ件</span></li>
+    <li><strong>職種の言葉だけ</strong><span>数千件。上から見ても、合う人が混ざっているだけ</span></li>
+    <li><strong>年数と年収だけ</strong><span>仕事の中身が読めない人が大量に出る</span></li>
+  </ul>
+</figure>
+
 ## 必須を「検索できる項目」に翻訳する
 
 | 必須（経歴の言葉） | 検索できる項目への翻訳 |

@@ -51,6 +51,15 @@ serviceConfirm_caster: "利用ATSと業務別対応・権限、広告担当と�
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>いまのリクナビNEXTの仕組み</strong><span>公式の掲載案内によれば、リクナビNEXTへの求人投稿はIndeed PLUS連携ATSから可能で、Airワーク 採用管理はその一つとされています。</span></li>
+    <li><strong>工程ごとに、誰が持つかを分ける</strong><span>運用を工程に分けると、代行に任せやすいものと、自社に残したいものがはっきりします。</span></li>
+    <li><strong>自社で持つべき判断</strong><span>工程ごとに分けたうえで、とくに自社に残したい判断は次の四つです。</span></li>
+  </ul>
+</figure>
+
 ## 工程ごとに、誰が持つかを分ける
 
 運用を工程に分けると、代行に任せやすいものと、自社に残したいものがはっきりします。

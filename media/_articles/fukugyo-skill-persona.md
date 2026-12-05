@@ -27,6 +27,16 @@ related: ["fukugyo-skill-agent-brief", "fukugyo-skill-agent-kaigi", "fukugyo-ski
 
 使われる一枚は、「この人は、どこにいて、なぜ転職を考え、何で迷い、どこと比べ、何が決め手か」が書かれています。これは検索でどこを探すか、スカウト文で何を書くか、求人票で何を先に言うか、面接で何を確かめるかに、そのまま変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜ペルソナが使われない理由</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>年齢・性別・家族構成・趣味が並ぶ</strong><span>採用の基準にできない項目が多く、検索にもスカウト文にも使えない</span></li>
+    <li><strong>「主体性があり、成長意欲が高い」</strong><span>理想の性質で、どこにいるか、なぜ動くかが書かれていない</span></li>
+    <li><strong>架空の名前と写真が付いている</strong><span>見た目は整うが、判断に使う項目が無い</span></li>
+    <li><strong>要件と混ざっている</strong><span>「誰を採るか」と「その人がどう動くか」が同じ紙にあり、どちらも薄くなる</span></li>
+  </ul>
+</figure>
+
 ## 一枚に載せる七つの項目
 
 | 項目 | 書くこと | 何に使うか |

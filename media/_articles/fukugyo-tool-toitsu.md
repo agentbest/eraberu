@@ -32,6 +32,15 @@ related: ["fukugyo-ai-katsuyou", "fukugyo-fukusuu-kanri", "fukugyo-jouhou-bunri"
 
 線の要点は、「依頼側の情報が入るものは合わせ、入らないものは統一する」ことです。この線で分けると、自分のツールには依頼側の情報が無く、依頼側のツールには自分の管理の情報が無い状態になります。案件の終了時に、依頼側のツールはアカウントの停止で終わり、自分のツールは消すものが無い。情報の分離の考え方は[情報の取り扱いと端末の分離](/media/fukugyo-security/)に書いています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>統一してよいものと合わせるべきもの</strong><span>ツールを二つに分けると、統一と合わせるの線が見えます。</span></li>
+    <li><strong>統一したくなる理由と、実際に減らせるもの</strong><span>統一したくなるのは、切り替えの負担があるからです。</span></li>
+    <li><strong>案件が増えたときの自分側の整え方</strong><span>自分側のツールを一組に統一するとき、案件が増えても増やさない構造にします。</span></li>
+  </ul>
+</figure>
+
 ## 統一したくなる理由と、実際に減らせるもの
 
 統一したくなるのは、切り替えの負担があるからです。ただ、負担の中身を見ると、減らせるものと減らせないものがあります。

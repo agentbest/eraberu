@@ -60,6 +60,15 @@ serviceCheckedAt: "2026-11-15"
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>計画全体と職務別の費用を分ける</strong><span>採用する職務、必要な技能、勤務地と勤務条件、人数と時期、承認済みか見込みかを一覧にします。</span></li>
+    <li><strong>外部支出と社内時間を別に集計する</strong><span>外部への支出は、初期準備、固定料金、成果料金、追加作業、媒体・ツール、現地対応等の実費に分けます。</span></li>
+    <li><strong>計画変更・休止・終了を別の見積条件にする</strong><span>計画が変わる可能性がある場合は、業務追加、対象職務の変更、数量減、開始延期、休止、途中終了を分けて確認します。</span></li>
+  </ul>
+</figure>
+
 ## 外部支出と社内時間を別に集計する
 
 外部への支出は、初期準備、固定料金、成果料金、追加作業、媒体・ツール、現地対応等の実費に分けます。人材紹介を併用する場合は、RPOとは契約と対象業務を分け、手数料の算定対象、発生時点、取消・返金・重複、終了後の請求条件を確認します。

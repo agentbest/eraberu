@@ -48,6 +48,15 @@ serviceConfirm_helpyou: "管理環境と権限、対象事務と件数、社内�
 
 最後の行は手続きに関わります。クレジットカードの登録が必要とされているので、社内の決裁と支払い方法の確認を先に済ませておきます。費用の分け方は[採用代行の費用の内訳](/media/rpo-hiyou-uchiwake/)にまとめています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>費用はクリック課金だけ</strong><span>クレジットカードの登録が必要とされているので、社内の決裁と支払い方法の確認を先に済ませておきます。</span></li>
+    <li><strong>1日500円から始められる意味</strong><span>予算の下限が1日あたり500円からということは、月に1万5千円程度から試せる計算になります。</span></li>
+    <li><strong>代行費が唯一の固定費になる</strong><span>媒体費はクリックに比例するので、採用が出ても出なくても固定で出るのは代行費です。</span></li>
+  </ul>
+</figure>
+
 ## 1日500円から始められる意味
 
 予算の下限が1日あたり500円からということは、月に1万5千円程度から試せる計算になります。掲載期間の設定もないので、二週間だけ出して止めることもできます。

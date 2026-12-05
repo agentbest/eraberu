@@ -88,6 +88,14 @@ related: ["fukugyo-hantai-sareta", "fukugyo-hasshin-nglines", "fukugyo-honngyou-
   <a href="/media/hub/fukugyo-hoshu/">報酬・契約の考え方を読む</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>公開情報の使い方</strong><span>公開されている情報は、他社事例として使えますが、使い方に注意があります。</span></li>
+    <li><strong>依頼側が他社の真似をしたがるとき</strong><span>依頼側の担当者や経営者が、「〇〇社と同じやり方にしてほしい」と、特定の他社の真似を求めることがあります。</span></li>
+  </ul>
+</figure>
+
 ## 依頼側が他社の真似をしたがるとき
 
 依頼側の担当者や経営者が、「〇〇社と同じやり方にしてほしい」と、特定の他社の真似を求めることがあります。

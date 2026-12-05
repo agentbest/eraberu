@@ -23,6 +23,16 @@ serviceProfile: "process"
 
 書式を配るときは、増員の理由を書く欄を必ずしも長文にする必要はありませんが、事業の計画とどうつながるかが分かるように書いてもらいます。理由がないまま増員の希望だけが集まると、本部で優先順位を付けるときの材料がありません。拠点ごとに採用のやり方がばらばらな場合の整え方は[拠点ごとに採用のやり方がばらばらなとき](/media/rpo-kyoten-barabara/)でも整理しています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜新しい拠点の開設から逆算する</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>拠点の責任者</strong><span>開設の準備が始まる時期 ／ 既存の拠点で経験を積む期間を見込む</span></li>
+    <li><strong>立ち上げの中心メンバー</strong><span>開設より前の研修の時期 ／ 既存の拠点での研修の受け入れ先を決める</span></li>
+    <li><strong>開設時のメンバー</strong><span>開設の直前 ／ 地域での募集の経路を先に作る</span></li>
+    <li><strong>開設後の追加メンバー</strong><span>開設後、事業が回り始めた時期 ／ 開設時の採用の結果を見て人数を決める</span></li>
+  </ul>
+</figure>
+
 ## 新しい拠点の開設から逆算する
 
 多拠点展開の会社では、計画の年のうちに新しい拠点を開くことがあります。新しい拠点の採用は、開設の日から逆算して時期を決めます。

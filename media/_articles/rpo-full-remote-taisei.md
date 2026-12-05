@@ -21,6 +21,16 @@ serviceProfile: "team"
 
 もう一つ抜けやすいのは、誰が次に動くかの確認です。面接が終わった後、評価を書くのは誰か、結果を候補者に伝えるのは誰か、が決まっていないと、全員が誰かがやると思って、何日も止まることがあります。顔を合わせないと、止まっていることにも気づきにくくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜四つの役割と、それぞれの期限</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>決める人</strong><span>求める人の像、合否の最終判断、条件の提示 ／ 評価がそろってから何営業日以内に決めるか</span></li>
+    <li><strong>面接の当番</strong><span>面接の実施と評価の書き込み ／ 面接の当日中に評価を書くか</span></li>
+    <li><strong>採用の窓口</strong><span>候補者への連絡、日程調整、会議の招待 ／ 応募から何営業日以内に最初の連絡をするか</span></li>
+    <li><strong>記録の管理</strong><span>候補者の情報と選考の段階の更新 ／ 段階が変わったらその日のうちに更新するか</span></li>
+  </ul>
+</figure>
+
 ## 四つの役割と、それぞれの期限
 
 フルリモートの会社の採用で分けておきたい役割を、期限と一緒に書き出します。期限を役割と同じ表に書くことが、フルリモートの体制では大切です。

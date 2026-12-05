@@ -39,6 +39,15 @@ serviceConfirm_leggenda: "必要なデータと定義、不足時の整理、分
 
 **そして、四番目が最も抜けやすく、最も価値があります**。件数は数えていても、理由は記録されていないことが多い。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>記録する四つ</strong><span>応募、書類通過、面談設定、面談実施、内定、承諾。</span></li>
+    <li><strong>ツールがなくてもできる</strong><span>この形で記録すると、件数も所要日数も経路別も出せます。</span></li>
+    <li><strong>見方の順番</strong><span>この順番で見ると、詰まりどころが絞れます。</span></li>
+  </ul>
+</figure>
+
 ## ツールがなくてもできる
 
 **表計算で始められます**。

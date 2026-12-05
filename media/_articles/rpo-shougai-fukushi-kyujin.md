@@ -22,6 +22,15 @@ related: ["rpo-shougai-fukushi-boshuudan", "rpo-shougai-fukushi-shinsotsu", "rpo
 
 利用者の一日を書くと、職員の働く時間帯や、仕事の中心が作業なのか生活なのかが自然に伝わります。候補者は、自分が働く時間と場面を想像したうえで応募を判断できます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>事業の種類の名前は、利用者の一日で説明する</strong><span>障害福祉の事業には、働くことを支える事業、日中の活動を支える事業、住まいを支える事業、子どもの発達を支える事業など、さまざまな種類があります。</span></li>
+    <li><strong>業界の言葉を、日常の言葉に言い換える</strong><span>求人票の中で、業界の言葉をそのまま使うと、外の候補者はつまずきます。</span></li>
+    <li><strong>職員の場面は、利用者が特定されない形で書く</strong><span>求人票で仕事の手応えを伝えるとき、利用者とのやり取りの場面を書きたくなります。</span></li>
+  </ul>
+</figure>
+
 ## 業界の言葉を、日常の言葉に言い換える
 
 求人票の中で、業界の言葉をそのまま使うと、外の候補者はつまずきます。言葉を消す必要はありませんが、初めて出てくるところで、日常の言葉で言い換えるか、短い説明を添えます。次の表は、言い換えの例です。事業所で実際に使っている言葉に合わせて作り直してください。

@@ -60,6 +60,16 @@ serviceProfile: "engineer"
 
 設計手法の名前を要件に書くときは注意が要ります。特定の手法の名前を必須にすると、同じ考え方を別の名前の手法で実践してきた人を外すことになります。手法の名前ではなく、画面の処理とデータの処理を分けて書いた経験、のように考え方で書くほうが、対象を狭めずに済みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜必須と歓迎の整理</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>OS・開発の方法</strong><span>iOSの専用技術でのアプリ開発の経験 ／ Androidの開発経験、両方に対応する仕組みの経験</span></li>
+    <li><strong>担う部分</strong><span>画面と操作、通信の処理を実装した経験 ／ 外部の仕組みとの連携、アプリ全体の設計</span></li>
+    <li><strong>リリース・運用</strong><span>自分の担当機能の不具合を調べて直した経験 ／ ストアへの申請とリリースの管理の経験</span></li>
+    <li><strong>設計・品質</strong><span>処理を分けて書く考え方を説明できること ／ テストの仕組みを整えた経験、特定の設計手法の経験</span></li>
+  </ul>
+</figure>
+
 ## 必須と歓迎の整理
 
 ここまでの考え方を、既存のiOSアプリに機能を足していく仕事を想定して整理すると、次のようになります。

@@ -31,6 +31,15 @@ serviceProfile: "engineer"
 
 この例は長すぎず短すぎない程度にまとめていますが、文面の長さは媒体の表示のされ方によって調整します。以下では、この例を部分ごとに分解して、何をどう書いているかを説明します。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名に入れる要素</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>画面の種類</strong><span>業務アプリの画面、一般向けサービスの画面 ／ 「Web開発」だけ</span></li>
+    <li><strong>関わり方</strong><span>設計から関わる、共通部品の整備 ／ 「幅広く活躍」</span></li>
+    <li><strong>声をかけた理由の手がかり</strong><span>状態管理の作り直しのご経験を拝見し ／ 「あなたにぴったり」</span></li>
+  </ul>
+</figure>
+
 ## 件名に入れる要素
 
 件名は、候補者が一覧の中から開くかどうかを決める部分です。フロントエンドの候補者に対しては、次の要素を組み合わせると、自分に関係があるかを判断してもらいやすくなります。

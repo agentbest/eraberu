@@ -41,6 +41,15 @@ serviceConfirm_neo: "原稿・配信・連絡の対象量、公開変更承認�
 
 止まりやすいのは、「アットホーム」「シフト自由」と書いて、ピークと初日と深夜の実態を書かないときです。飲食は「人が足りないのを隠している」と読みます。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜件名の型</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>相手の店舗の一点＋自店の場所と役割と時間帯</strong><span>〇〇（業態）でホールをされてきた方へ｜〇〇駅の〇〇、ディナーの〇時から〇時 ／ 役割が合い、店舗と時間帯が見える</span></li>
+    <li><strong>相手の前職＋自店の場所と役割と初日</strong><span>〇〇（販売・サービス）で接客されてきた方へ｜〇〇駅のホール、初日は店長が隣で ／ 前職が活き、初日の不安に答えている</span></li>
+    <li><strong>相手の困った経験＋自店の実態</strong><span>ピークに一人で回して離れた方へ｜ホール〇人キッチン〇人で回す〇〇店 ／ 離れた理由に答えている</span></li>
+  </ul>
+</figure>
+
 ## 件名の型
 
 飲食が件名で見るのは、「どの店舗で、ホールかキッチンか」「足りない時間帯が自分の生活と合うか」の二つです。

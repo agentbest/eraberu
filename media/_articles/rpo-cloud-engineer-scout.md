@@ -22,6 +22,16 @@ related: ["rpo-cloud-engineer-agent", "rpo-cloud-engineer-boshuudan", "rpo-cloud
 
 三つのパターンに共通するのは、候補者がいまの職場と比べる材料にならないことです。比べる材料が無いスカウトは、返信が後回しにされやすくなります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜届く訴求の四つの素材</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>何を作るのか</strong><span>自社の設備から移す途中で、残りの移行と新しい基盤の設計を担う ／ 移行や設計の経験を生かしたい人</span></li>
+    <li><strong>どう管理しているのか</strong><span>環境はコードで管理し、変更は他の担当者が確かめてから反映する ／ 手作業の多い環境から離れたい人</span></li>
+    <li><strong>費用や権限への関わり</strong><span>費用の見直しと権限の整理を、担当者が提案して決められる ／ 運用の改善に関心のある人</span></li>
+    <li><strong>学びの環境</strong><span>検証用の環境を自由に使え、新しいサービスを試す時間を取っている ／ 経験の幅を広げたい人</span></li>
+  </ul>
+</figure>
+
 ## 届く訴求の四つの素材
 
 届く訴求は、候補者がいまの職場と比べられる事実から作ります。クラウドエンジニアの場合、次の四つが素材になります。下の表は、素材ごとに、文面に書く事実の例と、その事実が届きやすい候補者を並べたものです。

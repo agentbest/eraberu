@@ -31,6 +31,15 @@ related: ["rpo-task-reference-check-daikou", "rpo-task-reference-check-hikitsugi
 
 表を見ると、作業側だけに原因がある失敗はほとんどありません。外部に任せると作業は早く回りますが、会社側の決めごとが無いままだと、失敗が早く起きるだけになることもあります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>失敗は三つの段階で起きる</strong><span>リファレンスチェックの失敗は、実施前、実施中、実施後のどこで起きるかで性質が変わります。</span></li>
+    <li><strong>実施前の失敗：目的と同意</strong><span>一つ目の失敗は、目的があいまいなまま始めることです。</span></li>
+    <li><strong>実施中の失敗：回答が集まらない、範囲を越える</strong><span>三つ目の失敗は、推薦者からの回答が集まらないことです。</span></li>
+  </ul>
+</figure>
+
 ## 実施前の失敗：目的と同意
 
 一つ目の失敗は、目的があいまいなまま始めることです。「念のため」「他社もやっているから」という理由で始めると、質問項目が増え、推薦者の負担も増えます。回答が集まっても、何を確かめたかったのかが決まっていないため、結果を読む人によって受け止め方が変わります。

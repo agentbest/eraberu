@@ -38,6 +38,15 @@ sources:
   <a href="/compare/">採用代行・RPOを比較する</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜職業安定法が求めていること</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>第5条の3</strong><span>業務の内容、賃金、労働時間その他の労働条件を明示する ／ 文面と求人票を合わせて、必要な条件を示す</span></li>
+    <li><strong>第5条の4 第1項</strong><span>虚偽の表示、誤解を生じさせる表示をしない ／ 条件の一部だけを強調して誤解させない</span></li>
+    <li><strong>第5条の4 第2項</strong><span>情報を正確かつ最新の内容に保つ ／ 古い求人票や古い年収のまま送らない</span></li>
+  </ul>
+</figure>
+
 ## 2024年4月に追加された明示事項
 
 厚生労働省のリーフレットによると、2024年4月1日施行の改正職業安定法施行規則により、求職者等に明示しなければならない労働条件に、次の事項が追加されました。

@@ -31,6 +31,16 @@ related: ["rpo-fitness-jirei", "rpo-fitness-kadai", "rpo-fitness-boshuudan", "rp
 
 表のとおり、職種ごとに決めておくことが違います。とくにトレーナーの営業の役割は、求人票と面接で具体的に伝えるかどうかで、入社後の定着が変わりやすい点です。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜業態と職種で採用の形が変わる</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>店舗スタッフ</strong><span>学生、主婦・主夫、運動好きの未経験者 ／ 勤務の曜日と時間帯、施設の利用特典 ／ 必要な時間帯と人数、教える人</span></li>
+    <li><strong>トレーナー</strong><span>同業経験者、体育・スポーツ系の学校出身者 ／ 指導と営業の比重、給与の仕組み、教育 ／ 営業の役割と評価、実技の確認方法</span></li>
+    <li><strong>インストラクター</strong><span>資格保有者、他店でも教えている人 ／ レッスンの数と時間帯、報酬の形 ／ 契約の形、担当レッスン、確認する実技</span></li>
+    <li><strong>店長</strong><span>店舗運営の経験者、社内のトレーナー ／ 店舗の数字の責任、人の管理、休日 ／ 任せる範囲、評価、人を育てる役割</span></li>
+  </ul>
+</figure>
+
 ## フィットネスの採用でよくある詰まり方
 
 フィットネスの会社でよく見られる詰まり方は、トレーナーの入社後のずれです。運動の指導がしたくて入社した人が、入会の案内や継続の提案、契約の目標を求められることに戸惑い、早い時期に辞めてしまうことがあります。営業の役割が悪いのではなく、入社前に伝わっていないことが問題です。

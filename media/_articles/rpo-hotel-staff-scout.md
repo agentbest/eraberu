@@ -22,6 +22,16 @@ related: ["rpo-hotel-staff-boshuudan", "rpo-hotel-staff-rpo", "rpo-hotel-staff-y
 
 部門を絞ったうえで、その部門で声をかけたい人が、今どのような職場で働いているのかを考えます。同じホテル業界の経験者なのか、飲食や販売など近い業界の人なのか、それとも別の業界で接客をしてきた人なのかで、響く訴求は変わります。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜相手の今の職場との違いから訴求を選ぶ</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>規模の大きいホテル</strong><span>一人が担う範囲の広さ、意見が通りやすい距離感 ／ 研修制度やブランド力の強調</span></li>
+    <li><strong>規模の小さい宿泊施設</strong><span>教える人がいること、勤務の組み方の安定 ／ 「アットホームな職場」だけの説明</span></li>
+    <li><strong>飲食・販売など近い業界</strong><span>ホテルで新しく身につく業務と、教える順番 ／ 経験者と同じ前提の業務説明</span></li>
+    <li><strong>別業界の接客・窓口</strong><span>接客の経験がどこで活きるか、最初に覚えること ／ 「未経験歓迎」だけの一言</span></li>
+  </ul>
+</figure>
+
 ## 相手の今の職場との違いから訴求を選ぶ
 
 訴求を選ぶときは、自社の魅力を並べるのではなく、相手の今の職場と比べて何が違うのかを考えます。下の表は、相手の今の職場ごとに、響きやすい訴求と外れやすい訴求を並べたものです。

@@ -30,6 +30,16 @@ serviceProfile: "engineer"
 
 なお、頻度のように変わりうる情報は、実態に合わせて書き、変わったら直します。求人票の情報が古くなる問題は[求人原稿が古いままになっているとき](/media/rpo-kyujin-genkou-furui/)でも扱っています。
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜候補者は求人票を並べて何を比べているか</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>担う段階</strong><span>設計・構築・運用 ／ 入社後しばらくは構築の担当、慣れたら設計の打ち合わせに参加</span></li>
+    <li><strong>扱う設備</strong><span>大規模ネットワーク ／ 自社の拠点をつなぐ社内のネットワークと、データセンター内の機器</span></li>
+    <li><strong>働き方の負担</strong><span>夜間対応あり ／ 夜間の切り替え作業は月に数回程度、翌日は午後から勤務</span></li>
+    <li><strong>次の段階への道筋</strong><span>キャリアアップ可能 ／ 構築を担った後、設計の担当になった人がチームにいる</span></li>
+  </ul>
+</figure>
+
 ## 冒頭の数行で、段階と設備を示す
 
 求人票の冒頭は、候補者が読み続けるかどうかを決める場所です。ここに会社の紹介や事業の説明を置くと、候補者は自分の仕事が何かを知る前に読むのをやめることがあります。冒頭には、担う段階と扱う設備を置きます。

@@ -47,6 +47,15 @@ related: ["rpo-hotel-gyokai-jirei", "rpo-hotel-gyokai-kadai", "rpo-hotel-gyokai-
   <a href="#service-options">この課題で検討できるサービスを見る</a>
 </aside>
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜本文で確認するポイント</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>ホテル・旅館の採用構造：施設の形と運営の形で分かれる</strong><span>ホテル・旅館の採用を考えるときは、まず施設の形と運営の形を確かめます。</span></li>
+    <li><strong>打ち手の順番：説明する実態から整える</strong><span>ホテル・旅館の採用で打ち手を考えるときは、順番が大切です。</span></li>
+    <li><strong>外注の使いどころ：任せやすい工程と施設に残す判断</strong><span>順番を踏まえたうえで、採用代行に出しやすい工程と、施設側に残す判断を分けます。</span></li>
+  </ul>
+</figure>
+
 ## 打ち手の順番：説明する実態から整える
 
 ホテル・旅館の採用で打ち手を考えるときは、順番が大切です。最初に整えるのは、候補者に説明する勤務の実態です。早番・遅番・夜勤の組み方、中抜けの有無、休みの取り方、繁忙期の働き方、住み込みや寮の条件、送迎の有無などを、部門ごとに書き出します。この実態が書けていないまま応募を増やすと、面接や入社後に辞退や離職が増えます。
