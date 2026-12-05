@@ -32,7 +32,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(248,249,245,.94);
 .nav-links{display:flex;gap:18px;font-size:.88rem;font-weight:700;color:var(--ink-soft);margin-left:auto;margin-right:6px}
 .nav-links a:hover{color:var(--accent-ink)}
 .cta-mini{padding:10px 18px;font-size:.86rem}
-@media (max-width:900px){.nav-links{display:none}}
+@media (max-width:900px){.nav-in{flex-wrap:wrap;height:auto;padding-top:10px;row-gap:4px}.nav-links{order:3;width:calc(100% + 40px);margin:0 -20px;padding:6px 20px 10px;overflow-x:auto;white-space:nowrap;gap:22px;font-size:.86rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}.nav-links::-webkit-scrollbar{display:none}}
 @media (max-width:560px){.brand .nm small{display:none}}
 
 /* パンくず */
