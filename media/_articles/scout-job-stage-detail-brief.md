@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 任せる判断と支援を受けられる範囲を明示する |
 | 完了の基準 | 候補者が自分で整える仕事と既存の仕組みを区別できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>立ち上げ中という表現だけで裁量や支援体制が誤解される</span></li>
+    <li><strong>そろえる資料</strong><span>既に決まっていることと入社後に決めること</span></li>
+    <li><strong>依頼内容</strong><span>任せる判断と支援を受けられる範囲を明示する</span></li>
+  </ol>
+  <p><strong>具体例</strong> 顧客管理の仕組みはあるが評価の運用は未整備なら、その境界をはっきり書く。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 顧客管理の仕組みはあるが評価の運用は未整備なら、その境界をはっきり書く。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

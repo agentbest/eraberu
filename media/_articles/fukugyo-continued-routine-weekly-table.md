@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 依頼主が定型作業を続ける根拠を説明できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>納品物の利用者と利用する場面</span></li>
+    <li><strong>次の行動</strong><span>直近の利用実績を依頼主に聞き頻度の変更案を出す</span></li>
+    <li><strong>完了の記録</strong><span>依頼主が定型作業を続ける根拠を説明できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 使われていない週報なら配信を止める前に、月次の振り返りへ要点を組み込めるか相談する。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 使われていない週報なら配信を止める前に、月次の振り返りへ要点を組み込めるか相談する。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | コメントを記録する場所を一つ決めて返信期限を置く |
 | 完了の基準 | 確定・反映済み・保留を資料から追跡できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>チャットとコメントに修正依頼が分散する</span></li>
+    <li><strong>そろえる資料</strong><span>レビュー対象の版と最終承認者</span></li>
+    <li><strong>依頼内容</strong><span>コメントを記録する場所を一つ決めて返信期限を置く</span></li>
+  </ol>
+  <p><strong>具体例</strong> 修正理由が複数あるときは指摘を一つずつ登録し、採用した変更を後からたどれるようにする。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 修正理由が複数あるときは指摘を一つずつ登録し、採用した変更を後からたどれるようにする。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

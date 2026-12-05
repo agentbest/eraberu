@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 候補者がリンクから現行の職務情報へ到達できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>候補者に渡すURLと公開先の閲覧条件</span></li>
+    <li><strong>次の行動</strong><span>別のブラウザーで閲覧し職務名と募集状態を確認する</span></li>
+    <li><strong>完了の記録</strong><span>候補者がリンクから現行の職務情報へ到達できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 下書きURLではなく公開URLを使い、媒体のログインが必要なら本文に要点を残す。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 下書きURLではなく公開URLを使い、媒体のログインが必要なら本文に要点を残す。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

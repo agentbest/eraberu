@@ -22,6 +22,16 @@ reviewedAt: 2026-12-05
 | 資料や前提が足りない | 「職務名と配属後に扱う課題」を管理する担当へ照会する |
 | 候補者や依頼主に誤案内する恐れがある | 影響する連絡を保留し、判断者に事実と期限を伝える |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜続行・照会・保留の判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>続行／条件がそろったら</strong><span>日本語で担当する業務を一文添える</span></li>
+    <li><strong>照会／不足している資料</strong><span>職務名と配属後に扱う課題</span></li>
+    <li><strong>保留／見過ごせない兆候</strong><span>社内の英語職名だけでは担当範囲が伝わらない</span></li>
+  </ul>
+  <p><strong>具体例</strong> Enablement担当なら、営業研修と提案資料整備のどちらが中心なのかを書く。</p>
+</figure>
+
 ## 判断結果を次の担当へ残す
 
 Enablement担当なら、営業研修と提案資料整備のどちらが中心なのかを書く。「社内の英語職名だけでは担当範囲が伝わらない」可能性を誰がどの資料で確かめたかを、対象の記録へ追記します。「候補者が職名から想定した仕事と説明が一致する」ことを確認すれば完了とし、判断を保留した場合は次に見直す時点を明記します。

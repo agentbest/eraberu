@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 終了日時前後の受付ルールを各窓口で照合する |
 | 完了の基準 | 候補者からの応募経路に応じて受付可否を説明できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>掲載終了後も古いURL経由の応募が保留になる</span></li>
+    <li><strong>そろえる資料</strong><span>掲載契約の終了日時と自社応募フォームの開閉</span></li>
+    <li><strong>依頼内容</strong><span>終了日時前後の受付ルールを各窓口で照合する</span></li>
+  </ol>
+  <p><strong>具体例</strong> 掲載終了前に届いた応募は、掲載終了後も連絡担当と対応期限を台帳で追えるようにする。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 掲載終了前に届いた応募は、掲載終了後も連絡担当と対応期限を台帳で追えるようにする。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

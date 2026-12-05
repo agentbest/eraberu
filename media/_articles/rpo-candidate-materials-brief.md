@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 書類が読めない理由と再提出可能な形式を伝える |
 | 完了の基準 | 元の応募日と再提出依頼の状況を同時に追えること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>開けない添付をもって応募の意思がないと判断する</span></li>
+    <li><strong>そろえる資料</strong><span>受付できるファイル形式と再提出窓口</span></li>
+    <li><strong>依頼内容</strong><span>書類が読めない理由と再提出可能な形式を伝える</span></li>
+  </ol>
+  <p><strong>具体例</strong> 共有リンクに閲覧権限がない場合はアクセス申請を続けず、安全な提出先を案内する。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 共有リンクに閲覧権限がない場合はアクセス申請を続けず、安全な提出先を案内する。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

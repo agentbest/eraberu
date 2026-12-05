@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 店舗ごとの欠員時間帯を採用枠と対応づける |
 | 完了の基準 | 採用後に埋めるシフトを一件ごとに説明できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>希望人数の集計がシフトの不足時間帯を隠す</span></li>
+    <li><strong>そろえる資料</strong><span>曜日・時間帯・最低必要人数</span></li>
+    <li><strong>依頼内容</strong><span>店舗ごとの欠員時間帯を採用枠と対応づける</span></li>
+  </ol>
+  <p><strong>具体例</strong> 平日夕方と休日午前の欠員は、同じ一名分として集計しても求人条件は別に検討する。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 平日夕方と休日午前の欠員は、同じ一名分として集計しても求人条件は別に検討する。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

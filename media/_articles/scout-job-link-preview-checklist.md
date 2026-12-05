@@ -21,6 +21,16 @@ reviewedAt: 2026-12-05
 - 「ログインしている社内担当にしか求人が見えない」恐れが残る場合は、何が未確認かを明記して一旦保留する。
 - 実行後に「候補者がリンクから現行の職務情報へ到達できる」ことを誰が確認するか決める。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜実行してよいかの確認</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>照合する項目</strong><span>候補者に渡すURLと公開先の閲覧条件</span></li>
+    <li><strong>保留にする兆候</strong><span>ログインしている社内担当にしか求人が見えない</span></li>
+    <li><strong>実行後の確認</strong><span>候補者がリンクから現行の職務情報へ到達できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 下書きURLではなく公開URLを使い、媒体のログインが必要なら本文に要点を残す。</p>
+</figure>
+
 ## チェック結果の扱い
 
 下書きURLではなく公開URLを使い、媒体のログインが必要なら本文に要点を残す。条件を満たしたか担当者が迷ったときは、確認相手と期限を記録して回答を待ちます。チェック結果は対象案件に結び付けて残し、日をまたいで再開する場合は確認資料が更新されていないかを見ます。

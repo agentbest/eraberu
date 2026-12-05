@@ -20,6 +20,16 @@ reviewedAt: 2026-12-05
 
 送る前に、対象の求人や業務、回答期限、資料への参照を補います。候補者に連絡する場合は、候補者自身が取る行動だけを抜き出し、社内の判断履歴や不要な個人情報を含めないよう確認します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜連絡文に入れる順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>伝える予定</strong><span>課題の見本で採点者間の評価を比較する</span></li>
+    <li><strong>相手に確認してもらう資料</strong><span>提出方法・所要時間の前提・採点観点</span></li>
+    <li><strong>返答を受けた後の確認</strong><span>どの根拠で点差がついたかを項目ごとに説明できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 分析課題では図の見栄えと、仮定や集計方法の妥当性の採点を分ける。</p>
+</figure>
+
 ## 文面を具体的にする
 
 分析課題では図の見栄えと、仮定や集計方法の妥当性の採点を分ける。回答を受け取ったら「どの根拠で点差がついたかを項目ごとに説明できる」ために必要な情報がそろったかを検証します。連絡中に内容が変わったときは、変更箇所と次の行動を最新の案内で知らせます。

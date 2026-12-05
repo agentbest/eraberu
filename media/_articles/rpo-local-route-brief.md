@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 一つの窓口で本人の希望を確かめてから拠点に振り分ける |
 | 完了の基準 | 候補者が窓口の重複なく選考の進め方を確認できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>勤務地の希望が拠点側に引き継がれない</span></li>
+    <li><strong>そろえる資料</strong><span>希望拠点の順位と異動の可否</span></li>
+    <li><strong>依頼内容</strong><span>一つの窓口で本人の希望を確かめてから拠点に振り分ける</span></li>
+  </ol>
+  <p><strong>具体例</strong> 第一希望が満枠でも、第二希望への応募を本人の確認なしに確定しない。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 第一希望が満枠でも、第二希望への応募を本人の確認なしに確定しない。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

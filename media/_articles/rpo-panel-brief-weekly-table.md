@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 面接官が評価対象を言い直し条件の確約を避けられることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>業務の前提・評価対象・候補者からの想定質問</span></li>
+    <li><strong>次の行動</strong><span>評価範囲と判断を持ち帰る質問を面接官とすり合わせる</span></li>
+    <li><strong>完了の記録</strong><span>面接官が評価対象を言い直し条件の確約を避けられる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 実際に働くチームへの配属日が未定なら、答えられる範囲と確認先を伝える。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 実際に働くチームへの配属日が未定なら、答えられる範囲と確認先を伝える。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

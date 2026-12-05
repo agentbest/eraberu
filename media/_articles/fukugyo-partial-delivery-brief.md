@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 途中版で使ってよい部分を資料の先頭で明示する |
 | 完了の基準 | 依頼主が確定した成果物だけを次工程へ渡せること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>依頼主が途中版を確定版として社内公開する</span></li>
+    <li><strong>そろえる資料</strong><span>共有する範囲と未確定の項目</span></li>
+    <li><strong>依頼内容</strong><span>途中版で使ってよい部分を資料の先頭で明示する</span></li>
+  </ol>
+  <p><strong>具体例</strong> 原稿の見出しが確定して本文が作業中なら、本文公開は先送りと申し添える。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 原稿の見出しが確定して本文が作業中なら、本文公開は先送りと申し添える。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

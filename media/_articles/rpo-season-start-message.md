@@ -20,6 +20,16 @@ reviewedAt: 2026-12-05
 
 送る前に、対象の求人や業務、回答期限、資料への参照を補います。候補者に連絡する場合は、候補者自身が取る行動だけを抜き出し、社内の判断履歴や不要な個人情報を含めないよう確認します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜連絡文に入れる順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>伝える予定</strong><span>応募時の第一希望と代替可能な開始日を記録する</span></li>
+    <li><strong>相手に確認してもらう資料</strong><span>開始日別の採用枠と研修日</span></li>
+    <li><strong>返答を受けた後の確認</strong><span>開始日ごとに応募・内定・残枠が一致する</span></li>
+  </ol>
+  <p><strong>具体例</strong> 4月開始が満枠で5月に空きがある場合は、月別の仕事内容や研修日も確かめる。</p>
+</figure>
+
 ## 文面を具体的にする
 
 4月開始が満枠で5月に空きがある場合は、月別の仕事内容や研修日も確かめる。回答を受け取ったら「開始日ごとに応募・内定・残枠が一致する」ために必要な情報がそろったかを検証します。連絡中に内容が変わったときは、変更箇所と次の行動を最新の案内で知らせます。

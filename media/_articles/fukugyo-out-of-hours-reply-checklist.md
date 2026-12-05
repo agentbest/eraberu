@@ -21,6 +21,16 @@ reviewedAt: 2026-12-05
 - 「返事と即対応が同じ約束として扱われる」恐れが残る場合は、何が未確認かを明記して一旦保留する。
 - 実行後に「依頼主が夜間に待てない案件を別の窓口へ回せる」ことを誰が確認するか決める。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜実行してよいかの確認</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>照合する項目</strong><span>連絡受付時間・対応可能時間・急ぎの窓口</span></li>
+    <li><strong>保留にする兆候</strong><span>返事と即対応が同じ約束として扱われる</span></li>
+    <li><strong>実行後の確認</strong><span>依頼主が夜間に待てない案件を別の窓口へ回せる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 返信だけなら当日でも、候補者連絡の実行が翌日になることを明記する。</p>
+</figure>
+
 ## チェック結果の扱い
 
 返信だけなら当日でも、候補者連絡の実行が翌日になることを明記する。条件を満たしたか担当者が迷ったときは、確認相手と期限を記録して回答を待ちます。チェック結果は対象案件に結び付けて残し、日をまたいで再開する場合は確認資料が更新されていないかを見ます。

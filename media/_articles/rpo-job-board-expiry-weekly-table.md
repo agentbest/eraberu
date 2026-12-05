@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 候補者からの応募経路に応じて受付可否を説明できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>掲載契約の終了日時と自社応募フォームの開閉</span></li>
+    <li><strong>次の行動</strong><span>終了日時前後の受付ルールを各窓口で照合する</span></li>
+    <li><strong>完了の記録</strong><span>候補者からの応募経路に応じて受付可否を説明できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 掲載終了前に届いた応募は、掲載終了後も連絡担当と対応期限を台帳で追えるようにする。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 掲載終了前に届いた応募は、掲載終了後も連絡担当と対応期限を台帳で追えるようにする。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

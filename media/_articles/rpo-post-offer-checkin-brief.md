@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 入社までの連絡予定と問い合わせ窓口を一度共有する |
 | 完了の基準 | 次の連絡がいつ誰から来るか候補者に伝わること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>入社準備に必要な連絡と関係づくりの連絡が同時期に集中する</span></li>
+    <li><strong>そろえる資料</strong><span>候補者が希望する連絡手段と入社準備の期限</span></li>
+    <li><strong>依頼内容</strong><span>入社までの連絡予定と問い合わせ窓口を一度共有する</span></li>
+  </ol>
+  <p><strong>具体例</strong> 書類締切が翌月なら、歓迎メッセージと提出依頼を別の目的としてカレンダーに置く。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 書類締切が翌月なら、歓迎メッセージと提出依頼を別の目的としてカレンダーに置く。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 依頼時に合意した目標と作業結果の対応を示す |
 | 完了の基準 | 依頼主が続ける作業と社内で完結する作業を決められること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>作業量だけ伝えて依頼主が継続の判断をできない</span></li>
+    <li><strong>そろえる資料</strong><span>納品物・変更した運用・残課題</span></li>
+    <li><strong>依頼内容</strong><span>依頼時に合意した目標と作業結果の対応を示す</span></li>
+  </ol>
+  <p><strong>具体例</strong> 求人原稿10本の納品に加えて、承認待ちの2本と公開担当も報告する。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 求人原稿10本の納品に加えて、承認待ちの2本と公開担当も報告する。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 候補者が参加目的と準備項目を一読して理解できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>面談の目的・所要時間・参加者</span></li>
+    <li><strong>次の行動</strong><span>事前準備の有無と次に選べる行動を案内する</span></li>
+    <li><strong>完了の記録</strong><span>候補者が参加目的と準備項目を一読して理解できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 15分の情報交換なら質問を二つに絞り、面接として評価する工程の有無も明示する。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 15分の情報交換なら質問を二つに絞り、面接として評価する工程の有無も明示する。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

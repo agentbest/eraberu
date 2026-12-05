@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 求人票を開く前に候補者が何の職務か説明できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>最初に任せる仕事と関心を持ちそうな経験</span></li>
+    <li><strong>次の行動</strong><span>職務の背景と役割を二文に絞って試す</span></li>
+    <li><strong>完了の記録</strong><span>求人票を開く前に候補者が何の職務か説明できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 製品全体を説明する代わりに、顧客からの要望を仕様へ落とす役割を先に伝える。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 製品全体を説明する代わりに、顧客からの要望を仕様へ落とす役割を先に伝える。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

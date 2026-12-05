@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 作業手順を再現した見本に差し替える |
 | 完了の基準 | 見込み客が発注後の成果物を機密情報なしに想像できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>本業の応募者数や採用課題が推測できる実例を載せる</span></li>
+    <li><strong>そろえる資料</strong><span>公開可否が確認された情報と架空の業務例</span></li>
+    <li><strong>依頼内容</strong><span>作業手順を再現した見本に差し替える</span></li>
+  </ol>
+  <p><strong>具体例</strong> 選考を早めた実績を示すなら、実在組織の件数を使わずダミー台帳の改善前後を見せる。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 選考を早めた実績を示すなら、実在組織の件数を使わずダミー台帳の改善前後を見せる。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

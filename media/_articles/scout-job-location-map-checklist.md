@@ -21,6 +21,16 @@ reviewedAt: 2026-12-05
 - 「勤務地を自由に選べるように読めてしまう」恐れが残る場合は、何が未確認かを明記して一旦保留する。
 - 実行後に「候補者が通勤条件を判断してから次に進める」ことを誰が確認するか決める。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜実行してよいかの確認</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>照合する項目</strong><span>勤務地候補と配属決定の前提</span></li>
+    <li><strong>保留にする兆候</strong><span>勤務地を自由に選べるように読めてしまう</span></li>
+    <li><strong>実行後の確認</strong><span>候補者が通勤条件を判断してから次に進める</span></li>
+  </ol>
+  <p><strong>具体例</strong> 研修と正式配属の場所が異なるなら、研修期間の勤務地を最初に添える。</p>
+</figure>
+
 ## チェック結果の扱い
 
 研修と正式配属の場所が異なるなら、研修期間の勤務地を最初に添える。条件を満たしたか担当者が迷ったときは、確認相手と期限を記録して回答を待ちます。チェック結果は対象案件に結び付けて残し、日をまたいで再開する場合は確認資料が更新されていないかを見ます。

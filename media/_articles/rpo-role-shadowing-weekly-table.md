@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 新任者が処理手順と例外時の相談先を答えられることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>通常処理・判断が要る処理・依頼先</span></li>
+    <li><strong>次の行動</strong><span>同席後に新任者が作業し委託先が確認する時間を置く</span></li>
+    <li><strong>完了の記録</strong><span>新任者が処理手順と例外時の相談先を答えられる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 日程変更を例に、候補者の返信がない場合と当日欠席の場合で判断先を比較する。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 日程変更を例に、候補者の返信がない場合と当日欠席の場合で判断先を比較する。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

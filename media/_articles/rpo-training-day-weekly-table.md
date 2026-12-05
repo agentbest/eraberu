@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 候補者の参加可能日を最終判断前に確認できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>必須研修の日程と振替可否</span></li>
+    <li><strong>次の行動</strong><span>候補者への案内時点と調整期限を先に決める</span></li>
+    <li><strong>完了の記録</strong><span>候補者の参加可能日を最終判断前に確認できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 月曜開始の研修でも、初日だけ必須なのか全日必須なのかを担当部署に確認する。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 月曜開始の研修でも、初日だけ必須なのか全日必須なのかを担当部署に確認する。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

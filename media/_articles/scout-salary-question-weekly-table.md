@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 候補者が提示範囲の意味を見誤らず検討できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>公開済みの想定範囲と確認が要る条件</span></li>
+    <li><strong>次の行動</strong><span>回答可能な範囲と確認の期限を分けて返す</span></li>
+    <li><strong>完了の記録</strong><span>候補者が提示範囲の意味を見誤らず検討できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 現在額の開示を前提にせず、ポジションの想定範囲と変動する要因を先に伝える。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 現在額の開示を前提にせず、ポジションの想定範囲と変動する要因を先に伝える。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

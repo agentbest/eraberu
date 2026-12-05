@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 選考連絡は候補者本人へ移し紹介者への返答粒度を決める |
 | 完了の基準 | 本人に次の段階が伝わり、紹介者への共有内容も確認できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>紹介社員に選考事情が過度に共有される</span></li>
+    <li><strong>そろえる資料</strong><span>本人の連絡意思と人事窓口への引き継ぎ時点</span></li>
+    <li><strong>依頼内容</strong><span>選考連絡は候補者本人へ移し紹介者への返答粒度を決める</span></li>
+  </ol>
+  <p><strong>具体例</strong> 選考結果の理由を尋ねられたら、紹介者に伝える情報と候補者に伝える情報を分ける。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 選考結果の理由を尋ねられたら、紹介者に伝える情報と候補者に伝える情報を分ける。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 短い定型の報告に判断者と回答期限を置く |
 | 完了の基準 | 会議を開かなくても依頼主が判断事項に返答できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>依頼主が次の判断を求められていると気付かない</span></li>
+    <li><strong>そろえる資料</strong><span>完了した作業・次に進む作業・判断が要る事項</span></li>
+    <li><strong>依頼内容</strong><span>短い定型の報告に判断者と回答期限を置く</span></li>
+  </ol>
+  <p><strong>具体例</strong> 作業完了を伝えた後、二案のどちらで次工程に入るかと締切を書き添える。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 作業完了を伝えた後、二案のどちらで次工程に入るかと締切を書き添える。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

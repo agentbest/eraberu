@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 確かめられる特徴を一つ挙げ役割は質問として扱う |
 | 完了の基準 | 候補者が過大な解釈を訂正する負担なく返答できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>作品の制作担当範囲を推測して書く</span></li>
+    <li><strong>そろえる資料</strong><span>公開作品の所在と本人が明示した役割</span></li>
+    <li><strong>依頼内容</strong><span>確かめられる特徴を一つ挙げ役割は質問として扱う</span></li>
+  </ol>
+  <p><strong>具体例</strong> 共同制作なら「制作した」と断定せず、紹介ページにある担当部分に触れる。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 共同制作なら「制作した」と断定せず、紹介ページにある担当部分に触れる。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

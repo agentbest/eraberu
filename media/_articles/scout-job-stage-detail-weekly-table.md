@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 候補者が自分で整える仕事と既存の仕組みを区別できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>既に決まっていることと入社後に決めること</span></li>
+    <li><strong>次の行動</strong><span>任せる判断と支援を受けられる範囲を明示する</span></li>
+    <li><strong>完了の記録</strong><span>候補者が自分で整える仕事と既存の仕組みを区別できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 顧客管理の仕組みはあるが評価の運用は未整備なら、その境界をはっきり書く。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 顧客管理の仕組みはあるが評価の運用は未整備なら、その境界をはっきり書く。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

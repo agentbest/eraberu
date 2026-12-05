@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 候補者が誤った現所属を訂正せずに読めることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>記載された在籍期間と更新状況</span></li>
+    <li><strong>次の行動</strong><span>読み取れる経験を取り上げ現在の担当は断定しない</span></li>
+    <li><strong>完了の記録</strong><span>候補者が誤った現所属を訂正せずに読める</span></li>
+  </ol>
+  <p><strong>具体例</strong> 2024年までの担当だけが分かる場合は、その期間の業務経験に絞って触れる。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 2024年までの担当だけが分かる場合は、その期間の業務経験に絞って触れる。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

@@ -21,6 +21,16 @@ reviewedAt: 2026-12-05
 - 「最も近い開始日だけが伝わり応募を諦められる」恐れが残る場合は、何が未確認かを明記して一旦保留する。
 - 実行後に「開始日ごとに応募・内定・残枠が一致する」ことを誰が確認するか決める。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜実行してよいかの確認</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>照合する項目</strong><span>開始日別の採用枠と研修日</span></li>
+    <li><strong>保留にする兆候</strong><span>最も近い開始日だけが伝わり応募を諦められる</span></li>
+    <li><strong>実行後の確認</strong><span>開始日ごとに応募・内定・残枠が一致する</span></li>
+  </ol>
+  <p><strong>具体例</strong> 4月開始が満枠で5月に空きがある場合は、月別の仕事内容や研修日も確かめる。</p>
+</figure>
+
 ## チェック結果の扱い
 
 4月開始が満枠で5月に空きがある場合は、月別の仕事内容や研修日も確かめる。条件を満たしたか担当者が迷ったときは、確認相手と期限を記録して回答を待ちます。チェック結果は対象案件に結び付けて残し、日をまたいで再開する場合は確認資料が更新されていないかを見ます。

@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 職務の背景と役割を二文に絞って試す |
 | 完了の基準 | 求人票を開く前に候補者が何の職務か説明できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>候補者が最初の画面で自分に関係する仕事を判断できない</span></li>
+    <li><strong>そろえる資料</strong><span>最初に任せる仕事と関心を持ちそうな経験</span></li>
+    <li><strong>依頼内容</strong><span>職務の背景と役割を二文に絞って試す</span></li>
+  </ol>
+  <p><strong>具体例</strong> 製品全体を説明する代わりに、顧客からの要望を仕様へ落とす役割を先に伝える。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 製品全体を説明する代わりに、顧客からの要望を仕様へ落とす役割を先に伝える。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

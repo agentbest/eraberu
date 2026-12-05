@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 初週の最初の納品物と確認日を一つ決める |
 | 完了の基準 | 読み合わせの後に小さな仕事を依頼先と一緒に完了できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>初日から本番業務を抱え依頼先の判断ルールを知らないまま進める</span></li>
+    <li><strong>そろえる資料</strong><span>対象業務・判断者・確認用の見本</span></li>
+    <li><strong>依頼内容</strong><span>初週の最初の納品物と確認日を一つ決める</span></li>
+  </ol>
+  <p><strong>具体例</strong> 求人票改稿なら、まず一つの見出しを直して表現と事実確認の手順を揃える。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 求人票改稿なら、まず一つの見出しを直して表現と事実確認の手順を揃える。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

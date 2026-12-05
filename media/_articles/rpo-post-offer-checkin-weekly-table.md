@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 次の連絡がいつ誰から来るか候補者に伝わることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>候補者が希望する連絡手段と入社準備の期限</span></li>
+    <li><strong>次の行動</strong><span>入社までの連絡予定と問い合わせ窓口を一度共有する</span></li>
+    <li><strong>完了の記録</strong><span>次の連絡がいつ誰から来るか候補者に伝わる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 書類締切が翌月なら、歓迎メッセージと提出依頼を別の目的としてカレンダーに置く。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 書類締切が翌月なら、歓迎メッセージと提出依頼を別の目的としてカレンダーに置く。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

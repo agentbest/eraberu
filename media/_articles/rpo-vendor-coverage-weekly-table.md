@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 非稼働日でも期限のある連絡を受け取る担当者がいることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>代行の稼働日と社内の一次窓口</span></li>
+    <li><strong>次の行動</strong><span>曜日と緊急度を組み合わせた担当表を作る</span></li>
+    <li><strong>完了の記録</strong><span>非稼働日でも期限のある連絡を受け取る担当者がいる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 月水金の契約なら木曜の面接変更と翌週まで待てる定例報告を違うルートにする。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 月水金の契約なら木曜の面接変更と翌週まで待てる定例報告を違うルートにする。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

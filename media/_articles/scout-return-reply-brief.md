@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 辞退の受領と感謝を短く伝え対応を記録する |
 | 完了の基準 | 候補者が返信を続ける必要があるか迷わないこと |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>お礼に新たな面談の打診が混ざり負担になる</span></li>
+    <li><strong>そろえる資料</strong><span>候補者が伝えた辞退意向と連絡希望</span></li>
+    <li><strong>依頼内容</strong><span>辞退の受領と感謝を短く伝え対応を記録する</span></li>
+  </ol>
+  <p><strong>具体例</strong> 理由の回答を求めず、今後の連絡について希望が示された場合だけ記録する。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 理由の回答を求めず、今後の連絡について希望が示された場合だけ記録する。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

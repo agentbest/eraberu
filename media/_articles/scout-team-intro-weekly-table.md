@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 候補者が面談の相手と当日の連絡先を確認できることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>送信者・面談者・面談者の役割</span></li>
+    <li><strong>次の行動</strong><span>差出人が窓口を持ったまま面談者を紹介する</span></li>
+    <li><strong>完了の記録</strong><span>候補者が面談の相手と当日の連絡先を確認できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 人事が送信して直属上司が面談するなら、両者の役割を招待文に一行ずつ置く。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 人事が送信して直属上司が面談するなら、両者の役割を招待文に一行ずつ置く。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

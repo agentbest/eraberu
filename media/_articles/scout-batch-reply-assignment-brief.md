@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 当日締切と担当判断待ちを優先して割り当てる |
 | 完了の基準 | 返信済みと社内確認待ちを同じ一覧で見分けられること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>返信の早いものばかり処理して締切のある返事を見落とす</span></li>
+    <li><strong>そろえる資料</strong><span>返信時刻・期限・内容の種類</span></li>
+    <li><strong>依頼内容</strong><span>当日締切と担当判断待ちを優先して割り当てる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 面談当日の変更と後日の仕事内容の質問は、着信順に処理するより期限順に扱う。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 面談当日の変更と後日の仕事内容の質問は、着信順に処理するより期限順に扱う。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

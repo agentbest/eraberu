@@ -22,6 +22,16 @@ reviewedAt: 2026-12-05
 | 資料や前提が足りない | 「候補者に渡すURLと公開先の閲覧条件」を管理する担当へ照会する |
 | 候補者や依頼主に誤案内する恐れがある | 影響する連絡を保留し、判断者に事実と期限を伝える |
 
+<figure class="editorial-diagram editorial-diagram--compare">
+  <figcaption>図解｜続行・照会・保留の判断</figcaption>
+  <ul class="editorial-diagram__cards" role="list">
+    <li><strong>続行／条件がそろったら</strong><span>別のブラウザーで閲覧し職務名と募集状態を確認する</span></li>
+    <li><strong>照会／不足している資料</strong><span>候補者に渡すURLと公開先の閲覧条件</span></li>
+    <li><strong>保留／見過ごせない兆候</strong><span>ログインしている社内担当にしか求人が見えない</span></li>
+  </ul>
+  <p><strong>具体例</strong> 下書きURLではなく公開URLを使い、媒体のログインが必要なら本文に要点を残す。</p>
+</figure>
+
 ## 判断結果を次の担当へ残す
 
 下書きURLではなく公開URLを使い、媒体のログインが必要なら本文に要点を残す。「ログインしている社内担当にしか求人が見えない」可能性を誰がどの資料で確かめたかを、対象の記録へ追記します。「候補者がリンクから現行の職務情報へ到達できる」ことを確認すれば完了とし、判断を保留した場合は次に見直す時点を明記します。

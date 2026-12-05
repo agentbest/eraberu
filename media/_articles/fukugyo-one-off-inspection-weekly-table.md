@@ -24,6 +24,16 @@ reviewedAt: 2026-12-05
 | 担当と期限 | 実際に行動する一人と期限 |
 | 完了の確認 | 依頼主がどの指摘を判断し、誰が修正するか分かることを確認した記録 |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜更新前後で見る項目</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>案件の照合</strong><span>レビュー対象の版・納品形式・対応回数</span></li>
+    <li><strong>次の行動</strong><span>事実確認が要る指摘と執筆上の提案を分けて返す</span></li>
+    <li><strong>完了の記録</strong><span>依頼主がどの指摘を判断し、誰が修正するか分かる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 給与や勤務条件は責任者による確認へ回し、読みにくさの指摘には修正文案を添える。</p>
+</figure>
+
 ## 確認待ちを放置しない
 
 給与や勤務条件は責任者による確認へ回し、読みにくさの指摘には修正文案を添える。確認待ちに移すときは、確認先と返答予定日をセットで書きます。次の定例では全件の読み上げを省き、回答期限を過ぎた案件と完了条件が未確認の案件から取り上げます。

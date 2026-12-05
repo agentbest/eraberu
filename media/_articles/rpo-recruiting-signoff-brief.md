@@ -23,6 +23,16 @@ reviewedAt: 2026-12-05
 | 依頼する作業 | 変更箇所と記載差が生じる理由を承認者に示す |
 | 完了の基準 | 候補者がどの媒体で見ても同じ条件を確認できること |
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜依頼を固める順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>依頼の背景</strong><span>旧稿の在宅頻度が求人媒体に残る</span></li>
+    <li><strong>そろえる資料</strong><span>承認した勤務条件と媒体別の掲載プレビュー</span></li>
+    <li><strong>依頼内容</strong><span>変更箇所と記載差が生じる理由を承認者に示す</span></li>
+  </ol>
+  <p><strong>具体例</strong> 媒体の選択式項目と自由記述に齟齬がある場合は、両方を校了の対象にする。</p>
+</figure>
+
 ## 記入例から前提の抜けを探す
 
 媒体の選択式項目と自由記述に齟齬がある場合は、両方を校了の対象にする。依頼書の「確認資料」には資料名だけでなく、誰がどの版を用意するかを添えます。作業の期限までに資料が届かない場合に、再調整を依頼する相手も決めておくと、その場で作業の進め方を判断できます。

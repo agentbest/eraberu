@@ -21,6 +21,16 @@ reviewedAt: 2026-12-05
 - 「短い丁寧な返事を面談希望に含める」恐れが残る場合は、何が未確認かを明記して一旦保留する。
 - 実行後に「扱いが変わる返信を担当者同士で同じ区分にできる」ことを誰が確認するか決める。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜実行してよいかの確認</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>照合する項目</strong><span>返信の要旨と候補者が希望する次の行動</span></li>
+    <li><strong>保留にする兆候</strong><span>短い丁寧な返事を面談希望に含める</span></li>
+    <li><strong>実行後の確認</strong><span>扱いが変わる返信を担当者同士で同じ区分にできる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 「詳細を知りたい」は面談確定と分けて記録し、質問への回答を先に行う。</p>
+</figure>
+
 ## チェック結果の扱い
 
 「詳細を知りたい」は面談確定と分けて記録し、質問への回答を先に行う。条件を満たしたか担当者が迷ったときは、確認相手と期限を記録して回答を待ちます。チェック結果は対象案件に結び付けて残し、日をまたいで再開する場合は確認資料が更新されていないかを見ます。

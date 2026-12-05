@@ -20,6 +20,16 @@ reviewedAt: 2026-12-05
 
 送る前に、対象の求人や業務、回答期限、資料への参照を補います。候補者に連絡する場合は、候補者自身が取る行動だけを抜き出し、社内の判断履歴や不要な個人情報を含めないよう確認します。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜連絡文に入れる順序</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>伝える予定</strong><span>希望を聞く時点と会社が確定する時点を示す</span></li>
+    <li><strong>相手に確認してもらう資料</strong><span>勤務地候補と配属決定の前提</span></li>
+    <li><strong>返答を受けた後の確認</strong><span>候補者が通勤条件を判断してから次に進める</span></li>
+  </ol>
+  <p><strong>具体例</strong> 研修と正式配属の場所が異なるなら、研修期間の勤務地を最初に添える。</p>
+</figure>
+
 ## 文面を具体的にする
 
 研修と正式配属の場所が異なるなら、研修期間の勤務地を最初に添える。回答を受け取ったら「候補者が通勤条件を判断してから次に進める」ために必要な情報がそろったかを検証します。連絡中に内容が変わったときは、変更箇所と次の行動を最新の案内で知らせます。

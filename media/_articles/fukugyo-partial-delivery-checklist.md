@@ -21,6 +21,16 @@ reviewedAt: 2026-12-05
 - 「依頼主が途中版を確定版として社内公開する」恐れが残る場合は、何が未確認かを明記して一旦保留する。
 - 実行後に「依頼主が確定した成果物だけを次工程へ渡せる」ことを誰が確認するか決める。
 
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜実行してよいかの確認</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>照合する項目</strong><span>共有する範囲と未確定の項目</span></li>
+    <li><strong>保留にする兆候</strong><span>依頼主が途中版を確定版として社内公開する</span></li>
+    <li><strong>実行後の確認</strong><span>依頼主が確定した成果物だけを次工程へ渡せる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 原稿の見出しが確定して本文が作業中なら、本文公開は先送りと申し添える。</p>
+</figure>
+
 ## チェック結果の扱い
 
 原稿の見出しが確定して本文が作業中なら、本文公開は先送りと申し添える。条件を満たしたか担当者が迷ったときは、確認相手と期限を記録して回答を待ちます。チェック結果は対象案件に結び付けて残し、日をまたいで再開する場合は確認資料が更新されていないかを見ます。
