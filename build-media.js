@@ -295,7 +295,7 @@ function head(o) {
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${escAttr(SITE + cover.social)}">
 ${o.cover ? `<link rel="preload" as="image" href="${escAttr(cover.image)}" fetchpriority="high">` : ''}
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1A32'/%3E%3Cpath d='M20 20h24M20 32h18M20 44h24' stroke='%23E4572E' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/media/assets/media.css">
 ${ld.map(x => `<script type="application/ld+json">${JSON.stringify(x)}</script>`).join('\n')}
 <!-- Google アナリティクス（既存12サイトと同じプロパティ。サイト別はホスト名で分ける） -->
