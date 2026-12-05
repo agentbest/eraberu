@@ -1,0 +1,35 @@
+---
+title: "スカウト文面の冒頭で募集背景を伝える方法｜確認依頼の文面例"
+description: "スカウト文面の冒頭で募集背景を伝える方法について、相手に伝える内容と順番を具体例と図解で整理します。"
+pillar: "scout"
+series: "改善"
+target: "スカウト文面の冒頭で募集背景を伝える方法"
+reader: "company"
+tags: ["改善","スカウト代行"]
+slug: "scout-message-before-title-sample-script"
+related: ["scout-message-before-title-tracker","scout-message-before-title-postmortem","scout-message-before-title-handover-card"]
+pubDate: 2026-12-05
+reviewedAt: 2026-12-05
+---
+
+「定型の会社紹介が続き候補者が読む理由を見失う」という事態を避けるには、スカウト文面の冒頭で募集背景を伝える方法における判断の前提を先にそろえます。相手に伝える内容と順番を、実務で確認できる形にします。
+
+## 確認依頼を短く書く
+
+「対象の案件について、下記の前提で作業予定です。変更や不足があれば、確認できる時期とあわせてお知らせください」と書き、対象と回答期限を添えます。
+
+<figure class="editorial-diagram editorial-diagram--flow">
+  <figcaption>図解｜相手に伝える内容と順番</figcaption>
+  <ol class="editorial-diagram__cards" role="list">
+    <li><strong>確認したい資料</strong><span>採用背景・任せる課題・候補者の関連経験</span></li>
+    <li><strong>予定している作業</strong><span>募集背景と読み手の経験を冒頭で短く結び付ける</span></li>
+    <li><strong>返答後に確かめること</strong><span>候補者がなぜ連絡を受けたか確認できる</span></li>
+  </ol>
+  <p><strong>具体例</strong> 顧客の導入件数が増えているなら、その対応を引き継ぐ役割を冒頭で伝える。</p>
+</figure>
+
+## 誰に送るかで内容を調整する
+
+担当者向けには、どの記録を見れば答えられるかを示します。候補者向けに書く場合は、相手が知る必要のある事実、取る行動、問い合わせ先に絞ります。
+
+[関連するスカウト代行の実務記事](/media/hub/scout-kaizen/)
