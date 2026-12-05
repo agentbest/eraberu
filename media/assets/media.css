@@ -73,6 +73,10 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(248,249,245,.94);
   background:var(--navy);color:#fff}
 .msearch button:hover{background:#1B2E4F}
 @media (max-width:480px){.msearch input{font-size:.88rem}.msearch button{padding:.7em 1.1em}}
+.search-filter{display:flex;align-items:center;gap:.65rem;margin-top:.8rem;font-size:.92rem;font-weight:700}
+.search-filter select,.search-more button{font:inherit;color:var(--ink);background:#fff;border:1px solid var(--line-strong);border-radius:8px;padding:.55rem .8rem}
+.search-more{margin:1rem 0}.search-more button{cursor:pointer;font-weight:700}.search-more button:hover{background:var(--bg)}
+.search-filter select:focus-visible,.search-more button:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
 .status{margin:1.3em 0 .2em;font-size:.9rem;color:var(--ink-soft);font-weight:700}
 .fallback{margin-top:2.2em}
 
