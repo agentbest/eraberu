@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-27",
+  "checkedAt": "2026-12-06",
   "asp": "A8.net",
   "site": "エラベル",
   "bannerWid": "002",
@@ -122,6 +122,51 @@
         "www29",
         "261117235093",
         "s00000027279001003000"
+      ]
+    },
+    "spotJinji": {
+      "programId": "s00000027840001",
+      "status": "approved",
+      "text": [
+        "4BGVY6+4SNQZE+5YTC+5YJRM",
+        "www14"
+      ],
+      "bn": [
+        "4BGVY6+4SNQZE+5YTC+60H7L",
+        "www12",
+        "www28",
+        "261128382290",
+        "s00000027840001010000"
+      ]
+    },
+    "emeao": {
+      "programId": "s00000012115030",
+      "status": "approved",
+      "text": [
+        "4BGVY6+57JL3U+2LHA+4YM976",
+        "www19"
+      ],
+      "bn": [
+        "4BGVY6+57JL3U+2LHA+4YNBS1",
+        "www19",
+        "www24",
+        "261128382315",
+        "s00000012115030006000"
+      ]
+    },
+    "ikkatsuHaken": {
+      "programId": "s00000012115027",
+      "status": "approved",
+      "text": [
+        "4BGVY6+58QGBE+2LHA+4GR91U",
+        "www13"
+      ],
+      "bn": [
+        "4BGVY6+58QGBE+2LHA+4GSBMP",
+        "www12",
+        "www28",
+        "261128382317",
+        "s00000012115027006000"
       ]
     }
   }
