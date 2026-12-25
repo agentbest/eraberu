@@ -271,6 +271,7 @@ function head(o) {
   const canon = SITE + o.url;
   const ld = [].concat(o.jsonld || []);
   const cover = o.cover || COVER_ASSETS['rpo-erabikata'];
+  const social = o.social || cover;
   return `<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -287,13 +288,13 @@ function head(o) {
 <meta property="og:description" content="${escAttr(o.desc)}">
 <meta property="og:url" content="${escAttr(canon)}">
 <meta property="og:locale" content="ja_JP">
-<meta property="og:image" content="${escAttr(SITE + cover.social)}">
-<meta property="og:image:width" content="${cover.width}">
-<meta property="og:image:height" content="${cover.height}">
-<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image" content="${escAttr(SITE + social.social)}">
+<meta property="og:image:width" content="${social.width}">
+<meta property="og:image:height" content="${social.height}">
+<meta property="og:image:type" content="${social.type || 'image/jpeg'}">
 <meta property="og:image:alt" content="${escAttr(o.title)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="${escAttr(SITE + cover.social)}">
+<meta name="twitter:image" content="${escAttr(SITE + social.social)}">
 ${o.cover ? `<link rel="preload" as="image" href="${escAttr(cover.image)}" fetchpriority="high">` : ''}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/media/assets/media.css">
@@ -462,6 +463,14 @@ function coverFor(a) {
   if (!cover) throw Error(`Missing article cover: ${a.slug}`);
   return cover;
 }
+/* 記事ごとのSNS共有画像（2026-12-26・タイトル入り 1200×630 WebP）。content-expansion/tools/article-art で作る。
+   ファイルが無い記事は今まで通りハブ画像のJPGを使う。本文・一覧の画像（thumb）はハブのイラストのまま。 */
+const ARTICLE_SOCIAL_DIR = '/assets/article-cover/';
+function socialFor(a) {
+  const file = ARTICLE_SOCIAL_DIR + a.slug + '.webp';
+  if (fs.existsSync(path.join(DIR, file.slice(1)))) return { social: file, width: 1200, height: 630, type: 'image/webp' };
+  return coverFor(a);
+}
 function coverHeadline(a) {
   return a.title.split(/[｜|]/)[0].trim();
 }
@@ -619,12 +628,12 @@ function articleHtml(a, ctx) {
     mainEntityOfPage: { '@type': 'WebPage', '@id': SITE + url }, url: SITE + url,
     headline: a.title, description: a.description, inLanguage: 'ja',
     datePublished: a.pubDate, dateModified: a.reviewedAt || a.pubDate,
-    image: SITE + coverFor(a).social,
+    image: SITE + socialFor(a).social,
     author: { '@type': 'Organization', name: 'エラベル編集部', url: SITE + '/editorial.html' },
     publisher: { '@type': 'Organization', name: '株式会社エージェントベスト', url: 'https://www.agent-best.net/' },
   }, crumbLd(cr.concat({ name: a.title }), url)];
 
-  return head({ title: `${a.title}｜エラベル`, desc: a.description, url, ogType: 'article', jsonld, cover: coverFor(a) })
+  return head({ title: `${a.title}｜エラベル`, desc: a.description, url, ogType: 'article', jsonld, cover: coverFor(a), social: socialFor(a) })
     + `<main class="wrap art-page">
   ${crumbs(cr)}
   <div class="art-layout">
