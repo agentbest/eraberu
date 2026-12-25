@@ -1418,9 +1418,11 @@ function main() {
   /* sitemap（本体3ページ＋メディア。ページ送りの2ページ目以降と検索は入れない） */
   urls.push('/editorial.html', '/compare/');
   all.forEach(a => urls.push(`/media/${a.slug}/`));
+  /* lastmod は記事だけ（ページの dateModified と同じ値）。一覧・タグには付けない */
+  const lastmodOf = new Map(all.map(a => [`/media/${a.slug}/`, String(a.reviewedAt || a.pubDate || '')]).filter(([, d]) => /^\d{4}-\d{2}-\d{2}$/.test(d)));
   fs.writeFileSync(path.join(DIR, 'sitemap.xml'),
     `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
-    + urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join('\n')
+    + urls.map(u => `  <url><loc>${SITE}${u}</loc>${lastmodOf.has(u) ? `<lastmod>${lastmodOf.get(u)}</lastmod>` : ''}</url>`).join('\n')
     + `\n</urlset>\n`, 'utf8');
   fs.writeFileSync(path.join(DIR, 'robots.txt'),
     `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`, 'utf8');
